@@ -1,0 +1,1693 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Thủ Dầu Một",
+      "type": "phuong",
+      "slug": "thu-dau-mot",
+      "name_with_type": "Phường Thủ Dầu Một",
+      "path": "Thủ Dầu Một, Hồ Chí Minh",
+      "path_with_type": "Phường Thủ Dầu Một, Thành phố Hồ Chí Minh",
+      "code": "25747",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phú Lợi",
+      "type": "phuong",
+      "slug": "phu-loi",
+      "name_with_type": "Phường Phú Lợi",
+      "path": "Phú Lợi, Hồ Chí Minh",
+      "path_with_type": "Phường Phú Lợi, Thành phố Hồ Chí Minh",
+      "code": "25750",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Dương",
+      "type": "phuong",
+      "slug": "binh-duong",
+      "name_with_type": "Phường Bình Dương",
+      "path": "Bình Dương, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Dương, Thành phố Hồ Chí Minh",
+      "code": "25760",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phú An",
+      "type": "phuong",
+      "slug": "phu-an",
+      "name_with_type": "Phường Phú An",
+      "path": "Phú An, Hồ Chí Minh",
+      "path_with_type": "Phường Phú An, Thành phố Hồ Chí Minh",
+      "code": "25768",
+      "parent_code": "79"
+    },
+    {
+      "name": "Chánh Hiệp",
+      "type": "phuong",
+      "slug": "chanh-hiep",
+      "name_with_type": "Phường Chánh Hiệp",
+      "path": "Chánh Hiệp, Hồ Chí Minh",
+      "path_with_type": "Phường Chánh Hiệp, Thành phố Hồ Chí Minh",
+      "code": "25771",
+      "parent_code": "79"
+    },
+    {
+      "name": "Dầu Tiếng",
+      "type": "xa",
+      "slug": "dau-tieng",
+      "name_with_type": "Xã Dầu Tiếng",
+      "path": "Dầu Tiếng, Hồ Chí Minh",
+      "path_with_type": "Xã Dầu Tiếng, Thành phố Hồ Chí Minh",
+      "code": "25777",
+      "parent_code": "79"
+    },
+    {
+      "name": "Minh Thạnh",
+      "type": "xa",
+      "slug": "minh-thanh",
+      "name_with_type": "Xã Minh Thạnh",
+      "path": "Minh Thạnh, Hồ Chí Minh",
+      "path_with_type": "Xã Minh Thạnh, Thành phố Hồ Chí Minh",
+      "code": "25780",
+      "parent_code": "79"
+    },
+    {
+      "name": "Long Hòa",
+      "type": "xa",
+      "slug": "long-hoa",
+      "name_with_type": "Xã Long Hòa",
+      "path": "Long Hòa, Hồ Chí Minh",
+      "path_with_type": "Xã Long Hòa, Thành phố Hồ Chí Minh",
+      "code": "25792",
+      "parent_code": "79"
+    },
+    {
+      "name": "Thanh An",
+      "type": "xa",
+      "slug": "thanh-an",
+      "name_with_type": "Xã Thanh An",
+      "path": "Thanh An, Hồ Chí Minh",
+      "path_with_type": "Xã Thanh An, Thành phố Hồ Chí Minh",
+      "code": "25807",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bến Cát",
+      "type": "phuong",
+      "slug": "ben-cat",
+      "name_with_type": "Phường Bến Cát",
+      "path": "Bến Cát, Hồ Chí Minh",
+      "path_with_type": "Phường Bến Cát, Thành phố Hồ Chí Minh",
+      "code": "25813",
+      "parent_code": "79"
+    },
+    {
+      "name": "Trừ Văn Thố",
+      "type": "xa",
+      "slug": "tru-van-tho",
+      "name_with_type": "Xã Trừ Văn Thố",
+      "path": "Trừ Văn Thố, Hồ Chí Minh",
+      "path_with_type": "Xã Trừ Văn Thố, Thành phố Hồ Chí Minh",
+      "code": "25819",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bàu Bàng",
+      "type": "xa",
+      "slug": "bau-bang",
+      "name_with_type": "Xã Bàu Bàng",
+      "path": "Bàu Bàng, Hồ Chí Minh",
+      "path_with_type": "Xã Bàu Bàng, Thành phố Hồ Chí Minh",
+      "code": "25822",
+      "parent_code": "79"
+    },
+    {
+      "name": "Chánh Phú Hòa",
+      "type": "phuong",
+      "slug": "chanh-phu-hoa",
+      "name_with_type": "Phường Chánh Phú Hòa",
+      "path": "Chánh Phú Hòa, Hồ Chí Minh",
+      "path_with_type": "Phường Chánh Phú Hòa, Thành phố Hồ Chí Minh",
+      "code": "25837",
+      "parent_code": "79"
+    },
+    {
+      "name": "Long Nguyên",
+      "type": "phuong",
+      "slug": "long-nguyen",
+      "name_with_type": "Phường Long Nguyên",
+      "path": "Long Nguyên, Hồ Chí Minh",
+      "path_with_type": "Phường Long Nguyên, Thành phố Hồ Chí Minh",
+      "code": "25840",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tây Nam",
+      "type": "phuong",
+      "slug": "tay-nam",
+      "name_with_type": "Phường Tây Nam",
+      "path": "Tây Nam, Hồ Chí Minh",
+      "path_with_type": "Phường Tây Nam, Thành phố Hồ Chí Minh",
+      "code": "25843",
+      "parent_code": "79"
+    },
+    {
+      "name": "Thới Hòa",
+      "type": "phuong",
+      "slug": "thoi-hoa",
+      "name_with_type": "Phường Thới Hòa",
+      "path": "Thới Hòa, Hồ Chí Minh",
+      "path_with_type": "Phường Thới Hòa, Thành phố Hồ Chí Minh",
+      "code": "25846",
+      "parent_code": "79"
+    },
+    {
+      "name": "Hòa Lợi",
+      "type": "phuong",
+      "slug": "hoa-loi",
+      "name_with_type": "Phường Hòa Lợi",
+      "path": "Hòa Lợi, Hồ Chí Minh",
+      "path_with_type": "Phường Hòa Lợi, Thành phố Hồ Chí Minh",
+      "code": "25849",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phú Giáo",
+      "type": "xa",
+      "slug": "phu-giao",
+      "name_with_type": "Xã Phú Giáo",
+      "path": "Phú Giáo, Hồ Chí Minh",
+      "path_with_type": "Xã Phú Giáo, Thành phố Hồ Chí Minh",
+      "code": "25858",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phước Thành",
+      "type": "xa",
+      "slug": "phuoc-thanh",
+      "name_with_type": "Xã Phước Thành",
+      "path": "Phước Thành, Hồ Chí Minh",
+      "path_with_type": "Xã Phước Thành, Thành phố Hồ Chí Minh",
+      "code": "25864",
+      "parent_code": "79"
+    },
+    {
+      "name": "An Long",
+      "type": "xa",
+      "slug": "an-long",
+      "name_with_type": "Xã An Long",
+      "path": "An Long, Hồ Chí Minh",
+      "path_with_type": "Xã An Long, Thành phố Hồ Chí Minh",
+      "code": "25867",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phước Hòa",
+      "type": "xa",
+      "slug": "phuoc-hoa",
+      "name_with_type": "Xã Phước Hòa",
+      "path": "Phước Hòa, Hồ Chí Minh",
+      "path_with_type": "Xã Phước Hòa, Thành phố Hồ Chí Minh",
+      "code": "25882",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Uyên",
+      "type": "phuong",
+      "slug": "tan-uyen",
+      "name_with_type": "Phường Tân Uyên",
+      "path": "Tân Uyên, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Uyên, Thành phố Hồ Chí Minh",
+      "code": "25888",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Khánh",
+      "type": "phuong",
+      "slug": "tan-khanh",
+      "name_with_type": "Phường Tân Khánh",
+      "path": "Tân Khánh, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Khánh, Thành phố Hồ Chí Minh",
+      "code": "25891",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bắc Tân Uyên",
+      "type": "xa",
+      "slug": "bac-tan-uyen",
+      "name_with_type": "Xã Bắc Tân Uyên",
+      "path": "Bắc Tân Uyên, Hồ Chí Minh",
+      "path_with_type": "Xã Bắc Tân Uyên, Thành phố Hồ Chí Minh",
+      "code": "25906",
+      "parent_code": "79"
+    },
+    {
+      "name": "Thường Tân",
+      "type": "xa",
+      "slug": "thuong-tan",
+      "name_with_type": "Xã Thường Tân",
+      "path": "Thường Tân, Hồ Chí Minh",
+      "path_with_type": "Xã Thường Tân, Thành phố Hồ Chí Minh",
+      "code": "25909",
+      "parent_code": "79"
+    },
+    {
+      "name": "Vĩnh Tân",
+      "type": "phuong",
+      "slug": "vinh-tan",
+      "name_with_type": "Phường Vĩnh Tân",
+      "path": "Vĩnh Tân, Hồ Chí Minh",
+      "path_with_type": "Phường Vĩnh Tân, Thành phố Hồ Chí Minh",
+      "code": "25912",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Cơ",
+      "type": "phuong",
+      "slug": "binh-co",
+      "name_with_type": "Phường Bình Cơ",
+      "path": "Bình Cơ, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Cơ, Thành phố Hồ Chí Minh",
+      "code": "25915",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Hiệp",
+      "type": "phuong",
+      "slug": "tan-hiep",
+      "name_with_type": "Phường Tân Hiệp",
+      "path": "Tân Hiệp, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Hiệp, Thành phố Hồ Chí Minh",
+      "code": "25920",
+      "parent_code": "79"
+    },
+    {
+      "name": "Dĩ An",
+      "type": "phuong",
+      "slug": "di-an",
+      "name_with_type": "Phường Dĩ An",
+      "path": "Dĩ An, Hồ Chí Minh",
+      "path_with_type": "Phường Dĩ An, Thành phố Hồ Chí Minh",
+      "code": "25942",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Đông Hiệp",
+      "type": "phuong",
+      "slug": "tan-dong-hiep",
+      "name_with_type": "Phường Tân Đông Hiệp",
+      "path": "Tân Đông Hiệp, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Đông Hiệp, Thành phố Hồ Chí Minh",
+      "code": "25945",
+      "parent_code": "79"
+    },
+    {
+      "name": "Đông Hòa",
+      "type": "phuong",
+      "slug": "dong-hoa",
+      "name_with_type": "Phường Đông Hòa",
+      "path": "Đông Hòa, Hồ Chí Minh",
+      "path_with_type": "Phường Đông Hòa, Thành phố Hồ Chí Minh",
+      "code": "25951",
+      "parent_code": "79"
+    },
+    {
+      "name": "Lái Thiêu",
+      "type": "phuong",
+      "slug": "lai-thieu",
+      "name_with_type": "Phường Lái Thiêu",
+      "path": "Lái Thiêu, Hồ Chí Minh",
+      "path_with_type": "Phường Lái Thiêu, Thành phố Hồ Chí Minh",
+      "code": "25966",
+      "parent_code": "79"
+    },
+    {
+      "name": "Thuận Giao",
+      "type": "phuong",
+      "slug": "thuan-giao",
+      "name_with_type": "Phường Thuận Giao",
+      "path": "Thuận Giao, Hồ Chí Minh",
+      "path_with_type": "Phường Thuận Giao, Thành phố Hồ Chí Minh",
+      "code": "25969",
+      "parent_code": "79"
+    },
+    {
+      "name": "An Phú",
+      "type": "phuong",
+      "slug": "an-phu",
+      "name_with_type": "Phường An Phú",
+      "path": "An Phú, Hồ Chí Minh",
+      "path_with_type": "Phường An Phú, Thành phố Hồ Chí Minh",
+      "code": "25975",
+      "parent_code": "79"
+    },
+    {
+      "name": "Thuận An",
+      "type": "phuong",
+      "slug": "thuan-an",
+      "name_with_type": "Phường Thuận An",
+      "path": "Thuận An, Hồ Chí Minh",
+      "path_with_type": "Phường Thuận An, Thành phố Hồ Chí Minh",
+      "code": "25978",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Hòa",
+      "type": "phuong",
+      "slug": "binh-hoa",
+      "name_with_type": "Phường Bình Hòa",
+      "path": "Bình Hòa, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Hòa, Thành phố Hồ Chí Minh",
+      "code": "25987",
+      "parent_code": "79"
+    },
+    {
+      "name": "Vũng Tàu",
+      "type": "phuong",
+      "slug": "vung-tau",
+      "name_with_type": "Phường Vũng Tàu",
+      "path": "Vũng Tàu, Hồ Chí Minh",
+      "path_with_type": "Phường Vũng Tàu, Thành phố Hồ Chí Minh",
+      "code": "26506",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tam Thắng",
+      "type": "phuong",
+      "slug": "tam-thang",
+      "name_with_type": "Phường Tam Thắng",
+      "path": "Tam Thắng, Hồ Chí Minh",
+      "path_with_type": "Phường Tam Thắng, Thành phố Hồ Chí Minh",
+      "code": "26526",
+      "parent_code": "79"
+    },
+    {
+      "name": "Rạch Dừa",
+      "type": "phuong",
+      "slug": "rach-dua",
+      "name_with_type": "Phường Rạch Dừa",
+      "path": "Rạch Dừa, Hồ Chí Minh",
+      "path_with_type": "Phường Rạch Dừa, Thành phố Hồ Chí Minh",
+      "code": "26536",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phước Thắng",
+      "type": "phuong",
+      "slug": "phuoc-thang",
+      "name_with_type": "Phường Phước Thắng",
+      "path": "Phước Thắng, Hồ Chí Minh",
+      "path_with_type": "Phường Phước Thắng, Thành phố Hồ Chí Minh",
+      "code": "26542",
+      "parent_code": "79"
+    },
+    {
+      "name": "Long Sơn",
+      "type": "xa",
+      "slug": "long-son",
+      "name_with_type": "Xã Long Sơn",
+      "path": "Long Sơn, Hồ Chí Minh",
+      "path_with_type": "Xã Long Sơn, Thành phố Hồ Chí Minh",
+      "code": "26545",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bà Rịa",
+      "type": "phuong",
+      "slug": "ba-ria",
+      "name_with_type": "Phường Bà Rịa",
+      "path": "Bà Rịa, Hồ Chí Minh",
+      "path_with_type": "Phường Bà Rịa, Thành phố Hồ Chí Minh",
+      "code": "26560",
+      "parent_code": "79"
+    },
+    {
+      "name": "Long Hương",
+      "type": "phuong",
+      "slug": "long-huong",
+      "name_with_type": "Phường Long Hương",
+      "path": "Long Hương, Hồ Chí Minh",
+      "path_with_type": "Phường Long Hương, Thành phố Hồ Chí Minh",
+      "code": "26566",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tam Long",
+      "type": "phuong",
+      "slug": "tam-long",
+      "name_with_type": "Phường Tam Long",
+      "path": "Tam Long, Hồ Chí Minh",
+      "path_with_type": "Phường Tam Long, Thành phố Hồ Chí Minh",
+      "code": "26572",
+      "parent_code": "79"
+    },
+    {
+      "name": "Ngãi Giao",
+      "type": "xa",
+      "slug": "ngai-giao",
+      "name_with_type": "Xã Ngãi Giao",
+      "path": "Ngãi Giao, Hồ Chí Minh",
+      "path_with_type": "Xã Ngãi Giao, Thành phố Hồ Chí Minh",
+      "code": "26575",
+      "parent_code": "79"
+    },
+    {
+      "name": "Xuân Sơn",
+      "type": "xa",
+      "slug": "xuan-son",
+      "name_with_type": "Xã Xuân Sơn",
+      "path": "Xuân Sơn, Hồ Chí Minh",
+      "path_with_type": "Xã Xuân Sơn, Thành phố Hồ Chí Minh",
+      "code": "26584",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Giã",
+      "type": "xa",
+      "slug": "binh-gia",
+      "name_with_type": "Xã Bình Giã",
+      "path": "Bình Giã, Hồ Chí Minh",
+      "path_with_type": "Xã Bình Giã, Thành phố Hồ Chí Minh",
+      "code": "26590",
+      "parent_code": "79"
+    },
+    {
+      "name": "Châu Đức",
+      "type": "xa",
+      "slug": "chau-duc",
+      "name_with_type": "Xã Châu Đức",
+      "path": "Châu Đức, Hồ Chí Minh",
+      "path_with_type": "Xã Châu Đức, Thành phố Hồ Chí Minh",
+      "code": "26596",
+      "parent_code": "79"
+    },
+    {
+      "name": "Kim Long",
+      "type": "xa",
+      "slug": "kim-long",
+      "name_with_type": "Xã Kim Long",
+      "path": "Kim Long, Hồ Chí Minh",
+      "path_with_type": "Xã Kim Long, Thành phố Hồ Chí Minh",
+      "code": "26608",
+      "parent_code": "79"
+    },
+    {
+      "name": "Nghĩa Thành",
+      "type": "xa",
+      "slug": "nghia-thanh",
+      "name_with_type": "Xã Nghĩa Thành",
+      "path": "Nghĩa Thành, Hồ Chí Minh",
+      "path_with_type": "Xã Nghĩa Thành, Thành phố Hồ Chí Minh",
+      "code": "26617",
+      "parent_code": "79"
+    },
+    {
+      "name": "Hồ Tràm",
+      "type": "xa",
+      "slug": "ho-tram",
+      "name_with_type": "Xã Hồ Tràm",
+      "path": "Hồ Tràm, Hồ Chí Minh",
+      "path_with_type": "Xã Hồ Tràm, Thành phố Hồ Chí Minh",
+      "code": "26620",
+      "parent_code": "79"
+    },
+    {
+      "name": "Xuyên Mộc",
+      "type": "xa",
+      "slug": "xuyen-moc",
+      "name_with_type": "Xã Xuyên Mộc",
+      "path": "Xuyên Mộc, Hồ Chí Minh",
+      "path_with_type": "Xã Xuyên Mộc, Thành phố Hồ Chí Minh",
+      "code": "26632",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bàu Lâm",
+      "type": "xa",
+      "slug": "bau-lam",
+      "name_with_type": "Xã Bàu Lâm",
+      "path": "Bàu Lâm, Hồ Chí Minh",
+      "path_with_type": "Xã Bàu Lâm, Thành phố Hồ Chí Minh",
+      "code": "26638",
+      "parent_code": "79"
+    },
+    {
+      "name": "Hòa Hội",
+      "type": "xa",
+      "slug": "hoa-hoi",
+      "name_with_type": "Xã Hòa Hội",
+      "path": "Hòa Hội, Hồ Chí Minh",
+      "path_with_type": "Xã Hòa Hội, Thành phố Hồ Chí Minh",
+      "code": "26641",
+      "parent_code": "79"
+    },
+    {
+      "name": "Hòa Hiệp",
+      "type": "xa",
+      "slug": "hoa-hiep",
+      "name_with_type": "Xã Hòa Hiệp",
+      "path": "Hòa Hiệp, Hồ Chí Minh",
+      "path_with_type": "Xã Hòa Hiệp, Thành phố Hồ Chí Minh",
+      "code": "26647",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Châu",
+      "type": "xa",
+      "slug": "binh-chau",
+      "name_with_type": "Xã Bình Châu",
+      "path": "Bình Châu, Hồ Chí Minh",
+      "path_with_type": "Xã Bình Châu, Thành phố Hồ Chí Minh",
+      "code": "26656",
+      "parent_code": "79"
+    },
+    {
+      "name": "Long Điền",
+      "type": "xa",
+      "slug": "long-dien",
+      "name_with_type": "Xã Long Điền",
+      "path": "Long Điền, Hồ Chí Minh",
+      "path_with_type": "Xã Long Điền, Thành phố Hồ Chí Minh",
+      "code": "26659",
+      "parent_code": "79"
+    },
+    {
+      "name": "Long Hải",
+      "type": "xa",
+      "slug": "long-hai",
+      "name_with_type": "Xã Long Hải",
+      "path": "Long Hải, Hồ Chí Minh",
+      "path_with_type": "Xã Long Hải, Thành phố Hồ Chí Minh",
+      "code": "26662",
+      "parent_code": "79"
+    },
+    {
+      "name": "Đất Đỏ",
+      "type": "xa",
+      "slug": "dat-do",
+      "name_with_type": "Xã Đất Đỏ",
+      "path": "Đất Đỏ, Hồ Chí Minh",
+      "path_with_type": "Xã Đất Đỏ, Thành phố Hồ Chí Minh",
+      "code": "26680",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phước Hải",
+      "type": "xa",
+      "slug": "phuoc-hai",
+      "name_with_type": "Xã Phước Hải",
+      "path": "Phước Hải, Hồ Chí Minh",
+      "path_with_type": "Xã Phước Hải, Thành phố Hồ Chí Minh",
+      "code": "26686",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phú Mỹ",
+      "type": "phuong",
+      "slug": "phu-my",
+      "name_with_type": "Phường Phú Mỹ",
+      "path": "Phú Mỹ, Hồ Chí Minh",
+      "path_with_type": "Phường Phú Mỹ, Thành phố Hồ Chí Minh",
+      "code": "26704",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Hải",
+      "type": "phuong",
+      "slug": "tan-hai",
+      "name_with_type": "Phường Tân Hải",
+      "path": "Tân Hải, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Hải, Thành phố Hồ Chí Minh",
+      "code": "26710",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Phước",
+      "type": "phuong",
+      "slug": "tan-phuoc",
+      "name_with_type": "Phường Tân Phước",
+      "path": "Tân Phước, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Phước, Thành phố Hồ Chí Minh",
+      "code": "26713",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Thành",
+      "type": "phuong",
+      "slug": "tan-thanh",
+      "name_with_type": "Phường Tân Thành",
+      "path": "Tân Thành, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Thành, Thành phố Hồ Chí Minh",
+      "code": "26725",
+      "parent_code": "79"
+    },
+    {
+      "name": "Châu Pha",
+      "type": "xa",
+      "slug": "chau-pha",
+      "name_with_type": "Xã Châu Pha",
+      "path": "Châu Pha, Hồ Chí Minh",
+      "path_with_type": "Xã Châu Pha, Thành phố Hồ Chí Minh",
+      "code": "26728",
+      "parent_code": "79"
+    },
+    {
+      "name": "Côn Đảo",
+      "type": "dac-khu",
+      "slug": "con-dao",
+      "name_with_type": "Đặc khu Côn Đảo",
+      "path": "Côn Đảo, Hồ Chí Minh",
+      "path_with_type": "Đặc khu Côn Đảo, Thành phố Hồ Chí Minh",
+      "code": "26732",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Định",
+      "type": "phuong",
+      "slug": "tan-dinh",
+      "name_with_type": "Phường Tân Định",
+      "path": "Tân Định, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Định, Thành phố Hồ Chí Minh",
+      "code": "26737",
+      "parent_code": "79"
+    },
+    {
+      "name": "Sài Gòn",
+      "type": "phuong",
+      "slug": "sai-gon",
+      "name_with_type": "Phường Sài Gòn",
+      "path": "Sài Gòn, Hồ Chí Minh",
+      "path_with_type": "Phường Sài Gòn, Thành phố Hồ Chí Minh",
+      "code": "26740",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bến Thành",
+      "type": "phuong",
+      "slug": "ben-thanh",
+      "name_with_type": "Phường Bến Thành",
+      "path": "Bến Thành, Hồ Chí Minh",
+      "path_with_type": "Phường Bến Thành, Thành phố Hồ Chí Minh",
+      "code": "26743",
+      "parent_code": "79"
+    },
+    {
+      "name": "Cầu Ông Lãnh",
+      "type": "phuong",
+      "slug": "cau-ong-lanh",
+      "name_with_type": "Phường Cầu Ông Lãnh",
+      "path": "Cầu Ông Lãnh, Hồ Chí Minh",
+      "path_with_type": "Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh",
+      "code": "26758",
+      "parent_code": "79"
+    },
+    {
+      "name": "An Phú Đông",
+      "type": "phuong",
+      "slug": "an-phu-dong",
+      "name_with_type": "Phường An Phú Đông",
+      "path": "An Phú Đông, Hồ Chí Minh",
+      "path_with_type": "Phường An Phú Đông, Thành phố Hồ Chí Minh",
+      "code": "26767",
+      "parent_code": "79"
+    },
+    {
+      "name": "Thới An",
+      "type": "phuong",
+      "slug": "thoi-an",
+      "name_with_type": "Phường Thới An",
+      "path": "Thới An, Hồ Chí Minh",
+      "path_with_type": "Phường Thới An, Thành phố Hồ Chí Minh",
+      "code": "26773",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Thới Hiệp",
+      "type": "phuong",
+      "slug": "tan-thoi-hiep",
+      "name_with_type": "Phường Tân Thới Hiệp",
+      "path": "Tân Thới Hiệp, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Thới Hiệp, Thành phố Hồ Chí Minh",
+      "code": "26782",
+      "parent_code": "79"
+    },
+    {
+      "name": "Trung Mỹ Tây",
+      "type": "phuong",
+      "slug": "trung-my-tay",
+      "name_with_type": "Phường Trung Mỹ Tây",
+      "path": "Trung Mỹ Tây, Hồ Chí Minh",
+      "path_with_type": "Phường Trung Mỹ Tây, Thành phố Hồ Chí Minh",
+      "code": "26785",
+      "parent_code": "79"
+    },
+    {
+      "name": "Đông Hưng Thuận",
+      "type": "phuong",
+      "slug": "dong-hung-thuan",
+      "name_with_type": "Phường Đông Hưng Thuận",
+      "path": "Đông Hưng Thuận, Hồ Chí Minh",
+      "path_with_type": "Phường Đông Hưng Thuận, Thành phố Hồ Chí Minh",
+      "code": "26791",
+      "parent_code": "79"
+    },
+    {
+      "name": "Linh Xuân",
+      "type": "phuong",
+      "slug": "linh-xuan",
+      "name_with_type": "Phường Linh Xuân",
+      "path": "Linh Xuân, Hồ Chí Minh",
+      "path_with_type": "Phường Linh Xuân, Thành phố Hồ Chí Minh",
+      "code": "26800",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tam Bình",
+      "type": "phuong",
+      "slug": "tam-binh",
+      "name_with_type": "Phường Tam Bình",
+      "path": "Tam Bình, Hồ Chí Minh",
+      "path_with_type": "Phường Tam Bình, Thành phố Hồ Chí Minh",
+      "code": "26803",
+      "parent_code": "79"
+    },
+    {
+      "name": "Hiệp Bình",
+      "type": "phuong",
+      "slug": "hiep-binh",
+      "name_with_type": "Phường Hiệp Bình",
+      "path": "Hiệp Bình, Hồ Chí Minh",
+      "path_with_type": "Phường Hiệp Bình, Thành phố Hồ Chí Minh",
+      "code": "26809",
+      "parent_code": "79"
+    },
+    {
+      "name": "Thủ Đức",
+      "type": "phuong",
+      "slug": "thu-duc",
+      "name_with_type": "Phường Thủ Đức",
+      "path": "Thủ Đức, Hồ Chí Minh",
+      "path_with_type": "Phường Thủ Đức, Thành phố Hồ Chí Minh",
+      "code": "26824",
+      "parent_code": "79"
+    },
+    {
+      "name": "Long Bình",
+      "type": "phuong",
+      "slug": "long-binh",
+      "name_with_type": "Phường Long Bình",
+      "path": "Long Bình, Hồ Chí Minh",
+      "path_with_type": "Phường Long Bình, Thành phố Hồ Chí Minh",
+      "code": "26833",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tăng Nhơn Phú",
+      "type": "phuong",
+      "slug": "tang-nhon-phu",
+      "name_with_type": "Phường Tăng Nhơn Phú",
+      "path": "Tăng Nhơn Phú, Hồ Chí Minh",
+      "path_with_type": "Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh",
+      "code": "26842",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phước Long",
+      "type": "phuong",
+      "slug": "phuoc-long",
+      "name_with_type": "Phường Phước Long",
+      "path": "Phước Long, Hồ Chí Minh",
+      "path_with_type": "Phường Phước Long, Thành phố Hồ Chí Minh",
+      "code": "26848",
+      "parent_code": "79"
+    },
+    {
+      "name": "Long Phước",
+      "type": "phuong",
+      "slug": "long-phuoc",
+      "name_with_type": "Phường Long Phước",
+      "path": "Long Phước, Hồ Chí Minh",
+      "path_with_type": "Phường Long Phước, Thành phố Hồ Chí Minh",
+      "code": "26857",
+      "parent_code": "79"
+    },
+    {
+      "name": "Long Trường",
+      "type": "phuong",
+      "slug": "long-truong",
+      "name_with_type": "Phường Long Trường",
+      "path": "Long Trường, Hồ Chí Minh",
+      "path_with_type": "Phường Long Trường, Thành phố Hồ Chí Minh",
+      "code": "26860",
+      "parent_code": "79"
+    },
+    {
+      "name": "An Nhơn",
+      "type": "phuong",
+      "slug": "an-nhon",
+      "name_with_type": "Phường An Nhơn",
+      "path": "An Nhơn, Hồ Chí Minh",
+      "path_with_type": "Phường An Nhơn, Thành phố Hồ Chí Minh",
+      "code": "26876",
+      "parent_code": "79"
+    },
+    {
+      "name": "An Hội Đông",
+      "type": "phuong",
+      "slug": "an-hoi-dong",
+      "name_with_type": "Phường An Hội Đông",
+      "path": "An Hội Đông, Hồ Chí Minh",
+      "path_with_type": "Phường An Hội Đông, Thành phố Hồ Chí Minh",
+      "code": "26878",
+      "parent_code": "79"
+    },
+    {
+      "name": "An Hội Tây",
+      "type": "phuong",
+      "slug": "an-hoi-tay",
+      "name_with_type": "Phường An Hội Tây",
+      "path": "An Hội Tây, Hồ Chí Minh",
+      "path_with_type": "Phường An Hội Tây, Thành phố Hồ Chí Minh",
+      "code": "26882",
+      "parent_code": "79"
+    },
+    {
+      "name": "Gò Vấp",
+      "type": "phuong",
+      "slug": "go-vap",
+      "name_with_type": "Phường Gò Vấp",
+      "path": "Gò Vấp, Hồ Chí Minh",
+      "path_with_type": "Phường Gò Vấp, Thành phố Hồ Chí Minh",
+      "code": "26884",
+      "parent_code": "79"
+    },
+    {
+      "name": "Hạnh Thông",
+      "type": "phuong",
+      "slug": "hanh-thong",
+      "name_with_type": "Phường Hạnh Thông",
+      "path": "Hạnh Thông, Hồ Chí Minh",
+      "path_with_type": "Phường Hạnh Thông, Thành phố Hồ Chí Minh",
+      "code": "26890",
+      "parent_code": "79"
+    },
+    {
+      "name": "Thông Tây Hội",
+      "type": "phuong",
+      "slug": "thong-tay-hoi",
+      "name_with_type": "Phường Thông Tây Hội",
+      "path": "Thông Tây Hội, Hồ Chí Minh",
+      "path_with_type": "Phường Thông Tây Hội, Thành phố Hồ Chí Minh",
+      "code": "26898",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Lợi Trung",
+      "type": "phuong",
+      "slug": "binh-loi-trung",
+      "name_with_type": "Phường Bình Lợi Trung",
+      "path": "Bình Lợi Trung, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Lợi Trung, Thành phố Hồ Chí Minh",
+      "code": "26905",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Quới",
+      "type": "phuong",
+      "slug": "binh-quoi",
+      "name_with_type": "Phường Bình Quới",
+      "path": "Bình Quới, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Quới, Thành phố Hồ Chí Minh",
+      "code": "26911",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Thạnh",
+      "type": "phuong",
+      "slug": "binh-thanh",
+      "name_with_type": "Phường Bình Thạnh",
+      "path": "Bình Thạnh, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Thạnh, Thành phố Hồ Chí Minh",
+      "code": "26929",
+      "parent_code": "79"
+    },
+    {
+      "name": "Gia Định",
+      "type": "phuong",
+      "slug": "gia-dinh",
+      "name_with_type": "Phường Gia Định",
+      "path": "Gia Định, Hồ Chí Minh",
+      "path_with_type": "Phường Gia Định, Thành phố Hồ Chí Minh",
+      "code": "26944",
+      "parent_code": "79"
+    },
+    {
+      "name": "Thạnh Mỹ Tây",
+      "type": "phuong",
+      "slug": "thanh-my-tay",
+      "name_with_type": "Phường Thạnh Mỹ Tây",
+      "path": "Thạnh Mỹ Tây, Hồ Chí Minh",
+      "path_with_type": "Phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh",
+      "code": "26956",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Sơn Nhất",
+      "type": "phuong",
+      "slug": "tan-son-nhat",
+      "name_with_type": "Phường Tân Sơn Nhất",
+      "path": "Tân Sơn Nhất, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh",
+      "code": "26968",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Sơn Hòa",
+      "type": "phuong",
+      "slug": "tan-son-hoa",
+      "name_with_type": "Phường Tân Sơn Hòa",
+      "path": "Tân Sơn Hòa, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Sơn Hòa, Thành phố Hồ Chí Minh",
+      "code": "26977",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bảy Hiền",
+      "type": "phuong",
+      "slug": "bay-hien",
+      "name_with_type": "Phường Bảy Hiền",
+      "path": "Bảy Hiền, Hồ Chí Minh",
+      "path_with_type": "Phường Bảy Hiền, Thành phố Hồ Chí Minh",
+      "code": "26983",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Hòa",
+      "type": "phuong",
+      "slug": "tan-hoa",
+      "name_with_type": "Phường Tân Hòa",
+      "path": "Tân Hòa, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Hòa, Thành phố Hồ Chí Minh",
+      "code": "26995",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Bình",
+      "type": "phuong",
+      "slug": "tan-binh",
+      "name_with_type": "Phường Tân Bình",
+      "path": "Tân Bình, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Bình, Thành phố Hồ Chí Minh",
+      "code": "27004",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Sơn",
+      "type": "phuong",
+      "slug": "tan-son",
+      "name_with_type": "Phường Tân Sơn",
+      "path": "Tân Sơn, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Sơn, Thành phố Hồ Chí Minh",
+      "code": "27007",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tây Thạnh",
+      "type": "phuong",
+      "slug": "tay-thanh",
+      "name_with_type": "Phường Tây Thạnh",
+      "path": "Tây Thạnh, Hồ Chí Minh",
+      "path_with_type": "Phường Tây Thạnh, Thành phố Hồ Chí Minh",
+      "code": "27013",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Sơn Nhì",
+      "type": "phuong",
+      "slug": "tan-son-nhi",
+      "name_with_type": "Phường Tân Sơn Nhì",
+      "path": "Tân Sơn Nhì, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Sơn Nhì, Thành phố Hồ Chí Minh",
+      "code": "27019",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phú Thọ Hòa",
+      "type": "phuong",
+      "slug": "phu-tho-hoa",
+      "name_with_type": "Phường Phú Thọ Hòa",
+      "path": "Phú Thọ Hòa, Hồ Chí Minh",
+      "path_with_type": "Phường Phú Thọ Hòa, Thành phố Hồ Chí Minh",
+      "code": "27022",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phú Thạnh",
+      "type": "phuong",
+      "slug": "phu-thanh",
+      "name_with_type": "Phường Phú Thạnh",
+      "path": "Phú Thạnh, Hồ Chí Minh",
+      "path_with_type": "Phường Phú Thạnh, Thành phố Hồ Chí Minh",
+      "code": "27028",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Phú",
+      "type": "phuong",
+      "slug": "tan-phu",
+      "name_with_type": "Phường Tân Phú",
+      "path": "Tân Phú, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Phú, Thành phố Hồ Chí Minh",
+      "code": "27031",
+      "parent_code": "79"
+    },
+    {
+      "name": "Đức Nhuận",
+      "type": "phuong",
+      "slug": "duc-nhuan",
+      "name_with_type": "Phường Đức Nhuận",
+      "path": "Đức Nhuận, Hồ Chí Minh",
+      "path_with_type": "Phường Đức Nhuận, Thành phố Hồ Chí Minh",
+      "code": "27043",
+      "parent_code": "79"
+    },
+    {
+      "name": "Cầu Kiệu",
+      "type": "phuong",
+      "slug": "cau-kieu",
+      "name_with_type": "Phường Cầu Kiệu",
+      "path": "Cầu Kiệu, Hồ Chí Minh",
+      "path_with_type": "Phường Cầu Kiệu, Thành phố Hồ Chí Minh",
+      "code": "27058",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phú Nhuận",
+      "type": "phuong",
+      "slug": "phu-nhuan",
+      "name_with_type": "Phường Phú Nhuận",
+      "path": "Phú Nhuận, Hồ Chí Minh",
+      "path_with_type": "Phường Phú Nhuận, Thành phố Hồ Chí Minh",
+      "code": "27073",
+      "parent_code": "79"
+    },
+    {
+      "name": "An Khánh",
+      "type": "phuong",
+      "slug": "an-khanh",
+      "name_with_type": "Phường An Khánh",
+      "path": "An Khánh, Hồ Chí Minh",
+      "path_with_type": "Phường An Khánh, Thành phố Hồ Chí Minh",
+      "code": "27094",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Trưng",
+      "type": "phuong",
+      "slug": "binh-trung",
+      "name_with_type": "Phường Bình Trưng",
+      "path": "Bình Trưng, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Trưng, Thành phố Hồ Chí Minh",
+      "code": "27097",
+      "parent_code": "79"
+    },
+    {
+      "name": "Cát Lái",
+      "type": "phuong",
+      "slug": "cat-lai",
+      "name_with_type": "Phường Cát Lái",
+      "path": "Cát Lái, Hồ Chí Minh",
+      "path_with_type": "Phường Cát Lái, Thành phố Hồ Chí Minh",
+      "code": "27112",
+      "parent_code": "79"
+    },
+    {
+      "name": "Xuân Hòa",
+      "type": "phuong",
+      "slug": "xuan-hoa",
+      "name_with_type": "Phường Xuân Hòa",
+      "path": "Xuân Hòa, Hồ Chí Minh",
+      "path_with_type": "Phường Xuân Hòa, Thành phố Hồ Chí Minh",
+      "code": "27139",
+      "parent_code": "79"
+    },
+    {
+      "name": "Nhiêu Lộc",
+      "type": "phuong",
+      "slug": "nhieu-loc",
+      "name_with_type": "Phường Nhiêu Lộc",
+      "path": "Nhiêu Lộc, Hồ Chí Minh",
+      "path_with_type": "Phường Nhiêu Lộc, Thành phố Hồ Chí Minh",
+      "code": "27142",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bàn Cờ",
+      "type": "phuong",
+      "slug": "ban-co",
+      "name_with_type": "Phường Bàn Cờ",
+      "path": "Bàn Cờ, Hồ Chí Minh",
+      "path_with_type": "Phường Bàn Cờ, Thành phố Hồ Chí Minh",
+      "code": "27154",
+      "parent_code": "79"
+    },
+    {
+      "name": "Hòa Hưng",
+      "type": "phuong",
+      "slug": "hoa-hung",
+      "name_with_type": "Phường Hòa Hưng",
+      "path": "Hòa Hưng, Hồ Chí Minh",
+      "path_with_type": "Phường Hòa Hưng, Thành phố Hồ Chí Minh",
+      "code": "27163",
+      "parent_code": "79"
+    },
+    {
+      "name": "Diên Hồng",
+      "type": "phuong",
+      "slug": "dien-hong",
+      "name_with_type": "Phường Diên Hồng",
+      "path": "Diên Hồng, Hồ Chí Minh",
+      "path_with_type": "Phường Diên Hồng, Thành phố Hồ Chí Minh",
+      "code": "27169",
+      "parent_code": "79"
+    },
+    {
+      "name": "Vườn Lài",
+      "type": "phuong",
+      "slug": "vuon-lai",
+      "name_with_type": "Phường Vườn Lài",
+      "path": "Vườn Lài, Hồ Chí Minh",
+      "path_with_type": "Phường Vườn Lài, Thành phố Hồ Chí Minh",
+      "code": "27190",
+      "parent_code": "79"
+    },
+    {
+      "name": "Hòa Bình",
+      "type": "phuong",
+      "slug": "hoa-binh",
+      "name_with_type": "Phường Hòa Bình",
+      "path": "Hòa Bình, Hồ Chí Minh",
+      "path_with_type": "Phường Hòa Bình, Thành phố Hồ Chí Minh",
+      "code": "27211",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phú Thọ",
+      "type": "phuong",
+      "slug": "phu-tho",
+      "name_with_type": "Phường Phú Thọ",
+      "path": "Phú Thọ, Hồ Chí Minh",
+      "path_with_type": "Phường Phú Thọ, Thành phố Hồ Chí Minh",
+      "code": "27226",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Thới",
+      "type": "phuong",
+      "slug": "binh-thoi",
+      "name_with_type": "Phường Bình Thới",
+      "path": "Bình Thới, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Thới, Thành phố Hồ Chí Minh",
+      "code": "27232",
+      "parent_code": "79"
+    },
+    {
+      "name": "Minh Phụng",
+      "type": "phuong",
+      "slug": "minh-phung",
+      "name_with_type": "Phường Minh Phụng",
+      "path": "Minh Phụng, Hồ Chí Minh",
+      "path_with_type": "Phường Minh Phụng, Thành phố Hồ Chí Minh",
+      "code": "27238",
+      "parent_code": "79"
+    },
+    {
+      "name": "Xóm Chiếu",
+      "type": "phuong",
+      "slug": "xom-chieu",
+      "name_with_type": "Phường Xóm Chiếu",
+      "path": "Xóm Chiếu, Hồ Chí Minh",
+      "path_with_type": "Phường Xóm Chiếu, Thành phố Hồ Chí Minh",
+      "code": "27259",
+      "parent_code": "79"
+    },
+    {
+      "name": "Khánh Hội",
+      "type": "phuong",
+      "slug": "khanh-hoi",
+      "name_with_type": "Phường Khánh Hội",
+      "path": "Khánh Hội, Hồ Chí Minh",
+      "path_with_type": "Phường Khánh Hội, Thành phố Hồ Chí Minh",
+      "code": "27265",
+      "parent_code": "79"
+    },
+    {
+      "name": "Vĩnh Hội",
+      "type": "phuong",
+      "slug": "vinh-hoi",
+      "name_with_type": "Phường Vĩnh Hội",
+      "path": "Vĩnh Hội, Hồ Chí Minh",
+      "path_with_type": "Phường Vĩnh Hội, Thành phố Hồ Chí Minh",
+      "code": "27286",
+      "parent_code": "79"
+    },
+    {
+      "name": "Chợ Quán",
+      "type": "phuong",
+      "slug": "cho-quan",
+      "name_with_type": "Phường Chợ Quán",
+      "path": "Chợ Quán, Hồ Chí Minh",
+      "path_with_type": "Phường Chợ Quán, Thành phố Hồ Chí Minh",
+      "code": "27301",
+      "parent_code": "79"
+    },
+    {
+      "name": "An Đông",
+      "type": "phuong",
+      "slug": "an-dong",
+      "name_with_type": "Phường An Đông",
+      "path": "An Đông, Hồ Chí Minh",
+      "path_with_type": "Phường An Đông, Thành phố Hồ Chí Minh",
+      "code": "27316",
+      "parent_code": "79"
+    },
+    {
+      "name": "Chợ Lớn",
+      "type": "phuong",
+      "slug": "cho-lon",
+      "name_with_type": "Phường Chợ Lớn",
+      "path": "Chợ Lớn, Hồ Chí Minh",
+      "path_with_type": "Phường Chợ Lớn, Thành phố Hồ Chí Minh",
+      "code": "27343",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phú Lâm",
+      "type": "phuong",
+      "slug": "phu-lam",
+      "name_with_type": "Phường Phú Lâm",
+      "path": "Phú Lâm, Hồ Chí Minh",
+      "path_with_type": "Phường Phú Lâm, Thành phố Hồ Chí Minh",
+      "code": "27349",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Phú",
+      "type": "phuong",
+      "slug": "binh-phu",
+      "name_with_type": "Phường Bình Phú",
+      "path": "Bình Phú, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Phú, Thành phố Hồ Chí Minh",
+      "code": "27364",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Tây",
+      "type": "phuong",
+      "slug": "binh-tay",
+      "name_with_type": "Phường Bình Tây",
+      "path": "Bình Tây, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Tây, Thành phố Hồ Chí Minh",
+      "code": "27367",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Tiên",
+      "type": "phuong",
+      "slug": "binh-tien",
+      "name_with_type": "Phường Bình Tiên",
+      "path": "Bình Tiên, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Tiên, Thành phố Hồ Chí Minh",
+      "code": "27373",
+      "parent_code": "79"
+    },
+    {
+      "name": "Chánh Hưng",
+      "type": "phuong",
+      "slug": "chanh-hung",
+      "name_with_type": "Phường Chánh Hưng",
+      "path": "Chánh Hưng, Hồ Chí Minh",
+      "path_with_type": "Phường Chánh Hưng, Thành phố Hồ Chí Minh",
+      "code": "27418",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Đông",
+      "type": "phuong",
+      "slug": "binh-dong",
+      "name_with_type": "Phường Bình Đông",
+      "path": "Bình Đông, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Đông, Thành phố Hồ Chí Minh",
+      "code": "27424",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phú Định",
+      "type": "phuong",
+      "slug": "phu-dinh",
+      "name_with_type": "Phường Phú Định",
+      "path": "Phú Định, Hồ Chí Minh",
+      "path_with_type": "Phường Phú Định, Thành phố Hồ Chí Minh",
+      "code": "27427",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Hưng Hòa",
+      "type": "phuong",
+      "slug": "binh-hung-hoa",
+      "name_with_type": "Phường Bình Hưng Hòa",
+      "path": "Bình Hưng Hòa, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Hưng Hòa, Thành phố Hồ Chí Minh",
+      "code": "27439",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Tân",
+      "type": "phuong",
+      "slug": "binh-tan",
+      "name_with_type": "Phường Bình Tân",
+      "path": "Bình Tân, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Tân, Thành phố Hồ Chí Minh",
+      "code": "27442",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Trị Đông",
+      "type": "phuong",
+      "slug": "binh-tri-dong",
+      "name_with_type": "Phường Bình Trị Đông",
+      "path": "Bình Trị Đông, Hồ Chí Minh",
+      "path_with_type": "Phường Bình Trị Đông, Thành phố Hồ Chí Minh",
+      "code": "27448",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Tạo",
+      "type": "phuong",
+      "slug": "tan-tao",
+      "name_with_type": "Phường Tân Tạo",
+      "path": "Tân Tạo, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Tạo, Thành phố Hồ Chí Minh",
+      "code": "27457",
+      "parent_code": "79"
+    },
+    {
+      "name": "An Lạc",
+      "type": "phuong",
+      "slug": "an-lac",
+      "name_with_type": "Phường An Lạc",
+      "path": "An Lạc, Hồ Chí Minh",
+      "path_with_type": "Phường An Lạc, Thành phố Hồ Chí Minh",
+      "code": "27460",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Hưng",
+      "type": "phuong",
+      "slug": "tan-hung",
+      "name_with_type": "Phường Tân Hưng",
+      "path": "Tân Hưng, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Hưng, Thành phố Hồ Chí Minh",
+      "code": "27475",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Thuận",
+      "type": "phuong",
+      "slug": "tan-thuan",
+      "name_with_type": "Phường Tân Thuận",
+      "path": "Tân Thuận, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Thuận, Thành phố Hồ Chí Minh",
+      "code": "27478",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phú Thuận",
+      "type": "phuong",
+      "slug": "phu-thuan",
+      "name_with_type": "Phường Phú Thuận",
+      "path": "Phú Thuận, Hồ Chí Minh",
+      "path_with_type": "Phường Phú Thuận, Thành phố Hồ Chí Minh",
+      "code": "27484",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Mỹ",
+      "type": "phuong",
+      "slug": "tan-my",
+      "name_with_type": "Phường Tân Mỹ",
+      "path": "Tân Mỹ, Hồ Chí Minh",
+      "path_with_type": "Phường Tân Mỹ, Thành phố Hồ Chí Minh",
+      "code": "27487",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân An Hội",
+      "type": "xa",
+      "slug": "tan-an-hoi",
+      "name_with_type": "Xã Tân An Hội",
+      "path": "Tân An Hội, Hồ Chí Minh",
+      "path_with_type": "Xã Tân An Hội, Thành phố Hồ Chí Minh",
+      "code": "27496",
+      "parent_code": "79"
+    },
+    {
+      "name": "An Nhơn Tây",
+      "type": "xa",
+      "slug": "an-nhon-tay",
+      "name_with_type": "Xã An Nhơn Tây",
+      "path": "An Nhơn Tây, Hồ Chí Minh",
+      "path_with_type": "Xã An Nhơn Tây, Thành phố Hồ Chí Minh",
+      "code": "27508",
+      "parent_code": "79"
+    },
+    {
+      "name": "Nhuận Đức",
+      "type": "xa",
+      "slug": "nhuan-duc",
+      "name_with_type": "Xã Nhuận Đức",
+      "path": "Nhuận Đức, Hồ Chí Minh",
+      "path_with_type": "Xã Nhuận Đức, Thành phố Hồ Chí Minh",
+      "code": "27511",
+      "parent_code": "79"
+    },
+    {
+      "name": "Thái Mỹ",
+      "type": "xa",
+      "slug": "thai-my",
+      "name_with_type": "Xã Thái Mỹ",
+      "path": "Thái Mỹ, Hồ Chí Minh",
+      "path_with_type": "Xã Thái Mỹ, Thành phố Hồ Chí Minh",
+      "code": "27526",
+      "parent_code": "79"
+    },
+    {
+      "name": "Phú Hòa Đông",
+      "type": "xa",
+      "slug": "phu-hoa-dong",
+      "name_with_type": "Xã Phú Hòa Đông",
+      "path": "Phú Hòa Đông, Hồ Chí Minh",
+      "path_with_type": "Xã Phú Hòa Đông, Thành phố Hồ Chí Minh",
+      "code": "27541",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Mỹ",
+      "type": "xa",
+      "slug": "binh-my",
+      "name_with_type": "Xã Bình Mỹ",
+      "path": "Bình Mỹ, Hồ Chí Minh",
+      "path_with_type": "Xã Bình Mỹ, Thành phố Hồ Chí Minh",
+      "code": "27544",
+      "parent_code": "79"
+    },
+    {
+      "name": "Củ Chi",
+      "type": "xa",
+      "slug": "cu-chi",
+      "name_with_type": "Xã Củ Chi",
+      "path": "Củ Chi, Hồ Chí Minh",
+      "path_with_type": "Xã Củ Chi, Thành phố Hồ Chí Minh",
+      "code": "27553",
+      "parent_code": "79"
+    },
+    {
+      "name": "Hóc Môn",
+      "type": "xa",
+      "slug": "hoc-mon",
+      "name_with_type": "Xã Hóc Môn",
+      "path": "Hóc Môn, Hồ Chí Minh",
+      "path_with_type": "Xã Hóc Môn, Thành phố Hồ Chí Minh",
+      "code": "27559",
+      "parent_code": "79"
+    },
+    {
+      "name": "Đông Thạnh",
+      "type": "xa",
+      "slug": "dong-thanh",
+      "name_with_type": "Xã Đông Thạnh",
+      "path": "Đông Thạnh, Hồ Chí Minh",
+      "path_with_type": "Xã Đông Thạnh, Thành phố Hồ Chí Minh",
+      "code": "27568",
+      "parent_code": "79"
+    },
+    {
+      "name": "Xuân Thới Sơn",
+      "type": "xa",
+      "slug": "xuan-thoi-son",
+      "name_with_type": "Xã Xuân Thới Sơn",
+      "path": "Xuân Thới Sơn, Hồ Chí Minh",
+      "path_with_type": "Xã Xuân Thới Sơn, Thành phố Hồ Chí Minh",
+      "code": "27577",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bà Điểm",
+      "type": "xa",
+      "slug": "ba-diem",
+      "name_with_type": "Xã Bà Điểm",
+      "path": "Bà Điểm, Hồ Chí Minh",
+      "path_with_type": "Xã Bà Điểm, Thành phố Hồ Chí Minh",
+      "code": "27592",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Nhựt",
+      "type": "xa",
+      "slug": "tan-nhut",
+      "name_with_type": "Xã Tân Nhựt",
+      "path": "Tân Nhựt, Hồ Chí Minh",
+      "path_with_type": "Xã Tân Nhựt, Thành phố Hồ Chí Minh",
+      "code": "27595",
+      "parent_code": "79"
+    },
+    {
+      "name": "Vĩnh Lộc",
+      "type": "xa",
+      "slug": "vinh-loc",
+      "name_with_type": "Xã Vĩnh Lộc",
+      "path": "Vĩnh Lộc, Hồ Chí Minh",
+      "path_with_type": "Xã Vĩnh Lộc, Thành phố Hồ Chí Minh",
+      "code": "27601",
+      "parent_code": "79"
+    },
+    {
+      "name": "Tân Vĩnh Lộc",
+      "type": "xa",
+      "slug": "tan-vinh-loc",
+      "name_with_type": "Xã Tân Vĩnh Lộc",
+      "path": "Tân Vĩnh Lộc, Hồ Chí Minh",
+      "path_with_type": "Xã Tân Vĩnh Lộc, Thành phố Hồ Chí Minh",
+      "code": "27604",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Lợi",
+      "type": "xa",
+      "slug": "binh-loi",
+      "name_with_type": "Xã Bình Lợi",
+      "path": "Bình Lợi, Hồ Chí Minh",
+      "path_with_type": "Xã Bình Lợi, Thành phố Hồ Chí Minh",
+      "code": "27610",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Hưng",
+      "type": "xa",
+      "slug": "binh-hung",
+      "name_with_type": "Xã Bình Hưng",
+      "path": "Bình Hưng, Hồ Chí Minh",
+      "path_with_type": "Xã Bình Hưng, Thành phố Hồ Chí Minh",
+      "code": "27619",
+      "parent_code": "79"
+    },
+    {
+      "name": "Hưng Long",
+      "type": "xa",
+      "slug": "hung-long",
+      "name_with_type": "Xã Hưng Long",
+      "path": "Hưng Long, Hồ Chí Minh",
+      "path_with_type": "Xã Hưng Long, Thành phố Hồ Chí Minh",
+      "code": "27628",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Chánh",
+      "type": "xa",
+      "slug": "binh-chanh",
+      "name_with_type": "Xã Bình Chánh",
+      "path": "Bình Chánh, Hồ Chí Minh",
+      "path_with_type": "Xã Bình Chánh, Thành phố Hồ Chí Minh",
+      "code": "27637",
+      "parent_code": "79"
+    },
+    {
+      "name": "Nhà Bè",
+      "type": "xa",
+      "slug": "nha-be",
+      "name_with_type": "Xã Nhà Bè",
+      "path": "Nhà Bè, Hồ Chí Minh",
+      "path_with_type": "Xã Nhà Bè, Thành phố Hồ Chí Minh",
+      "code": "27655",
+      "parent_code": "79"
+    },
+    {
+      "name": "Hiệp Phước",
+      "type": "xa",
+      "slug": "hiep-phuoc",
+      "name_with_type": "Xã Hiệp Phước",
+      "path": "Hiệp Phước, Hồ Chí Minh",
+      "path_with_type": "Xã Hiệp Phước, Thành phố Hồ Chí Minh",
+      "code": "27658",
+      "parent_code": "79"
+    },
+    {
+      "name": "Cần Giờ",
+      "type": "xa",
+      "slug": "can-gio",
+      "name_with_type": "Xã Cần Giờ",
+      "path": "Cần Giờ, Hồ Chí Minh",
+      "path_with_type": "Xã Cần Giờ, Thành phố Hồ Chí Minh",
+      "code": "27664",
+      "parent_code": "79"
+    },
+    {
+      "name": "Bình Khánh",
+      "type": "xa",
+      "slug": "binh-khanh",
+      "name_with_type": "Xã Bình Khánh",
+      "path": "Bình Khánh, Hồ Chí Minh",
+      "path_with_type": "Xã Bình Khánh, Thành phố Hồ Chí Minh",
+      "code": "27667",
+      "parent_code": "79"
+    },
+    {
+      "name": "An Thới Đông",
+      "type": "xa",
+      "slug": "an-thoi-dong",
+      "name_with_type": "Xã An Thới Đông",
+      "path": "An Thới Đông, Hồ Chí Minh",
+      "path_with_type": "Xã An Thới Đông, Thành phố Hồ Chí Minh",
+      "code": "27673",
+      "parent_code": "79"
+    },
+    {
+      "name": "Thạnh An",
+      "type": "xa",
+      "slug": "thanh-an",
+      "name_with_type": "Xã Thạnh An",
+      "path": "Thạnh An, Hồ Chí Minh",
+      "path_with_type": "Xã Thạnh An, Thành phố Hồ Chí Minh",
+      "code": "27676",
+      "parent_code": "79"
+    }
+  ],
+  "province": {
+    "name": "Hồ Chí Minh",
+    "slug": "ho-chi-minh",
+    "type": "thanh-pho",
+    "name_with_type": "Thành phố Hồ Chí Minh",
+    "code": "79"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #79"
+}

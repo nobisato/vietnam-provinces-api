@@ -1,0 +1,393 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Đoàn Kết",
+      "type": "phuong",
+      "slug": "doan-ket",
+      "name_with_type": "Phường Đoàn Kết",
+      "path": "Đoàn Kết, Lai Châu",
+      "path_with_type": "Phường Đoàn Kết, Tỉnh Lai Châu",
+      "code": "03388",
+      "parent_code": "12"
+    },
+    {
+      "name": "Bình Lư",
+      "type": "xa",
+      "slug": "binh-lu",
+      "name_with_type": "Xã Bình Lư",
+      "path": "Bình Lư, Lai Châu",
+      "path_with_type": "Xã Bình Lư, Tỉnh Lai Châu",
+      "code": "03390",
+      "parent_code": "12"
+    },
+    {
+      "name": "Sin Suối Hồ",
+      "type": "xa",
+      "slug": "sin-suoi-ho",
+      "name_with_type": "Xã Sin Suối Hồ",
+      "path": "Sin Suối Hồ, Lai Châu",
+      "path_with_type": "Xã Sin Suối Hồ, Tỉnh Lai Châu",
+      "code": "03394",
+      "parent_code": "12"
+    },
+    {
+      "name": "Tả Lèng",
+      "type": "xa",
+      "slug": "ta-leng",
+      "name_with_type": "Xã Tả Lèng",
+      "path": "Tả Lèng, Lai Châu",
+      "path_with_type": "Xã Tả Lèng, Tỉnh Lai Châu",
+      "code": "03405",
+      "parent_code": "12"
+    },
+    {
+      "name": "Tân Phong",
+      "type": "phuong",
+      "slug": "tan-phong",
+      "name_with_type": "Phường Tân Phong",
+      "path": "Tân Phong, Lai Châu",
+      "path_with_type": "Phường Tân Phong, Tỉnh Lai Châu",
+      "code": "03408",
+      "parent_code": "12"
+    },
+    {
+      "name": "Bản Bo",
+      "type": "xa",
+      "slug": "ban-bo",
+      "name_with_type": "Xã Bản Bo",
+      "path": "Bản Bo, Lai Châu",
+      "path_with_type": "Xã Bản Bo, Tỉnh Lai Châu",
+      "code": "03424",
+      "parent_code": "12"
+    },
+    {
+      "name": "Khun Há",
+      "type": "xa",
+      "slug": "khun-ha",
+      "name_with_type": "Xã Khun Há",
+      "path": "Khun Há, Lai Châu",
+      "path_with_type": "Xã Khun Há, Tỉnh Lai Châu",
+      "code": "03430",
+      "parent_code": "12"
+    },
+    {
+      "name": "Bum Tở",
+      "type": "xa",
+      "slug": "bum-to",
+      "name_with_type": "Xã Bum Tở",
+      "path": "Bum Tở, Lai Châu",
+      "path_with_type": "Xã Bum Tở, Tỉnh Lai Châu",
+      "code": "03433",
+      "parent_code": "12"
+    },
+    {
+      "name": "Nậm Hàng",
+      "type": "xa",
+      "slug": "nam-hang",
+      "name_with_type": "Xã Nậm Hàng",
+      "path": "Nậm Hàng, Lai Châu",
+      "path_with_type": "Xã Nậm Hàng, Tỉnh Lai Châu",
+      "code": "03434",
+      "parent_code": "12"
+    },
+    {
+      "name": "Thu Lũm",
+      "type": "xa",
+      "slug": "thu-lum",
+      "name_with_type": "Xã Thu Lũm",
+      "path": "Thu Lũm, Lai Châu",
+      "path_with_type": "Xã Thu Lũm, Tỉnh Lai Châu",
+      "code": "03439",
+      "parent_code": "12"
+    },
+    {
+      "name": "Pa Ủ",
+      "type": "xa",
+      "slug": "pa-u",
+      "name_with_type": "Xã Pa Ủ",
+      "path": "Pa Ủ, Lai Châu",
+      "path_with_type": "Xã Pa Ủ, Tỉnh Lai Châu",
+      "code": "03442",
+      "parent_code": "12"
+    },
+    {
+      "name": "Mường Tè",
+      "type": "xa",
+      "slug": "muong-te",
+      "name_with_type": "Xã Mường Tè",
+      "path": "Mường Tè, Lai Châu",
+      "path_with_type": "Xã Mường Tè, Tỉnh Lai Châu",
+      "code": "03445",
+      "parent_code": "12"
+    },
+    {
+      "name": "Mù Cả",
+      "type": "xa",
+      "slug": "mu-ca",
+      "name_with_type": "Xã Mù Cả",
+      "path": "Mù Cả, Lai Châu",
+      "path_with_type": "Xã Mù Cả, Tỉnh Lai Châu",
+      "code": "03451",
+      "parent_code": "12"
+    },
+    {
+      "name": "Hua Bum",
+      "type": "xa",
+      "slug": "hua-bum",
+      "name_with_type": "Xã Hua Bum",
+      "path": "Hua Bum, Lai Châu",
+      "path_with_type": "Xã Hua Bum, Tỉnh Lai Châu",
+      "code": "03460",
+      "parent_code": "12"
+    },
+    {
+      "name": "Tà Tổng",
+      "type": "xa",
+      "slug": "ta-tong",
+      "name_with_type": "Xã Tà Tổng",
+      "path": "Tà Tổng, Lai Châu",
+      "path_with_type": "Xã Tà Tổng, Tỉnh Lai Châu",
+      "code": "03463",
+      "parent_code": "12"
+    },
+    {
+      "name": "Bum Nưa",
+      "type": "xa",
+      "slug": "bum-nua",
+      "name_with_type": "Xã Bum Nưa",
+      "path": "Bum Nưa, Lai Châu",
+      "path_with_type": "Xã Bum Nưa, Tỉnh Lai Châu",
+      "code": "03466",
+      "parent_code": "12"
+    },
+    {
+      "name": "Mường Mô",
+      "type": "xa",
+      "slug": "muong-mo",
+      "name_with_type": "Xã Mường Mô",
+      "path": "Mường Mô, Lai Châu",
+      "path_with_type": "Xã Mường Mô, Tỉnh Lai Châu",
+      "code": "03472",
+      "parent_code": "12"
+    },
+    {
+      "name": "Sìn Hồ",
+      "type": "xa",
+      "slug": "sin-ho",
+      "name_with_type": "Xã Sìn Hồ",
+      "path": "Sìn Hồ, Lai Châu",
+      "path_with_type": "Xã Sìn Hồ, Tỉnh Lai Châu",
+      "code": "03478",
+      "parent_code": "12"
+    },
+    {
+      "name": "Lê Lợi",
+      "type": "xa",
+      "slug": "le-loi",
+      "name_with_type": "Xã Lê Lợi",
+      "path": "Lê Lợi, Lai Châu",
+      "path_with_type": "Xã Lê Lợi, Tỉnh Lai Châu",
+      "code": "03487",
+      "parent_code": "12"
+    },
+    {
+      "name": "Pa Tần",
+      "type": "xa",
+      "slug": "pa-tan",
+      "name_with_type": "Xã Pa Tần",
+      "path": "Pa Tần, Lai Châu",
+      "path_with_type": "Xã Pa Tần, Tỉnh Lai Châu",
+      "code": "03503",
+      "parent_code": "12"
+    },
+    {
+      "name": "Hồng Thu",
+      "type": "xa",
+      "slug": "hong-thu",
+      "name_with_type": "Xã Hồng Thu",
+      "path": "Hồng Thu, Lai Châu",
+      "path_with_type": "Xã Hồng Thu, Tỉnh Lai Châu",
+      "code": "03508",
+      "parent_code": "12"
+    },
+    {
+      "name": "Nậm Tăm",
+      "type": "xa",
+      "slug": "nam-tam",
+      "name_with_type": "Xã Nậm Tăm",
+      "path": "Nậm Tăm, Lai Châu",
+      "path_with_type": "Xã Nậm Tăm, Tỉnh Lai Châu",
+      "code": "03517",
+      "parent_code": "12"
+    },
+    {
+      "name": "Tủa Sín Chải",
+      "type": "xa",
+      "slug": "tua-sin-chai",
+      "name_with_type": "Xã Tủa Sín Chải",
+      "path": "Tủa Sín Chải, Lai Châu",
+      "path_with_type": "Xã Tủa Sín Chải, Tỉnh Lai Châu",
+      "code": "03529",
+      "parent_code": "12"
+    },
+    {
+      "name": "Pu Sam Cáp",
+      "type": "xa",
+      "slug": "pu-sam-cap",
+      "name_with_type": "Xã Pu Sam Cáp",
+      "path": "Pu Sam Cáp, Lai Châu",
+      "path_with_type": "Xã Pu Sam Cáp, Tỉnh Lai Châu",
+      "code": "03532",
+      "parent_code": "12"
+    },
+    {
+      "name": "Nậm Mạ",
+      "type": "xa",
+      "slug": "nam-ma",
+      "name_with_type": "Xã Nậm Mạ",
+      "path": "Nậm Mạ, Lai Châu",
+      "path_with_type": "Xã Nậm Mạ, Tỉnh Lai Châu",
+      "code": "03538",
+      "parent_code": "12"
+    },
+    {
+      "name": "Nậm Cuổi",
+      "type": "xa",
+      "slug": "nam-cuoi",
+      "name_with_type": "Xã Nậm Cuổi",
+      "path": "Nậm Cuổi, Lai Châu",
+      "path_with_type": "Xã Nậm Cuổi, Tỉnh Lai Châu",
+      "code": "03544",
+      "parent_code": "12"
+    },
+    {
+      "name": "Phong Thổ",
+      "type": "xa",
+      "slug": "phong-tho",
+      "name_with_type": "Xã Phong Thổ",
+      "path": "Phong Thổ, Lai Châu",
+      "path_with_type": "Xã Phong Thổ, Tỉnh Lai Châu",
+      "code": "03549",
+      "parent_code": "12"
+    },
+    {
+      "name": "Sì Lở Lầu",
+      "type": "xa",
+      "slug": "si-lo-lau",
+      "name_with_type": "Xã Sì Lở Lầu",
+      "path": "Sì Lở Lầu, Lai Châu",
+      "path_with_type": "Xã Sì Lở Lầu, Tỉnh Lai Châu",
+      "code": "03562",
+      "parent_code": "12"
+    },
+    {
+      "name": "Dào San",
+      "type": "xa",
+      "slug": "dao-san",
+      "name_with_type": "Xã Dào San",
+      "path": "Dào San, Lai Châu",
+      "path_with_type": "Xã Dào San, Tỉnh Lai Châu",
+      "code": "03571",
+      "parent_code": "12"
+    },
+    {
+      "name": "Khổng Lào",
+      "type": "xa",
+      "slug": "khong-lao",
+      "name_with_type": "Xã Khổng Lào",
+      "path": "Khổng Lào, Lai Châu",
+      "path_with_type": "Xã Khổng Lào, Tỉnh Lai Châu",
+      "code": "03583",
+      "parent_code": "12"
+    },
+    {
+      "name": "Than Uyên",
+      "type": "xa",
+      "slug": "than-uyen",
+      "name_with_type": "Xã Than Uyên",
+      "path": "Than Uyên, Lai Châu",
+      "path_with_type": "Xã Than Uyên, Tỉnh Lai Châu",
+      "code": "03595",
+      "parent_code": "12"
+    },
+    {
+      "name": "Tân Uyên",
+      "type": "xa",
+      "slug": "tan-uyen",
+      "name_with_type": "Xã Tân Uyên",
+      "path": "Tân Uyên, Lai Châu",
+      "path_with_type": "Xã Tân Uyên, Tỉnh Lai Châu",
+      "code": "03598",
+      "parent_code": "12"
+    },
+    {
+      "name": "Mường Khoa",
+      "type": "xa",
+      "slug": "muong-khoa",
+      "name_with_type": "Xã Mường Khoa",
+      "path": "Mường Khoa, Lai Châu",
+      "path_with_type": "Xã Mường Khoa, Tỉnh Lai Châu",
+      "code": "03601",
+      "parent_code": "12"
+    },
+    {
+      "name": "Nậm Sỏ",
+      "type": "xa",
+      "slug": "nam-so",
+      "name_with_type": "Xã Nậm Sỏ",
+      "path": "Nậm Sỏ, Lai Châu",
+      "path_with_type": "Xã Nậm Sỏ, Tỉnh Lai Châu",
+      "code": "03613",
+      "parent_code": "12"
+    },
+    {
+      "name": "Pắc Ta",
+      "type": "xa",
+      "slug": "pac-ta",
+      "name_with_type": "Xã Pắc Ta",
+      "path": "Pắc Ta, Lai Châu",
+      "path_with_type": "Xã Pắc Ta, Tỉnh Lai Châu",
+      "code": "03616",
+      "parent_code": "12"
+    },
+    {
+      "name": "Mường Than",
+      "type": "xa",
+      "slug": "muong-than",
+      "name_with_type": "Xã Mường Than",
+      "path": "Mường Than, Lai Châu",
+      "path_with_type": "Xã Mường Than, Tỉnh Lai Châu",
+      "code": "03618",
+      "parent_code": "12"
+    },
+    {
+      "name": "Mường Kim",
+      "type": "xa",
+      "slug": "muong-kim",
+      "name_with_type": "Xã Mường Kim",
+      "path": "Mường Kim, Lai Châu",
+      "path_with_type": "Xã Mường Kim, Tỉnh Lai Châu",
+      "code": "03637",
+      "parent_code": "12"
+    },
+    {
+      "name": "Khoen On",
+      "type": "xa",
+      "slug": "khoen-on",
+      "name_with_type": "Xã Khoen On",
+      "path": "Khoen On, Lai Châu",
+      "path_with_type": "Xã Khoen On, Tỉnh Lai Châu",
+      "code": "03640",
+      "parent_code": "12"
+    }
+  ],
+  "province": {
+    "name": "Lai Châu",
+    "slug": "lai-chau",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Lai Châu",
+    "code": "12"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #12"
+}

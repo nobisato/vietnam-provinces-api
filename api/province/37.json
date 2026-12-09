@@ -1,0 +1,1303 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Phủ Lý",
+      "type": "phuong",
+      "slug": "phu-ly",
+      "name_with_type": "Phường Phủ Lý",
+      "path": "Phủ Lý, Ninh Bình",
+      "path_with_type": "Phường Phủ Lý, Tỉnh Ninh Bình",
+      "code": "13285",
+      "parent_code": "37"
+    },
+    {
+      "name": "Phù Vân",
+      "type": "phuong",
+      "slug": "phu-van",
+      "name_with_type": "Phường Phù Vân",
+      "path": "Phù Vân, Ninh Bình",
+      "path_with_type": "Phường Phù Vân, Tỉnh Ninh Bình",
+      "code": "13291",
+      "parent_code": "37"
+    },
+    {
+      "name": "Châu Sơn",
+      "type": "phuong",
+      "slug": "chau-son",
+      "name_with_type": "Phường Châu Sơn",
+      "path": "Châu Sơn, Ninh Bình",
+      "path_with_type": "Phường Châu Sơn, Tỉnh Ninh Bình",
+      "code": "13318",
+      "parent_code": "37"
+    },
+    {
+      "name": "Duy Tiên",
+      "type": "phuong",
+      "slug": "duy-tien",
+      "name_with_type": "Phường Duy Tiên",
+      "path": "Duy Tiên, Ninh Bình",
+      "path_with_type": "Phường Duy Tiên, Tỉnh Ninh Bình",
+      "code": "13324",
+      "parent_code": "37"
+    },
+    {
+      "name": "Duy Tân",
+      "type": "phuong",
+      "slug": "duy-tan",
+      "name_with_type": "Phường Duy Tân",
+      "path": "Duy Tân, Ninh Bình",
+      "path_with_type": "Phường Duy Tân, Tỉnh Ninh Bình",
+      "code": "13330",
+      "parent_code": "37"
+    },
+    {
+      "name": "Duy Hà",
+      "type": "phuong",
+      "slug": "duy-ha",
+      "name_with_type": "Phường Duy Hà",
+      "path": "Duy Hà, Ninh Bình",
+      "path_with_type": "Phường Duy Hà, Tỉnh Ninh Bình",
+      "code": "13336",
+      "parent_code": "37"
+    },
+    {
+      "name": "Đồng Văn",
+      "type": "phuong",
+      "slug": "dong-van",
+      "name_with_type": "Phường Đồng Văn",
+      "path": "Đồng Văn, Ninh Bình",
+      "path_with_type": "Phường Đồng Văn, Tỉnh Ninh Bình",
+      "code": "13348",
+      "parent_code": "37"
+    },
+    {
+      "name": "Tiên Sơn",
+      "type": "phuong",
+      "slug": "tien-son",
+      "name_with_type": "Phường Tiên Sơn",
+      "path": "Tiên Sơn, Ninh Bình",
+      "path_with_type": "Phường Tiên Sơn, Tỉnh Ninh Bình",
+      "code": "13363",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hà Nam",
+      "type": "phuong",
+      "slug": "ha-nam",
+      "name_with_type": "Phường Hà Nam",
+      "path": "Hà Nam, Ninh Bình",
+      "path_with_type": "Phường Hà Nam, Tỉnh Ninh Bình",
+      "code": "13366",
+      "parent_code": "37"
+    },
+    {
+      "name": "Kim Bảng",
+      "type": "phuong",
+      "slug": "kim-bang",
+      "name_with_type": "Phường Kim Bảng",
+      "path": "Kim Bảng, Ninh Bình",
+      "path_with_type": "Phường Kim Bảng, Tỉnh Ninh Bình",
+      "code": "13384",
+      "parent_code": "37"
+    },
+    {
+      "name": "Lê Hồ",
+      "type": "phuong",
+      "slug": "le-ho",
+      "name_with_type": "Phường Lê Hồ",
+      "path": "Lê Hồ, Ninh Bình",
+      "path_with_type": "Phường Lê Hồ, Tỉnh Ninh Bình",
+      "code": "13393",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nguyễn Uý",
+      "type": "phuong",
+      "slug": "nguyen-uy",
+      "name_with_type": "Phường Nguyễn Uý",
+      "path": "Nguyễn Uý, Ninh Bình",
+      "path_with_type": "Phường Nguyễn Uý, Tỉnh Ninh Bình",
+      "code": "13396",
+      "parent_code": "37"
+    },
+    {
+      "name": "Kim Thanh",
+      "type": "phuong",
+      "slug": "kim-thanh",
+      "name_with_type": "Phường Kim Thanh",
+      "path": "Kim Thanh, Ninh Bình",
+      "path_with_type": "Phường Kim Thanh, Tỉnh Ninh Bình",
+      "code": "13402",
+      "parent_code": "37"
+    },
+    {
+      "name": "Tam Chúc",
+      "type": "phuong",
+      "slug": "tam-chuc",
+      "name_with_type": "Phường Tam Chúc",
+      "path": "Tam Chúc, Ninh Bình",
+      "path_with_type": "Phường Tam Chúc, Tỉnh Ninh Bình",
+      "code": "13420",
+      "parent_code": "37"
+    },
+    {
+      "name": "Lý Thường Kiệt",
+      "type": "phuong",
+      "slug": "ly-thuong-kiet",
+      "name_with_type": "Phường Lý Thường Kiệt",
+      "path": "Lý Thường Kiệt, Ninh Bình",
+      "path_with_type": "Phường Lý Thường Kiệt, Tỉnh Ninh Bình",
+      "code": "13435",
+      "parent_code": "37"
+    },
+    {
+      "name": "Liêm Tuyền",
+      "type": "phuong",
+      "slug": "liem-tuyen",
+      "name_with_type": "Phường Liêm Tuyền",
+      "path": "Liêm Tuyền, Ninh Bình",
+      "path_with_type": "Phường Liêm Tuyền, Tỉnh Ninh Bình",
+      "code": "13444",
+      "parent_code": "37"
+    },
+    {
+      "name": "Liêm Hà",
+      "type": "xa",
+      "slug": "liem-ha",
+      "name_with_type": "Xã Liêm Hà",
+      "path": "Liêm Hà, Ninh Bình",
+      "path_with_type": "Xã Liêm Hà, Tỉnh Ninh Bình",
+      "code": "13456",
+      "parent_code": "37"
+    },
+    {
+      "name": "Tân Thanh",
+      "type": "xa",
+      "slug": "tan-thanh",
+      "name_with_type": "Xã Tân Thanh",
+      "path": "Tân Thanh, Ninh Bình",
+      "path_with_type": "Xã Tân Thanh, Tỉnh Ninh Bình",
+      "code": "13474",
+      "parent_code": "37"
+    },
+    {
+      "name": "Thanh Bình",
+      "type": "xa",
+      "slug": "thanh-binh",
+      "name_with_type": "Xã Thanh Bình",
+      "path": "Thanh Bình, Ninh Bình",
+      "path_with_type": "Xã Thanh Bình, Tỉnh Ninh Bình",
+      "code": "13483",
+      "parent_code": "37"
+    },
+    {
+      "name": "Thanh Lâm",
+      "type": "xa",
+      "slug": "thanh-lam",
+      "name_with_type": "Xã Thanh Lâm",
+      "path": "Thanh Lâm, Ninh Bình",
+      "path_with_type": "Xã Thanh Lâm, Tỉnh Ninh Bình",
+      "code": "13489",
+      "parent_code": "37"
+    },
+    {
+      "name": "Thanh Liêm",
+      "type": "xa",
+      "slug": "thanh-liem",
+      "name_with_type": "Xã Thanh Liêm",
+      "path": "Thanh Liêm, Ninh Bình",
+      "path_with_type": "Xã Thanh Liêm, Tỉnh Ninh Bình",
+      "code": "13495",
+      "parent_code": "37"
+    },
+    {
+      "name": "Bình Mỹ",
+      "type": "xa",
+      "slug": "binh-my",
+      "name_with_type": "Xã Bình Mỹ",
+      "path": "Bình Mỹ, Ninh Bình",
+      "path_with_type": "Xã Bình Mỹ, Tỉnh Ninh Bình",
+      "code": "13501",
+      "parent_code": "37"
+    },
+    {
+      "name": "Bình Lục",
+      "type": "xa",
+      "slug": "binh-luc",
+      "name_with_type": "Xã Bình Lục",
+      "path": "Bình Lục, Ninh Bình",
+      "path_with_type": "Xã Bình Lục, Tỉnh Ninh Bình",
+      "code": "13504",
+      "parent_code": "37"
+    },
+    {
+      "name": "Bình Giang",
+      "type": "xa",
+      "slug": "binh-giang",
+      "name_with_type": "Xã Bình Giang",
+      "path": "Bình Giang, Ninh Bình",
+      "path_with_type": "Xã Bình Giang, Tỉnh Ninh Bình",
+      "code": "13531",
+      "parent_code": "37"
+    },
+    {
+      "name": "Bình An",
+      "type": "xa",
+      "slug": "binh-an",
+      "name_with_type": "Xã Bình An",
+      "path": "Bình An, Ninh Bình",
+      "path_with_type": "Xã Bình An, Tỉnh Ninh Bình",
+      "code": "13540",
+      "parent_code": "37"
+    },
+    {
+      "name": "Bình Sơn",
+      "type": "xa",
+      "slug": "binh-son",
+      "name_with_type": "Xã Bình Sơn",
+      "path": "Bình Sơn, Ninh Bình",
+      "path_with_type": "Xã Bình Sơn, Tỉnh Ninh Bình",
+      "code": "13558",
+      "parent_code": "37"
+    },
+    {
+      "name": "Lý Nhân",
+      "type": "xa",
+      "slug": "ly-nhan",
+      "name_with_type": "Xã Lý Nhân",
+      "path": "Lý Nhân, Ninh Bình",
+      "path_with_type": "Xã Lý Nhân, Tỉnh Ninh Bình",
+      "code": "13573",
+      "parent_code": "37"
+    },
+    {
+      "name": "Bắc Lý",
+      "type": "xa",
+      "slug": "bac-ly",
+      "name_with_type": "Xã Bắc Lý",
+      "path": "Bắc Lý, Ninh Bình",
+      "path_with_type": "Xã Bắc Lý, Tỉnh Ninh Bình",
+      "code": "13579",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nam Xang",
+      "type": "xa",
+      "slug": "nam-xang",
+      "name_with_type": "Xã Nam Xang",
+      "path": "Nam Xang, Ninh Bình",
+      "path_with_type": "Xã Nam Xang, Tỉnh Ninh Bình",
+      "code": "13591",
+      "parent_code": "37"
+    },
+    {
+      "name": "Trần Thương",
+      "type": "xa",
+      "slug": "tran-thuong",
+      "name_with_type": "Xã Trần Thương",
+      "path": "Trần Thương, Ninh Bình",
+      "path_with_type": "Xã Trần Thương, Tỉnh Ninh Bình",
+      "code": "13594",
+      "parent_code": "37"
+    },
+    {
+      "name": "Vĩnh Trụ",
+      "type": "xa",
+      "slug": "vinh-tru",
+      "name_with_type": "Xã Vĩnh Trụ",
+      "path": "Vĩnh Trụ, Ninh Bình",
+      "path_with_type": "Xã Vĩnh Trụ, Tỉnh Ninh Bình",
+      "code": "13597",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nhân Hà",
+      "type": "xa",
+      "slug": "nhan-ha",
+      "name_with_type": "Xã Nhân Hà",
+      "path": "Nhân Hà, Ninh Bình",
+      "path_with_type": "Xã Nhân Hà, Tỉnh Ninh Bình",
+      "code": "13609",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nam Lý",
+      "type": "xa",
+      "slug": "nam-ly",
+      "name_with_type": "Xã Nam Lý",
+      "path": "Nam Lý, Ninh Bình",
+      "path_with_type": "Xã Nam Lý, Tỉnh Ninh Bình",
+      "code": "13627",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nam Định",
+      "type": "phuong",
+      "slug": "nam-dinh",
+      "name_with_type": "Phường Nam Định",
+      "path": "Nam Định, Ninh Bình",
+      "path_with_type": "Phường Nam Định, Tỉnh Ninh Bình",
+      "code": "13669",
+      "parent_code": "37"
+    },
+    {
+      "name": "Thiên Trường",
+      "type": "phuong",
+      "slug": "thien-truong",
+      "name_with_type": "Phường Thiên Trường",
+      "path": "Thiên Trường, Ninh Bình",
+      "path_with_type": "Phường Thiên Trường, Tỉnh Ninh Bình",
+      "code": "13684",
+      "parent_code": "37"
+    },
+    {
+      "name": "Đông A",
+      "type": "phuong",
+      "slug": "dong-a",
+      "name_with_type": "Phường Đông A",
+      "path": "Đông A, Ninh Bình",
+      "path_with_type": "Phường Đông A, Tỉnh Ninh Bình",
+      "code": "13693",
+      "parent_code": "37"
+    },
+    {
+      "name": "Thành Nam",
+      "type": "phuong",
+      "slug": "thanh-nam",
+      "name_with_type": "Phường Thành Nam",
+      "path": "Thành Nam, Ninh Bình",
+      "path_with_type": "Phường Thành Nam, Tỉnh Ninh Bình",
+      "code": "13699",
+      "parent_code": "37"
+    },
+    {
+      "name": "Mỹ Lộc",
+      "type": "phuong",
+      "slug": "my-loc",
+      "name_with_type": "Phường Mỹ Lộc",
+      "path": "Mỹ Lộc, Ninh Bình",
+      "path_with_type": "Phường Mỹ Lộc, Tỉnh Ninh Bình",
+      "code": "13708",
+      "parent_code": "37"
+    },
+    {
+      "name": "Vụ Bản",
+      "type": "xa",
+      "slug": "vu-ban",
+      "name_with_type": "Xã Vụ Bản",
+      "path": "Vụ Bản, Ninh Bình",
+      "path_with_type": "Xã Vụ Bản, Tỉnh Ninh Bình",
+      "code": "13741",
+      "parent_code": "37"
+    },
+    {
+      "name": "Minh Tân",
+      "type": "xa",
+      "slug": "minh-tan",
+      "name_with_type": "Xã Minh Tân",
+      "path": "Minh Tân, Ninh Bình",
+      "path_with_type": "Xã Minh Tân, Tỉnh Ninh Bình",
+      "code": "13750",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hiển Khánh",
+      "type": "xa",
+      "slug": "hien-khanh",
+      "name_with_type": "Xã Hiển Khánh",
+      "path": "Hiển Khánh, Ninh Bình",
+      "path_with_type": "Xã Hiển Khánh, Tỉnh Ninh Bình",
+      "code": "13753",
+      "parent_code": "37"
+    },
+    {
+      "name": "Trường Thi",
+      "type": "phuong",
+      "slug": "truong-thi",
+      "name_with_type": "Phường Trường Thi",
+      "path": "Trường Thi, Ninh Bình",
+      "path_with_type": "Phường Trường Thi, Tỉnh Ninh Bình",
+      "code": "13777",
+      "parent_code": "37"
+    },
+    {
+      "name": "Liên Minh",
+      "type": "xa",
+      "slug": "lien-minh",
+      "name_with_type": "Xã Liên Minh",
+      "path": "Liên Minh, Ninh Bình",
+      "path_with_type": "Xã Liên Minh, Tỉnh Ninh Bình",
+      "code": "13786",
+      "parent_code": "37"
+    },
+    {
+      "name": "Ý Yên",
+      "type": "xa",
+      "slug": "y-yen",
+      "name_with_type": "Xã Ý Yên",
+      "path": "Ý Yên, Ninh Bình",
+      "path_with_type": "Xã Ý Yên, Tỉnh Ninh Bình",
+      "code": "13795",
+      "parent_code": "37"
+    },
+    {
+      "name": "Tân Minh",
+      "type": "xa",
+      "slug": "tan-minh",
+      "name_with_type": "Xã Tân Minh",
+      "path": "Tân Minh, Ninh Bình",
+      "path_with_type": "Xã Tân Minh, Tỉnh Ninh Bình",
+      "code": "13807",
+      "parent_code": "37"
+    },
+    {
+      "name": "Phong Doanh",
+      "type": "xa",
+      "slug": "phong-doanh",
+      "name_with_type": "Xã Phong Doanh",
+      "path": "Phong Doanh, Ninh Bình",
+      "path_with_type": "Xã Phong Doanh, Tỉnh Ninh Bình",
+      "code": "13822",
+      "parent_code": "37"
+    },
+    {
+      "name": "Vũ Dương",
+      "type": "xa",
+      "slug": "vu-duong",
+      "name_with_type": "Xã Vũ Dương",
+      "path": "Vũ Dương, Ninh Bình",
+      "path_with_type": "Xã Vũ Dương, Tỉnh Ninh Bình",
+      "code": "13834",
+      "parent_code": "37"
+    },
+    {
+      "name": "Vạn Thắng",
+      "type": "xa",
+      "slug": "van-thang",
+      "name_with_type": "Xã Vạn Thắng",
+      "path": "Vạn Thắng, Ninh Bình",
+      "path_with_type": "Xã Vạn Thắng, Tỉnh Ninh Bình",
+      "code": "13864",
+      "parent_code": "37"
+    },
+    {
+      "name": "Yên Cường",
+      "type": "xa",
+      "slug": "yen-cuong",
+      "name_with_type": "Xã Yên Cường",
+      "path": "Yên Cường, Ninh Bình",
+      "path_with_type": "Xã Yên Cường, Tỉnh Ninh Bình",
+      "code": "13870",
+      "parent_code": "37"
+    },
+    {
+      "name": "Yên Đồng",
+      "type": "xa",
+      "slug": "yen-dong",
+      "name_with_type": "Xã Yên Đồng",
+      "path": "Yên Đồng, Ninh Bình",
+      "path_with_type": "Xã Yên Đồng, Tỉnh Ninh Bình",
+      "code": "13879",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nghĩa Hưng",
+      "type": "xa",
+      "slug": "nghia-hung",
+      "name_with_type": "Xã Nghĩa Hưng",
+      "path": "Nghĩa Hưng, Ninh Bình",
+      "path_with_type": "Xã Nghĩa Hưng, Tỉnh Ninh Bình",
+      "code": "13891",
+      "parent_code": "37"
+    },
+    {
+      "name": "Rạng Đông",
+      "type": "xa",
+      "slug": "rang-dong",
+      "name_with_type": "Xã Rạng Đông",
+      "path": "Rạng Đông, Ninh Bình",
+      "path_with_type": "Xã Rạng Đông, Tỉnh Ninh Bình",
+      "code": "13894",
+      "parent_code": "37"
+    },
+    {
+      "name": "Đồng Thịnh",
+      "type": "xa",
+      "slug": "dong-thinh",
+      "name_with_type": "Xã Đồng Thịnh",
+      "path": "Đồng Thịnh, Ninh Bình",
+      "path_with_type": "Xã Đồng Thịnh, Tỉnh Ninh Bình",
+      "code": "13900",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nghĩa Sơn",
+      "type": "xa",
+      "slug": "nghia-son",
+      "name_with_type": "Xã Nghĩa Sơn",
+      "path": "Nghĩa Sơn, Ninh Bình",
+      "path_with_type": "Xã Nghĩa Sơn, Tỉnh Ninh Bình",
+      "code": "13918",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hồng Phong",
+      "type": "xa",
+      "slug": "hong-phong",
+      "name_with_type": "Xã Hồng Phong",
+      "path": "Hồng Phong, Ninh Bình",
+      "path_with_type": "Xã Hồng Phong, Tỉnh Ninh Bình",
+      "code": "13927",
+      "parent_code": "37"
+    },
+    {
+      "name": "Quỹ Nhất",
+      "type": "xa",
+      "slug": "quy-nhat",
+      "name_with_type": "Xã Quỹ Nhất",
+      "path": "Quỹ Nhất, Ninh Bình",
+      "path_with_type": "Xã Quỹ Nhất, Tỉnh Ninh Bình",
+      "code": "13939",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nghĩa Lâm",
+      "type": "xa",
+      "slug": "nghia-lam",
+      "name_with_type": "Xã Nghĩa Lâm",
+      "path": "Nghĩa Lâm, Ninh Bình",
+      "path_with_type": "Xã Nghĩa Lâm, Tỉnh Ninh Bình",
+      "code": "13957",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nam Trực",
+      "type": "xa",
+      "slug": "nam-truc",
+      "name_with_type": "Xã Nam Trực",
+      "path": "Nam Trực, Ninh Bình",
+      "path_with_type": "Xã Nam Trực, Tỉnh Ninh Bình",
+      "code": "13966",
+      "parent_code": "37"
+    },
+    {
+      "name": "Vị Khê",
+      "type": "phuong",
+      "slug": "vi-khe",
+      "name_with_type": "Phường Vị Khê",
+      "path": "Vị Khê, Ninh Bình",
+      "path_with_type": "Phường Vị Khê, Tỉnh Ninh Bình",
+      "code": "13972",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hồng Quang",
+      "type": "phuong",
+      "slug": "hong-quang",
+      "name_with_type": "Phường Hồng Quang",
+      "path": "Hồng Quang, Ninh Bình",
+      "path_with_type": "Phường Hồng Quang, Tỉnh Ninh Bình",
+      "code": "13984",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nam Hồng",
+      "type": "xa",
+      "slug": "nam-hong",
+      "name_with_type": "Xã Nam Hồng",
+      "path": "Nam Hồng, Ninh Bình",
+      "path_with_type": "Xã Nam Hồng, Tỉnh Ninh Bình",
+      "code": "13987",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nam Ninh",
+      "type": "xa",
+      "slug": "nam-ninh",
+      "name_with_type": "Xã Nam Ninh",
+      "path": "Nam Ninh, Ninh Bình",
+      "path_with_type": "Xã Nam Ninh, Tỉnh Ninh Bình",
+      "code": "14005",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nam Minh",
+      "type": "xa",
+      "slug": "nam-minh",
+      "name_with_type": "Xã Nam Minh",
+      "path": "Nam Minh, Ninh Bình",
+      "path_with_type": "Xã Nam Minh, Tỉnh Ninh Bình",
+      "code": "14011",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nam Đồng",
+      "type": "xa",
+      "slug": "nam-dong",
+      "name_with_type": "Xã Nam Đồng",
+      "path": "Nam Đồng, Ninh Bình",
+      "path_with_type": "Xã Nam Đồng, Tỉnh Ninh Bình",
+      "code": "14014",
+      "parent_code": "37"
+    },
+    {
+      "name": "Cổ Lễ",
+      "type": "xa",
+      "slug": "co-le",
+      "name_with_type": "Xã Cổ Lễ",
+      "path": "Cổ Lễ, Ninh Bình",
+      "path_with_type": "Xã Cổ Lễ, Tỉnh Ninh Bình",
+      "code": "14026",
+      "parent_code": "37"
+    },
+    {
+      "name": "Ninh Giang",
+      "type": "xa",
+      "slug": "ninh-giang",
+      "name_with_type": "Xã Ninh Giang",
+      "path": "Ninh Giang, Ninh Bình",
+      "path_with_type": "Xã Ninh Giang, Tỉnh Ninh Bình",
+      "code": "14038",
+      "parent_code": "37"
+    },
+    {
+      "name": "Trực Ninh",
+      "type": "xa",
+      "slug": "truc-ninh",
+      "name_with_type": "Xã Trực Ninh",
+      "path": "Trực Ninh, Ninh Bình",
+      "path_with_type": "Xã Trực Ninh, Tỉnh Ninh Bình",
+      "code": "14053",
+      "parent_code": "37"
+    },
+    {
+      "name": "Cát Thành",
+      "type": "xa",
+      "slug": "cat-thanh",
+      "name_with_type": "Xã Cát Thành",
+      "path": "Cát Thành, Ninh Bình",
+      "path_with_type": "Xã Cát Thành, Tỉnh Ninh Bình",
+      "code": "14056",
+      "parent_code": "37"
+    },
+    {
+      "name": "Quang Hưng",
+      "type": "xa",
+      "slug": "quang-hung",
+      "name_with_type": "Xã Quang Hưng",
+      "path": "Quang Hưng, Ninh Bình",
+      "path_with_type": "Xã Quang Hưng, Tỉnh Ninh Bình",
+      "code": "14062",
+      "parent_code": "37"
+    },
+    {
+      "name": "Minh Thái",
+      "type": "xa",
+      "slug": "minh-thai",
+      "name_with_type": "Xã Minh Thái",
+      "path": "Minh Thái, Ninh Bình",
+      "path_with_type": "Xã Minh Thái, Tỉnh Ninh Bình",
+      "code": "14071",
+      "parent_code": "37"
+    },
+    {
+      "name": "Ninh Cường",
+      "type": "xa",
+      "slug": "ninh-cuong",
+      "name_with_type": "Xã Ninh Cường",
+      "path": "Ninh Cường, Ninh Bình",
+      "path_with_type": "Xã Ninh Cường, Tỉnh Ninh Bình",
+      "code": "14077",
+      "parent_code": "37"
+    },
+    {
+      "name": "Xuân Trường",
+      "type": "xa",
+      "slug": "xuan-truong",
+      "name_with_type": "Xã Xuân Trường",
+      "path": "Xuân Trường, Ninh Bình",
+      "path_with_type": "Xã Xuân Trường, Tỉnh Ninh Bình",
+      "code": "14089",
+      "parent_code": "37"
+    },
+    {
+      "name": "Xuân Hồng",
+      "type": "xa",
+      "slug": "xuan-hong",
+      "name_with_type": "Xã Xuân Hồng",
+      "path": "Xuân Hồng, Ninh Bình",
+      "path_with_type": "Xã Xuân Hồng, Tỉnh Ninh Bình",
+      "code": "14095",
+      "parent_code": "37"
+    },
+    {
+      "name": "Xuân Giang",
+      "type": "xa",
+      "slug": "xuan-giang",
+      "name_with_type": "Xã Xuân Giang",
+      "path": "Xuân Giang, Ninh Bình",
+      "path_with_type": "Xã Xuân Giang, Tỉnh Ninh Bình",
+      "code": "14104",
+      "parent_code": "37"
+    },
+    {
+      "name": "Xuân Hưng",
+      "type": "xa",
+      "slug": "xuan-hung",
+      "name_with_type": "Xã Xuân Hưng",
+      "path": "Xuân Hưng, Ninh Bình",
+      "path_with_type": "Xã Xuân Hưng, Tỉnh Ninh Bình",
+      "code": "14122",
+      "parent_code": "37"
+    },
+    {
+      "name": "Giao Minh",
+      "type": "xa",
+      "slug": "giao-minh",
+      "name_with_type": "Xã Giao Minh",
+      "path": "Giao Minh, Ninh Bình",
+      "path_with_type": "Xã Giao Minh, Tỉnh Ninh Bình",
+      "code": "14161",
+      "parent_code": "37"
+    },
+    {
+      "name": "Giao Thuỷ",
+      "type": "xa",
+      "slug": "giao-thuy",
+      "name_with_type": "Xã Giao Thuỷ",
+      "path": "Giao Thuỷ, Ninh Bình",
+      "path_with_type": "Xã Giao Thuỷ, Tỉnh Ninh Bình",
+      "code": "14167",
+      "parent_code": "37"
+    },
+    {
+      "name": "Giao Hưng",
+      "type": "xa",
+      "slug": "giao-hung",
+      "name_with_type": "Xã Giao Hưng",
+      "path": "Giao Hưng, Ninh Bình",
+      "path_with_type": "Xã Giao Hưng, Tỉnh Ninh Bình",
+      "code": "14179",
+      "parent_code": "37"
+    },
+    {
+      "name": "Giao Hoà",
+      "type": "xa",
+      "slug": "giao-hoa",
+      "name_with_type": "Xã Giao Hoà",
+      "path": "Giao Hoà, Ninh Bình",
+      "path_with_type": "Xã Giao Hoà, Tỉnh Ninh Bình",
+      "code": "14182",
+      "parent_code": "37"
+    },
+    {
+      "name": "Giao Bình",
+      "type": "xa",
+      "slug": "giao-binh",
+      "name_with_type": "Xã Giao Bình",
+      "path": "Giao Bình, Ninh Bình",
+      "path_with_type": "Xã Giao Bình, Tỉnh Ninh Bình",
+      "code": "14194",
+      "parent_code": "37"
+    },
+    {
+      "name": "Giao Phúc",
+      "type": "xa",
+      "slug": "giao-phuc",
+      "name_with_type": "Xã Giao Phúc",
+      "path": "Giao Phúc, Ninh Bình",
+      "path_with_type": "Xã Giao Phúc, Tỉnh Ninh Bình",
+      "code": "14203",
+      "parent_code": "37"
+    },
+    {
+      "name": "Giao Ninh",
+      "type": "xa",
+      "slug": "giao-ninh",
+      "name_with_type": "Xã Giao Ninh",
+      "path": "Giao Ninh, Ninh Bình",
+      "path_with_type": "Xã Giao Ninh, Tỉnh Ninh Bình",
+      "code": "14212",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hải Hậu",
+      "type": "xa",
+      "slug": "hai-hau",
+      "name_with_type": "Xã Hải Hậu",
+      "path": "Hải Hậu, Ninh Bình",
+      "path_with_type": "Xã Hải Hậu, Tỉnh Ninh Bình",
+      "code": "14215",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hải Tiến",
+      "type": "xa",
+      "slug": "hai-tien",
+      "name_with_type": "Xã Hải Tiến",
+      "path": "Hải Tiến, Ninh Bình",
+      "path_with_type": "Xã Hải Tiến, Tỉnh Ninh Bình",
+      "code": "14218",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hải Thịnh",
+      "type": "xa",
+      "slug": "hai-thinh",
+      "name_with_type": "Xã Hải Thịnh",
+      "path": "Hải Thịnh, Ninh Bình",
+      "path_with_type": "Xã Hải Thịnh, Tỉnh Ninh Bình",
+      "code": "14221",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hải Anh",
+      "type": "xa",
+      "slug": "hai-anh",
+      "name_with_type": "Xã Hải Anh",
+      "path": "Hải Anh, Ninh Bình",
+      "path_with_type": "Xã Hải Anh, Tỉnh Ninh Bình",
+      "code": "14236",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hải Hưng",
+      "type": "xa",
+      "slug": "hai-hung",
+      "name_with_type": "Xã Hải Hưng",
+      "path": "Hải Hưng, Ninh Bình",
+      "path_with_type": "Xã Hải Hưng, Tỉnh Ninh Bình",
+      "code": "14248",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hải An",
+      "type": "xa",
+      "slug": "hai-an",
+      "name_with_type": "Xã Hải An",
+      "path": "Hải An, Ninh Bình",
+      "path_with_type": "Xã Hải An, Tỉnh Ninh Bình",
+      "code": "14281",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hải Quang",
+      "type": "xa",
+      "slug": "hai-quang",
+      "name_with_type": "Xã Hải Quang",
+      "path": "Hải Quang, Ninh Bình",
+      "path_with_type": "Xã Hải Quang, Tỉnh Ninh Bình",
+      "code": "14287",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hải Xuân",
+      "type": "xa",
+      "slug": "hai-xuan",
+      "name_with_type": "Xã Hải Xuân",
+      "path": "Hải Xuân, Ninh Bình",
+      "path_with_type": "Xã Hải Xuân, Tỉnh Ninh Bình",
+      "code": "14308",
+      "parent_code": "37"
+    },
+    {
+      "name": "Hoa Lư",
+      "type": "phuong",
+      "slug": "hoa-lu",
+      "name_with_type": "Phường Hoa Lư",
+      "path": "Hoa Lư, Ninh Bình",
+      "path_with_type": "Phường Hoa Lư, Tỉnh Ninh Bình",
+      "code": "14329",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nam Hoa Lư",
+      "type": "phuong",
+      "slug": "nam-hoa-lu",
+      "name_with_type": "Phường Nam Hoa Lư",
+      "path": "Nam Hoa Lư, Ninh Bình",
+      "path_with_type": "Phường Nam Hoa Lư, Tỉnh Ninh Bình",
+      "code": "14359",
+      "parent_code": "37"
+    },
+    {
+      "name": "Tam Điệp",
+      "type": "phuong",
+      "slug": "tam-diep",
+      "name_with_type": "Phường Tam Điệp",
+      "path": "Tam Điệp, Ninh Bình",
+      "path_with_type": "Phường Tam Điệp, Tỉnh Ninh Bình",
+      "code": "14362",
+      "parent_code": "37"
+    },
+    {
+      "name": "Trung Sơn",
+      "type": "phuong",
+      "slug": "trung-son",
+      "name_with_type": "Phường Trung Sơn",
+      "path": "Trung Sơn, Ninh Bình",
+      "path_with_type": "Phường Trung Sơn, Tỉnh Ninh Bình",
+      "code": "14365",
+      "parent_code": "37"
+    },
+    {
+      "name": "Yên Sơn",
+      "type": "phuong",
+      "slug": "yen-son",
+      "name_with_type": "Phường Yên Sơn",
+      "path": "Yên Sơn, Ninh Bình",
+      "path_with_type": "Phường Yên Sơn, Tỉnh Ninh Bình",
+      "code": "14371",
+      "parent_code": "37"
+    },
+    {
+      "name": "Gia Lâm",
+      "type": "xa",
+      "slug": "gia-lam",
+      "name_with_type": "Xã Gia Lâm",
+      "path": "Gia Lâm, Ninh Bình",
+      "path_with_type": "Xã Gia Lâm, Tỉnh Ninh Bình",
+      "code": "14389",
+      "parent_code": "37"
+    },
+    {
+      "name": "Gia Tường",
+      "type": "xa",
+      "slug": "gia-tuong",
+      "name_with_type": "Xã Gia Tường",
+      "path": "Gia Tường, Ninh Bình",
+      "path_with_type": "Xã Gia Tường, Tỉnh Ninh Bình",
+      "code": "14401",
+      "parent_code": "37"
+    },
+    {
+      "name": "Cúc Phương",
+      "type": "xa",
+      "slug": "cuc-phuong",
+      "name_with_type": "Xã Cúc Phương",
+      "path": "Cúc Phương, Ninh Bình",
+      "path_with_type": "Xã Cúc Phương, Tỉnh Ninh Bình",
+      "code": "14404",
+      "parent_code": "37"
+    },
+    {
+      "name": "Phú Sơn",
+      "type": "xa",
+      "slug": "phu-son",
+      "name_with_type": "Xã Phú Sơn",
+      "path": "Phú Sơn, Ninh Bình",
+      "path_with_type": "Xã Phú Sơn, Tỉnh Ninh Bình",
+      "code": "14407",
+      "parent_code": "37"
+    },
+    {
+      "name": "Nho Quan",
+      "type": "xa",
+      "slug": "nho-quan",
+      "name_with_type": "Xã Nho Quan",
+      "path": "Nho Quan, Ninh Bình",
+      "path_with_type": "Xã Nho Quan, Tỉnh Ninh Bình",
+      "code": "14428",
+      "parent_code": "37"
+    },
+    {
+      "name": "Thanh Sơn",
+      "type": "xa",
+      "slug": "thanh-son",
+      "name_with_type": "Xã Thanh Sơn",
+      "path": "Thanh Sơn, Ninh Bình",
+      "path_with_type": "Xã Thanh Sơn, Tỉnh Ninh Bình",
+      "code": "14434",
+      "parent_code": "37"
+    },
+    {
+      "name": "Quỳnh Lưu",
+      "type": "xa",
+      "slug": "quynh-luu",
+      "name_with_type": "Xã Quỳnh Lưu",
+      "path": "Quỳnh Lưu, Ninh Bình",
+      "path_with_type": "Xã Quỳnh Lưu, Tỉnh Ninh Bình",
+      "code": "14452",
+      "parent_code": "37"
+    },
+    {
+      "name": "Phú Long",
+      "type": "xa",
+      "slug": "phu-long",
+      "name_with_type": "Xã Phú Long",
+      "path": "Phú Long, Ninh Bình",
+      "path_with_type": "Xã Phú Long, Tỉnh Ninh Bình",
+      "code": "14458",
+      "parent_code": "37"
+    },
+    {
+      "name": "Gia Viễn",
+      "type": "xa",
+      "slug": "gia-vien",
+      "name_with_type": "Xã Gia Viễn",
+      "path": "Gia Viễn, Ninh Bình",
+      "path_with_type": "Xã Gia Viễn, Tỉnh Ninh Bình",
+      "code": "14464",
+      "parent_code": "37"
+    },
+    {
+      "name": "Gia Hưng",
+      "type": "xa",
+      "slug": "gia-hung",
+      "name_with_type": "Xã Gia Hưng",
+      "path": "Gia Hưng, Ninh Bình",
+      "path_with_type": "Xã Gia Hưng, Tỉnh Ninh Bình",
+      "code": "14482",
+      "parent_code": "37"
+    },
+    {
+      "name": "Gia Vân",
+      "type": "xa",
+      "slug": "gia-van",
+      "name_with_type": "Xã Gia Vân",
+      "path": "Gia Vân, Ninh Bình",
+      "path_with_type": "Xã Gia Vân, Tỉnh Ninh Bình",
+      "code": "14488",
+      "parent_code": "37"
+    },
+    {
+      "name": "Gia Trấn",
+      "type": "xa",
+      "slug": "gia-tran",
+      "name_with_type": "Xã Gia Trấn",
+      "path": "Gia Trấn, Ninh Bình",
+      "path_with_type": "Xã Gia Trấn, Tỉnh Ninh Bình",
+      "code": "14494",
+      "parent_code": "37"
+    },
+    {
+      "name": "Đại Hoàng",
+      "type": "xa",
+      "slug": "dai-hoang",
+      "name_with_type": "Xã Đại Hoàng",
+      "path": "Đại Hoàng, Ninh Bình",
+      "path_with_type": "Xã Đại Hoàng, Tỉnh Ninh Bình",
+      "code": "14500",
+      "parent_code": "37"
+    },
+    {
+      "name": "Gia Phong",
+      "type": "xa",
+      "slug": "gia-phong",
+      "name_with_type": "Xã Gia Phong",
+      "path": "Gia Phong, Ninh Bình",
+      "path_with_type": "Xã Gia Phong, Tỉnh Ninh Bình",
+      "code": "14524",
+      "parent_code": "37"
+    },
+    {
+      "name": "Tây Hoa Lư",
+      "type": "phuong",
+      "slug": "tay-hoa-lu",
+      "name_with_type": "Phường Tây Hoa Lư",
+      "path": "Tây Hoa Lư, Ninh Bình",
+      "path_with_type": "Phường Tây Hoa Lư, Tỉnh Ninh Bình",
+      "code": "14533",
+      "parent_code": "37"
+    },
+    {
+      "name": "Yên Khánh",
+      "type": "xa",
+      "slug": "yen-khanh",
+      "name_with_type": "Xã Yên Khánh",
+      "path": "Yên Khánh, Ninh Bình",
+      "path_with_type": "Xã Yên Khánh, Tỉnh Ninh Bình",
+      "code": "14560",
+      "parent_code": "37"
+    },
+    {
+      "name": "Khánh Thiện",
+      "type": "xa",
+      "slug": "khanh-thien",
+      "name_with_type": "Xã Khánh Thiện",
+      "path": "Khánh Thiện, Ninh Bình",
+      "path_with_type": "Xã Khánh Thiện, Tỉnh Ninh Bình",
+      "code": "14563",
+      "parent_code": "37"
+    },
+    {
+      "name": "Đông Hoa Lư",
+      "type": "phuong",
+      "slug": "dong-hoa-lu",
+      "name_with_type": "Phường Đông Hoa Lư",
+      "path": "Đông Hoa Lư, Ninh Bình",
+      "path_with_type": "Phường Đông Hoa Lư, Tỉnh Ninh Bình",
+      "code": "14566",
+      "parent_code": "37"
+    },
+    {
+      "name": "Khánh Trung",
+      "type": "xa",
+      "slug": "khanh-trung",
+      "name_with_type": "Xã Khánh Trung",
+      "path": "Khánh Trung, Ninh Bình",
+      "path_with_type": "Xã Khánh Trung, Tỉnh Ninh Bình",
+      "code": "14608",
+      "parent_code": "37"
+    },
+    {
+      "name": "Khánh Nhạc",
+      "type": "xa",
+      "slug": "khanh-nhac",
+      "name_with_type": "Xã Khánh Nhạc",
+      "path": "Khánh Nhạc, Ninh Bình",
+      "path_with_type": "Xã Khánh Nhạc, Tỉnh Ninh Bình",
+      "code": "14611",
+      "parent_code": "37"
+    },
+    {
+      "name": "Khánh Hội",
+      "type": "xa",
+      "slug": "khanh-hoi",
+      "name_with_type": "Xã Khánh Hội",
+      "path": "Khánh Hội, Ninh Bình",
+      "path_with_type": "Xã Khánh Hội, Tỉnh Ninh Bình",
+      "code": "14614",
+      "parent_code": "37"
+    },
+    {
+      "name": "Phát Diệm",
+      "type": "xa",
+      "slug": "phat-diem",
+      "name_with_type": "Xã Phát Diệm",
+      "path": "Phát Diệm, Ninh Bình",
+      "path_with_type": "Xã Phát Diệm, Tỉnh Ninh Bình",
+      "code": "14620",
+      "parent_code": "37"
+    },
+    {
+      "name": "Bình Minh",
+      "type": "xa",
+      "slug": "binh-minh",
+      "name_with_type": "Xã Bình Minh",
+      "path": "Bình Minh, Ninh Bình",
+      "path_with_type": "Xã Bình Minh, Tỉnh Ninh Bình",
+      "code": "14623",
+      "parent_code": "37"
+    },
+    {
+      "name": "Kim Sơn",
+      "type": "xa",
+      "slug": "kim-son",
+      "name_with_type": "Xã Kim Sơn",
+      "path": "Kim Sơn, Ninh Bình",
+      "path_with_type": "Xã Kim Sơn, Tỉnh Ninh Bình",
+      "code": "14638",
+      "parent_code": "37"
+    },
+    {
+      "name": "Quang Thiện",
+      "type": "xa",
+      "slug": "quang-thien",
+      "name_with_type": "Xã Quang Thiện",
+      "path": "Quang Thiện, Ninh Bình",
+      "path_with_type": "Xã Quang Thiện, Tỉnh Ninh Bình",
+      "code": "14647",
+      "parent_code": "37"
+    },
+    {
+      "name": "Chất Bình",
+      "type": "xa",
+      "slug": "chat-binh",
+      "name_with_type": "Xã Chất Bình",
+      "path": "Chất Bình, Ninh Bình",
+      "path_with_type": "Xã Chất Bình, Tỉnh Ninh Bình",
+      "code": "14653",
+      "parent_code": "37"
+    },
+    {
+      "name": "Lai Thành",
+      "type": "xa",
+      "slug": "lai-thanh",
+      "name_with_type": "Xã Lai Thành",
+      "path": "Lai Thành, Ninh Bình",
+      "path_with_type": "Xã Lai Thành, Tỉnh Ninh Bình",
+      "code": "14674",
+      "parent_code": "37"
+    },
+    {
+      "name": "Định Hóa",
+      "type": "xa",
+      "slug": "dinh-hoa",
+      "name_with_type": "Xã Định Hóa",
+      "path": "Định Hóa, Ninh Bình",
+      "path_with_type": "Xã Định Hóa, Tỉnh Ninh Bình",
+      "code": "14677",
+      "parent_code": "37"
+    },
+    {
+      "name": "Kim Đông",
+      "type": "xa",
+      "slug": "kim-dong",
+      "name_with_type": "Xã Kim Đông",
+      "path": "Kim Đông, Ninh Bình",
+      "path_with_type": "Xã Kim Đông, Tỉnh Ninh Bình",
+      "code": "14698",
+      "parent_code": "37"
+    },
+    {
+      "name": "Yên Mô",
+      "type": "xa",
+      "slug": "yen-mo",
+      "name_with_type": "Xã Yên Mô",
+      "path": "Yên Mô, Ninh Bình",
+      "path_with_type": "Xã Yên Mô, Tỉnh Ninh Bình",
+      "code": "14701",
+      "parent_code": "37"
+    },
+    {
+      "name": "Yên Thắng",
+      "type": "phuong",
+      "slug": "yen-thang",
+      "name_with_type": "Phường Yên Thắng",
+      "path": "Yên Thắng, Ninh Bình",
+      "path_with_type": "Phường Yên Thắng, Tỉnh Ninh Bình",
+      "code": "14725",
+      "parent_code": "37"
+    },
+    {
+      "name": "Yên Từ",
+      "type": "xa",
+      "slug": "yen-tu",
+      "name_with_type": "Xã Yên Từ",
+      "path": "Yên Từ, Ninh Bình",
+      "path_with_type": "Xã Yên Từ, Tỉnh Ninh Bình",
+      "code": "14728",
+      "parent_code": "37"
+    },
+    {
+      "name": "Yên Mạc",
+      "type": "xa",
+      "slug": "yen-mac",
+      "name_with_type": "Xã Yên Mạc",
+      "path": "Yên Mạc, Ninh Bình",
+      "path_with_type": "Xã Yên Mạc, Tỉnh Ninh Bình",
+      "code": "14743",
+      "parent_code": "37"
+    },
+    {
+      "name": "Đồng Thái",
+      "type": "xa",
+      "slug": "dong-thai",
+      "name_with_type": "Xã Đồng Thái",
+      "path": "Đồng Thái, Ninh Bình",
+      "path_with_type": "Xã Đồng Thái, Tỉnh Ninh Bình",
+      "code": "14746",
+      "parent_code": "37"
+    }
+  ],
+  "province": {
+    "name": "Ninh Bình",
+    "slug": "ninh-binh",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Ninh Bình",
+    "code": "37"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #37"
+}

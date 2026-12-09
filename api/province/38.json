@@ -1,0 +1,1673 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Hàm Rồng",
+      "type": "phuong",
+      "slug": "ham-rong",
+      "name_with_type": "Phường Hàm Rồng",
+      "path": "Hàm Rồng, Thanh Hóa",
+      "path_with_type": "Phường Hàm Rồng, Tỉnh Thanh Hóa",
+      "code": "14758",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hạc Thành",
+      "type": "phuong",
+      "slug": "hac-thanh",
+      "name_with_type": "Phường Hạc Thành",
+      "path": "Hạc Thành, Thanh Hóa",
+      "path_with_type": "Phường Hạc Thành, Tỉnh Thanh Hóa",
+      "code": "14797",
+      "parent_code": "38"
+    },
+    {
+      "name": "Bỉm Sơn",
+      "type": "phuong",
+      "slug": "bim-son",
+      "name_with_type": "Phường Bỉm Sơn",
+      "path": "Bỉm Sơn, Thanh Hóa",
+      "path_with_type": "Phường Bỉm Sơn, Tỉnh Thanh Hóa",
+      "code": "14812",
+      "parent_code": "38"
+    },
+    {
+      "name": "Quang Trung",
+      "type": "phuong",
+      "slug": "quang-trung",
+      "name_with_type": "Phường Quang Trung",
+      "path": "Quang Trung, Thanh Hóa",
+      "path_with_type": "Phường Quang Trung, Tỉnh Thanh Hóa",
+      "code": "14818",
+      "parent_code": "38"
+    },
+    {
+      "name": "Mường Lát",
+      "type": "xa",
+      "slug": "muong-lat",
+      "name_with_type": "Xã Mường Lát",
+      "path": "Mường Lát, Thanh Hóa",
+      "path_with_type": "Xã Mường Lát, Tỉnh Thanh Hóa",
+      "code": "14845",
+      "parent_code": "38"
+    },
+    {
+      "name": "Tam Chung",
+      "type": "xa",
+      "slug": "tam-chung",
+      "name_with_type": "Xã Tam Chung",
+      "path": "Tam Chung, Thanh Hóa",
+      "path_with_type": "Xã Tam Chung, Tỉnh Thanh Hóa",
+      "code": "14848",
+      "parent_code": "38"
+    },
+    {
+      "name": "Mường Lý",
+      "type": "xa",
+      "slug": "muong-ly",
+      "name_with_type": "Xã Mường Lý",
+      "path": "Mường Lý, Thanh Hóa",
+      "path_with_type": "Xã Mường Lý, Tỉnh Thanh Hóa",
+      "code": "14854",
+      "parent_code": "38"
+    },
+    {
+      "name": "Trung Lý",
+      "type": "xa",
+      "slug": "trung-ly",
+      "name_with_type": "Xã Trung Lý",
+      "path": "Trung Lý, Thanh Hóa",
+      "path_with_type": "Xã Trung Lý, Tỉnh Thanh Hóa",
+      "code": "14857",
+      "parent_code": "38"
+    },
+    {
+      "name": "Quang Chiểu",
+      "type": "xa",
+      "slug": "quang-chieu",
+      "name_with_type": "Xã Quang Chiểu",
+      "path": "Quang Chiểu, Thanh Hóa",
+      "path_with_type": "Xã Quang Chiểu, Tỉnh Thanh Hóa",
+      "code": "14860",
+      "parent_code": "38"
+    },
+    {
+      "name": "Pù Nhi",
+      "type": "xa",
+      "slug": "pu-nhi",
+      "name_with_type": "Xã Pù Nhi",
+      "path": "Pù Nhi, Thanh Hóa",
+      "path_with_type": "Xã Pù Nhi, Tỉnh Thanh Hóa",
+      "code": "14863",
+      "parent_code": "38"
+    },
+    {
+      "name": "Nhi Sơn",
+      "type": "xa",
+      "slug": "nhi-son",
+      "name_with_type": "Xã Nhi Sơn",
+      "path": "Nhi Sơn, Thanh Hóa",
+      "path_with_type": "Xã Nhi Sơn, Tỉnh Thanh Hóa",
+      "code": "14864",
+      "parent_code": "38"
+    },
+    {
+      "name": "Mường Chanh",
+      "type": "xa",
+      "slug": "muong-chanh",
+      "name_with_type": "Xã Mường Chanh",
+      "path": "Mường Chanh, Thanh Hóa",
+      "path_with_type": "Xã Mường Chanh, Tỉnh Thanh Hóa",
+      "code": "14866",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hồi Xuân",
+      "type": "xa",
+      "slug": "hoi-xuan",
+      "name_with_type": "Xã Hồi Xuân",
+      "path": "Hồi Xuân, Thanh Hóa",
+      "path_with_type": "Xã Hồi Xuân, Tỉnh Thanh Hóa",
+      "code": "14869",
+      "parent_code": "38"
+    },
+    {
+      "name": "Trung Thành",
+      "type": "xa",
+      "slug": "trung-thanh",
+      "name_with_type": "Xã Trung Thành",
+      "path": "Trung Thành, Thanh Hóa",
+      "path_with_type": "Xã Trung Thành, Tỉnh Thanh Hóa",
+      "code": "14872",
+      "parent_code": "38"
+    },
+    {
+      "name": "Trung Sơn",
+      "type": "xa",
+      "slug": "trung-son",
+      "name_with_type": "Xã Trung Sơn",
+      "path": "Trung Sơn, Thanh Hóa",
+      "path_with_type": "Xã Trung Sơn, Tỉnh Thanh Hóa",
+      "code": "14875",
+      "parent_code": "38"
+    },
+    {
+      "name": "Phú Lệ",
+      "type": "xa",
+      "slug": "phu-le",
+      "name_with_type": "Xã Phú Lệ",
+      "path": "Phú Lệ, Thanh Hóa",
+      "path_with_type": "Xã Phú Lệ, Tỉnh Thanh Hóa",
+      "code": "14878",
+      "parent_code": "38"
+    },
+    {
+      "name": "Phú Xuân",
+      "type": "xa",
+      "slug": "phu-xuan",
+      "name_with_type": "Xã Phú Xuân",
+      "path": "Phú Xuân, Thanh Hóa",
+      "path_with_type": "Xã Phú Xuân, Tỉnh Thanh Hóa",
+      "code": "14890",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hiền Kiệt",
+      "type": "xa",
+      "slug": "hien-kiet",
+      "name_with_type": "Xã Hiền Kiệt",
+      "path": "Hiền Kiệt, Thanh Hóa",
+      "path_with_type": "Xã Hiền Kiệt, Tỉnh Thanh Hóa",
+      "code": "14896",
+      "parent_code": "38"
+    },
+    {
+      "name": "Nam Xuân",
+      "type": "xa",
+      "slug": "nam-xuan",
+      "name_with_type": "Xã Nam Xuân",
+      "path": "Nam Xuân, Thanh Hóa",
+      "path_with_type": "Xã Nam Xuân, Tỉnh Thanh Hóa",
+      "code": "14902",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thiên Phủ",
+      "type": "xa",
+      "slug": "thien-phu",
+      "name_with_type": "Xã Thiên Phủ",
+      "path": "Thiên Phủ, Thanh Hóa",
+      "path_with_type": "Xã Thiên Phủ, Tỉnh Thanh Hóa",
+      "code": "14908",
+      "parent_code": "38"
+    },
+    {
+      "name": "Bá Thước",
+      "type": "xa",
+      "slug": "ba-thuoc",
+      "name_with_type": "Xã Bá Thước",
+      "path": "Bá Thước, Thanh Hóa",
+      "path_with_type": "Xã Bá Thước, Tỉnh Thanh Hóa",
+      "code": "14923",
+      "parent_code": "38"
+    },
+    {
+      "name": "Điền Quang",
+      "type": "xa",
+      "slug": "dien-quang",
+      "name_with_type": "Xã Điền Quang",
+      "path": "Điền Quang, Thanh Hóa",
+      "path_with_type": "Xã Điền Quang, Tỉnh Thanh Hóa",
+      "code": "14932",
+      "parent_code": "38"
+    },
+    {
+      "name": "Điền Lư",
+      "type": "xa",
+      "slug": "dien-lu",
+      "name_with_type": "Xã Điền Lư",
+      "path": "Điền Lư, Thanh Hóa",
+      "path_with_type": "Xã Điền Lư, Tỉnh Thanh Hóa",
+      "code": "14950",
+      "parent_code": "38"
+    },
+    {
+      "name": "Quý Lương",
+      "type": "xa",
+      "slug": "quy-luong",
+      "name_with_type": "Xã Quý Lương",
+      "path": "Quý Lương, Thanh Hóa",
+      "path_with_type": "Xã Quý Lương, Tỉnh Thanh Hóa",
+      "code": "14953",
+      "parent_code": "38"
+    },
+    {
+      "name": "Pù Luông",
+      "type": "xa",
+      "slug": "pu-luong",
+      "name_with_type": "Xã Pù Luông",
+      "path": "Pù Luông, Thanh Hóa",
+      "path_with_type": "Xã Pù Luông, Tỉnh Thanh Hóa",
+      "code": "14956",
+      "parent_code": "38"
+    },
+    {
+      "name": "Cổ Lũng",
+      "type": "xa",
+      "slug": "co-lung",
+      "name_with_type": "Xã Cổ Lũng",
+      "path": "Cổ Lũng, Thanh Hóa",
+      "path_with_type": "Xã Cổ Lũng, Tỉnh Thanh Hóa",
+      "code": "14959",
+      "parent_code": "38"
+    },
+    {
+      "name": "Văn Nho",
+      "type": "xa",
+      "slug": "van-nho",
+      "name_with_type": "Xã Văn Nho",
+      "path": "Văn Nho, Thanh Hóa",
+      "path_with_type": "Xã Văn Nho, Tỉnh Thanh Hóa",
+      "code": "14974",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thiết Ống",
+      "type": "xa",
+      "slug": "thiet-ong",
+      "name_with_type": "Xã Thiết Ống",
+      "path": "Thiết Ống, Thanh Hóa",
+      "path_with_type": "Xã Thiết Ống, Tỉnh Thanh Hóa",
+      "code": "14980",
+      "parent_code": "38"
+    },
+    {
+      "name": "Trung Hạ",
+      "type": "xa",
+      "slug": "trung-ha",
+      "name_with_type": "Xã Trung Hạ",
+      "path": "Trung Hạ, Thanh Hóa",
+      "path_with_type": "Xã Trung Hạ, Tỉnh Thanh Hóa",
+      "code": "15001",
+      "parent_code": "38"
+    },
+    {
+      "name": "Tam Thanh",
+      "type": "xa",
+      "slug": "tam-thanh",
+      "name_with_type": "Xã Tam Thanh",
+      "path": "Tam Thanh, Thanh Hóa",
+      "path_with_type": "Xã Tam Thanh, Tỉnh Thanh Hóa",
+      "code": "15007",
+      "parent_code": "38"
+    },
+    {
+      "name": "Sơn Thủy",
+      "type": "xa",
+      "slug": "son-thuy",
+      "name_with_type": "Xã Sơn Thủy",
+      "path": "Sơn Thủy, Thanh Hóa",
+      "path_with_type": "Xã Sơn Thủy, Tỉnh Thanh Hóa",
+      "code": "15010",
+      "parent_code": "38"
+    },
+    {
+      "name": "Na Mèo",
+      "type": "xa",
+      "slug": "na-meo",
+      "name_with_type": "Xã Na Mèo",
+      "path": "Na Mèo, Thanh Hóa",
+      "path_with_type": "Xã Na Mèo, Tỉnh Thanh Hóa",
+      "code": "15013",
+      "parent_code": "38"
+    },
+    {
+      "name": "Quan Sơn",
+      "type": "xa",
+      "slug": "quan-son",
+      "name_with_type": "Xã Quan Sơn",
+      "path": "Quan Sơn, Thanh Hóa",
+      "path_with_type": "Xã Quan Sơn, Tỉnh Thanh Hóa",
+      "code": "15016",
+      "parent_code": "38"
+    },
+    {
+      "name": "Tam Lư",
+      "type": "xa",
+      "slug": "tam-lu",
+      "name_with_type": "Xã Tam Lư",
+      "path": "Tam Lư, Thanh Hóa",
+      "path_with_type": "Xã Tam Lư, Tỉnh Thanh Hóa",
+      "code": "15019",
+      "parent_code": "38"
+    },
+    {
+      "name": "Sơn Điện",
+      "type": "xa",
+      "slug": "son-dien",
+      "name_with_type": "Xã Sơn Điện",
+      "path": "Sơn Điện, Thanh Hóa",
+      "path_with_type": "Xã Sơn Điện, Tỉnh Thanh Hóa",
+      "code": "15022",
+      "parent_code": "38"
+    },
+    {
+      "name": "Mường Mìn",
+      "type": "xa",
+      "slug": "muong-min",
+      "name_with_type": "Xã Mường Mìn",
+      "path": "Mường Mìn, Thanh Hóa",
+      "path_with_type": "Xã Mường Mìn, Tỉnh Thanh Hóa",
+      "code": "15025",
+      "parent_code": "38"
+    },
+    {
+      "name": "Yên Khương",
+      "type": "xa",
+      "slug": "yen-khuong",
+      "name_with_type": "Xã Yên Khương",
+      "path": "Yên Khương, Thanh Hóa",
+      "path_with_type": "Xã Yên Khương, Tỉnh Thanh Hóa",
+      "code": "15031",
+      "parent_code": "38"
+    },
+    {
+      "name": "Yên Thắng",
+      "type": "xa",
+      "slug": "yen-thang",
+      "name_with_type": "Xã Yên Thắng",
+      "path": "Yên Thắng, Thanh Hóa",
+      "path_with_type": "Xã Yên Thắng, Tỉnh Thanh Hóa",
+      "code": "15034",
+      "parent_code": "38"
+    },
+    {
+      "name": "Giao An",
+      "type": "xa",
+      "slug": "giao-an",
+      "name_with_type": "Xã Giao An",
+      "path": "Giao An, Thanh Hóa",
+      "path_with_type": "Xã Giao An, Tỉnh Thanh Hóa",
+      "code": "15043",
+      "parent_code": "38"
+    },
+    {
+      "name": "Văn Phú",
+      "type": "xa",
+      "slug": "van-phu",
+      "name_with_type": "Xã Văn Phú",
+      "path": "Văn Phú, Thanh Hóa",
+      "path_with_type": "Xã Văn Phú, Tỉnh Thanh Hóa",
+      "code": "15049",
+      "parent_code": "38"
+    },
+    {
+      "name": "Linh Sơn",
+      "type": "xa",
+      "slug": "linh-son",
+      "name_with_type": "Xã Linh Sơn",
+      "path": "Linh Sơn, Thanh Hóa",
+      "path_with_type": "Xã Linh Sơn, Tỉnh Thanh Hóa",
+      "code": "15055",
+      "parent_code": "38"
+    },
+    {
+      "name": "Đồng Lương",
+      "type": "xa",
+      "slug": "dong-luong",
+      "name_with_type": "Xã Đồng Lương",
+      "path": "Đồng Lương, Thanh Hóa",
+      "path_with_type": "Xã Đồng Lương, Tỉnh Thanh Hóa",
+      "code": "15058",
+      "parent_code": "38"
+    },
+    {
+      "name": "Ngọc Lặc",
+      "type": "xa",
+      "slug": "ngoc-lac",
+      "name_with_type": "Xã Ngọc Lặc",
+      "path": "Ngọc Lặc, Thanh Hóa",
+      "path_with_type": "Xã Ngọc Lặc, Tỉnh Thanh Hóa",
+      "code": "15061",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thạch Lập",
+      "type": "xa",
+      "slug": "thach-lap",
+      "name_with_type": "Xã Thạch Lập",
+      "path": "Thạch Lập, Thanh Hóa",
+      "path_with_type": "Xã Thạch Lập, Tỉnh Thanh Hóa",
+      "code": "15085",
+      "parent_code": "38"
+    },
+    {
+      "name": "Ngọc Liên",
+      "type": "xa",
+      "slug": "ngoc-lien",
+      "name_with_type": "Xã Ngọc Liên",
+      "path": "Ngọc Liên, Thanh Hóa",
+      "path_with_type": "Xã Ngọc Liên, Tỉnh Thanh Hóa",
+      "code": "15091",
+      "parent_code": "38"
+    },
+    {
+      "name": "Nguyệt Ấn",
+      "type": "xa",
+      "slug": "nguyet-an",
+      "name_with_type": "Xã Nguyệt Ấn",
+      "path": "Nguyệt Ấn, Thanh Hóa",
+      "path_with_type": "Xã Nguyệt Ấn, Tỉnh Thanh Hóa",
+      "code": "15106",
+      "parent_code": "38"
+    },
+    {
+      "name": "Kiên Thọ",
+      "type": "xa",
+      "slug": "kien-tho",
+      "name_with_type": "Xã Kiên Thọ",
+      "path": "Kiên Thọ, Thanh Hóa",
+      "path_with_type": "Xã Kiên Thọ, Tỉnh Thanh Hóa",
+      "code": "15112",
+      "parent_code": "38"
+    },
+    {
+      "name": "Minh Sơn",
+      "type": "xa",
+      "slug": "minh-son",
+      "name_with_type": "Xã Minh Sơn",
+      "path": "Minh Sơn, Thanh Hóa",
+      "path_with_type": "Xã Minh Sơn, Tỉnh Thanh Hóa",
+      "code": "15124",
+      "parent_code": "38"
+    },
+    {
+      "name": "Cẩm Thủy",
+      "type": "xa",
+      "slug": "cam-thuy",
+      "name_with_type": "Xã Cẩm Thủy",
+      "path": "Cẩm Thủy, Thanh Hóa",
+      "path_with_type": "Xã Cẩm Thủy, Tỉnh Thanh Hóa",
+      "code": "15127",
+      "parent_code": "38"
+    },
+    {
+      "name": "Cẩm Thạch",
+      "type": "xa",
+      "slug": "cam-thach",
+      "name_with_type": "Xã Cẩm Thạch",
+      "path": "Cẩm Thạch, Thanh Hóa",
+      "path_with_type": "Xã Cẩm Thạch, Tỉnh Thanh Hóa",
+      "code": "15142",
+      "parent_code": "38"
+    },
+    {
+      "name": "Cẩm Tú",
+      "type": "xa",
+      "slug": "cam-tu",
+      "name_with_type": "Xã Cẩm Tú",
+      "path": "Cẩm Tú, Thanh Hóa",
+      "path_with_type": "Xã Cẩm Tú, Tỉnh Thanh Hóa",
+      "code": "15148",
+      "parent_code": "38"
+    },
+    {
+      "name": "Cẩm Vân",
+      "type": "xa",
+      "slug": "cam-van",
+      "name_with_type": "Xã Cẩm Vân",
+      "path": "Cẩm Vân, Thanh Hóa",
+      "path_with_type": "Xã Cẩm Vân, Tỉnh Thanh Hóa",
+      "code": "15163",
+      "parent_code": "38"
+    },
+    {
+      "name": "Cẩm Tân",
+      "type": "xa",
+      "slug": "cam-tan",
+      "name_with_type": "Xã Cẩm Tân",
+      "path": "Cẩm Tân, Thanh Hóa",
+      "path_with_type": "Xã Cẩm Tân, Tỉnh Thanh Hóa",
+      "code": "15178",
+      "parent_code": "38"
+    },
+    {
+      "name": "Kim Tân",
+      "type": "xa",
+      "slug": "kim-tan",
+      "name_with_type": "Xã Kim Tân",
+      "path": "Kim Tân, Thanh Hóa",
+      "path_with_type": "Xã Kim Tân, Tỉnh Thanh Hóa",
+      "code": "15187",
+      "parent_code": "38"
+    },
+    {
+      "name": "Vân Du",
+      "type": "xa",
+      "slug": "van-du",
+      "name_with_type": "Xã Vân Du",
+      "path": "Vân Du, Thanh Hóa",
+      "path_with_type": "Xã Vân Du, Tỉnh Thanh Hóa",
+      "code": "15190",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thạch Quảng",
+      "type": "xa",
+      "slug": "thach-quang",
+      "name_with_type": "Xã Thạch Quảng",
+      "path": "Thạch Quảng, Thanh Hóa",
+      "path_with_type": "Xã Thạch Quảng, Tỉnh Thanh Hóa",
+      "code": "15199",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thạch Bình",
+      "type": "xa",
+      "slug": "thach-binh",
+      "name_with_type": "Xã Thạch Bình",
+      "path": "Thạch Bình, Thanh Hóa",
+      "path_with_type": "Xã Thạch Bình, Tỉnh Thanh Hóa",
+      "code": "15211",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thành Vinh",
+      "type": "xa",
+      "slug": "thanh-vinh",
+      "name_with_type": "Xã Thành Vinh",
+      "path": "Thành Vinh, Thanh Hóa",
+      "path_with_type": "Xã Thành Vinh, Tỉnh Thanh Hóa",
+      "code": "15229",
+      "parent_code": "38"
+    },
+    {
+      "name": "Ngọc Trạo",
+      "type": "xa",
+      "slug": "ngoc-trao",
+      "name_with_type": "Xã Ngọc Trạo",
+      "path": "Ngọc Trạo, Thanh Hóa",
+      "path_with_type": "Xã Ngọc Trạo, Tỉnh Thanh Hóa",
+      "code": "15250",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hà Trung",
+      "type": "xa",
+      "slug": "ha-trung",
+      "name_with_type": "Xã Hà Trung",
+      "path": "Hà Trung, Thanh Hóa",
+      "path_with_type": "Xã Hà Trung, Tỉnh Thanh Hóa",
+      "code": "15271",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hà Long",
+      "type": "xa",
+      "slug": "ha-long",
+      "name_with_type": "Xã Hà Long",
+      "path": "Hà Long, Thanh Hóa",
+      "path_with_type": "Xã Hà Long, Tỉnh Thanh Hóa",
+      "code": "15274",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hoạt Giang",
+      "type": "xa",
+      "slug": "hoat-giang",
+      "name_with_type": "Xã Hoạt Giang",
+      "path": "Hoạt Giang, Thanh Hóa",
+      "path_with_type": "Xã Hoạt Giang, Tỉnh Thanh Hóa",
+      "code": "15286",
+      "parent_code": "38"
+    },
+    {
+      "name": "Lĩnh Toại",
+      "type": "xa",
+      "slug": "linh-toai",
+      "name_with_type": "Xã Lĩnh Toại",
+      "path": "Lĩnh Toại, Thanh Hóa",
+      "path_with_type": "Xã Lĩnh Toại, Tỉnh Thanh Hóa",
+      "code": "15298",
+      "parent_code": "38"
+    },
+    {
+      "name": "Tống Sơn",
+      "type": "xa",
+      "slug": "tong-son",
+      "name_with_type": "Xã Tống Sơn",
+      "path": "Tống Sơn, Thanh Hóa",
+      "path_with_type": "Xã Tống Sơn, Tỉnh Thanh Hóa",
+      "code": "15316",
+      "parent_code": "38"
+    },
+    {
+      "name": "Vĩnh Lộc",
+      "type": "xa",
+      "slug": "vinh-loc",
+      "name_with_type": "Xã Vĩnh Lộc",
+      "path": "Vĩnh Lộc, Thanh Hóa",
+      "path_with_type": "Xã Vĩnh Lộc, Tỉnh Thanh Hóa",
+      "code": "15349",
+      "parent_code": "38"
+    },
+    {
+      "name": "Tây Đô",
+      "type": "xa",
+      "slug": "tay-do",
+      "name_with_type": "Xã Tây Đô",
+      "path": "Tây Đô, Thanh Hóa",
+      "path_with_type": "Xã Tây Đô, Tỉnh Thanh Hóa",
+      "code": "15361",
+      "parent_code": "38"
+    },
+    {
+      "name": "Biện Thượng",
+      "type": "xa",
+      "slug": "bien-thuong",
+      "name_with_type": "Xã Biện Thượng",
+      "path": "Biện Thượng, Thanh Hóa",
+      "path_with_type": "Xã Biện Thượng, Tỉnh Thanh Hóa",
+      "code": "15382",
+      "parent_code": "38"
+    },
+    {
+      "name": "Yên Phú",
+      "type": "xa",
+      "slug": "yen-phu",
+      "name_with_type": "Xã Yên Phú",
+      "path": "Yên Phú, Thanh Hóa",
+      "path_with_type": "Xã Yên Phú, Tỉnh Thanh Hóa",
+      "code": "15409",
+      "parent_code": "38"
+    },
+    {
+      "name": "Quý Lộc",
+      "type": "xa",
+      "slug": "quy-loc",
+      "name_with_type": "Xã Quý Lộc",
+      "path": "Quý Lộc, Thanh Hóa",
+      "path_with_type": "Xã Quý Lộc, Tỉnh Thanh Hóa",
+      "code": "15412",
+      "parent_code": "38"
+    },
+    {
+      "name": "Yên Trường",
+      "type": "xa",
+      "slug": "yen-truong",
+      "name_with_type": "Xã Yên Trường",
+      "path": "Yên Trường, Thanh Hóa",
+      "path_with_type": "Xã Yên Trường, Tỉnh Thanh Hóa",
+      "code": "15421",
+      "parent_code": "38"
+    },
+    {
+      "name": "Yên Ninh",
+      "type": "xa",
+      "slug": "yen-ninh",
+      "name_with_type": "Xã Yên Ninh",
+      "path": "Yên Ninh, Thanh Hóa",
+      "path_with_type": "Xã Yên Ninh, Tỉnh Thanh Hóa",
+      "code": "15442",
+      "parent_code": "38"
+    },
+    {
+      "name": "Định Hòa",
+      "type": "xa",
+      "slug": "dinh-hoa",
+      "name_with_type": "Xã Định Hòa",
+      "path": "Định Hòa, Thanh Hóa",
+      "path_with_type": "Xã Định Hòa, Tỉnh Thanh Hóa",
+      "code": "15448",
+      "parent_code": "38"
+    },
+    {
+      "name": "Định Tân",
+      "type": "xa",
+      "slug": "dinh-tan",
+      "name_with_type": "Xã Định Tân",
+      "path": "Định Tân, Thanh Hóa",
+      "path_with_type": "Xã Định Tân, Tỉnh Thanh Hóa",
+      "code": "15457",
+      "parent_code": "38"
+    },
+    {
+      "name": "Yên Định",
+      "type": "xa",
+      "slug": "yen-dinh",
+      "name_with_type": "Xã Yên Định",
+      "path": "Yên Định, Thanh Hóa",
+      "path_with_type": "Xã Yên Định, Tỉnh Thanh Hóa",
+      "code": "15469",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thọ Xuân",
+      "type": "xa",
+      "slug": "tho-xuan",
+      "name_with_type": "Xã Thọ Xuân",
+      "path": "Thọ Xuân, Thanh Hóa",
+      "path_with_type": "Xã Thọ Xuân, Tỉnh Thanh Hóa",
+      "code": "15499",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thọ Long",
+      "type": "xa",
+      "slug": "tho-long",
+      "name_with_type": "Xã Thọ Long",
+      "path": "Thọ Long, Thanh Hóa",
+      "path_with_type": "Xã Thọ Long, Tỉnh Thanh Hóa",
+      "code": "15505",
+      "parent_code": "38"
+    },
+    {
+      "name": "Xuân Hòa",
+      "type": "xa",
+      "slug": "xuan-hoa",
+      "name_with_type": "Xã Xuân Hòa",
+      "path": "Xuân Hòa, Thanh Hóa",
+      "path_with_type": "Xã Xuân Hòa, Tỉnh Thanh Hóa",
+      "code": "15520",
+      "parent_code": "38"
+    },
+    {
+      "name": "Lam Sơn",
+      "type": "xa",
+      "slug": "lam-son",
+      "name_with_type": "Xã Lam Sơn",
+      "path": "Lam Sơn, Thanh Hóa",
+      "path_with_type": "Xã Lam Sơn, Tỉnh Thanh Hóa",
+      "code": "15544",
+      "parent_code": "38"
+    },
+    {
+      "name": "Sao Vàng",
+      "type": "xa",
+      "slug": "sao-vang",
+      "name_with_type": "Xã Sao Vàng",
+      "path": "Sao Vàng, Thanh Hóa",
+      "path_with_type": "Xã Sao Vàng, Tỉnh Thanh Hóa",
+      "code": "15553",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thọ Lập",
+      "type": "xa",
+      "slug": "tho-lap",
+      "name_with_type": "Xã Thọ Lập",
+      "path": "Thọ Lập, Thanh Hóa",
+      "path_with_type": "Xã Thọ Lập, Tỉnh Thanh Hóa",
+      "code": "15568",
+      "parent_code": "38"
+    },
+    {
+      "name": "Xuân Tín",
+      "type": "xa",
+      "slug": "xuan-tin",
+      "name_with_type": "Xã Xuân Tín",
+      "path": "Xuân Tín, Thanh Hóa",
+      "path_with_type": "Xã Xuân Tín, Tỉnh Thanh Hóa",
+      "code": "15574",
+      "parent_code": "38"
+    },
+    {
+      "name": "Xuân Lập",
+      "type": "xa",
+      "slug": "xuan-lap",
+      "name_with_type": "Xã Xuân Lập",
+      "path": "Xuân Lập, Thanh Hóa",
+      "path_with_type": "Xã Xuân Lập, Tỉnh Thanh Hóa",
+      "code": "15592",
+      "parent_code": "38"
+    },
+    {
+      "name": "Bát Mọt",
+      "type": "xa",
+      "slug": "bat-mot",
+      "name_with_type": "Xã Bát Mọt",
+      "path": "Bát Mọt, Thanh Hóa",
+      "path_with_type": "Xã Bát Mọt, Tỉnh Thanh Hóa",
+      "code": "15607",
+      "parent_code": "38"
+    },
+    {
+      "name": "Yên Nhân",
+      "type": "xa",
+      "slug": "yen-nhan",
+      "name_with_type": "Xã Yên Nhân",
+      "path": "Yên Nhân, Thanh Hóa",
+      "path_with_type": "Xã Yên Nhân, Tỉnh Thanh Hóa",
+      "code": "15610",
+      "parent_code": "38"
+    },
+    {
+      "name": "Vạn Xuân",
+      "type": "xa",
+      "slug": "van-xuan",
+      "name_with_type": "Xã Vạn Xuân",
+      "path": "Vạn Xuân, Thanh Hóa",
+      "path_with_type": "Xã Vạn Xuân, Tỉnh Thanh Hóa",
+      "code": "15622",
+      "parent_code": "38"
+    },
+    {
+      "name": "Lương Sơn",
+      "type": "xa",
+      "slug": "luong-son",
+      "name_with_type": "Xã Lương Sơn",
+      "path": "Lương Sơn, Thanh Hóa",
+      "path_with_type": "Xã Lương Sơn, Tỉnh Thanh Hóa",
+      "code": "15628",
+      "parent_code": "38"
+    },
+    {
+      "name": "Luận Thành",
+      "type": "xa",
+      "slug": "luan-thanh",
+      "name_with_type": "Xã Luận Thành",
+      "path": "Luận Thành, Thanh Hóa",
+      "path_with_type": "Xã Luận Thành, Tỉnh Thanh Hóa",
+      "code": "15634",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thắng Lộc",
+      "type": "xa",
+      "slug": "thang-loc",
+      "name_with_type": "Xã Thắng Lộc",
+      "path": "Thắng Lộc, Thanh Hóa",
+      "path_with_type": "Xã Thắng Lộc, Tỉnh Thanh Hóa",
+      "code": "15643",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thường Xuân",
+      "type": "xa",
+      "slug": "thuong-xuan",
+      "name_with_type": "Xã Thường Xuân",
+      "path": "Thường Xuân, Thanh Hóa",
+      "path_with_type": "Xã Thường Xuân, Tỉnh Thanh Hóa",
+      "code": "15646",
+      "parent_code": "38"
+    },
+    {
+      "name": "Xuân Chinh",
+      "type": "xa",
+      "slug": "xuan-chinh",
+      "name_with_type": "Xã Xuân Chinh",
+      "path": "Xuân Chinh, Thanh Hóa",
+      "path_with_type": "Xã Xuân Chinh, Tỉnh Thanh Hóa",
+      "code": "15658",
+      "parent_code": "38"
+    },
+    {
+      "name": "Tân Thành",
+      "type": "xa",
+      "slug": "tan-thanh",
+      "name_with_type": "Xã Tân Thành",
+      "path": "Tân Thành, Thanh Hóa",
+      "path_with_type": "Xã Tân Thành, Tỉnh Thanh Hóa",
+      "code": "15661",
+      "parent_code": "38"
+    },
+    {
+      "name": "Triệu Sơn",
+      "type": "xa",
+      "slug": "trieu-son",
+      "name_with_type": "Xã Triệu Sơn",
+      "path": "Triệu Sơn, Thanh Hóa",
+      "path_with_type": "Xã Triệu Sơn, Tỉnh Thanh Hóa",
+      "code": "15664",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thọ Bình",
+      "type": "xa",
+      "slug": "tho-binh",
+      "name_with_type": "Xã Thọ Bình",
+      "path": "Thọ Bình, Thanh Hóa",
+      "path_with_type": "Xã Thọ Bình, Tỉnh Thanh Hóa",
+      "code": "15667",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hợp Tiến",
+      "type": "xa",
+      "slug": "hop-tien",
+      "name_with_type": "Xã Hợp Tiến",
+      "path": "Hợp Tiến, Thanh Hóa",
+      "path_with_type": "Xã Hợp Tiến, Tỉnh Thanh Hóa",
+      "code": "15682",
+      "parent_code": "38"
+    },
+    {
+      "name": "Tân Ninh",
+      "type": "xa",
+      "slug": "tan-ninh",
+      "name_with_type": "Xã Tân Ninh",
+      "path": "Tân Ninh, Thanh Hóa",
+      "path_with_type": "Xã Tân Ninh, Tỉnh Thanh Hóa",
+      "code": "15715",
+      "parent_code": "38"
+    },
+    {
+      "name": "Đồng Tiến",
+      "type": "xa",
+      "slug": "dong-tien",
+      "name_with_type": "Xã Đồng Tiến",
+      "path": "Đồng Tiến, Thanh Hóa",
+      "path_with_type": "Xã Đồng Tiến, Tỉnh Thanh Hóa",
+      "code": "15724",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thọ Ngọc",
+      "type": "xa",
+      "slug": "tho-ngoc",
+      "name_with_type": "Xã Thọ Ngọc",
+      "path": "Thọ Ngọc, Thanh Hóa",
+      "path_with_type": "Xã Thọ Ngọc, Tỉnh Thanh Hóa",
+      "code": "15754",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thọ Phú",
+      "type": "xa",
+      "slug": "tho-phu",
+      "name_with_type": "Xã Thọ Phú",
+      "path": "Thọ Phú, Thanh Hóa",
+      "path_with_type": "Xã Thọ Phú, Tỉnh Thanh Hóa",
+      "code": "15763",
+      "parent_code": "38"
+    },
+    {
+      "name": "An Nông",
+      "type": "xa",
+      "slug": "an-nong",
+      "name_with_type": "Xã An Nông",
+      "path": "An Nông, Thanh Hóa",
+      "path_with_type": "Xã An Nông, Tỉnh Thanh Hóa",
+      "code": "15766",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thiệu Hóa",
+      "type": "xa",
+      "slug": "thieu-hoa",
+      "name_with_type": "Xã Thiệu Hóa",
+      "path": "Thiệu Hóa, Thanh Hóa",
+      "path_with_type": "Xã Thiệu Hóa, Tỉnh Thanh Hóa",
+      "code": "15772",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thiệu Tiến",
+      "type": "xa",
+      "slug": "thieu-tien",
+      "name_with_type": "Xã Thiệu Tiến",
+      "path": "Thiệu Tiến, Thanh Hóa",
+      "path_with_type": "Xã Thiệu Tiến, Tỉnh Thanh Hóa",
+      "code": "15778",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thiệu Quang",
+      "type": "xa",
+      "slug": "thieu-quang",
+      "name_with_type": "Xã Thiệu Quang",
+      "path": "Thiệu Quang, Thanh Hóa",
+      "path_with_type": "Xã Thiệu Quang, Tỉnh Thanh Hóa",
+      "code": "15796",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thiệu Toán",
+      "type": "xa",
+      "slug": "thieu-toan",
+      "name_with_type": "Xã Thiệu Toán",
+      "path": "Thiệu Toán, Thanh Hóa",
+      "path_with_type": "Xã Thiệu Toán, Tỉnh Thanh Hóa",
+      "code": "15820",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thiệu Trung",
+      "type": "xa",
+      "slug": "thieu-trung",
+      "name_with_type": "Xã Thiệu Trung",
+      "path": "Thiệu Trung, Thanh Hóa",
+      "path_with_type": "Xã Thiệu Trung, Tỉnh Thanh Hóa",
+      "code": "15835",
+      "parent_code": "38"
+    },
+    {
+      "name": "Đông Tiến",
+      "type": "phuong",
+      "slug": "dong-tien",
+      "name_with_type": "Phường Đông Tiến",
+      "path": "Đông Tiến, Thanh Hóa",
+      "path_with_type": "Phường Đông Tiến, Tỉnh Thanh Hóa",
+      "code": "15853",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hoằng Hóa",
+      "type": "xa",
+      "slug": "hoang-hoa",
+      "name_with_type": "Xã Hoằng Hóa",
+      "path": "Hoằng Hóa, Thanh Hóa",
+      "path_with_type": "Xã Hoằng Hóa, Tỉnh Thanh Hóa",
+      "code": "15865",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hoằng Giang",
+      "type": "xa",
+      "slug": "hoang-giang",
+      "name_with_type": "Xã Hoằng Giang",
+      "path": "Hoằng Giang, Thanh Hóa",
+      "path_with_type": "Xã Hoằng Giang, Tỉnh Thanh Hóa",
+      "code": "15880",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hoằng Phú",
+      "type": "xa",
+      "slug": "hoang-phu",
+      "name_with_type": "Xã Hoằng Phú",
+      "path": "Hoằng Phú, Thanh Hóa",
+      "path_with_type": "Xã Hoằng Phú, Tỉnh Thanh Hóa",
+      "code": "15889",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hoằng Sơn",
+      "type": "xa",
+      "slug": "hoang-son",
+      "name_with_type": "Xã Hoằng Sơn",
+      "path": "Hoằng Sơn, Thanh Hóa",
+      "path_with_type": "Xã Hoằng Sơn, Tỉnh Thanh Hóa",
+      "code": "15910",
+      "parent_code": "38"
+    },
+    {
+      "name": "Nguyệt Viên",
+      "type": "phuong",
+      "slug": "nguyet-vien",
+      "name_with_type": "Phường Nguyệt Viên",
+      "path": "Nguyệt Viên, Thanh Hóa",
+      "path_with_type": "Phường Nguyệt Viên, Tỉnh Thanh Hóa",
+      "code": "15925",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hoằng Lộc",
+      "type": "xa",
+      "slug": "hoang-loc",
+      "name_with_type": "Xã Hoằng Lộc",
+      "path": "Hoằng Lộc, Thanh Hóa",
+      "path_with_type": "Xã Hoằng Lộc, Tỉnh Thanh Hóa",
+      "code": "15961",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hoằng Châu",
+      "type": "xa",
+      "slug": "hoang-chau",
+      "name_with_type": "Xã Hoằng Châu",
+      "path": "Hoằng Châu, Thanh Hóa",
+      "path_with_type": "Xã Hoằng Châu, Tỉnh Thanh Hóa",
+      "code": "15976",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hoằng Tiến",
+      "type": "xa",
+      "slug": "hoang-tien",
+      "name_with_type": "Xã Hoằng Tiến",
+      "path": "Hoằng Tiến, Thanh Hóa",
+      "path_with_type": "Xã Hoằng Tiến, Tỉnh Thanh Hóa",
+      "code": "15991",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hoằng Thanh",
+      "type": "xa",
+      "slug": "hoang-thanh",
+      "name_with_type": "Xã Hoằng Thanh",
+      "path": "Hoằng Thanh, Thanh Hóa",
+      "path_with_type": "Xã Hoằng Thanh, Tỉnh Thanh Hóa",
+      "code": "16000",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hậu Lộc",
+      "type": "xa",
+      "slug": "hau-loc",
+      "name_with_type": "Xã Hậu Lộc",
+      "path": "Hậu Lộc, Thanh Hóa",
+      "path_with_type": "Xã Hậu Lộc, Tỉnh Thanh Hóa",
+      "code": "16012",
+      "parent_code": "38"
+    },
+    {
+      "name": "Triệu Lộc",
+      "type": "xa",
+      "slug": "trieu-loc",
+      "name_with_type": "Xã Triệu Lộc",
+      "path": "Triệu Lộc, Thanh Hóa",
+      "path_with_type": "Xã Triệu Lộc, Tỉnh Thanh Hóa",
+      "code": "16021",
+      "parent_code": "38"
+    },
+    {
+      "name": "Đông Thành",
+      "type": "xa",
+      "slug": "dong-thanh",
+      "name_with_type": "Xã Đông Thành",
+      "path": "Đông Thành, Thanh Hóa",
+      "path_with_type": "Xã Đông Thành, Tỉnh Thanh Hóa",
+      "code": "16033",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hoa Lộc",
+      "type": "xa",
+      "slug": "hoa-loc",
+      "name_with_type": "Xã Hoa Lộc",
+      "path": "Hoa Lộc, Thanh Hóa",
+      "path_with_type": "Xã Hoa Lộc, Tỉnh Thanh Hóa",
+      "code": "16072",
+      "parent_code": "38"
+    },
+    {
+      "name": "Vạn Lộc",
+      "type": "xa",
+      "slug": "van-loc",
+      "name_with_type": "Xã Vạn Lộc",
+      "path": "Vạn Lộc, Thanh Hóa",
+      "path_with_type": "Xã Vạn Lộc, Tỉnh Thanh Hóa",
+      "code": "16078",
+      "parent_code": "38"
+    },
+    {
+      "name": "Nga Sơn",
+      "type": "xa",
+      "slug": "nga-son",
+      "name_with_type": "Xã Nga Sơn",
+      "path": "Nga Sơn, Thanh Hóa",
+      "path_with_type": "Xã Nga Sơn, Tỉnh Thanh Hóa",
+      "code": "16093",
+      "parent_code": "38"
+    },
+    {
+      "name": "Tân Tiến",
+      "type": "xa",
+      "slug": "tan-tien",
+      "name_with_type": "Xã Tân Tiến",
+      "path": "Tân Tiến, Thanh Hóa",
+      "path_with_type": "Xã Tân Tiến, Tỉnh Thanh Hóa",
+      "code": "16108",
+      "parent_code": "38"
+    },
+    {
+      "name": "Nga Thắng",
+      "type": "xa",
+      "slug": "nga-thang",
+      "name_with_type": "Xã Nga Thắng",
+      "path": "Nga Thắng, Thanh Hóa",
+      "path_with_type": "Xã Nga Thắng, Tỉnh Thanh Hóa",
+      "code": "16114",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hồ Vương",
+      "type": "xa",
+      "slug": "ho-vuong",
+      "name_with_type": "Xã Hồ Vương",
+      "path": "Hồ Vương, Thanh Hóa",
+      "path_with_type": "Xã Hồ Vương, Tỉnh Thanh Hóa",
+      "code": "16138",
+      "parent_code": "38"
+    },
+    {
+      "name": "Nga An",
+      "type": "xa",
+      "slug": "nga-an",
+      "name_with_type": "Xã Nga An",
+      "path": "Nga An, Thanh Hóa",
+      "path_with_type": "Xã Nga An, Tỉnh Thanh Hóa",
+      "code": "16144",
+      "parent_code": "38"
+    },
+    {
+      "name": "Ba Đình",
+      "type": "xa",
+      "slug": "ba-dinh",
+      "name_with_type": "Xã Ba Đình",
+      "path": "Ba Đình, Thanh Hóa",
+      "path_with_type": "Xã Ba Đình, Tỉnh Thanh Hóa",
+      "code": "16171",
+      "parent_code": "38"
+    },
+    {
+      "name": "Như Xuân",
+      "type": "xa",
+      "slug": "nhu-xuan",
+      "name_with_type": "Xã Như Xuân",
+      "path": "Như Xuân, Thanh Hóa",
+      "path_with_type": "Xã Như Xuân, Tỉnh Thanh Hóa",
+      "code": "16174",
+      "parent_code": "38"
+    },
+    {
+      "name": "Xuân Bình",
+      "type": "xa",
+      "slug": "xuan-binh",
+      "name_with_type": "Xã Xuân Bình",
+      "path": "Xuân Bình, Thanh Hóa",
+      "path_with_type": "Xã Xuân Bình, Tỉnh Thanh Hóa",
+      "code": "16177",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hóa Quỳ",
+      "type": "xa",
+      "slug": "hoa-quy",
+      "name_with_type": "Xã Hóa Quỳ",
+      "path": "Hóa Quỳ, Thanh Hóa",
+      "path_with_type": "Xã Hóa Quỳ, Tỉnh Thanh Hóa",
+      "code": "16186",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thanh Phong",
+      "type": "xa",
+      "slug": "thanh-phong",
+      "name_with_type": "Xã Thanh Phong",
+      "path": "Thanh Phong, Thanh Hóa",
+      "path_with_type": "Xã Thanh Phong, Tỉnh Thanh Hóa",
+      "code": "16213",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thanh Quân",
+      "type": "xa",
+      "slug": "thanh-quan",
+      "name_with_type": "Xã Thanh Quân",
+      "path": "Thanh Quân, Thanh Hóa",
+      "path_with_type": "Xã Thanh Quân, Tỉnh Thanh Hóa",
+      "code": "16222",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thượng Ninh",
+      "type": "xa",
+      "slug": "thuong-ninh",
+      "name_with_type": "Xã Thượng Ninh",
+      "path": "Thượng Ninh, Thanh Hóa",
+      "path_with_type": "Xã Thượng Ninh, Tỉnh Thanh Hóa",
+      "code": "16225",
+      "parent_code": "38"
+    },
+    {
+      "name": "Như Thanh",
+      "type": "xa",
+      "slug": "nhu-thanh",
+      "name_with_type": "Xã Như Thanh",
+      "path": "Như Thanh, Thanh Hóa",
+      "path_with_type": "Xã Như Thanh, Tỉnh Thanh Hóa",
+      "code": "16228",
+      "parent_code": "38"
+    },
+    {
+      "name": "Xuân Du",
+      "type": "xa",
+      "slug": "xuan-du",
+      "name_with_type": "Xã Xuân Du",
+      "path": "Xuân Du, Thanh Hóa",
+      "path_with_type": "Xã Xuân Du, Tỉnh Thanh Hóa",
+      "code": "16234",
+      "parent_code": "38"
+    },
+    {
+      "name": "Mậu Lâm",
+      "type": "xa",
+      "slug": "mau-lam",
+      "name_with_type": "Xã Mậu Lâm",
+      "path": "Mậu Lâm, Thanh Hóa",
+      "path_with_type": "Xã Mậu Lâm, Tỉnh Thanh Hóa",
+      "code": "16249",
+      "parent_code": "38"
+    },
+    {
+      "name": "Xuân Thái",
+      "type": "xa",
+      "slug": "xuan-thai",
+      "name_with_type": "Xã Xuân Thái",
+      "path": "Xuân Thái, Thanh Hóa",
+      "path_with_type": "Xã Xuân Thái, Tỉnh Thanh Hóa",
+      "code": "16258",
+      "parent_code": "38"
+    },
+    {
+      "name": "Yên Thọ",
+      "type": "xa",
+      "slug": "yen-tho",
+      "name_with_type": "Xã Yên Thọ",
+      "path": "Yên Thọ, Thanh Hóa",
+      "path_with_type": "Xã Yên Thọ, Tỉnh Thanh Hóa",
+      "code": "16264",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thanh Kỳ",
+      "type": "xa",
+      "slug": "thanh-ky",
+      "name_with_type": "Xã Thanh Kỳ",
+      "path": "Thanh Kỳ, Thanh Hóa",
+      "path_with_type": "Xã Thanh Kỳ, Tỉnh Thanh Hóa",
+      "code": "16273",
+      "parent_code": "38"
+    },
+    {
+      "name": "Nông Cống",
+      "type": "xa",
+      "slug": "nong-cong",
+      "name_with_type": "Xã Nông Cống",
+      "path": "Nông Cống, Thanh Hóa",
+      "path_with_type": "Xã Nông Cống, Tỉnh Thanh Hóa",
+      "code": "16279",
+      "parent_code": "38"
+    },
+    {
+      "name": "Trung Chính",
+      "type": "xa",
+      "slug": "trung-chinh",
+      "name_with_type": "Xã Trung Chính",
+      "path": "Trung Chính, Thanh Hóa",
+      "path_with_type": "Xã Trung Chính, Tỉnh Thanh Hóa",
+      "code": "16297",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thắng Lợi",
+      "type": "xa",
+      "slug": "thang-loi",
+      "name_with_type": "Xã Thắng Lợi",
+      "path": "Thắng Lợi, Thanh Hóa",
+      "path_with_type": "Xã Thắng Lợi, Tỉnh Thanh Hóa",
+      "code": "16309",
+      "parent_code": "38"
+    },
+    {
+      "name": "Thăng Bình",
+      "type": "xa",
+      "slug": "thang-binh",
+      "name_with_type": "Xã Thăng Bình",
+      "path": "Thăng Bình, Thanh Hóa",
+      "path_with_type": "Xã Thăng Bình, Tỉnh Thanh Hóa",
+      "code": "16342",
+      "parent_code": "38"
+    },
+    {
+      "name": "Trường Văn",
+      "type": "xa",
+      "slug": "truong-van",
+      "name_with_type": "Xã Trường Văn",
+      "path": "Trường Văn, Thanh Hóa",
+      "path_with_type": "Xã Trường Văn, Tỉnh Thanh Hóa",
+      "code": "16348",
+      "parent_code": "38"
+    },
+    {
+      "name": "Tượng Lĩnh",
+      "type": "xa",
+      "slug": "tuong-linh",
+      "name_with_type": "Xã Tượng Lĩnh",
+      "path": "Tượng Lĩnh, Thanh Hóa",
+      "path_with_type": "Xã Tượng Lĩnh, Tỉnh Thanh Hóa",
+      "code": "16363",
+      "parent_code": "38"
+    },
+    {
+      "name": "Công Chính",
+      "type": "xa",
+      "slug": "cong-chinh",
+      "name_with_type": "Xã Công Chính",
+      "path": "Công Chính, Thanh Hóa",
+      "path_with_type": "Xã Công Chính, Tỉnh Thanh Hóa",
+      "code": "16369",
+      "parent_code": "38"
+    },
+    {
+      "name": "Đông Sơn",
+      "type": "phuong",
+      "slug": "dong-son",
+      "name_with_type": "Phường Đông Sơn",
+      "path": "Đông Sơn, Thanh Hóa",
+      "path_with_type": "Phường Đông Sơn, Tỉnh Thanh Hóa",
+      "code": "16378",
+      "parent_code": "38"
+    },
+    {
+      "name": "Đông Quang",
+      "type": "phuong",
+      "slug": "dong-quang",
+      "name_with_type": "Phường Đông Quang",
+      "path": "Đông Quang, Thanh Hóa",
+      "path_with_type": "Phường Đông Quang, Tỉnh Thanh Hóa",
+      "code": "16417",
+      "parent_code": "38"
+    },
+    {
+      "name": "Lưu Vệ",
+      "type": "xa",
+      "slug": "luu-ve",
+      "name_with_type": "Xã Lưu Vệ",
+      "path": "Lưu Vệ, Thanh Hóa",
+      "path_with_type": "Xã Lưu Vệ, Tỉnh Thanh Hóa",
+      "code": "16438",
+      "parent_code": "38"
+    },
+    {
+      "name": "Quảng Yên",
+      "type": "xa",
+      "slug": "quang-yen",
+      "name_with_type": "Xã Quảng Yên",
+      "path": "Quảng Yên, Thanh Hóa",
+      "path_with_type": "Xã Quảng Yên, Tỉnh Thanh Hóa",
+      "code": "16480",
+      "parent_code": "38"
+    },
+    {
+      "name": "Quảng Chính",
+      "type": "xa",
+      "slug": "quang-chinh",
+      "name_with_type": "Xã Quảng Chính",
+      "path": "Quảng Chính, Thanh Hóa",
+      "path_with_type": "Xã Quảng Chính, Tỉnh Thanh Hóa",
+      "code": "16489",
+      "parent_code": "38"
+    },
+    {
+      "name": "Quảng Ngọc",
+      "type": "xa",
+      "slug": "quang-ngoc",
+      "name_with_type": "Xã Quảng Ngọc",
+      "path": "Quảng Ngọc, Thanh Hóa",
+      "path_with_type": "Xã Quảng Ngọc, Tỉnh Thanh Hóa",
+      "code": "16498",
+      "parent_code": "38"
+    },
+    {
+      "name": "Nam Sầm Sơn",
+      "type": "phuong",
+      "slug": "nam-sam-son",
+      "name_with_type": "Phường Nam Sầm Sơn",
+      "path": "Nam Sầm Sơn, Thanh Hóa",
+      "path_with_type": "Phường Nam Sầm Sơn, Tỉnh Thanh Hóa",
+      "code": "16516",
+      "parent_code": "38"
+    },
+    {
+      "name": "Quảng Phú",
+      "type": "phuong",
+      "slug": "quang-phu",
+      "name_with_type": "Phường Quảng Phú",
+      "path": "Quảng Phú, Thanh Hóa",
+      "path_with_type": "Phường Quảng Phú, Tỉnh Thanh Hóa",
+      "code": "16522",
+      "parent_code": "38"
+    },
+    {
+      "name": "Sầm Sơn",
+      "type": "phuong",
+      "slug": "sam-son",
+      "name_with_type": "Phường Sầm Sơn",
+      "path": "Sầm Sơn, Thanh Hóa",
+      "path_with_type": "Phường Sầm Sơn, Tỉnh Thanh Hóa",
+      "code": "16531",
+      "parent_code": "38"
+    },
+    {
+      "name": "Quảng Ninh",
+      "type": "xa",
+      "slug": "quang-ninh",
+      "name_with_type": "Xã Quảng Ninh",
+      "path": "Quảng Ninh, Thanh Hóa",
+      "path_with_type": "Xã Quảng Ninh, Tỉnh Thanh Hóa",
+      "code": "16540",
+      "parent_code": "38"
+    },
+    {
+      "name": "Quảng Bình",
+      "type": "xa",
+      "slug": "quang-binh",
+      "name_with_type": "Xã Quảng Bình",
+      "path": "Quảng Bình, Thanh Hóa",
+      "path_with_type": "Xã Quảng Bình, Tỉnh Thanh Hóa",
+      "code": "16543",
+      "parent_code": "38"
+    },
+    {
+      "name": "Tiên Trang",
+      "type": "xa",
+      "slug": "tien-trang",
+      "name_with_type": "Xã Tiên Trang",
+      "path": "Tiên Trang, Thanh Hóa",
+      "path_with_type": "Xã Tiên Trang, Tỉnh Thanh Hóa",
+      "code": "16549",
+      "parent_code": "38"
+    },
+    {
+      "name": "Tĩnh Gia",
+      "type": "phuong",
+      "slug": "tinh-gia",
+      "name_with_type": "Phường Tĩnh Gia",
+      "path": "Tĩnh Gia, Thanh Hóa",
+      "path_with_type": "Phường Tĩnh Gia, Tỉnh Thanh Hóa",
+      "code": "16561",
+      "parent_code": "38"
+    },
+    {
+      "name": "Ngọc Sơn",
+      "type": "phuong",
+      "slug": "ngoc-son",
+      "name_with_type": "Phường Ngọc Sơn",
+      "path": "Ngọc Sơn, Thanh Hóa",
+      "path_with_type": "Phường Ngọc Sơn, Tỉnh Thanh Hóa",
+      "code": "16576",
+      "parent_code": "38"
+    },
+    {
+      "name": "Các Sơn",
+      "type": "xa",
+      "slug": "cac-son",
+      "name_with_type": "Xã Các Sơn",
+      "path": "Các Sơn, Thanh Hóa",
+      "path_with_type": "Xã Các Sơn, Tỉnh Thanh Hóa",
+      "code": "16591",
+      "parent_code": "38"
+    },
+    {
+      "name": "Tân Dân",
+      "type": "phuong",
+      "slug": "tan-dan",
+      "name_with_type": "Phường Tân Dân",
+      "path": "Tân Dân, Thanh Hóa",
+      "path_with_type": "Phường Tân Dân, Tỉnh Thanh Hóa",
+      "code": "16594",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hải Lĩnh",
+      "type": "phuong",
+      "slug": "hai-linh",
+      "name_with_type": "Phường Hải Lĩnh",
+      "path": "Hải Lĩnh, Thanh Hóa",
+      "path_with_type": "Phường Hải Lĩnh, Tỉnh Thanh Hóa",
+      "code": "16597",
+      "parent_code": "38"
+    },
+    {
+      "name": "Đào Duy Từ",
+      "type": "phuong",
+      "slug": "dao-duy-tu",
+      "name_with_type": "Phường Đào Duy Từ",
+      "path": "Đào Duy Từ, Thanh Hóa",
+      "path_with_type": "Phường Đào Duy Từ, Tỉnh Thanh Hóa",
+      "code": "16609",
+      "parent_code": "38"
+    },
+    {
+      "name": "Trúc Lâm",
+      "type": "phuong",
+      "slug": "truc-lam",
+      "name_with_type": "Phường Trúc Lâm",
+      "path": "Trúc Lâm, Thanh Hóa",
+      "path_with_type": "Phường Trúc Lâm, Tỉnh Thanh Hóa",
+      "code": "16624",
+      "parent_code": "38"
+    },
+    {
+      "name": "Trường Lâm",
+      "type": "xa",
+      "slug": "truong-lam",
+      "name_with_type": "Xã Trường Lâm",
+      "path": "Trường Lâm, Thanh Hóa",
+      "path_with_type": "Xã Trường Lâm, Tỉnh Thanh Hóa",
+      "code": "16636",
+      "parent_code": "38"
+    },
+    {
+      "name": "Hải Bình",
+      "type": "phuong",
+      "slug": "hai-binh",
+      "name_with_type": "Phường Hải Bình",
+      "path": "Hải Bình, Thanh Hóa",
+      "path_with_type": "Phường Hải Bình, Tỉnh Thanh Hóa",
+      "code": "16645",
+      "parent_code": "38"
+    },
+    {
+      "name": "Nghi Sơn",
+      "type": "phuong",
+      "slug": "nghi-son",
+      "name_with_type": "Phường Nghi Sơn",
+      "path": "Nghi Sơn, Thanh Hóa",
+      "path_with_type": "Phường Nghi Sơn, Tỉnh Thanh Hóa",
+      "code": "16654",
+      "parent_code": "38"
+    }
+  ],
+  "province": {
+    "name": "Thanh Hóa",
+    "slug": "thanh-hoa",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Thanh Hóa",
+    "code": "38"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #38"
+}

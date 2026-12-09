@@ -1,0 +1,973 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Cẩm Thành",
+      "type": "phuong",
+      "slug": "cam-thanh",
+      "name_with_type": "Phường Cẩm Thành",
+      "path": "Cẩm Thành, Quảng Ngãi",
+      "path_with_type": "Phường Cẩm Thành, Tỉnh Quảng Ngãi",
+      "code": "21025",
+      "parent_code": "51"
+    },
+    {
+      "name": "Nghĩa Lộ",
+      "type": "phuong",
+      "slug": "nghia-lo",
+      "name_with_type": "Phường Nghĩa Lộ",
+      "path": "Nghĩa Lộ, Quảng Ngãi",
+      "path_with_type": "Phường Nghĩa Lộ, Tỉnh Quảng Ngãi",
+      "code": "21028",
+      "parent_code": "51"
+    },
+    {
+      "name": "An Phú",
+      "type": "xa",
+      "slug": "an-phu",
+      "name_with_type": "Xã An Phú",
+      "path": "An Phú, Quảng Ngãi",
+      "path_with_type": "Xã An Phú, Tỉnh Quảng Ngãi",
+      "code": "21034",
+      "parent_code": "51"
+    },
+    {
+      "name": "Bình Sơn",
+      "type": "xa",
+      "slug": "binh-son",
+      "name_with_type": "Xã Bình Sơn",
+      "path": "Bình Sơn, Quảng Ngãi",
+      "path_with_type": "Xã Bình Sơn, Tỉnh Quảng Ngãi",
+      "code": "21040",
+      "parent_code": "51"
+    },
+    {
+      "name": "Vạn Tường",
+      "type": "xa",
+      "slug": "van-tuong",
+      "name_with_type": "Xã Vạn Tường",
+      "path": "Vạn Tường, Quảng Ngãi",
+      "path_with_type": "Xã Vạn Tường, Tỉnh Quảng Ngãi",
+      "code": "21061",
+      "parent_code": "51"
+    },
+    {
+      "name": "Bình Minh",
+      "type": "xa",
+      "slug": "binh-minh",
+      "name_with_type": "Xã Bình Minh",
+      "path": "Bình Minh, Quảng Ngãi",
+      "path_with_type": "Xã Bình Minh, Tỉnh Quảng Ngãi",
+      "code": "21085",
+      "parent_code": "51"
+    },
+    {
+      "name": "Bình Chương",
+      "type": "xa",
+      "slug": "binh-chuong",
+      "name_with_type": "Xã Bình Chương",
+      "path": "Bình Chương, Quảng Ngãi",
+      "path_with_type": "Xã Bình Chương, Tỉnh Quảng Ngãi",
+      "code": "21100",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đông Sơn",
+      "type": "xa",
+      "slug": "dong-son",
+      "name_with_type": "Xã Đông Sơn",
+      "path": "Đông Sơn, Quảng Ngãi",
+      "path_with_type": "Xã Đông Sơn, Tỉnh Quảng Ngãi",
+      "code": "21109",
+      "parent_code": "51"
+    },
+    {
+      "name": "Trà Bồng",
+      "type": "xa",
+      "slug": "tra-bong",
+      "name_with_type": "Xã Trà Bồng",
+      "path": "Trà Bồng, Quảng Ngãi",
+      "path_with_type": "Xã Trà Bồng, Tỉnh Quảng Ngãi",
+      "code": "21115",
+      "parent_code": "51"
+    },
+    {
+      "name": "Thanh Bồng",
+      "type": "xa",
+      "slug": "thanh-bong",
+      "name_with_type": "Xã Thanh Bồng",
+      "path": "Thanh Bồng, Quảng Ngãi",
+      "path_with_type": "Xã Thanh Bồng, Tỉnh Quảng Ngãi",
+      "code": "21124",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đông Trà Bồng",
+      "type": "xa",
+      "slug": "dong-tra-bong",
+      "name_with_type": "Xã Đông Trà Bồng",
+      "path": "Đông Trà Bồng, Quảng Ngãi",
+      "path_with_type": "Xã Đông Trà Bồng, Tỉnh Quảng Ngãi",
+      "code": "21127",
+      "parent_code": "51"
+    },
+    {
+      "name": "Cà Đam",
+      "type": "xa",
+      "slug": "ca-dam",
+      "name_with_type": "Xã Cà Đam",
+      "path": "Cà Đam, Quảng Ngãi",
+      "path_with_type": "Xã Cà Đam, Tỉnh Quảng Ngãi",
+      "code": "21136",
+      "parent_code": "51"
+    },
+    {
+      "name": "Tây Trà",
+      "type": "xa",
+      "slug": "tay-tra",
+      "name_with_type": "Xã Tây Trà",
+      "path": "Tây Trà, Quảng Ngãi",
+      "path_with_type": "Xã Tây Trà, Tỉnh Quảng Ngãi",
+      "code": "21154",
+      "parent_code": "51"
+    },
+    {
+      "name": "Tây Trà Bồng",
+      "type": "xa",
+      "slug": "tay-tra-bong",
+      "name_with_type": "Xã Tây Trà Bồng",
+      "path": "Tây Trà Bồng, Quảng Ngãi",
+      "path_with_type": "Xã Tây Trà Bồng, Tỉnh Quảng Ngãi",
+      "code": "21157",
+      "parent_code": "51"
+    },
+    {
+      "name": "Trương Quang Trọng",
+      "type": "phuong",
+      "slug": "truong-quang-trong",
+      "name_with_type": "Phường Trương Quang Trọng",
+      "path": "Trương Quang Trọng, Quảng Ngãi",
+      "path_with_type": "Phường Trương Quang Trọng, Tỉnh Quảng Ngãi",
+      "code": "21172",
+      "parent_code": "51"
+    },
+    {
+      "name": "Thọ Phong",
+      "type": "xa",
+      "slug": "tho-phong",
+      "name_with_type": "Xã Thọ Phong",
+      "path": "Thọ Phong, Quảng Ngãi",
+      "path_with_type": "Xã Thọ Phong, Tỉnh Quảng Ngãi",
+      "code": "21181",
+      "parent_code": "51"
+    },
+    {
+      "name": "Trường Giang",
+      "type": "xa",
+      "slug": "truong-giang",
+      "name_with_type": "Xã Trường Giang",
+      "path": "Trường Giang, Quảng Ngãi",
+      "path_with_type": "Xã Trường Giang, Tỉnh Quảng Ngãi",
+      "code": "21196",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ba Gia",
+      "type": "xa",
+      "slug": "ba-gia",
+      "name_with_type": "Xã Ba Gia",
+      "path": "Ba Gia, Quảng Ngãi",
+      "path_with_type": "Xã Ba Gia, Tỉnh Quảng Ngãi",
+      "code": "21205",
+      "parent_code": "51"
+    },
+    {
+      "name": "Tịnh Khê",
+      "type": "xa",
+      "slug": "tinh-khe",
+      "name_with_type": "Xã Tịnh Khê",
+      "path": "Tịnh Khê, Quảng Ngãi",
+      "path_with_type": "Xã Tịnh Khê, Tỉnh Quảng Ngãi",
+      "code": "21211",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sơn Tịnh",
+      "type": "xa",
+      "slug": "son-tinh",
+      "name_with_type": "Xã Sơn Tịnh",
+      "path": "Sơn Tịnh, Quảng Ngãi",
+      "path_with_type": "Xã Sơn Tịnh, Tỉnh Quảng Ngãi",
+      "code": "21220",
+      "parent_code": "51"
+    },
+    {
+      "name": "Tư Nghĩa",
+      "type": "xa",
+      "slug": "tu-nghia",
+      "name_with_type": "Xã Tư Nghĩa",
+      "path": "Tư Nghĩa, Quảng Ngãi",
+      "path_with_type": "Xã Tư Nghĩa, Tỉnh Quảng Ngãi",
+      "code": "21235",
+      "parent_code": "51"
+    },
+    {
+      "name": "Vệ Giang",
+      "type": "xa",
+      "slug": "ve-giang",
+      "name_with_type": "Xã Vệ Giang",
+      "path": "Vệ Giang, Quảng Ngãi",
+      "path_with_type": "Xã Vệ Giang, Tỉnh Quảng Ngãi",
+      "code": "21238",
+      "parent_code": "51"
+    },
+    {
+      "name": "Trà Giang",
+      "type": "xa",
+      "slug": "tra-giang",
+      "name_with_type": "Xã Trà Giang",
+      "path": "Trà Giang, Quảng Ngãi",
+      "path_with_type": "Xã Trà Giang, Tỉnh Quảng Ngãi",
+      "code": "21244",
+      "parent_code": "51"
+    },
+    {
+      "name": "Nghĩa Giang",
+      "type": "xa",
+      "slug": "nghia-giang",
+      "name_with_type": "Xã Nghĩa Giang",
+      "path": "Nghĩa Giang, Quảng Ngãi",
+      "path_with_type": "Xã Nghĩa Giang, Tỉnh Quảng Ngãi",
+      "code": "21250",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sơn Hà",
+      "type": "xa",
+      "slug": "son-ha",
+      "name_with_type": "Xã Sơn Hà",
+      "path": "Sơn Hà, Quảng Ngãi",
+      "path_with_type": "Xã Sơn Hà, Tỉnh Quảng Ngãi",
+      "code": "21289",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sơn Hạ",
+      "type": "xa",
+      "slug": "son-ha",
+      "name_with_type": "Xã Sơn Hạ",
+      "path": "Sơn Hạ, Quảng Ngãi",
+      "path_with_type": "Xã Sơn Hạ, Tỉnh Quảng Ngãi",
+      "code": "21292",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sơn Linh",
+      "type": "xa",
+      "slug": "son-linh",
+      "name_with_type": "Xã Sơn Linh",
+      "path": "Sơn Linh, Quảng Ngãi",
+      "path_with_type": "Xã Sơn Linh, Tỉnh Quảng Ngãi",
+      "code": "21307",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sơn Thủy",
+      "type": "xa",
+      "slug": "son-thuy",
+      "name_with_type": "Xã Sơn Thủy",
+      "path": "Sơn Thủy, Quảng Ngãi",
+      "path_with_type": "Xã Sơn Thủy, Tỉnh Quảng Ngãi",
+      "code": "21319",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sơn Kỳ",
+      "type": "xa",
+      "slug": "son-ky",
+      "name_with_type": "Xã Sơn Kỳ",
+      "path": "Sơn Kỳ, Quảng Ngãi",
+      "path_with_type": "Xã Sơn Kỳ, Tỉnh Quảng Ngãi",
+      "code": "21325",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sơn Tây Thượng",
+      "type": "xa",
+      "slug": "son-tay-thuong",
+      "name_with_type": "Xã Sơn Tây Thượng",
+      "path": "Sơn Tây Thượng, Quảng Ngãi",
+      "path_with_type": "Xã Sơn Tây Thượng, Tỉnh Quảng Ngãi",
+      "code": "21334",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sơn Tây",
+      "type": "xa",
+      "slug": "son-tay",
+      "name_with_type": "Xã Sơn Tây",
+      "path": "Sơn Tây, Quảng Ngãi",
+      "path_with_type": "Xã Sơn Tây, Tỉnh Quảng Ngãi",
+      "code": "21340",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sơn Tây Hạ",
+      "type": "xa",
+      "slug": "son-tay-ha",
+      "name_with_type": "Xã Sơn Tây Hạ",
+      "path": "Sơn Tây Hạ, Quảng Ngãi",
+      "path_with_type": "Xã Sơn Tây Hạ, Tỉnh Quảng Ngãi",
+      "code": "21343",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sơn Mai",
+      "type": "xa",
+      "slug": "son-mai",
+      "name_with_type": "Xã Sơn Mai",
+      "path": "Sơn Mai, Quảng Ngãi",
+      "path_with_type": "Xã Sơn Mai, Tỉnh Quảng Ngãi",
+      "code": "21349",
+      "parent_code": "51"
+    },
+    {
+      "name": "Minh Long",
+      "type": "xa",
+      "slug": "minh-long",
+      "name_with_type": "Xã Minh Long",
+      "path": "Minh Long, Quảng Ngãi",
+      "path_with_type": "Xã Minh Long, Tỉnh Quảng Ngãi",
+      "code": "21361",
+      "parent_code": "51"
+    },
+    {
+      "name": "Nghĩa Hành",
+      "type": "xa",
+      "slug": "nghia-hanh",
+      "name_with_type": "Xã Nghĩa Hành",
+      "path": "Nghĩa Hành, Quảng Ngãi",
+      "path_with_type": "Xã Nghĩa Hành, Tỉnh Quảng Ngãi",
+      "code": "21364",
+      "parent_code": "51"
+    },
+    {
+      "name": "Phước Giang",
+      "type": "xa",
+      "slug": "phuoc-giang",
+      "name_with_type": "Xã Phước Giang",
+      "path": "Phước Giang, Quảng Ngãi",
+      "path_with_type": "Xã Phước Giang, Tỉnh Quảng Ngãi",
+      "code": "21370",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đình Cương",
+      "type": "xa",
+      "slug": "dinh-cuong",
+      "name_with_type": "Xã Đình Cương",
+      "path": "Đình Cương, Quảng Ngãi",
+      "path_with_type": "Xã Đình Cương, Tỉnh Quảng Ngãi",
+      "code": "21385",
+      "parent_code": "51"
+    },
+    {
+      "name": "Thiện Tín",
+      "type": "xa",
+      "slug": "thien-tin",
+      "name_with_type": "Xã Thiện Tín",
+      "path": "Thiện Tín, Quảng Ngãi",
+      "path_with_type": "Xã Thiện Tín, Tỉnh Quảng Ngãi",
+      "code": "21388",
+      "parent_code": "51"
+    },
+    {
+      "name": "Mộ Đức",
+      "type": "xa",
+      "slug": "mo-duc",
+      "name_with_type": "Xã Mộ Đức",
+      "path": "Mộ Đức, Quảng Ngãi",
+      "path_with_type": "Xã Mộ Đức, Tỉnh Quảng Ngãi",
+      "code": "21400",
+      "parent_code": "51"
+    },
+    {
+      "name": "Long Phụng",
+      "type": "xa",
+      "slug": "long-phung",
+      "name_with_type": "Xã Long Phụng",
+      "path": "Long Phụng, Quảng Ngãi",
+      "path_with_type": "Xã Long Phụng, Tỉnh Quảng Ngãi",
+      "code": "21409",
+      "parent_code": "51"
+    },
+    {
+      "name": "Mỏ Cày",
+      "type": "xa",
+      "slug": "mo-cay",
+      "name_with_type": "Xã Mỏ Cày",
+      "path": "Mỏ Cày, Quảng Ngãi",
+      "path_with_type": "Xã Mỏ Cày, Tỉnh Quảng Ngãi",
+      "code": "21421",
+      "parent_code": "51"
+    },
+    {
+      "name": "Lân Phong",
+      "type": "xa",
+      "slug": "lan-phong",
+      "name_with_type": "Xã Lân Phong",
+      "path": "Lân Phong, Quảng Ngãi",
+      "path_with_type": "Xã Lân Phong, Tỉnh Quảng Ngãi",
+      "code": "21433",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đức Phổ",
+      "type": "phuong",
+      "slug": "duc-pho",
+      "name_with_type": "Phường Đức Phổ",
+      "path": "Đức Phổ, Quảng Ngãi",
+      "path_with_type": "Phường Đức Phổ, Tỉnh Quảng Ngãi",
+      "code": "21439",
+      "parent_code": "51"
+    },
+    {
+      "name": "Trà Câu",
+      "type": "phuong",
+      "slug": "tra-cau",
+      "name_with_type": "Phường Trà Câu",
+      "path": "Trà Câu, Quảng Ngãi",
+      "path_with_type": "Phường Trà Câu, Tỉnh Quảng Ngãi",
+      "code": "21451",
+      "parent_code": "51"
+    },
+    {
+      "name": "Nguyễn Nghiêm",
+      "type": "xa",
+      "slug": "nguyen-nghiem",
+      "name_with_type": "Xã Nguyễn Nghiêm",
+      "path": "Nguyễn Nghiêm, Quảng Ngãi",
+      "path_with_type": "Xã Nguyễn Nghiêm, Tỉnh Quảng Ngãi",
+      "code": "21457",
+      "parent_code": "51"
+    },
+    {
+      "name": "Khánh Cường",
+      "type": "xa",
+      "slug": "khanh-cuong",
+      "name_with_type": "Xã Khánh Cường",
+      "path": "Khánh Cường, Quảng Ngãi",
+      "path_with_type": "Xã Khánh Cường, Tỉnh Quảng Ngãi",
+      "code": "21472",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sa Huỳnh",
+      "type": "phuong",
+      "slug": "sa-huynh",
+      "name_with_type": "Phường Sa Huỳnh",
+      "path": "Sa Huỳnh, Quảng Ngãi",
+      "path_with_type": "Phường Sa Huỳnh, Tỉnh Quảng Ngãi",
+      "code": "21478",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ba Tơ",
+      "type": "xa",
+      "slug": "ba-to",
+      "name_with_type": "Xã Ba Tơ",
+      "path": "Ba Tơ, Quảng Ngãi",
+      "path_with_type": "Xã Ba Tơ, Tỉnh Quảng Ngãi",
+      "code": "21484",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ba Vinh",
+      "type": "xa",
+      "slug": "ba-vinh",
+      "name_with_type": "Xã Ba Vinh",
+      "path": "Ba Vinh, Quảng Ngãi",
+      "path_with_type": "Xã Ba Vinh, Tỉnh Quảng Ngãi",
+      "code": "21490",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ba Động",
+      "type": "xa",
+      "slug": "ba-dong",
+      "name_with_type": "Xã Ba Động",
+      "path": "Ba Động, Quảng Ngãi",
+      "path_with_type": "Xã Ba Động, Tỉnh Quảng Ngãi",
+      "code": "21496",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ba Dinh",
+      "type": "xa",
+      "slug": "ba-dinh",
+      "name_with_type": "Xã Ba Dinh",
+      "path": "Ba Dinh, Quảng Ngãi",
+      "path_with_type": "Xã Ba Dinh, Tỉnh Quảng Ngãi",
+      "code": "21499",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đặng Thùy Trâm",
+      "type": "xa",
+      "slug": "dang-thuy-tram",
+      "name_with_type": "Xã Đặng Thùy Trâm",
+      "path": "Đặng Thùy Trâm, Quảng Ngãi",
+      "path_with_type": "Xã Đặng Thùy Trâm, Tỉnh Quảng Ngãi",
+      "code": "21520",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ba Tô",
+      "type": "xa",
+      "slug": "ba-to",
+      "name_with_type": "Xã Ba Tô",
+      "path": "Ba Tô, Quảng Ngãi",
+      "path_with_type": "Xã Ba Tô, Tỉnh Quảng Ngãi",
+      "code": "21523",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ba Vì",
+      "type": "xa",
+      "slug": "ba-vi",
+      "name_with_type": "Xã Ba Vì",
+      "path": "Ba Vì, Quảng Ngãi",
+      "path_with_type": "Xã Ba Vì, Tỉnh Quảng Ngãi",
+      "code": "21529",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ba Xa",
+      "type": "xa",
+      "slug": "ba-xa",
+      "name_with_type": "Xã Ba Xa",
+      "path": "Ba Xa, Quảng Ngãi",
+      "path_with_type": "Xã Ba Xa, Tỉnh Quảng Ngãi",
+      "code": "21538",
+      "parent_code": "51"
+    },
+    {
+      "name": "Lý Sơn",
+      "type": "dac-khu",
+      "slug": "ly-son",
+      "name_with_type": "Đặc khu Lý Sơn",
+      "path": "Lý Sơn, Quảng Ngãi",
+      "path_with_type": "Đặc khu Lý Sơn, Tỉnh Quảng Ngãi",
+      "code": "21548",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Cấm",
+      "type": "phuong",
+      "slug": "dak-cam",
+      "name_with_type": "Phường Đăk Cấm",
+      "path": "Đăk Cấm, Quảng Ngãi",
+      "path_with_type": "Phường Đăk Cấm, Tỉnh Quảng Ngãi",
+      "code": "23284",
+      "parent_code": "51"
+    },
+    {
+      "name": "Kon Tum",
+      "type": "phuong",
+      "slug": "kon-tum",
+      "name_with_type": "Phường Kon Tum",
+      "path": "Kon Tum, Quảng Ngãi",
+      "path_with_type": "Phường Kon Tum, Tỉnh Quảng Ngãi",
+      "code": "23293",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Bla",
+      "type": "phuong",
+      "slug": "dak-bla",
+      "name_with_type": "Phường Đăk Bla",
+      "path": "Đăk Bla, Quảng Ngãi",
+      "path_with_type": "Phường Đăk Bla, Tỉnh Quảng Ngãi",
+      "code": "23302",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ngọk Bay",
+      "type": "xa",
+      "slug": "ngok-bay",
+      "name_with_type": "Xã Ngọk Bay",
+      "path": "Ngọk Bay, Quảng Ngãi",
+      "path_with_type": "Xã Ngọk Bay, Tỉnh Quảng Ngãi",
+      "code": "23317",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ia Chim",
+      "type": "xa",
+      "slug": "ia-chim",
+      "name_with_type": "Xã Ia Chim",
+      "path": "Ia Chim, Quảng Ngãi",
+      "path_with_type": "Xã Ia Chim, Tỉnh Quảng Ngãi",
+      "code": "23326",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Rơ Wa",
+      "type": "xa",
+      "slug": "dak-ro-wa",
+      "name_with_type": "Xã Đăk Rơ Wa",
+      "path": "Đăk Rơ Wa, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Rơ Wa, Tỉnh Quảng Ngãi",
+      "code": "23332",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Pék",
+      "type": "xa",
+      "slug": "dak-pek",
+      "name_with_type": "Xã Đăk Pék",
+      "path": "Đăk Pék, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Pék, Tỉnh Quảng Ngãi",
+      "code": "23341",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Plô",
+      "type": "xa",
+      "slug": "dak-plo",
+      "name_with_type": "Xã Đăk Plô",
+      "path": "Đăk Plô, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Plô, Tỉnh Quảng Ngãi",
+      "code": "23344",
+      "parent_code": "51"
+    },
+    {
+      "name": "Xốp",
+      "type": "xa",
+      "slug": "xop",
+      "name_with_type": "Xã Xốp",
+      "path": "Xốp, Quảng Ngãi",
+      "path_with_type": "Xã Xốp, Tỉnh Quảng Ngãi",
+      "code": "23356",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ngọc Linh",
+      "type": "xa",
+      "slug": "ngoc-linh",
+      "name_with_type": "Xã Ngọc Linh",
+      "path": "Ngọc Linh, Quảng Ngãi",
+      "path_with_type": "Xã Ngọc Linh, Tỉnh Quảng Ngãi",
+      "code": "23365",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Long",
+      "type": "xa",
+      "slug": "dak-long",
+      "name_with_type": "Xã Đăk Long",
+      "path": "Đăk Long, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Long, Tỉnh Quảng Ngãi",
+      "code": "23368",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Môn",
+      "type": "xa",
+      "slug": "dak-mon",
+      "name_with_type": "Xã Đăk Môn",
+      "path": "Đăk Môn, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Môn, Tỉnh Quảng Ngãi",
+      "code": "23374",
+      "parent_code": "51"
+    },
+    {
+      "name": "Bờ Y",
+      "type": "xa",
+      "slug": "bo-y",
+      "name_with_type": "Xã Bờ Y",
+      "path": "Bờ Y, Quảng Ngãi",
+      "path_with_type": "Xã Bờ Y, Tỉnh Quảng Ngãi",
+      "code": "23377",
+      "parent_code": "51"
+    },
+    {
+      "name": "Dục Nông",
+      "type": "xa",
+      "slug": "duc-nong",
+      "name_with_type": "Xã Dục Nông",
+      "path": "Dục Nông, Quảng Ngãi",
+      "path_with_type": "Xã Dục Nông, Tỉnh Quảng Ngãi",
+      "code": "23383",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sa Loong",
+      "type": "xa",
+      "slug": "sa-loong",
+      "name_with_type": "Xã Sa Loong",
+      "path": "Sa Loong, Quảng Ngãi",
+      "path_with_type": "Xã Sa Loong, Tỉnh Quảng Ngãi",
+      "code": "23392",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Tô",
+      "type": "xa",
+      "slug": "dak-to",
+      "name_with_type": "Xã Đăk Tô",
+      "path": "Đăk Tô, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Tô, Tỉnh Quảng Ngãi",
+      "code": "23401",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Sao",
+      "type": "xa",
+      "slug": "dak-sao",
+      "name_with_type": "Xã Đăk Sao",
+      "path": "Đăk Sao, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Sao, Tỉnh Quảng Ngãi",
+      "code": "23416",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Tờ Kan",
+      "type": "xa",
+      "slug": "dak-to-kan",
+      "name_with_type": "Xã Đăk Tờ Kan",
+      "path": "Đăk Tờ Kan, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Tờ Kan, Tỉnh Quảng Ngãi",
+      "code": "23419",
+      "parent_code": "51"
+    },
+    {
+      "name": "Tu Mơ Rông",
+      "type": "xa",
+      "slug": "tu-mo-rong",
+      "name_with_type": "Xã Tu Mơ Rông",
+      "path": "Tu Mơ Rông, Quảng Ngãi",
+      "path_with_type": "Xã Tu Mơ Rông, Tỉnh Quảng Ngãi",
+      "code": "23425",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ngọk Tụ",
+      "type": "xa",
+      "slug": "ngok-tu",
+      "name_with_type": "Xã Ngọk Tụ",
+      "path": "Ngọk Tụ, Quảng Ngãi",
+      "path_with_type": "Xã Ngọk Tụ, Tỉnh Quảng Ngãi",
+      "code": "23428",
+      "parent_code": "51"
+    },
+    {
+      "name": "Kon Đào",
+      "type": "xa",
+      "slug": "kon-dao",
+      "name_with_type": "Xã Kon Đào",
+      "path": "Kon Đào, Quảng Ngãi",
+      "path_with_type": "Xã Kon Đào, Tỉnh Quảng Ngãi",
+      "code": "23430",
+      "parent_code": "51"
+    },
+    {
+      "name": "Măng Ri",
+      "type": "xa",
+      "slug": "mang-ri",
+      "name_with_type": "Xã Măng Ri",
+      "path": "Măng Ri, Quảng Ngãi",
+      "path_with_type": "Xã Măng Ri, Tỉnh Quảng Ngãi",
+      "code": "23446",
+      "parent_code": "51"
+    },
+    {
+      "name": "Măng Bút",
+      "type": "xa",
+      "slug": "mang-but",
+      "name_with_type": "Xã Măng Bút",
+      "path": "Măng Bút, Quảng Ngãi",
+      "path_with_type": "Xã Măng Bút, Tỉnh Quảng Ngãi",
+      "code": "23455",
+      "parent_code": "51"
+    },
+    {
+      "name": "Măng Đen",
+      "type": "xa",
+      "slug": "mang-den",
+      "name_with_type": "Xã Măng Đen",
+      "path": "Măng Đen, Quảng Ngãi",
+      "path_with_type": "Xã Măng Đen, Tỉnh Quảng Ngãi",
+      "code": "23473",
+      "parent_code": "51"
+    },
+    {
+      "name": "Kon Plông",
+      "type": "xa",
+      "slug": "kon-plong",
+      "name_with_type": "Xã Kon Plông",
+      "path": "Kon Plông, Quảng Ngãi",
+      "path_with_type": "Xã Kon Plông, Tỉnh Quảng Ngãi",
+      "code": "23476",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Rve",
+      "type": "xa",
+      "slug": "dak-rve",
+      "name_with_type": "Xã Đăk Rve",
+      "path": "Đăk Rve, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Rve, Tỉnh Quảng Ngãi",
+      "code": "23479",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Kôi",
+      "type": "xa",
+      "slug": "dak-koi",
+      "name_with_type": "Xã Đăk Kôi",
+      "path": "Đăk Kôi, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Kôi, Tỉnh Quảng Ngãi",
+      "code": "23485",
+      "parent_code": "51"
+    },
+    {
+      "name": "Kon Braih",
+      "type": "xa",
+      "slug": "kon-braih",
+      "name_with_type": "Xã Kon Braih",
+      "path": "Kon Braih, Quảng Ngãi",
+      "path_with_type": "Xã Kon Braih, Tỉnh Quảng Ngãi",
+      "code": "23497",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Hà",
+      "type": "xa",
+      "slug": "dak-ha",
+      "name_with_type": "Xã Đăk Hà",
+      "path": "Đăk Hà, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Hà, Tỉnh Quảng Ngãi",
+      "code": "23500",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Pxi",
+      "type": "xa",
+      "slug": "dak-pxi",
+      "name_with_type": "Xã Đăk Pxi",
+      "path": "Đăk Pxi, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Pxi, Tỉnh Quảng Ngãi",
+      "code": "23504",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Ui",
+      "type": "xa",
+      "slug": "dak-ui",
+      "name_with_type": "Xã Đăk Ui",
+      "path": "Đăk Ui, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Ui, Tỉnh Quảng Ngãi",
+      "code": "23510",
+      "parent_code": "51"
+    },
+    {
+      "name": "Đăk Mar",
+      "type": "xa",
+      "slug": "dak-mar",
+      "name_with_type": "Xã Đăk Mar",
+      "path": "Đăk Mar, Quảng Ngãi",
+      "path_with_type": "Xã Đăk Mar, Tỉnh Quảng Ngãi",
+      "code": "23512",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ngọk Réo",
+      "type": "xa",
+      "slug": "ngok-reo",
+      "name_with_type": "Xã Ngọk Réo",
+      "path": "Ngọk Réo, Quảng Ngãi",
+      "path_with_type": "Xã Ngọk Réo, Tỉnh Quảng Ngãi",
+      "code": "23515",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sa Thầy",
+      "type": "xa",
+      "slug": "sa-thay",
+      "name_with_type": "Xã Sa Thầy",
+      "path": "Sa Thầy, Quảng Ngãi",
+      "path_with_type": "Xã Sa Thầy, Tỉnh Quảng Ngãi",
+      "code": "23527",
+      "parent_code": "51"
+    },
+    {
+      "name": "Rờ Kơi",
+      "type": "xa",
+      "slug": "ro-koi",
+      "name_with_type": "Xã Rờ Kơi",
+      "path": "Rờ Kơi, Quảng Ngãi",
+      "path_with_type": "Xã Rờ Kơi, Tỉnh Quảng Ngãi",
+      "code": "23530",
+      "parent_code": "51"
+    },
+    {
+      "name": "Sa Bình",
+      "type": "xa",
+      "slug": "sa-binh",
+      "name_with_type": "Xã Sa Bình",
+      "path": "Sa Bình, Quảng Ngãi",
+      "path_with_type": "Xã Sa Bình, Tỉnh Quảng Ngãi",
+      "code": "23534",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ia Đal",
+      "type": "xa",
+      "slug": "ia-dal",
+      "name_with_type": "Xã Ia Đal",
+      "path": "Ia Đal, Quảng Ngãi",
+      "path_with_type": "Xã Ia Đal, Tỉnh Quảng Ngãi",
+      "code": "23535",
+      "parent_code": "51"
+    },
+    {
+      "name": "Mô Rai",
+      "type": "xa",
+      "slug": "mo-rai",
+      "name_with_type": "Xã Mô Rai",
+      "path": "Mô Rai, Quảng Ngãi",
+      "path_with_type": "Xã Mô Rai, Tỉnh Quảng Ngãi",
+      "code": "23536",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ia Tơi",
+      "type": "xa",
+      "slug": "ia-toi",
+      "name_with_type": "Xã Ia Tơi",
+      "path": "Ia Tơi, Quảng Ngãi",
+      "path_with_type": "Xã Ia Tơi, Tỉnh Quảng Ngãi",
+      "code": "23538",
+      "parent_code": "51"
+    },
+    {
+      "name": "Ya Ly",
+      "type": "xa",
+      "slug": "ya-ly",
+      "name_with_type": "Xã Ya Ly",
+      "path": "Ya Ly, Quảng Ngãi",
+      "path_with_type": "Xã Ya Ly, Tỉnh Quảng Ngãi",
+      "code": "23548",
+      "parent_code": "51"
+    }
+  ],
+  "province": {
+    "name": "Quảng Ngãi",
+    "slug": "quang-ngai",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Quảng Ngãi",
+    "code": "51"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #51"
+}

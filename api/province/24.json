@@ -1,0 +1,1003 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Bắc Giang",
+      "type": "phuong",
+      "slug": "bac-giang",
+      "name_with_type": "Phường Bắc Giang",
+      "path": "Bắc Giang, Bắc Ninh",
+      "path_with_type": "Phường Bắc Giang, Thành phố Bắc Ninh",
+      "code": "07210",
+      "parent_code": "24"
+    },
+    {
+      "name": "Đa Mai",
+      "type": "phuong",
+      "slug": "da-mai",
+      "name_with_type": "Phường Đa Mai",
+      "path": "Đa Mai, Bắc Ninh",
+      "path_with_type": "Phường Đa Mai, Thành phố Bắc Ninh",
+      "code": "07228",
+      "parent_code": "24"
+    },
+    {
+      "name": "Xuân Lương",
+      "type": "xa",
+      "slug": "xuan-luong",
+      "name_with_type": "Xã Xuân Lương",
+      "path": "Xuân Lương, Bắc Ninh",
+      "path_with_type": "Xã Xuân Lương, Thành phố Bắc Ninh",
+      "code": "07246",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tam Tiến",
+      "type": "xa",
+      "slug": "tam-tien",
+      "name_with_type": "Xã Tam Tiến",
+      "path": "Tam Tiến, Bắc Ninh",
+      "path_with_type": "Xã Tam Tiến, Thành phố Bắc Ninh",
+      "code": "07264",
+      "parent_code": "24"
+    },
+    {
+      "name": "Đồng Kỳ",
+      "type": "xa",
+      "slug": "dong-ky",
+      "name_with_type": "Xã Đồng Kỳ",
+      "path": "Đồng Kỳ, Bắc Ninh",
+      "path_with_type": "Xã Đồng Kỳ, Thành phố Bắc Ninh",
+      "code": "07282",
+      "parent_code": "24"
+    },
+    {
+      "name": "Yên Thế",
+      "type": "xa",
+      "slug": "yen-the",
+      "name_with_type": "Xã Yên Thế",
+      "path": "Yên Thế, Bắc Ninh",
+      "path_with_type": "Xã Yên Thế, Thành phố Bắc Ninh",
+      "code": "07288",
+      "parent_code": "24"
+    },
+    {
+      "name": "Bố Hạ",
+      "type": "phuong",
+      "slug": "bo-ha",
+      "name_with_type": "Phường Bố Hạ",
+      "path": "Bố Hạ, Bắc Ninh",
+      "path_with_type": "Phường Bố Hạ, Thành phố Bắc Ninh",
+      "code": "07294",
+      "parent_code": "24"
+    },
+    {
+      "name": "Nhã Nam",
+      "type": "xa",
+      "slug": "nha-nam",
+      "name_with_type": "Xã Nhã Nam",
+      "path": "Nhã Nam, Bắc Ninh",
+      "path_with_type": "Xã Nhã Nam, Thành phố Bắc Ninh",
+      "code": "07306",
+      "parent_code": "24"
+    },
+    {
+      "name": "Phúc Hòa",
+      "type": "xa",
+      "slug": "phuc-hoa",
+      "name_with_type": "Xã Phúc Hòa",
+      "path": "Phúc Hòa, Bắc Ninh",
+      "path_with_type": "Xã Phúc Hòa, Thành phố Bắc Ninh",
+      "code": "07330",
+      "parent_code": "24"
+    },
+    {
+      "name": "Quang Trung",
+      "type": "xa",
+      "slug": "quang-trung",
+      "name_with_type": "Xã Quang Trung",
+      "path": "Quang Trung, Bắc Ninh",
+      "path_with_type": "Xã Quang Trung, Thành phố Bắc Ninh",
+      "code": "07333",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tân Yên",
+      "type": "xa",
+      "slug": "tan-yen",
+      "name_with_type": "Xã Tân Yên",
+      "path": "Tân Yên, Bắc Ninh",
+      "path_with_type": "Xã Tân Yên, Thành phố Bắc Ninh",
+      "code": "07339",
+      "parent_code": "24"
+    },
+    {
+      "name": "Ngọc Thiện",
+      "type": "xa",
+      "slug": "ngoc-thien",
+      "name_with_type": "Xã Ngọc Thiện",
+      "path": "Ngọc Thiện, Bắc Ninh",
+      "path_with_type": "Xã Ngọc Thiện, Thành phố Bắc Ninh",
+      "code": "07351",
+      "parent_code": "24"
+    },
+    {
+      "name": "Lạng Giang",
+      "type": "phuong",
+      "slug": "lang-giang",
+      "name_with_type": "Phường Lạng Giang",
+      "path": "Lạng Giang, Bắc Ninh",
+      "path_with_type": "Phường Lạng Giang, Thành phố Bắc Ninh",
+      "code": "07375",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tiên Lục",
+      "type": "xa",
+      "slug": "tien-luc",
+      "name_with_type": "Xã Tiên Lục",
+      "path": "Tiên Lục, Bắc Ninh",
+      "path_with_type": "Xã Tiên Lục, Thành phố Bắc Ninh",
+      "code": "07381",
+      "parent_code": "24"
+    },
+    {
+      "name": "Kép",
+      "type": "phuong",
+      "slug": "kep",
+      "name_with_type": "Phường Kép",
+      "path": "Kép, Bắc Ninh",
+      "path_with_type": "Phường Kép, Thành phố Bắc Ninh",
+      "code": "07399",
+      "parent_code": "24"
+    },
+    {
+      "name": "Mỹ Thái",
+      "type": "xa",
+      "slug": "my-thai",
+      "name_with_type": "Xã Mỹ Thái",
+      "path": "Mỹ Thái, Bắc Ninh",
+      "path_with_type": "Xã Mỹ Thái, Thành phố Bắc Ninh",
+      "code": "07420",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tân Dĩnh",
+      "type": "xa",
+      "slug": "tan-dinh",
+      "name_with_type": "Xã Tân Dĩnh",
+      "path": "Tân Dĩnh, Bắc Ninh",
+      "path_with_type": "Xã Tân Dĩnh, Thành phố Bắc Ninh",
+      "code": "07432",
+      "parent_code": "24"
+    },
+    {
+      "name": "Lục Nam",
+      "type": "phuong",
+      "slug": "luc-nam",
+      "name_with_type": "Phường Lục Nam",
+      "path": "Lục Nam, Bắc Ninh",
+      "path_with_type": "Phường Lục Nam, Thành phố Bắc Ninh",
+      "code": "07444",
+      "parent_code": "24"
+    },
+    {
+      "name": "Đông Phú",
+      "type": "xa",
+      "slug": "dong-phu",
+      "name_with_type": "Xã Đông Phú",
+      "path": "Đông Phú, Bắc Ninh",
+      "path_with_type": "Xã Đông Phú, Thành phố Bắc Ninh",
+      "code": "07450",
+      "parent_code": "24"
+    },
+    {
+      "name": "Bảo Đài",
+      "type": "xa",
+      "slug": "bao-dai",
+      "name_with_type": "Xã Bảo Đài",
+      "path": "Bảo Đài, Bắc Ninh",
+      "path_with_type": "Xã Bảo Đài, Thành phố Bắc Ninh",
+      "code": "07462",
+      "parent_code": "24"
+    },
+    {
+      "name": "Nghĩa Phương",
+      "type": "xa",
+      "slug": "nghia-phuong",
+      "name_with_type": "Xã Nghĩa Phương",
+      "path": "Nghĩa Phương, Bắc Ninh",
+      "path_with_type": "Xã Nghĩa Phương, Thành phố Bắc Ninh",
+      "code": "07486",
+      "parent_code": "24"
+    },
+    {
+      "name": "Trường Sơn",
+      "type": "xa",
+      "slug": "truong-son",
+      "name_with_type": "Xã Trường Sơn",
+      "path": "Trường Sơn, Bắc Ninh",
+      "path_with_type": "Xã Trường Sơn, Thành phố Bắc Ninh",
+      "code": "07489",
+      "parent_code": "24"
+    },
+    {
+      "name": "Lục Sơn",
+      "type": "xa",
+      "slug": "luc-son",
+      "name_with_type": "Xã Lục Sơn",
+      "path": "Lục Sơn, Bắc Ninh",
+      "path_with_type": "Xã Lục Sơn, Thành phố Bắc Ninh",
+      "code": "07492",
+      "parent_code": "24"
+    },
+    {
+      "name": "Bắc Lũng",
+      "type": "xa",
+      "slug": "bac-lung",
+      "name_with_type": "Xã Bắc Lũng",
+      "path": "Bắc Lũng, Bắc Ninh",
+      "path_with_type": "Xã Bắc Lũng, Thành phố Bắc Ninh",
+      "code": "07498",
+      "parent_code": "24"
+    },
+    {
+      "name": "Cẩm Lý",
+      "type": "xa",
+      "slug": "cam-ly",
+      "name_with_type": "Xã Cẩm Lý",
+      "path": "Cẩm Lý, Bắc Ninh",
+      "path_with_type": "Xã Cẩm Lý, Thành phố Bắc Ninh",
+      "code": "07519",
+      "parent_code": "24"
+    },
+    {
+      "name": "Chũ",
+      "type": "phuong",
+      "slug": "chu",
+      "name_with_type": "Phường Chũ",
+      "path": "Chũ, Bắc Ninh",
+      "path_with_type": "Phường Chũ, Thành phố Bắc Ninh",
+      "code": "07525",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tân Sơn",
+      "type": "xa",
+      "slug": "tan-son",
+      "name_with_type": "Xã Tân Sơn",
+      "path": "Tân Sơn, Bắc Ninh",
+      "path_with_type": "Xã Tân Sơn, Thành phố Bắc Ninh",
+      "code": "07531",
+      "parent_code": "24"
+    },
+    {
+      "name": "Sa Lý",
+      "type": "xa",
+      "slug": "sa-ly",
+      "name_with_type": "Xã Sa Lý",
+      "path": "Sa Lý, Bắc Ninh",
+      "path_with_type": "Xã Sa Lý, Thành phố Bắc Ninh",
+      "code": "07534",
+      "parent_code": "24"
+    },
+    {
+      "name": "Biên Sơn",
+      "type": "xa",
+      "slug": "bien-son",
+      "name_with_type": "Xã Biên Sơn",
+      "path": "Biên Sơn, Bắc Ninh",
+      "path_with_type": "Xã Biên Sơn, Thành phố Bắc Ninh",
+      "code": "07537",
+      "parent_code": "24"
+    },
+    {
+      "name": "Sơn Hải",
+      "type": "xa",
+      "slug": "son-hai",
+      "name_with_type": "Xã Sơn Hải",
+      "path": "Sơn Hải, Bắc Ninh",
+      "path_with_type": "Xã Sơn Hải, Thành phố Bắc Ninh",
+      "code": "07543",
+      "parent_code": "24"
+    },
+    {
+      "name": "Kiên Lao",
+      "type": "xa",
+      "slug": "kien-lao",
+      "name_with_type": "Xã Kiên Lao",
+      "path": "Kiên Lao, Bắc Ninh",
+      "path_with_type": "Xã Kiên Lao, Thành phố Bắc Ninh",
+      "code": "07552",
+      "parent_code": "24"
+    },
+    {
+      "name": "Biển Động",
+      "type": "xa",
+      "slug": "bien-dong",
+      "name_with_type": "Xã Biển Động",
+      "path": "Biển Động, Bắc Ninh",
+      "path_with_type": "Xã Biển Động, Thành phố Bắc Ninh",
+      "code": "07573",
+      "parent_code": "24"
+    },
+    {
+      "name": "Lục Ngạn",
+      "type": "xa",
+      "slug": "luc-ngan",
+      "name_with_type": "Xã Lục Ngạn",
+      "path": "Lục Ngạn, Bắc Ninh",
+      "path_with_type": "Xã Lục Ngạn, Thành phố Bắc Ninh",
+      "code": "07582",
+      "parent_code": "24"
+    },
+    {
+      "name": "Đèo Gia",
+      "type": "xa",
+      "slug": "deo-gia",
+      "name_with_type": "Xã Đèo Gia",
+      "path": "Đèo Gia, Bắc Ninh",
+      "path_with_type": "Xã Đèo Gia, Thành phố Bắc Ninh",
+      "code": "07594",
+      "parent_code": "24"
+    },
+    {
+      "name": "Nam Dương",
+      "type": "xa",
+      "slug": "nam-duong",
+      "name_with_type": "Xã Nam Dương",
+      "path": "Nam Dương, Bắc Ninh",
+      "path_with_type": "Xã Nam Dương, Thành phố Bắc Ninh",
+      "code": "07603",
+      "parent_code": "24"
+    },
+    {
+      "name": "Phượng Sơn",
+      "type": "phuong",
+      "slug": "phuong-son",
+      "name_with_type": "Phường Phượng Sơn",
+      "path": "Phượng Sơn, Bắc Ninh",
+      "path_with_type": "Phường Phượng Sơn, Thành phố Bắc Ninh",
+      "code": "07612",
+      "parent_code": "24"
+    },
+    {
+      "name": "Sơn Động",
+      "type": "xa",
+      "slug": "son-dong",
+      "name_with_type": "Xã Sơn Động",
+      "path": "Sơn Động, Bắc Ninh",
+      "path_with_type": "Xã Sơn Động, Thành phố Bắc Ninh",
+      "code": "07615",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tây Yên Tử",
+      "type": "xa",
+      "slug": "tay-yen-tu",
+      "name_with_type": "Xã Tây Yên Tử",
+      "path": "Tây Yên Tử, Bắc Ninh",
+      "path_with_type": "Xã Tây Yên Tử, Thành phố Bắc Ninh",
+      "code": "07616",
+      "parent_code": "24"
+    },
+    {
+      "name": "Vân Sơn",
+      "type": "xa",
+      "slug": "van-son",
+      "name_with_type": "Xã Vân Sơn",
+      "path": "Vân Sơn, Bắc Ninh",
+      "path_with_type": "Xã Vân Sơn, Thành phố Bắc Ninh",
+      "code": "07621",
+      "parent_code": "24"
+    },
+    {
+      "name": "Đại Sơn",
+      "type": "xa",
+      "slug": "dai-son",
+      "name_with_type": "Xã Đại Sơn",
+      "path": "Đại Sơn, Bắc Ninh",
+      "path_with_type": "Xã Đại Sơn, Thành phố Bắc Ninh",
+      "code": "07627",
+      "parent_code": "24"
+    },
+    {
+      "name": "Yên Định",
+      "type": "xa",
+      "slug": "yen-dinh",
+      "name_with_type": "Xã Yên Định",
+      "path": "Yên Định, Bắc Ninh",
+      "path_with_type": "Xã Yên Định, Thành phố Bắc Ninh",
+      "code": "07642",
+      "parent_code": "24"
+    },
+    {
+      "name": "An Lạc",
+      "type": "xa",
+      "slug": "an-lac",
+      "name_with_type": "Xã An Lạc",
+      "path": "An Lạc, Bắc Ninh",
+      "path_with_type": "Xã An Lạc, Thành phố Bắc Ninh",
+      "code": "07654",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tuấn Đạo",
+      "type": "xa",
+      "slug": "tuan-dao",
+      "name_with_type": "Xã Tuấn Đạo",
+      "path": "Tuấn Đạo, Bắc Ninh",
+      "path_with_type": "Xã Tuấn Đạo, Thành phố Bắc Ninh",
+      "code": "07663",
+      "parent_code": "24"
+    },
+    {
+      "name": "Dương Hưu",
+      "type": "xa",
+      "slug": "duong-huu",
+      "name_with_type": "Xã Dương Hưu",
+      "path": "Dương Hưu, Bắc Ninh",
+      "path_with_type": "Xã Dương Hưu, Thành phố Bắc Ninh",
+      "code": "07672",
+      "parent_code": "24"
+    },
+    {
+      "name": "Yên Dũng",
+      "type": "phuong",
+      "slug": "yen-dung",
+      "name_with_type": "Phường Yên Dũng",
+      "path": "Yên Dũng, Bắc Ninh",
+      "path_with_type": "Phường Yên Dũng, Thành phố Bắc Ninh",
+      "code": "07681",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tân An",
+      "type": "phuong",
+      "slug": "tan-an",
+      "name_with_type": "Phường Tân An",
+      "path": "Tân An, Bắc Ninh",
+      "path_with_type": "Phường Tân An, Thành phố Bắc Ninh",
+      "code": "07682",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tiền Phong",
+      "type": "phuong",
+      "slug": "tien-phong",
+      "name_with_type": "Phường Tiền Phong",
+      "path": "Tiền Phong, Bắc Ninh",
+      "path_with_type": "Phường Tiền Phong, Thành phố Bắc Ninh",
+      "code": "07696",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tân Tiến",
+      "type": "phuong",
+      "slug": "tan-tien",
+      "name_with_type": "Phường Tân Tiến",
+      "path": "Tân Tiến, Bắc Ninh",
+      "path_with_type": "Phường Tân Tiến, Thành phố Bắc Ninh",
+      "code": "07699",
+      "parent_code": "24"
+    },
+    {
+      "name": "Đồng Việt",
+      "type": "xa",
+      "slug": "dong-viet",
+      "name_with_type": "Xã Đồng Việt",
+      "path": "Đồng Việt, Bắc Ninh",
+      "path_with_type": "Xã Đồng Việt, Thành phố Bắc Ninh",
+      "code": "07735",
+      "parent_code": "24"
+    },
+    {
+      "name": "Cảnh Thụy",
+      "type": "phuong",
+      "slug": "canh-thuy",
+      "name_with_type": "Phường Cảnh Thụy",
+      "path": "Cảnh Thụy, Bắc Ninh",
+      "path_with_type": "Phường Cảnh Thụy, Thành phố Bắc Ninh",
+      "code": "07738",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tự Lạn",
+      "type": "phuong",
+      "slug": "tu-lan",
+      "name_with_type": "Phường Tự Lạn",
+      "path": "Tự Lạn, Bắc Ninh",
+      "path_with_type": "Phường Tự Lạn, Thành phố Bắc Ninh",
+      "code": "07774",
+      "parent_code": "24"
+    },
+    {
+      "name": "Việt Yên",
+      "type": "phuong",
+      "slug": "viet-yen",
+      "name_with_type": "Phường Việt Yên",
+      "path": "Việt Yên, Bắc Ninh",
+      "path_with_type": "Phường Việt Yên, Thành phố Bắc Ninh",
+      "code": "07777",
+      "parent_code": "24"
+    },
+    {
+      "name": "Nếnh",
+      "type": "phuong",
+      "slug": "nenh",
+      "name_with_type": "Phường Nếnh",
+      "path": "Nếnh, Bắc Ninh",
+      "path_with_type": "Phường Nếnh, Thành phố Bắc Ninh",
+      "code": "07795",
+      "parent_code": "24"
+    },
+    {
+      "name": "Vân Hà",
+      "type": "phuong",
+      "slug": "van-ha",
+      "name_with_type": "Phường Vân Hà",
+      "path": "Vân Hà, Bắc Ninh",
+      "path_with_type": "Phường Vân Hà, Thành phố Bắc Ninh",
+      "code": "07798",
+      "parent_code": "24"
+    },
+    {
+      "name": "Hoàng Vân",
+      "type": "xa",
+      "slug": "hoang-van",
+      "name_with_type": "Xã Hoàng Vân",
+      "path": "Hoàng Vân, Bắc Ninh",
+      "path_with_type": "Xã Hoàng Vân, Thành phố Bắc Ninh",
+      "code": "07822",
+      "parent_code": "24"
+    },
+    {
+      "name": "Hiệp Hoà",
+      "type": "phuong",
+      "slug": "hiep-hoa",
+      "name_with_type": "Phường Hiệp Hoà",
+      "path": "Hiệp Hoà, Bắc Ninh",
+      "path_with_type": "Phường Hiệp Hoà, Thành phố Bắc Ninh",
+      "code": "07840",
+      "parent_code": "24"
+    },
+    {
+      "name": "Hợp Thịnh",
+      "type": "xa",
+      "slug": "hop-thinh",
+      "name_with_type": "Xã Hợp Thịnh",
+      "path": "Hợp Thịnh, Bắc Ninh",
+      "path_with_type": "Xã Hợp Thịnh, Thành phố Bắc Ninh",
+      "code": "07864",
+      "parent_code": "24"
+    },
+    {
+      "name": "Xuân Cẩm",
+      "type": "xa",
+      "slug": "xuan-cam",
+      "name_with_type": "Xã Xuân Cẩm",
+      "path": "Xuân Cẩm, Bắc Ninh",
+      "path_with_type": "Xã Xuân Cẩm, Thành phố Bắc Ninh",
+      "code": "07870",
+      "parent_code": "24"
+    },
+    {
+      "name": "Vũ Ninh",
+      "type": "phuong",
+      "slug": "vu-ninh",
+      "name_with_type": "Phường Vũ Ninh",
+      "path": "Vũ Ninh, Bắc Ninh",
+      "path_with_type": "Phường Vũ Ninh, Thành phố Bắc Ninh",
+      "code": "09169",
+      "parent_code": "24"
+    },
+    {
+      "name": "Kinh Bắc",
+      "type": "phuong",
+      "slug": "kinh-bac",
+      "name_with_type": "Phường Kinh Bắc",
+      "path": "Kinh Bắc, Bắc Ninh",
+      "path_with_type": "Phường Kinh Bắc, Thành phố Bắc Ninh",
+      "code": "09187",
+      "parent_code": "24"
+    },
+    {
+      "name": "Võ Cường",
+      "type": "phuong",
+      "slug": "vo-cuong",
+      "name_with_type": "Phường Võ Cường",
+      "path": "Võ Cường, Bắc Ninh",
+      "path_with_type": "Phường Võ Cường, Thành phố Bắc Ninh",
+      "code": "09190",
+      "parent_code": "24"
+    },
+    {
+      "name": "Yên Phong",
+      "type": "phuong",
+      "slug": "yen-phong",
+      "name_with_type": "Phường Yên Phong",
+      "path": "Yên Phong, Bắc Ninh",
+      "path_with_type": "Phường Yên Phong, Thành phố Bắc Ninh",
+      "code": "09193",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tam Giang",
+      "type": "xa",
+      "slug": "tam-giang",
+      "name_with_type": "Xã Tam Giang",
+      "path": "Tam Giang, Bắc Ninh",
+      "path_with_type": "Xã Tam Giang, Thành phố Bắc Ninh",
+      "code": "09202",
+      "parent_code": "24"
+    },
+    {
+      "name": "Yên Trung",
+      "type": "xa",
+      "slug": "yen-trung",
+      "name_with_type": "Xã Yên Trung",
+      "path": "Yên Trung, Bắc Ninh",
+      "path_with_type": "Xã Yên Trung, Thành phố Bắc Ninh",
+      "code": "09205",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tam Đa",
+      "type": "xa",
+      "slug": "tam-da",
+      "name_with_type": "Xã Tam Đa",
+      "path": "Tam Đa, Bắc Ninh",
+      "path_with_type": "Xã Tam Đa, Thành phố Bắc Ninh",
+      "code": "09208",
+      "parent_code": "24"
+    },
+    {
+      "name": "Văn Môn",
+      "type": "xa",
+      "slug": "van-mon",
+      "name_with_type": "Xã Văn Môn",
+      "path": "Văn Môn, Bắc Ninh",
+      "path_with_type": "Xã Văn Môn, Thành phố Bắc Ninh",
+      "code": "09238",
+      "parent_code": "24"
+    },
+    {
+      "name": "Quế Võ",
+      "type": "phuong",
+      "slug": "que-vo",
+      "name_with_type": "Phường Quế Võ",
+      "path": "Quế Võ, Bắc Ninh",
+      "path_with_type": "Phường Quế Võ, Thành phố Bắc Ninh",
+      "code": "09247",
+      "parent_code": "24"
+    },
+    {
+      "name": "Nhân Hòa",
+      "type": "phuong",
+      "slug": "nhan-hoa",
+      "name_with_type": "Phường Nhân Hòa",
+      "path": "Nhân Hòa, Bắc Ninh",
+      "path_with_type": "Phường Nhân Hòa, Thành phố Bắc Ninh",
+      "code": "09253",
+      "parent_code": "24"
+    },
+    {
+      "name": "Phương Liễu",
+      "type": "phuong",
+      "slug": "phuong-lieu",
+      "name_with_type": "Phường Phương Liễu",
+      "path": "Phương Liễu, Bắc Ninh",
+      "path_with_type": "Phường Phương Liễu, Thành phố Bắc Ninh",
+      "code": "09265",
+      "parent_code": "24"
+    },
+    {
+      "name": "Nam Sơn",
+      "type": "phuong",
+      "slug": "nam-son",
+      "name_with_type": "Phường Nam Sơn",
+      "path": "Nam Sơn, Bắc Ninh",
+      "path_with_type": "Phường Nam Sơn, Thành phố Bắc Ninh",
+      "code": "09286",
+      "parent_code": "24"
+    },
+    {
+      "name": "Phù Lãng",
+      "type": "phuong",
+      "slug": "phu-lang",
+      "name_with_type": "Phường Phù Lãng",
+      "path": "Phù Lãng, Bắc Ninh",
+      "path_with_type": "Phường Phù Lãng, Thành phố Bắc Ninh",
+      "code": "09292",
+      "parent_code": "24"
+    },
+    {
+      "name": "Bồng Lai",
+      "type": "phuong",
+      "slug": "bong-lai",
+      "name_with_type": "Phường Bồng Lai",
+      "path": "Bồng Lai, Bắc Ninh",
+      "path_with_type": "Phường Bồng Lai, Thành phố Bắc Ninh",
+      "code": "09295",
+      "parent_code": "24"
+    },
+    {
+      "name": "Đào Viên",
+      "type": "phuong",
+      "slug": "dao-vien",
+      "name_with_type": "Phường Đào Viên",
+      "path": "Đào Viên, Bắc Ninh",
+      "path_with_type": "Phường Đào Viên, Thành phố Bắc Ninh",
+      "code": "09301",
+      "parent_code": "24"
+    },
+    {
+      "name": "Chi Lăng",
+      "type": "phuong",
+      "slug": "chi-lang",
+      "name_with_type": "Phường Chi Lăng",
+      "path": "Chi Lăng, Bắc Ninh",
+      "path_with_type": "Phường Chi Lăng, Thành phố Bắc Ninh",
+      "code": "09313",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tiên Du",
+      "type": "phuong",
+      "slug": "tien-du",
+      "name_with_type": "Phường Tiên Du",
+      "path": "Tiên Du, Bắc Ninh",
+      "path_with_type": "Phường Tiên Du, Thành phố Bắc Ninh",
+      "code": "09319",
+      "parent_code": "24"
+    },
+    {
+      "name": "Hạp Lĩnh",
+      "type": "phuong",
+      "slug": "hap-linh",
+      "name_with_type": "Phường Hạp Lĩnh",
+      "path": "Hạp Lĩnh, Bắc Ninh",
+      "path_with_type": "Phường Hạp Lĩnh, Thành phố Bắc Ninh",
+      "code": "09325",
+      "parent_code": "24"
+    },
+    {
+      "name": "Liên Bão",
+      "type": "xa",
+      "slug": "lien-bao",
+      "name_with_type": "Xã Liên Bão",
+      "path": "Liên Bão, Bắc Ninh",
+      "path_with_type": "Xã Liên Bão, Thành phố Bắc Ninh",
+      "code": "09334",
+      "parent_code": "24"
+    },
+    {
+      "name": "Đại Đồng",
+      "type": "xa",
+      "slug": "dai-dong",
+      "name_with_type": "Xã Đại Đồng",
+      "path": "Đại Đồng, Bắc Ninh",
+      "path_with_type": "Xã Đại Đồng, Thành phố Bắc Ninh",
+      "code": "09340",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tân Chi",
+      "type": "xa",
+      "slug": "tan-chi",
+      "name_with_type": "Xã Tân Chi",
+      "path": "Tân Chi, Bắc Ninh",
+      "path_with_type": "Xã Tân Chi, Thành phố Bắc Ninh",
+      "code": "09343",
+      "parent_code": "24"
+    },
+    {
+      "name": "Phật Tích",
+      "type": "xa",
+      "slug": "phat-tich",
+      "name_with_type": "Xã Phật Tích",
+      "path": "Phật Tích, Bắc Ninh",
+      "path_with_type": "Xã Phật Tích, Thành phố Bắc Ninh",
+      "code": "09349",
+      "parent_code": "24"
+    },
+    {
+      "name": "Từ Sơn",
+      "type": "phuong",
+      "slug": "tu-son",
+      "name_with_type": "Phường Từ Sơn",
+      "path": "Từ Sơn, Bắc Ninh",
+      "path_with_type": "Phường Từ Sơn, Thành phố Bắc Ninh",
+      "code": "09367",
+      "parent_code": "24"
+    },
+    {
+      "name": "Tam Sơn",
+      "type": "phuong",
+      "slug": "tam-son",
+      "name_with_type": "Phường Tam Sơn",
+      "path": "Tam Sơn, Bắc Ninh",
+      "path_with_type": "Phường Tam Sơn, Thành phố Bắc Ninh",
+      "code": "09370",
+      "parent_code": "24"
+    },
+    {
+      "name": "Phù Khê",
+      "type": "phuong",
+      "slug": "phu-khe",
+      "name_with_type": "Phường Phù Khê",
+      "path": "Phù Khê, Bắc Ninh",
+      "path_with_type": "Phường Phù Khê, Thành phố Bắc Ninh",
+      "code": "09379",
+      "parent_code": "24"
+    },
+    {
+      "name": "Đồng Nguyên",
+      "type": "phuong",
+      "slug": "dong-nguyen",
+      "name_with_type": "Phường Đồng Nguyên",
+      "path": "Đồng Nguyên, Bắc Ninh",
+      "path_with_type": "Phường Đồng Nguyên, Thành phố Bắc Ninh",
+      "code": "09385",
+      "parent_code": "24"
+    },
+    {
+      "name": "Thuận Thành",
+      "type": "phuong",
+      "slug": "thuan-thanh",
+      "name_with_type": "Phường Thuận Thành",
+      "path": "Thuận Thành, Bắc Ninh",
+      "path_with_type": "Phường Thuận Thành, Thành phố Bắc Ninh",
+      "code": "09400",
+      "parent_code": "24"
+    },
+    {
+      "name": "Mão Điền",
+      "type": "phuong",
+      "slug": "mao-dien",
+      "name_with_type": "Phường Mão Điền",
+      "path": "Mão Điền, Bắc Ninh",
+      "path_with_type": "Phường Mão Điền, Thành phố Bắc Ninh",
+      "code": "09409",
+      "parent_code": "24"
+    },
+    {
+      "name": "Trí Quả",
+      "type": "phuong",
+      "slug": "tri-qua",
+      "name_with_type": "Phường Trí Quả",
+      "path": "Trí Quả, Bắc Ninh",
+      "path_with_type": "Phường Trí Quả, Thành phố Bắc Ninh",
+      "code": "09427",
+      "parent_code": "24"
+    },
+    {
+      "name": "Trạm Lộ",
+      "type": "phuong",
+      "slug": "tram-lo",
+      "name_with_type": "Phường Trạm Lộ",
+      "path": "Trạm Lộ, Bắc Ninh",
+      "path_with_type": "Phường Trạm Lộ, Thành phố Bắc Ninh",
+      "code": "09430",
+      "parent_code": "24"
+    },
+    {
+      "name": "Song Liễu",
+      "type": "phuong",
+      "slug": "song-lieu",
+      "name_with_type": "Phường Song Liễu",
+      "path": "Song Liễu, Bắc Ninh",
+      "path_with_type": "Phường Song Liễu, Thành phố Bắc Ninh",
+      "code": "09433",
+      "parent_code": "24"
+    },
+    {
+      "name": "Ninh Xá",
+      "type": "phuong",
+      "slug": "ninh-xa",
+      "name_with_type": "Phường Ninh Xá",
+      "path": "Ninh Xá, Bắc Ninh",
+      "path_with_type": "Phường Ninh Xá, Thành phố Bắc Ninh",
+      "code": "09445",
+      "parent_code": "24"
+    },
+    {
+      "name": "Gia Bình",
+      "type": "phuong",
+      "slug": "gia-binh",
+      "name_with_type": "Phường Gia Bình",
+      "path": "Gia Bình, Bắc Ninh",
+      "path_with_type": "Phường Gia Bình, Thành phố Bắc Ninh",
+      "code": "09454",
+      "parent_code": "24"
+    },
+    {
+      "name": "Cao Đức",
+      "type": "xa",
+      "slug": "cao-duc",
+      "name_with_type": "Xã Cao Đức",
+      "path": "Cao Đức, Bắc Ninh",
+      "path_with_type": "Xã Cao Đức, Thành phố Bắc Ninh",
+      "code": "09466",
+      "parent_code": "24"
+    },
+    {
+      "name": "Đại Lai",
+      "type": "xa",
+      "slug": "dai-lai",
+      "name_with_type": "Xã Đại Lai",
+      "path": "Đại Lai, Bắc Ninh",
+      "path_with_type": "Xã Đại Lai, Thành phố Bắc Ninh",
+      "code": "09469",
+      "parent_code": "24"
+    },
+    {
+      "name": "Nhân Thắng",
+      "type": "phuong",
+      "slug": "nhan-thang",
+      "name_with_type": "Phường Nhân Thắng",
+      "path": "Nhân Thắng, Bắc Ninh",
+      "path_with_type": "Phường Nhân Thắng, Thành phố Bắc Ninh",
+      "code": "09475",
+      "parent_code": "24"
+    },
+    {
+      "name": "Đông Cứu",
+      "type": "xa",
+      "slug": "dong-cuu",
+      "name_with_type": "Xã Đông Cứu",
+      "path": "Đông Cứu, Bắc Ninh",
+      "path_with_type": "Xã Đông Cứu, Thành phố Bắc Ninh",
+      "code": "09487",
+      "parent_code": "24"
+    },
+    {
+      "name": "Lương Tài",
+      "type": "phuong",
+      "slug": "luong-tai",
+      "name_with_type": "Phường Lương Tài",
+      "path": "Lương Tài, Bắc Ninh",
+      "path_with_type": "Phường Lương Tài, Thành phố Bắc Ninh",
+      "code": "09496",
+      "parent_code": "24"
+    },
+    {
+      "name": "Trung Kênh",
+      "type": "xa",
+      "slug": "trung-kenh",
+      "name_with_type": "Xã Trung Kênh",
+      "path": "Trung Kênh, Bắc Ninh",
+      "path_with_type": "Xã Trung Kênh, Thành phố Bắc Ninh",
+      "code": "09499",
+      "parent_code": "24"
+    },
+    {
+      "name": "Trung Chính",
+      "type": "xa",
+      "slug": "trung-chinh",
+      "name_with_type": "Xã Trung Chính",
+      "path": "Trung Chính, Bắc Ninh",
+      "path_with_type": "Xã Trung Chính, Thành phố Bắc Ninh",
+      "code": "09523",
+      "parent_code": "24"
+    },
+    {
+      "name": "Lâm Thao",
+      "type": "xa",
+      "slug": "lam-thao",
+      "name_with_type": "Xã Lâm Thao",
+      "path": "Lâm Thao, Bắc Ninh",
+      "path_with_type": "Xã Lâm Thao, Thành phố Bắc Ninh",
+      "code": "09529",
+      "parent_code": "24"
+    }
+  ],
+  "province": {
+    "name": "Bắc Ninh",
+    "slug": "bac-ninh",
+    "type": "thanh-pho",
+    "name_with_type": "Thành phố Bắc Ninh",
+    "code": "24"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #24"
+}

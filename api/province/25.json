@@ -1,0 +1,1493 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Tân Hòa",
+      "type": "phuong",
+      "slug": "tan-hoa",
+      "name_with_type": "Phường Tân Hòa",
+      "path": "Tân Hòa, Phú Thọ",
+      "path_with_type": "Phường Tân Hòa, Tỉnh Phú Thọ",
+      "code": "04792",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hòa Bình",
+      "type": "phuong",
+      "slug": "hoa-binh",
+      "name_with_type": "Phường Hòa Bình",
+      "path": "Hòa Bình, Phú Thọ",
+      "path_with_type": "Phường Hòa Bình, Tỉnh Phú Thọ",
+      "code": "04795",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thống Nhất",
+      "type": "phuong",
+      "slug": "thong-nhat",
+      "name_with_type": "Phường Thống Nhất",
+      "path": "Thống Nhất, Phú Thọ",
+      "path_with_type": "Phường Thống Nhất, Tỉnh Phú Thọ",
+      "code": "04828",
+      "parent_code": "25"
+    },
+    {
+      "name": "Đà Bắc",
+      "type": "xa",
+      "slug": "da-bac",
+      "name_with_type": "Xã Đà Bắc",
+      "path": "Đà Bắc, Phú Thọ",
+      "path_with_type": "Xã Đà Bắc, Tỉnh Phú Thọ",
+      "code": "04831",
+      "parent_code": "25"
+    },
+    {
+      "name": "Đức Nhàn",
+      "type": "xa",
+      "slug": "duc-nhan",
+      "name_with_type": "Xã Đức Nhàn",
+      "path": "Đức Nhàn, Phú Thọ",
+      "path_with_type": "Xã Đức Nhàn, Tỉnh Phú Thọ",
+      "code": "04846",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tân Pheo",
+      "type": "xa",
+      "slug": "tan-pheo",
+      "name_with_type": "Xã Tân Pheo",
+      "path": "Tân Pheo, Phú Thọ",
+      "path_with_type": "Xã Tân Pheo, Tỉnh Phú Thọ",
+      "code": "04849",
+      "parent_code": "25"
+    },
+    {
+      "name": "Quy Đức",
+      "type": "xa",
+      "slug": "quy-duc",
+      "name_with_type": "Xã Quy Đức",
+      "path": "Quy Đức, Phú Thọ",
+      "path_with_type": "Xã Quy Đức, Tỉnh Phú Thọ",
+      "code": "04873",
+      "parent_code": "25"
+    },
+    {
+      "name": "Cao Sơn",
+      "type": "xa",
+      "slug": "cao-son",
+      "name_with_type": "Xã Cao Sơn",
+      "path": "Cao Sơn, Phú Thọ",
+      "path_with_type": "Xã Cao Sơn, Tỉnh Phú Thọ",
+      "code": "04876",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tiền Phong",
+      "type": "xa",
+      "slug": "tien-phong",
+      "name_with_type": "Xã Tiền Phong",
+      "path": "Tiền Phong, Phú Thọ",
+      "path_with_type": "Xã Tiền Phong, Tỉnh Phú Thọ",
+      "code": "04891",
+      "parent_code": "25"
+    },
+    {
+      "name": "Kỳ Sơn",
+      "type": "phuong",
+      "slug": "ky-son",
+      "name_with_type": "Phường Kỳ Sơn",
+      "path": "Kỳ Sơn, Phú Thọ",
+      "path_with_type": "Phường Kỳ Sơn, Tỉnh Phú Thọ",
+      "code": "04894",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thịnh Minh",
+      "type": "xa",
+      "slug": "thinh-minh",
+      "name_with_type": "Xã Thịnh Minh",
+      "path": "Thịnh Minh, Phú Thọ",
+      "path_with_type": "Xã Thịnh Minh, Tỉnh Phú Thọ",
+      "code": "04897",
+      "parent_code": "25"
+    },
+    {
+      "name": "Lương Sơn",
+      "type": "xa",
+      "slug": "luong-son",
+      "name_with_type": "Xã Lương Sơn",
+      "path": "Lương Sơn, Phú Thọ",
+      "path_with_type": "Xã Lương Sơn, Tỉnh Phú Thọ",
+      "code": "04924",
+      "parent_code": "25"
+    },
+    {
+      "name": "Liên Sơn",
+      "type": "xa",
+      "slug": "lien-son",
+      "name_with_type": "Xã Liên Sơn",
+      "path": "Liên Sơn, Phú Thọ",
+      "path_with_type": "Xã Liên Sơn, Tỉnh Phú Thọ",
+      "code": "04960",
+      "parent_code": "25"
+    },
+    {
+      "name": "Kim Bôi",
+      "type": "xa",
+      "slug": "kim-boi",
+      "name_with_type": "Xã Kim Bôi",
+      "path": "Kim Bôi, Phú Thọ",
+      "path_with_type": "Xã Kim Bôi, Tỉnh Phú Thọ",
+      "code": "04978",
+      "parent_code": "25"
+    },
+    {
+      "name": "Nật Sơn",
+      "type": "xa",
+      "slug": "nat-son",
+      "name_with_type": "Xã Nật Sơn",
+      "path": "Nật Sơn, Phú Thọ",
+      "path_with_type": "Xã Nật Sơn, Tỉnh Phú Thọ",
+      "code": "04990",
+      "parent_code": "25"
+    },
+    {
+      "name": "Mường Động",
+      "type": "xa",
+      "slug": "muong-dong",
+      "name_with_type": "Xã Mường Động",
+      "path": "Mường Động, Phú Thọ",
+      "path_with_type": "Xã Mường Động, Tỉnh Phú Thọ",
+      "code": "05014",
+      "parent_code": "25"
+    },
+    {
+      "name": "Cao Dương",
+      "type": "xa",
+      "slug": "cao-duong",
+      "name_with_type": "Xã Cao Dương",
+      "path": "Cao Dương, Phú Thọ",
+      "path_with_type": "Xã Cao Dương, Tỉnh Phú Thọ",
+      "code": "05047",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hợp Kim",
+      "type": "xa",
+      "slug": "hop-kim",
+      "name_with_type": "Xã Hợp Kim",
+      "path": "Hợp Kim, Phú Thọ",
+      "path_with_type": "Xã Hợp Kim, Tỉnh Phú Thọ",
+      "code": "05068",
+      "parent_code": "25"
+    },
+    {
+      "name": "Dũng Tiến",
+      "type": "xa",
+      "slug": "dung-tien",
+      "name_with_type": "Xã Dũng Tiến",
+      "path": "Dũng Tiến, Phú Thọ",
+      "path_with_type": "Xã Dũng Tiến, Tỉnh Phú Thọ",
+      "code": "05086",
+      "parent_code": "25"
+    },
+    {
+      "name": "Cao Phong",
+      "type": "xa",
+      "slug": "cao-phong",
+      "name_with_type": "Xã Cao Phong",
+      "path": "Cao Phong, Phú Thọ",
+      "path_with_type": "Xã Cao Phong, Tỉnh Phú Thọ",
+      "code": "05089",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thung Nai",
+      "type": "xa",
+      "slug": "thung-nai",
+      "name_with_type": "Xã Thung Nai",
+      "path": "Thung Nai, Phú Thọ",
+      "path_with_type": "Xã Thung Nai, Tỉnh Phú Thọ",
+      "code": "05092",
+      "parent_code": "25"
+    },
+    {
+      "name": "Mường Thàng",
+      "type": "xa",
+      "slug": "muong-thang",
+      "name_with_type": "Xã Mường Thàng",
+      "path": "Mường Thàng, Phú Thọ",
+      "path_with_type": "Xã Mường Thàng, Tỉnh Phú Thọ",
+      "code": "05116",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tân Lạc",
+      "type": "xa",
+      "slug": "tan-lac",
+      "name_with_type": "Xã Tân Lạc",
+      "path": "Tân Lạc, Phú Thọ",
+      "path_with_type": "Xã Tân Lạc, Tỉnh Phú Thọ",
+      "code": "05128",
+      "parent_code": "25"
+    },
+    {
+      "name": "Mường Hoa",
+      "type": "xa",
+      "slug": "muong-hoa",
+      "name_with_type": "Xã Mường Hoa",
+      "path": "Mường Hoa, Phú Thọ",
+      "path_with_type": "Xã Mường Hoa, Tỉnh Phú Thọ",
+      "code": "05134",
+      "parent_code": "25"
+    },
+    {
+      "name": "Vân Sơn",
+      "type": "xa",
+      "slug": "van-son",
+      "name_with_type": "Xã Vân Sơn",
+      "path": "Vân Sơn, Phú Thọ",
+      "path_with_type": "Xã Vân Sơn, Tỉnh Phú Thọ",
+      "code": "05152",
+      "parent_code": "25"
+    },
+    {
+      "name": "Mường Bi",
+      "type": "xa",
+      "slug": "muong-bi",
+      "name_with_type": "Xã Mường Bi",
+      "path": "Mường Bi, Phú Thọ",
+      "path_with_type": "Xã Mường Bi, Tỉnh Phú Thọ",
+      "code": "05158",
+      "parent_code": "25"
+    },
+    {
+      "name": "Toàn Thắng",
+      "type": "xa",
+      "slug": "toan-thang",
+      "name_with_type": "Xã Toàn Thắng",
+      "path": "Toàn Thắng, Phú Thọ",
+      "path_with_type": "Xã Toàn Thắng, Tỉnh Phú Thọ",
+      "code": "05191",
+      "parent_code": "25"
+    },
+    {
+      "name": "Mai Châu",
+      "type": "xa",
+      "slug": "mai-chau",
+      "name_with_type": "Xã Mai Châu",
+      "path": "Mai Châu, Phú Thọ",
+      "path_with_type": "Xã Mai Châu, Tỉnh Phú Thọ",
+      "code": "05200",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tân Mai",
+      "type": "xa",
+      "slug": "tan-mai",
+      "name_with_type": "Xã Tân Mai",
+      "path": "Tân Mai, Phú Thọ",
+      "path_with_type": "Xã Tân Mai, Tỉnh Phú Thọ",
+      "code": "05206",
+      "parent_code": "25"
+    },
+    {
+      "name": "Pà Cò",
+      "type": "xa",
+      "slug": "pa-co",
+      "name_with_type": "Xã Pà Cò",
+      "path": "Pà Cò, Phú Thọ",
+      "path_with_type": "Xã Pà Cò, Tỉnh Phú Thọ",
+      "code": "05212",
+      "parent_code": "25"
+    },
+    {
+      "name": "Bao La",
+      "type": "xa",
+      "slug": "bao-la",
+      "name_with_type": "Xã Bao La",
+      "path": "Bao La, Phú Thọ",
+      "path_with_type": "Xã Bao La, Tỉnh Phú Thọ",
+      "code": "05245",
+      "parent_code": "25"
+    },
+    {
+      "name": "Mai Hạ",
+      "type": "xa",
+      "slug": "mai-ha",
+      "name_with_type": "Xã Mai Hạ",
+      "path": "Mai Hạ, Phú Thọ",
+      "path_with_type": "Xã Mai Hạ, Tỉnh Phú Thọ",
+      "code": "05251",
+      "parent_code": "25"
+    },
+    {
+      "name": "Lạc Sơn",
+      "type": "xa",
+      "slug": "lac-son",
+      "name_with_type": "Xã Lạc Sơn",
+      "path": "Lạc Sơn, Phú Thọ",
+      "path_with_type": "Xã Lạc Sơn, Tỉnh Phú Thọ",
+      "code": "05266",
+      "parent_code": "25"
+    },
+    {
+      "name": "Mường Vang",
+      "type": "xa",
+      "slug": "muong-vang",
+      "name_with_type": "Xã Mường Vang",
+      "path": "Mường Vang, Phú Thọ",
+      "path_with_type": "Xã Mường Vang, Tỉnh Phú Thọ",
+      "code": "05287",
+      "parent_code": "25"
+    },
+    {
+      "name": "Nhân Nghĩa",
+      "type": "xa",
+      "slug": "nhan-nghia",
+      "name_with_type": "Xã Nhân Nghĩa",
+      "path": "Nhân Nghĩa, Phú Thọ",
+      "path_with_type": "Xã Nhân Nghĩa, Tỉnh Phú Thọ",
+      "code": "05290",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thượng Cốc",
+      "type": "xa",
+      "slug": "thuong-coc",
+      "name_with_type": "Xã Thượng Cốc",
+      "path": "Thượng Cốc, Phú Thọ",
+      "path_with_type": "Xã Thượng Cốc, Tỉnh Phú Thọ",
+      "code": "05293",
+      "parent_code": "25"
+    },
+    {
+      "name": "Yên Phú",
+      "type": "xa",
+      "slug": "yen-phu",
+      "name_with_type": "Xã Yên Phú",
+      "path": "Yên Phú, Phú Thọ",
+      "path_with_type": "Xã Yên Phú, Tỉnh Phú Thọ",
+      "code": "05305",
+      "parent_code": "25"
+    },
+    {
+      "name": "Quyết Thắng",
+      "type": "xa",
+      "slug": "quyet-thang",
+      "name_with_type": "Xã Quyết Thắng",
+      "path": "Quyết Thắng, Phú Thọ",
+      "path_with_type": "Xã Quyết Thắng, Tỉnh Phú Thọ",
+      "code": "05323",
+      "parent_code": "25"
+    },
+    {
+      "name": "Ngọc Sơn",
+      "type": "xa",
+      "slug": "ngoc-son",
+      "name_with_type": "Xã Ngọc Sơn",
+      "path": "Ngọc Sơn, Phú Thọ",
+      "path_with_type": "Xã Ngọc Sơn, Tỉnh Phú Thọ",
+      "code": "05329",
+      "parent_code": "25"
+    },
+    {
+      "name": "Đại Đồng",
+      "type": "xa",
+      "slug": "dai-dong",
+      "name_with_type": "Xã Đại Đồng",
+      "path": "Đại Đồng, Phú Thọ",
+      "path_with_type": "Xã Đại Đồng, Tỉnh Phú Thọ",
+      "code": "05347",
+      "parent_code": "25"
+    },
+    {
+      "name": "Yên Thủy",
+      "type": "xa",
+      "slug": "yen-thuy",
+      "name_with_type": "Xã Yên Thủy",
+      "path": "Yên Thủy, Phú Thọ",
+      "path_with_type": "Xã Yên Thủy, Tỉnh Phú Thọ",
+      "code": "05353",
+      "parent_code": "25"
+    },
+    {
+      "name": "Lạc Lương",
+      "type": "xa",
+      "slug": "lac-luong",
+      "name_with_type": "Xã Lạc Lương",
+      "path": "Lạc Lương, Phú Thọ",
+      "path_with_type": "Xã Lạc Lương, Tỉnh Phú Thọ",
+      "code": "05362",
+      "parent_code": "25"
+    },
+    {
+      "name": "Yên Trị",
+      "type": "xa",
+      "slug": "yen-tri",
+      "name_with_type": "Xã Yên Trị",
+      "path": "Yên Trị, Phú Thọ",
+      "path_with_type": "Xã Yên Trị, Tỉnh Phú Thọ",
+      "code": "05386",
+      "parent_code": "25"
+    },
+    {
+      "name": "Lạc Thủy",
+      "type": "xa",
+      "slug": "lac-thuy",
+      "name_with_type": "Xã Lạc Thủy",
+      "path": "Lạc Thủy, Phú Thọ",
+      "path_with_type": "Xã Lạc Thủy, Tỉnh Phú Thọ",
+      "code": "05392",
+      "parent_code": "25"
+    },
+    {
+      "name": "An Nghĩa",
+      "type": "xa",
+      "slug": "an-nghia",
+      "name_with_type": "Xã An Nghĩa",
+      "path": "An Nghĩa, Phú Thọ",
+      "path_with_type": "Xã An Nghĩa, Tỉnh Phú Thọ",
+      "code": "05395",
+      "parent_code": "25"
+    },
+    {
+      "name": "An Bình",
+      "type": "xa",
+      "slug": "an-binh",
+      "name_with_type": "Xã An Bình",
+      "path": "An Bình, Phú Thọ",
+      "path_with_type": "Xã An Bình, Tỉnh Phú Thọ",
+      "code": "05425",
+      "parent_code": "25"
+    },
+    {
+      "name": "Nông Trang",
+      "type": "phuong",
+      "slug": "nong-trang",
+      "name_with_type": "Phường Nông Trang",
+      "path": "Nông Trang, Phú Thọ",
+      "path_with_type": "Phường Nông Trang, Tỉnh Phú Thọ",
+      "code": "07894",
+      "parent_code": "25"
+    },
+    {
+      "name": "Việt Trì",
+      "type": "phuong",
+      "slug": "viet-tri",
+      "name_with_type": "Phường Việt Trì",
+      "path": "Việt Trì, Phú Thọ",
+      "path_with_type": "Phường Việt Trì, Tỉnh Phú Thọ",
+      "code": "07900",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thanh Miếu",
+      "type": "phuong",
+      "slug": "thanh-mieu",
+      "name_with_type": "Phường Thanh Miếu",
+      "path": "Thanh Miếu, Phú Thọ",
+      "path_with_type": "Phường Thanh Miếu, Tỉnh Phú Thọ",
+      "code": "07909",
+      "parent_code": "25"
+    },
+    {
+      "name": "Vân Phú",
+      "type": "phuong",
+      "slug": "van-phu",
+      "name_with_type": "Phường Vân Phú",
+      "path": "Vân Phú, Phú Thọ",
+      "path_with_type": "Phường Vân Phú, Tỉnh Phú Thọ",
+      "code": "07918",
+      "parent_code": "25"
+    },
+    {
+      "name": "Phú Thọ",
+      "type": "phuong",
+      "slug": "phu-tho",
+      "name_with_type": "Phường Phú Thọ",
+      "path": "Phú Thọ, Phú Thọ",
+      "path_with_type": "Phường Phú Thọ, Tỉnh Phú Thọ",
+      "code": "07942",
+      "parent_code": "25"
+    },
+    {
+      "name": "Âu Cơ",
+      "type": "phuong",
+      "slug": "au-co",
+      "name_with_type": "Phường Âu Cơ",
+      "path": "Âu Cơ, Phú Thọ",
+      "path_with_type": "Phường Âu Cơ, Tỉnh Phú Thọ",
+      "code": "07948",
+      "parent_code": "25"
+    },
+    {
+      "name": "Phong Châu",
+      "type": "phuong",
+      "slug": "phong-chau",
+      "name_with_type": "Phường Phong Châu",
+      "path": "Phong Châu, Phú Thọ",
+      "path_with_type": "Phường Phong Châu, Tỉnh Phú Thọ",
+      "code": "07954",
+      "parent_code": "25"
+    },
+    {
+      "name": "Đoan Hùng",
+      "type": "xa",
+      "slug": "doan-hung",
+      "name_with_type": "Xã Đoan Hùng",
+      "path": "Đoan Hùng, Phú Thọ",
+      "path_with_type": "Xã Đoan Hùng, Tỉnh Phú Thọ",
+      "code": "07969",
+      "parent_code": "25"
+    },
+    {
+      "name": "Bằng Luân",
+      "type": "xa",
+      "slug": "bang-luan",
+      "name_with_type": "Xã Bằng Luân",
+      "path": "Bằng Luân, Phú Thọ",
+      "path_with_type": "Xã Bằng Luân, Tỉnh Phú Thọ",
+      "code": "07996",
+      "parent_code": "25"
+    },
+    {
+      "name": "Chí Đám",
+      "type": "xa",
+      "slug": "chi-dam",
+      "name_with_type": "Xã Chí Đám",
+      "path": "Chí Đám, Phú Thọ",
+      "path_with_type": "Xã Chí Đám, Tỉnh Phú Thọ",
+      "code": "07999",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tây Cốc",
+      "type": "xa",
+      "slug": "tay-coc",
+      "name_with_type": "Xã Tây Cốc",
+      "path": "Tây Cốc, Phú Thọ",
+      "path_with_type": "Xã Tây Cốc, Tỉnh Phú Thọ",
+      "code": "08023",
+      "parent_code": "25"
+    },
+    {
+      "name": "Chân Mộng",
+      "type": "xa",
+      "slug": "chan-mong",
+      "name_with_type": "Xã Chân Mộng",
+      "path": "Chân Mộng, Phú Thọ",
+      "path_with_type": "Xã Chân Mộng, Tỉnh Phú Thọ",
+      "code": "08038",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hạ Hòa",
+      "type": "xa",
+      "slug": "ha-hoa",
+      "name_with_type": "Xã Hạ Hòa",
+      "path": "Hạ Hòa, Phú Thọ",
+      "path_with_type": "Xã Hạ Hòa, Tỉnh Phú Thọ",
+      "code": "08053",
+      "parent_code": "25"
+    },
+    {
+      "name": "Đan Thượng",
+      "type": "xa",
+      "slug": "dan-thuong",
+      "name_with_type": "Xã Đan Thượng",
+      "path": "Đan Thượng, Phú Thọ",
+      "path_with_type": "Xã Đan Thượng, Tỉnh Phú Thọ",
+      "code": "08071",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hiền Lương",
+      "type": "xa",
+      "slug": "hien-luong",
+      "name_with_type": "Xã Hiền Lương",
+      "path": "Hiền Lương, Phú Thọ",
+      "path_with_type": "Xã Hiền Lương, Tỉnh Phú Thọ",
+      "code": "08110",
+      "parent_code": "25"
+    },
+    {
+      "name": "Yên Kỳ",
+      "type": "xa",
+      "slug": "yen-ky",
+      "name_with_type": "Xã Yên Kỳ",
+      "path": "Yên Kỳ, Phú Thọ",
+      "path_with_type": "Xã Yên Kỳ, Tỉnh Phú Thọ",
+      "code": "08113",
+      "parent_code": "25"
+    },
+    {
+      "name": "Văn Lang",
+      "type": "xa",
+      "slug": "van-lang",
+      "name_with_type": "Xã Văn Lang",
+      "path": "Văn Lang, Phú Thọ",
+      "path_with_type": "Xã Văn Lang, Tỉnh Phú Thọ",
+      "code": "08134",
+      "parent_code": "25"
+    },
+    {
+      "name": "Vĩnh Chân",
+      "type": "xa",
+      "slug": "vinh-chan",
+      "name_with_type": "Xã Vĩnh Chân",
+      "path": "Vĩnh Chân, Phú Thọ",
+      "path_with_type": "Xã Vĩnh Chân, Tỉnh Phú Thọ",
+      "code": "08143",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thanh Ba",
+      "type": "xa",
+      "slug": "thanh-ba",
+      "name_with_type": "Xã Thanh Ba",
+      "path": "Thanh Ba, Phú Thọ",
+      "path_with_type": "Xã Thanh Ba, Tỉnh Phú Thọ",
+      "code": "08152",
+      "parent_code": "25"
+    },
+    {
+      "name": "Quảng Yên",
+      "type": "xa",
+      "slug": "quang-yen",
+      "name_with_type": "Xã Quảng Yên",
+      "path": "Quảng Yên, Phú Thọ",
+      "path_with_type": "Xã Quảng Yên, Tỉnh Phú Thọ",
+      "code": "08173",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hoàng Cương",
+      "type": "xa",
+      "slug": "hoang-cuong",
+      "name_with_type": "Xã Hoàng Cương",
+      "path": "Hoàng Cương, Phú Thọ",
+      "path_with_type": "Xã Hoàng Cương, Tỉnh Phú Thọ",
+      "code": "08203",
+      "parent_code": "25"
+    },
+    {
+      "name": "Đông Thành",
+      "type": "xa",
+      "slug": "dong-thanh",
+      "name_with_type": "Xã Đông Thành",
+      "path": "Đông Thành, Phú Thọ",
+      "path_with_type": "Xã Đông Thành, Tỉnh Phú Thọ",
+      "code": "08209",
+      "parent_code": "25"
+    },
+    {
+      "name": "Chí Tiên",
+      "type": "xa",
+      "slug": "chi-tien",
+      "name_with_type": "Xã Chí Tiên",
+      "path": "Chí Tiên, Phú Thọ",
+      "path_with_type": "Xã Chí Tiên, Tỉnh Phú Thọ",
+      "code": "08218",
+      "parent_code": "25"
+    },
+    {
+      "name": "Liên Minh",
+      "type": "xa",
+      "slug": "lien-minh",
+      "name_with_type": "Xã Liên Minh",
+      "path": "Liên Minh, Phú Thọ",
+      "path_with_type": "Xã Liên Minh, Tỉnh Phú Thọ",
+      "code": "08227",
+      "parent_code": "25"
+    },
+    {
+      "name": "Phù Ninh",
+      "type": "xa",
+      "slug": "phu-ninh",
+      "name_with_type": "Xã Phù Ninh",
+      "path": "Phù Ninh, Phú Thọ",
+      "path_with_type": "Xã Phù Ninh, Tỉnh Phú Thọ",
+      "code": "08230",
+      "parent_code": "25"
+    },
+    {
+      "name": "Phú Mỹ",
+      "type": "xa",
+      "slug": "phu-my",
+      "name_with_type": "Xã Phú Mỹ",
+      "path": "Phú Mỹ, Phú Thọ",
+      "path_with_type": "Xã Phú Mỹ, Tỉnh Phú Thọ",
+      "code": "08236",
+      "parent_code": "25"
+    },
+    {
+      "name": "Trạm Thản",
+      "type": "xa",
+      "slug": "tram-than",
+      "name_with_type": "Xã Trạm Thản",
+      "path": "Trạm Thản, Phú Thọ",
+      "path_with_type": "Xã Trạm Thản, Tỉnh Phú Thọ",
+      "code": "08245",
+      "parent_code": "25"
+    },
+    {
+      "name": "Dân Chủ",
+      "type": "xa",
+      "slug": "dan-chu",
+      "name_with_type": "Xã Dân Chủ",
+      "path": "Dân Chủ, Phú Thọ",
+      "path_with_type": "Xã Dân Chủ, Tỉnh Phú Thọ",
+      "code": "08254",
+      "parent_code": "25"
+    },
+    {
+      "name": "Bình Phú",
+      "type": "xa",
+      "slug": "binh-phu",
+      "name_with_type": "Xã Bình Phú",
+      "path": "Bình Phú, Phú Thọ",
+      "path_with_type": "Xã Bình Phú, Tỉnh Phú Thọ",
+      "code": "08275",
+      "parent_code": "25"
+    },
+    {
+      "name": "Yên Lập",
+      "type": "xa",
+      "slug": "yen-lap",
+      "name_with_type": "Xã Yên Lập",
+      "path": "Yên Lập, Phú Thọ",
+      "path_with_type": "Xã Yên Lập, Tỉnh Phú Thọ",
+      "code": "08290",
+      "parent_code": "25"
+    },
+    {
+      "name": "Sơn Lương",
+      "type": "xa",
+      "slug": "son-luong",
+      "name_with_type": "Xã Sơn Lương",
+      "path": "Sơn Lương, Phú Thọ",
+      "path_with_type": "Xã Sơn Lương, Tỉnh Phú Thọ",
+      "code": "08296",
+      "parent_code": "25"
+    },
+    {
+      "name": "Xuân Viên",
+      "type": "xa",
+      "slug": "xuan-vien",
+      "name_with_type": "Xã Xuân Viên",
+      "path": "Xuân Viên, Phú Thọ",
+      "path_with_type": "Xã Xuân Viên, Tỉnh Phú Thọ",
+      "code": "08305",
+      "parent_code": "25"
+    },
+    {
+      "name": "Trung Sơn",
+      "type": "xa",
+      "slug": "trung-son",
+      "name_with_type": "Xã Trung Sơn",
+      "path": "Trung Sơn, Phú Thọ",
+      "path_with_type": "Xã Trung Sơn, Tỉnh Phú Thọ",
+      "code": "08311",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thượng Long",
+      "type": "xa",
+      "slug": "thuong-long",
+      "name_with_type": "Xã Thượng Long",
+      "path": "Thượng Long, Phú Thọ",
+      "path_with_type": "Xã Thượng Long, Tỉnh Phú Thọ",
+      "code": "08323",
+      "parent_code": "25"
+    },
+    {
+      "name": "Minh Hòa",
+      "type": "xa",
+      "slug": "minh-hoa",
+      "name_with_type": "Xã Minh Hòa",
+      "path": "Minh Hòa, Phú Thọ",
+      "path_with_type": "Xã Minh Hòa, Tỉnh Phú Thọ",
+      "code": "08338",
+      "parent_code": "25"
+    },
+    {
+      "name": "Cẩm Khê",
+      "type": "xa",
+      "slug": "cam-khe",
+      "name_with_type": "Xã Cẩm Khê",
+      "path": "Cẩm Khê, Phú Thọ",
+      "path_with_type": "Xã Cẩm Khê, Tỉnh Phú Thọ",
+      "code": "08341",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tiên Lương",
+      "type": "xa",
+      "slug": "tien-luong",
+      "name_with_type": "Xã Tiên Lương",
+      "path": "Tiên Lương, Phú Thọ",
+      "path_with_type": "Xã Tiên Lương, Tỉnh Phú Thọ",
+      "code": "08344",
+      "parent_code": "25"
+    },
+    {
+      "name": "Vân Bán",
+      "type": "xa",
+      "slug": "van-ban",
+      "name_with_type": "Xã Vân Bán",
+      "path": "Vân Bán, Phú Thọ",
+      "path_with_type": "Xã Vân Bán, Tỉnh Phú Thọ",
+      "code": "08377",
+      "parent_code": "25"
+    },
+    {
+      "name": "Phú Khê",
+      "type": "xa",
+      "slug": "phu-khe",
+      "name_with_type": "Xã Phú Khê",
+      "path": "Phú Khê, Phú Thọ",
+      "path_with_type": "Xã Phú Khê, Tỉnh Phú Thọ",
+      "code": "08398",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hùng Việt",
+      "type": "xa",
+      "slug": "hung-viet",
+      "name_with_type": "Xã Hùng Việt",
+      "path": "Hùng Việt, Phú Thọ",
+      "path_with_type": "Xã Hùng Việt, Tỉnh Phú Thọ",
+      "code": "08416",
+      "parent_code": "25"
+    },
+    {
+      "name": "Đồng Lương",
+      "type": "xa",
+      "slug": "dong-luong",
+      "name_with_type": "Xã Đồng Lương",
+      "path": "Đồng Lương, Phú Thọ",
+      "path_with_type": "Xã Đồng Lương, Tỉnh Phú Thọ",
+      "code": "08431",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tam Nông",
+      "type": "xa",
+      "slug": "tam-nong",
+      "name_with_type": "Xã Tam Nông",
+      "path": "Tam Nông, Phú Thọ",
+      "path_with_type": "Xã Tam Nông, Tỉnh Phú Thọ",
+      "code": "08434",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hiền Quan",
+      "type": "xa",
+      "slug": "hien-quan",
+      "name_with_type": "Xã Hiền Quan",
+      "path": "Hiền Quan, Phú Thọ",
+      "path_with_type": "Xã Hiền Quan, Tỉnh Phú Thọ",
+      "code": "08443",
+      "parent_code": "25"
+    },
+    {
+      "name": "Vạn Xuân",
+      "type": "xa",
+      "slug": "van-xuan",
+      "name_with_type": "Xã Vạn Xuân",
+      "path": "Vạn Xuân, Phú Thọ",
+      "path_with_type": "Xã Vạn Xuân, Tỉnh Phú Thọ",
+      "code": "08467",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thọ Văn",
+      "type": "xa",
+      "slug": "tho-van",
+      "name_with_type": "Xã Thọ Văn",
+      "path": "Thọ Văn, Phú Thọ",
+      "path_with_type": "Xã Thọ Văn, Tỉnh Phú Thọ",
+      "code": "08479",
+      "parent_code": "25"
+    },
+    {
+      "name": "Lâm Thao",
+      "type": "xa",
+      "slug": "lam-thao",
+      "name_with_type": "Xã Lâm Thao",
+      "path": "Lâm Thao, Phú Thọ",
+      "path_with_type": "Xã Lâm Thao, Tỉnh Phú Thọ",
+      "code": "08494",
+      "parent_code": "25"
+    },
+    {
+      "name": "Xuân Lũng",
+      "type": "xa",
+      "slug": "xuan-lung",
+      "name_with_type": "Xã Xuân Lũng",
+      "path": "Xuân Lũng, Phú Thọ",
+      "path_with_type": "Xã Xuân Lũng, Tỉnh Phú Thọ",
+      "code": "08500",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hy Cương",
+      "type": "xa",
+      "slug": "hy-cuong",
+      "name_with_type": "Xã Hy Cương",
+      "path": "Hy Cương, Phú Thọ",
+      "path_with_type": "Xã Hy Cương, Tỉnh Phú Thọ",
+      "code": "08515",
+      "parent_code": "25"
+    },
+    {
+      "name": "Phùng Nguyên",
+      "type": "xa",
+      "slug": "phung-nguyen",
+      "name_with_type": "Xã Phùng Nguyên",
+      "path": "Phùng Nguyên, Phú Thọ",
+      "path_with_type": "Xã Phùng Nguyên, Tỉnh Phú Thọ",
+      "code": "08521",
+      "parent_code": "25"
+    },
+    {
+      "name": "Bản Nguyên",
+      "type": "xa",
+      "slug": "ban-nguyen",
+      "name_with_type": "Xã Bản Nguyên",
+      "path": "Bản Nguyên, Phú Thọ",
+      "path_with_type": "Xã Bản Nguyên, Tỉnh Phú Thọ",
+      "code": "08527",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thanh Sơn",
+      "type": "xa",
+      "slug": "thanh-son",
+      "name_with_type": "Xã Thanh Sơn",
+      "path": "Thanh Sơn, Phú Thọ",
+      "path_with_type": "Xã Thanh Sơn, Tỉnh Phú Thọ",
+      "code": "08542",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thu Cúc",
+      "type": "xa",
+      "slug": "thu-cuc",
+      "name_with_type": "Xã Thu Cúc",
+      "path": "Thu Cúc, Phú Thọ",
+      "path_with_type": "Xã Thu Cúc, Tỉnh Phú Thọ",
+      "code": "08545",
+      "parent_code": "25"
+    },
+    {
+      "name": "Lai Đồng",
+      "type": "xa",
+      "slug": "lai-dong",
+      "name_with_type": "Xã Lai Đồng",
+      "path": "Lai Đồng, Phú Thọ",
+      "path_with_type": "Xã Lai Đồng, Tỉnh Phú Thọ",
+      "code": "08560",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tân Sơn",
+      "type": "xa",
+      "slug": "tan-son",
+      "name_with_type": "Xã Tân Sơn",
+      "path": "Tân Sơn, Phú Thọ",
+      "path_with_type": "Xã Tân Sơn, Tỉnh Phú Thọ",
+      "code": "08566",
+      "parent_code": "25"
+    },
+    {
+      "name": "Võ Miếu",
+      "type": "xa",
+      "slug": "vo-mieu",
+      "name_with_type": "Xã Võ Miếu",
+      "path": "Võ Miếu, Phú Thọ",
+      "path_with_type": "Xã Võ Miếu, Tỉnh Phú Thọ",
+      "code": "08584",
+      "parent_code": "25"
+    },
+    {
+      "name": "Xuân Đài",
+      "type": "xa",
+      "slug": "xuan-dai",
+      "name_with_type": "Xã Xuân Đài",
+      "path": "Xuân Đài, Phú Thọ",
+      "path_with_type": "Xã Xuân Đài, Tỉnh Phú Thọ",
+      "code": "08590",
+      "parent_code": "25"
+    },
+    {
+      "name": "Minh Đài",
+      "type": "xa",
+      "slug": "minh-dai",
+      "name_with_type": "Xã Minh Đài",
+      "path": "Minh Đài, Phú Thọ",
+      "path_with_type": "Xã Minh Đài, Tỉnh Phú Thọ",
+      "code": "08593",
+      "parent_code": "25"
+    },
+    {
+      "name": "Văn Miếu",
+      "type": "xa",
+      "slug": "van-mieu",
+      "name_with_type": "Xã Văn Miếu",
+      "path": "Văn Miếu, Phú Thọ",
+      "path_with_type": "Xã Văn Miếu, Tỉnh Phú Thọ",
+      "code": "08611",
+      "parent_code": "25"
+    },
+    {
+      "name": "Cự Đồng",
+      "type": "xa",
+      "slug": "cu-dong",
+      "name_with_type": "Xã Cự Đồng",
+      "path": "Cự Đồng, Phú Thọ",
+      "path_with_type": "Xã Cự Đồng, Tỉnh Phú Thọ",
+      "code": "08614",
+      "parent_code": "25"
+    },
+    {
+      "name": "Long Cốc",
+      "type": "xa",
+      "slug": "long-coc",
+      "name_with_type": "Xã Long Cốc",
+      "path": "Long Cốc, Phú Thọ",
+      "path_with_type": "Xã Long Cốc, Tỉnh Phú Thọ",
+      "code": "08620",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hương Cần",
+      "type": "xa",
+      "slug": "huong-can",
+      "name_with_type": "Xã Hương Cần",
+      "path": "Hương Cần, Phú Thọ",
+      "path_with_type": "Xã Hương Cần, Tỉnh Phú Thọ",
+      "code": "08632",
+      "parent_code": "25"
+    },
+    {
+      "name": "Khả Cửu",
+      "type": "xa",
+      "slug": "kha-cuu",
+      "name_with_type": "Xã Khả Cửu",
+      "path": "Khả Cửu, Phú Thọ",
+      "path_with_type": "Xã Khả Cửu, Tỉnh Phú Thọ",
+      "code": "08635",
+      "parent_code": "25"
+    },
+    {
+      "name": "Yên Sơn",
+      "type": "xa",
+      "slug": "yen-son",
+      "name_with_type": "Xã Yên Sơn",
+      "path": "Yên Sơn, Phú Thọ",
+      "path_with_type": "Xã Yên Sơn, Tỉnh Phú Thọ",
+      "code": "08656",
+      "parent_code": "25"
+    },
+    {
+      "name": "Đào Xá",
+      "type": "xa",
+      "slug": "dao-xa",
+      "name_with_type": "Xã Đào Xá",
+      "path": "Đào Xá, Phú Thọ",
+      "path_with_type": "Xã Đào Xá, Tỉnh Phú Thọ",
+      "code": "08662",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thanh Thủy",
+      "type": "xa",
+      "slug": "thanh-thuy",
+      "name_with_type": "Xã Thanh Thủy",
+      "path": "Thanh Thủy, Phú Thọ",
+      "path_with_type": "Xã Thanh Thủy, Tỉnh Phú Thọ",
+      "code": "08674",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tu Vũ",
+      "type": "xa",
+      "slug": "tu-vu",
+      "name_with_type": "Xã Tu Vũ",
+      "path": "Tu Vũ, Phú Thọ",
+      "path_with_type": "Xã Tu Vũ, Tỉnh Phú Thọ",
+      "code": "08686",
+      "parent_code": "25"
+    },
+    {
+      "name": "Vĩnh Yên",
+      "type": "phuong",
+      "slug": "vinh-yen",
+      "name_with_type": "Phường Vĩnh Yên",
+      "path": "Vĩnh Yên, Phú Thọ",
+      "path_with_type": "Phường Vĩnh Yên, Tỉnh Phú Thọ",
+      "code": "08707",
+      "parent_code": "25"
+    },
+    {
+      "name": "Vĩnh Phúc",
+      "type": "phuong",
+      "slug": "vinh-phuc",
+      "name_with_type": "Phường Vĩnh Phúc",
+      "path": "Vĩnh Phúc, Phú Thọ",
+      "path_with_type": "Phường Vĩnh Phúc, Tỉnh Phú Thọ",
+      "code": "08716",
+      "parent_code": "25"
+    },
+    {
+      "name": "Phúc Yên",
+      "type": "phuong",
+      "slug": "phuc-yen",
+      "name_with_type": "Phường Phúc Yên",
+      "path": "Phúc Yên, Phú Thọ",
+      "path_with_type": "Phường Phúc Yên, Tỉnh Phú Thọ",
+      "code": "08740",
+      "parent_code": "25"
+    },
+    {
+      "name": "Xuân Hòa",
+      "type": "phuong",
+      "slug": "xuan-hoa",
+      "name_with_type": "Phường Xuân Hòa",
+      "path": "Xuân Hòa, Phú Thọ",
+      "path_with_type": "Phường Xuân Hòa, Tỉnh Phú Thọ",
+      "code": "08746",
+      "parent_code": "25"
+    },
+    {
+      "name": "Lập Thạch",
+      "type": "xa",
+      "slug": "lap-thach",
+      "name_with_type": "Xã Lập Thạch",
+      "path": "Lập Thạch, Phú Thọ",
+      "path_with_type": "Xã Lập Thạch, Tỉnh Phú Thọ",
+      "code": "08761",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hợp Lý",
+      "type": "xa",
+      "slug": "hop-ly",
+      "name_with_type": "Xã Hợp Lý",
+      "path": "Hợp Lý, Phú Thọ",
+      "path_with_type": "Xã Hợp Lý, Tỉnh Phú Thọ",
+      "code": "08770",
+      "parent_code": "25"
+    },
+    {
+      "name": "Yên Lãng",
+      "type": "xa",
+      "slug": "yen-lang",
+      "name_with_type": "Xã Yên Lãng",
+      "path": "Yên Lãng, Phú Thọ",
+      "path_with_type": "Xã Yên Lãng, Tỉnh Phú Thọ",
+      "code": "08773",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hải Lựu",
+      "type": "xa",
+      "slug": "hai-luu",
+      "name_with_type": "Xã Hải Lựu",
+      "path": "Hải Lựu, Phú Thọ",
+      "path_with_type": "Xã Hải Lựu, Tỉnh Phú Thọ",
+      "code": "08782",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thái Hòa",
+      "type": "xa",
+      "slug": "thai-hoa",
+      "name_with_type": "Xã Thái Hòa",
+      "path": "Thái Hòa, Phú Thọ",
+      "path_with_type": "Xã Thái Hòa, Tỉnh Phú Thọ",
+      "code": "08788",
+      "parent_code": "25"
+    },
+    {
+      "name": "Liên Hòa",
+      "type": "xa",
+      "slug": "lien-hoa",
+      "name_with_type": "Xã Liên Hòa",
+      "path": "Liên Hòa, Phú Thọ",
+      "path_with_type": "Xã Liên Hòa, Tỉnh Phú Thọ",
+      "code": "08812",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tam Sơn",
+      "type": "xa",
+      "slug": "tam-son",
+      "name_with_type": "Xã Tam Sơn",
+      "path": "Tam Sơn, Phú Thọ",
+      "path_with_type": "Xã Tam Sơn, Tỉnh Phú Thọ",
+      "code": "08824",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tiên Lữ",
+      "type": "xa",
+      "slug": "tien-lu",
+      "name_with_type": "Xã Tiên Lữ",
+      "path": "Tiên Lữ, Phú Thọ",
+      "path_with_type": "Xã Tiên Lữ, Tỉnh Phú Thọ",
+      "code": "08842",
+      "parent_code": "25"
+    },
+    {
+      "name": "Sông Lô",
+      "type": "xa",
+      "slug": "song-lo",
+      "name_with_type": "Xã Sông Lô",
+      "path": "Sông Lô, Phú Thọ",
+      "path_with_type": "Xã Sông Lô, Tỉnh Phú Thọ",
+      "code": "08848",
+      "parent_code": "25"
+    },
+    {
+      "name": "Sơn Đông",
+      "type": "xa",
+      "slug": "son-dong",
+      "name_with_type": "Xã Sơn Đông",
+      "path": "Sơn Đông, Phú Thọ",
+      "path_with_type": "Xã Sơn Đông, Tỉnh Phú Thọ",
+      "code": "08866",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tam Dương",
+      "type": "xa",
+      "slug": "tam-duong",
+      "name_with_type": "Xã Tam Dương",
+      "path": "Tam Dương, Phú Thọ",
+      "path_with_type": "Xã Tam Dương, Tỉnh Phú Thọ",
+      "code": "08869",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tam Dương Bắc",
+      "type": "xa",
+      "slug": "tam-duong-bac",
+      "name_with_type": "Xã Tam Dương Bắc",
+      "path": "Tam Dương Bắc, Phú Thọ",
+      "path_with_type": "Xã Tam Dương Bắc, Tỉnh Phú Thọ",
+      "code": "08872",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hoàng An",
+      "type": "xa",
+      "slug": "hoang-an",
+      "name_with_type": "Xã Hoàng An",
+      "path": "Hoàng An, Phú Thọ",
+      "path_with_type": "Xã Hoàng An, Tỉnh Phú Thọ",
+      "code": "08896",
+      "parent_code": "25"
+    },
+    {
+      "name": "Hội Thịnh",
+      "type": "xa",
+      "slug": "hoi-thinh",
+      "name_with_type": "Xã Hội Thịnh",
+      "path": "Hội Thịnh, Phú Thọ",
+      "path_with_type": "Xã Hội Thịnh, Tỉnh Phú Thọ",
+      "code": "08905",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tam Đảo",
+      "type": "xa",
+      "slug": "tam-dao",
+      "name_with_type": "Xã Tam Đảo",
+      "path": "Tam Đảo, Phú Thọ",
+      "path_with_type": "Xã Tam Đảo, Tỉnh Phú Thọ",
+      "code": "08911",
+      "parent_code": "25"
+    },
+    {
+      "name": "Đạo Trù",
+      "type": "xa",
+      "slug": "dao-tru",
+      "name_with_type": "Xã Đạo Trù",
+      "path": "Đạo Trù, Phú Thọ",
+      "path_with_type": "Xã Đạo Trù, Tỉnh Phú Thọ",
+      "code": "08914",
+      "parent_code": "25"
+    },
+    {
+      "name": "Đại Đình",
+      "type": "xa",
+      "slug": "dai-dinh",
+      "name_with_type": "Xã Đại Đình",
+      "path": "Đại Đình, Phú Thọ",
+      "path_with_type": "Xã Đại Đình, Tỉnh Phú Thọ",
+      "code": "08923",
+      "parent_code": "25"
+    },
+    {
+      "name": "Bình Nguyên",
+      "type": "xa",
+      "slug": "binh-nguyen",
+      "name_with_type": "Xã Bình Nguyên",
+      "path": "Bình Nguyên, Phú Thọ",
+      "path_with_type": "Xã Bình Nguyên, Tỉnh Phú Thọ",
+      "code": "08935",
+      "parent_code": "25"
+    },
+    {
+      "name": "Bình Tuyền",
+      "type": "xa",
+      "slug": "binh-tuyen",
+      "name_with_type": "Xã Bình Tuyền",
+      "path": "Bình Tuyền, Phú Thọ",
+      "path_with_type": "Xã Bình Tuyền, Tỉnh Phú Thọ",
+      "code": "08944",
+      "parent_code": "25"
+    },
+    {
+      "name": "Bình Xuyên",
+      "type": "xa",
+      "slug": "binh-xuyen",
+      "name_with_type": "Xã Bình Xuyên",
+      "path": "Bình Xuyên, Phú Thọ",
+      "path_with_type": "Xã Bình Xuyên, Tỉnh Phú Thọ",
+      "code": "08950",
+      "parent_code": "25"
+    },
+    {
+      "name": "Xuân Lãng",
+      "type": "xa",
+      "slug": "xuan-lang",
+      "name_with_type": "Xã Xuân Lãng",
+      "path": "Xuân Lãng, Phú Thọ",
+      "path_with_type": "Xã Xuân Lãng, Tỉnh Phú Thọ",
+      "code": "08971",
+      "parent_code": "25"
+    },
+    {
+      "name": "Yên Lạc",
+      "type": "xa",
+      "slug": "yen-lac",
+      "name_with_type": "Xã Yên Lạc",
+      "path": "Yên Lạc, Phú Thọ",
+      "path_with_type": "Xã Yên Lạc, Tỉnh Phú Thọ",
+      "code": "09025",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tề Lỗ",
+      "type": "xa",
+      "slug": "te-lo",
+      "name_with_type": "Xã Tề Lỗ",
+      "path": "Tề Lỗ, Phú Thọ",
+      "path_with_type": "Xã Tề Lỗ, Tỉnh Phú Thọ",
+      "code": "09040",
+      "parent_code": "25"
+    },
+    {
+      "name": "Tam Hồng",
+      "type": "xa",
+      "slug": "tam-hong",
+      "name_with_type": "Xã Tam Hồng",
+      "path": "Tam Hồng, Phú Thọ",
+      "path_with_type": "Xã Tam Hồng, Tỉnh Phú Thọ",
+      "code": "09043",
+      "parent_code": "25"
+    },
+    {
+      "name": "Nguyệt Đức",
+      "type": "xa",
+      "slug": "nguyet-duc",
+      "name_with_type": "Xã Nguyệt Đức",
+      "path": "Nguyệt Đức, Phú Thọ",
+      "path_with_type": "Xã Nguyệt Đức, Tỉnh Phú Thọ",
+      "code": "09052",
+      "parent_code": "25"
+    },
+    {
+      "name": "Liên Châu",
+      "type": "xa",
+      "slug": "lien-chau",
+      "name_with_type": "Xã Liên Châu",
+      "path": "Liên Châu, Phú Thọ",
+      "path_with_type": "Xã Liên Châu, Tỉnh Phú Thọ",
+      "code": "09064",
+      "parent_code": "25"
+    },
+    {
+      "name": "Vĩnh Tường",
+      "type": "xa",
+      "slug": "vinh-tuong",
+      "name_with_type": "Xã Vĩnh Tường",
+      "path": "Vĩnh Tường, Phú Thọ",
+      "path_with_type": "Xã Vĩnh Tường, Tỉnh Phú Thọ",
+      "code": "09076",
+      "parent_code": "25"
+    },
+    {
+      "name": "Vĩnh An",
+      "type": "xa",
+      "slug": "vinh-an",
+      "name_with_type": "Xã Vĩnh An",
+      "path": "Vĩnh An, Phú Thọ",
+      "path_with_type": "Xã Vĩnh An, Tỉnh Phú Thọ",
+      "code": "09079",
+      "parent_code": "25"
+    },
+    {
+      "name": "Vĩnh Hưng",
+      "type": "xa",
+      "slug": "vinh-hung",
+      "name_with_type": "Xã Vĩnh Hưng",
+      "path": "Vĩnh Hưng, Phú Thọ",
+      "path_with_type": "Xã Vĩnh Hưng, Tỉnh Phú Thọ",
+      "code": "09100",
+      "parent_code": "25"
+    },
+    {
+      "name": "Vĩnh Thành",
+      "type": "xa",
+      "slug": "vinh-thanh",
+      "name_with_type": "Xã Vĩnh Thành",
+      "path": "Vĩnh Thành, Phú Thọ",
+      "path_with_type": "Xã Vĩnh Thành, Tỉnh Phú Thọ",
+      "code": "09106",
+      "parent_code": "25"
+    },
+    {
+      "name": "Thổ Tang",
+      "type": "xa",
+      "slug": "tho-tang",
+      "name_with_type": "Xã Thổ Tang",
+      "path": "Thổ Tang, Phú Thọ",
+      "path_with_type": "Xã Thổ Tang, Tỉnh Phú Thọ",
+      "code": "09112",
+      "parent_code": "25"
+    },
+    {
+      "name": "Vĩnh Phú",
+      "type": "xa",
+      "slug": "vinh-phu",
+      "name_with_type": "Xã Vĩnh Phú",
+      "path": "Vĩnh Phú, Phú Thọ",
+      "path_with_type": "Xã Vĩnh Phú, Tỉnh Phú Thọ",
+      "code": "09154",
+      "parent_code": "25"
+    }
+  ],
+  "province": {
+    "name": "Phú Thọ",
+    "slug": "phu-tho",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Phú Thọ",
+    "code": "25"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #25"
+}

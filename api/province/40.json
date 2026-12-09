@@ -1,0 +1,1313 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Thành Vinh",
+      "type": "phuong",
+      "slug": "thanh-vinh",
+      "name_with_type": "Phường Thành Vinh",
+      "path": "Thành Vinh, Nghệ An",
+      "path_with_type": "Phường Thành Vinh, Tỉnh Nghệ An",
+      "code": "16681",
+      "parent_code": "40"
+    },
+    {
+      "name": "Trường Vinh",
+      "type": "phuong",
+      "slug": "truong-vinh",
+      "name_with_type": "Phường Trường Vinh",
+      "path": "Trường Vinh, Nghệ An",
+      "path_with_type": "Phường Trường Vinh, Tỉnh Nghệ An",
+      "code": "16690",
+      "parent_code": "40"
+    },
+    {
+      "name": "Vinh Phú",
+      "type": "phuong",
+      "slug": "vinh-phu",
+      "name_with_type": "Phường Vinh Phú",
+      "path": "Vinh Phú, Nghệ An",
+      "path_with_type": "Phường Vinh Phú, Tỉnh Nghệ An",
+      "code": "16702",
+      "parent_code": "40"
+    },
+    {
+      "name": "Vinh Lộc",
+      "type": "phuong",
+      "slug": "vinh-loc",
+      "name_with_type": "Phường Vinh Lộc",
+      "path": "Vinh Lộc, Nghệ An",
+      "path_with_type": "Phường Vinh Lộc, Tỉnh Nghệ An",
+      "code": "16708",
+      "parent_code": "40"
+    },
+    {
+      "name": "Cửa Lò",
+      "type": "phuong",
+      "slug": "cua-lo",
+      "name_with_type": "Phường Cửa Lò",
+      "path": "Cửa Lò, Nghệ An",
+      "path_with_type": "Phường Cửa Lò, Tỉnh Nghệ An",
+      "code": "16732",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quế Phong",
+      "type": "xa",
+      "slug": "que-phong",
+      "name_with_type": "Xã Quế Phong",
+      "path": "Quế Phong, Nghệ An",
+      "path_with_type": "Xã Quế Phong, Tỉnh Nghệ An",
+      "code": "16738",
+      "parent_code": "40"
+    },
+    {
+      "name": "Thông Thụ",
+      "type": "xa",
+      "slug": "thong-thu",
+      "name_with_type": "Xã Thông Thụ",
+      "path": "Thông Thụ, Nghệ An",
+      "path_with_type": "Xã Thông Thụ, Tỉnh Nghệ An",
+      "code": "16744",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tiền Phong",
+      "type": "xa",
+      "slug": "tien-phong",
+      "name_with_type": "Xã Tiền Phong",
+      "path": "Tiền Phong, Nghệ An",
+      "path_with_type": "Xã Tiền Phong, Tỉnh Nghệ An",
+      "code": "16750",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tri Lễ",
+      "type": "xa",
+      "slug": "tri-le",
+      "name_with_type": "Xã Tri Lễ",
+      "path": "Tri Lễ, Nghệ An",
+      "path_with_type": "Xã Tri Lễ, Tỉnh Nghệ An",
+      "code": "16756",
+      "parent_code": "40"
+    },
+    {
+      "name": "Mường Quàng",
+      "type": "xa",
+      "slug": "muong-quang",
+      "name_with_type": "Xã Mường Quàng",
+      "path": "Mường Quàng, Nghệ An",
+      "path_with_type": "Xã Mường Quàng, Tỉnh Nghệ An",
+      "code": "16774",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quỳ Châu",
+      "type": "xa",
+      "slug": "quy-chau",
+      "name_with_type": "Xã Quỳ Châu",
+      "path": "Quỳ Châu, Nghệ An",
+      "path_with_type": "Xã Quỳ Châu, Tỉnh Nghệ An",
+      "code": "16777",
+      "parent_code": "40"
+    },
+    {
+      "name": "Châu Tiến",
+      "type": "xa",
+      "slug": "chau-tien",
+      "name_with_type": "Xã Châu Tiến",
+      "path": "Châu Tiến, Nghệ An",
+      "path_with_type": "Xã Châu Tiến, Tỉnh Nghệ An",
+      "code": "16792",
+      "parent_code": "40"
+    },
+    {
+      "name": "Hùng Chân",
+      "type": "xa",
+      "slug": "hung-chan",
+      "name_with_type": "Xã Hùng Chân",
+      "path": "Hùng Chân, Nghệ An",
+      "path_with_type": "Xã Hùng Chân, Tỉnh Nghệ An",
+      "code": "16801",
+      "parent_code": "40"
+    },
+    {
+      "name": "Châu Bình",
+      "type": "xa",
+      "slug": "chau-binh",
+      "name_with_type": "Xã Châu Bình",
+      "path": "Châu Bình, Nghệ An",
+      "path_with_type": "Xã Châu Bình, Tỉnh Nghệ An",
+      "code": "16804",
+      "parent_code": "40"
+    },
+    {
+      "name": "Mường Xén",
+      "type": "xa",
+      "slug": "muong-xen",
+      "name_with_type": "Xã Mường Xén",
+      "path": "Mường Xén, Nghệ An",
+      "path_with_type": "Xã Mường Xén, Tỉnh Nghệ An",
+      "code": "16813",
+      "parent_code": "40"
+    },
+    {
+      "name": "Mỹ Lý",
+      "type": "xa",
+      "slug": "my-ly",
+      "name_with_type": "Xã Mỹ Lý",
+      "path": "Mỹ Lý, Nghệ An",
+      "path_with_type": "Xã Mỹ Lý, Tỉnh Nghệ An",
+      "code": "16816",
+      "parent_code": "40"
+    },
+    {
+      "name": "Bắc Lý",
+      "type": "xa",
+      "slug": "bac-ly",
+      "name_with_type": "Xã Bắc Lý",
+      "path": "Bắc Lý, Nghệ An",
+      "path_with_type": "Xã Bắc Lý, Tỉnh Nghệ An",
+      "code": "16819",
+      "parent_code": "40"
+    },
+    {
+      "name": "Keng Đu",
+      "type": "xa",
+      "slug": "keng-du",
+      "name_with_type": "Xã Keng Đu",
+      "path": "Keng Đu, Nghệ An",
+      "path_with_type": "Xã Keng Đu, Tỉnh Nghệ An",
+      "code": "16822",
+      "parent_code": "40"
+    },
+    {
+      "name": "Huồi Tụ",
+      "type": "xa",
+      "slug": "huoi-tu",
+      "name_with_type": "Xã Huồi Tụ",
+      "path": "Huồi Tụ, Nghệ An",
+      "path_with_type": "Xã Huồi Tụ, Tỉnh Nghệ An",
+      "code": "16828",
+      "parent_code": "40"
+    },
+    {
+      "name": "Mường Lống",
+      "type": "xa",
+      "slug": "muong-long",
+      "name_with_type": "Xã Mường Lống",
+      "path": "Mường Lống, Nghệ An",
+      "path_with_type": "Xã Mường Lống, Tỉnh Nghệ An",
+      "code": "16831",
+      "parent_code": "40"
+    },
+    {
+      "name": "Na Loi",
+      "type": "xa",
+      "slug": "na-loi",
+      "name_with_type": "Xã Na Loi",
+      "path": "Na Loi, Nghệ An",
+      "path_with_type": "Xã Na Loi, Tỉnh Nghệ An",
+      "code": "16834",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nậm Cắn",
+      "type": "xa",
+      "slug": "nam-can",
+      "name_with_type": "Xã Nậm Cắn",
+      "path": "Nậm Cắn, Nghệ An",
+      "path_with_type": "Xã Nậm Cắn, Tỉnh Nghệ An",
+      "code": "16837",
+      "parent_code": "40"
+    },
+    {
+      "name": "Hữu Kiệm",
+      "type": "xa",
+      "slug": "huu-kiem",
+      "name_with_type": "Xã Hữu Kiệm",
+      "path": "Hữu Kiệm, Nghệ An",
+      "path_with_type": "Xã Hữu Kiệm, Tỉnh Nghệ An",
+      "code": "16849",
+      "parent_code": "40"
+    },
+    {
+      "name": "Chiêu Lưu",
+      "type": "xa",
+      "slug": "chieu-luu",
+      "name_with_type": "Xã Chiêu Lưu",
+      "path": "Chiêu Lưu, Nghệ An",
+      "path_with_type": "Xã Chiêu Lưu, Tỉnh Nghệ An",
+      "code": "16855",
+      "parent_code": "40"
+    },
+    {
+      "name": "Mường Típ",
+      "type": "xa",
+      "slug": "muong-tip",
+      "name_with_type": "Xã Mường Típ",
+      "path": "Mường Típ, Nghệ An",
+      "path_with_type": "Xã Mường Típ, Tỉnh Nghệ An",
+      "code": "16858",
+      "parent_code": "40"
+    },
+    {
+      "name": "Na Ngoi",
+      "type": "xa",
+      "slug": "na-ngoi",
+      "name_with_type": "Xã Na Ngoi",
+      "path": "Na Ngoi, Nghệ An",
+      "path_with_type": "Xã Na Ngoi, Tỉnh Nghệ An",
+      "code": "16870",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tương Dương",
+      "type": "xa",
+      "slug": "tuong-duong",
+      "name_with_type": "Xã Tương Dương",
+      "path": "Tương Dương, Nghệ An",
+      "path_with_type": "Xã Tương Dương, Tỉnh Nghệ An",
+      "code": "16876",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nhôn Mai",
+      "type": "xa",
+      "slug": "nhon-mai",
+      "name_with_type": "Xã Nhôn Mai",
+      "path": "Nhôn Mai, Nghệ An",
+      "path_with_type": "Xã Nhôn Mai, Tỉnh Nghệ An",
+      "code": "16882",
+      "parent_code": "40"
+    },
+    {
+      "name": "Hữu Khuông",
+      "type": "xa",
+      "slug": "huu-khuong",
+      "name_with_type": "Xã Hữu Khuông",
+      "path": "Hữu Khuông, Nghệ An",
+      "path_with_type": "Xã Hữu Khuông, Tỉnh Nghệ An",
+      "code": "16885",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nga My",
+      "type": "xa",
+      "slug": "nga-my",
+      "name_with_type": "Xã Nga My",
+      "path": "Nga My, Nghệ An",
+      "path_with_type": "Xã Nga My, Tỉnh Nghệ An",
+      "code": "16903",
+      "parent_code": "40"
+    },
+    {
+      "name": "Lượng Minh",
+      "type": "xa",
+      "slug": "luong-minh",
+      "name_with_type": "Xã Lượng Minh",
+      "path": "Lượng Minh, Nghệ An",
+      "path_with_type": "Xã Lượng Minh, Tỉnh Nghệ An",
+      "code": "16906",
+      "parent_code": "40"
+    },
+    {
+      "name": "Yên Hòa",
+      "type": "xa",
+      "slug": "yen-hoa",
+      "name_with_type": "Xã Yên Hòa",
+      "path": "Yên Hòa, Nghệ An",
+      "path_with_type": "Xã Yên Hòa, Tỉnh Nghệ An",
+      "code": "16909",
+      "parent_code": "40"
+    },
+    {
+      "name": "Yên Na",
+      "type": "xa",
+      "slug": "yen-na",
+      "name_with_type": "Xã Yên Na",
+      "path": "Yên Na, Nghệ An",
+      "path_with_type": "Xã Yên Na, Tỉnh Nghệ An",
+      "code": "16912",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tam Quang",
+      "type": "xa",
+      "slug": "tam-quang",
+      "name_with_type": "Xã Tam Quang",
+      "path": "Tam Quang, Nghệ An",
+      "path_with_type": "Xã Tam Quang, Tỉnh Nghệ An",
+      "code": "16933",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tam Thái",
+      "type": "xa",
+      "slug": "tam-thai",
+      "name_with_type": "Xã Tam Thái",
+      "path": "Tam Thái, Nghệ An",
+      "path_with_type": "Xã Tam Thái, Tỉnh Nghệ An",
+      "code": "16936",
+      "parent_code": "40"
+    },
+    {
+      "name": "Thái Hòa",
+      "type": "phuong",
+      "slug": "thai-hoa",
+      "name_with_type": "Phường Thái Hòa",
+      "path": "Thái Hòa, Nghệ An",
+      "path_with_type": "Phường Thái Hòa, Tỉnh Nghệ An",
+      "code": "16939",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nghĩa Đàn",
+      "type": "xa",
+      "slug": "nghia-dan",
+      "name_with_type": "Xã Nghĩa Đàn",
+      "path": "Nghĩa Đàn, Nghệ An",
+      "path_with_type": "Xã Nghĩa Đàn, Tỉnh Nghệ An",
+      "code": "16941",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nghĩa Lâm",
+      "type": "xa",
+      "slug": "nghia-lam",
+      "name_with_type": "Xã Nghĩa Lâm",
+      "path": "Nghĩa Lâm, Nghệ An",
+      "path_with_type": "Xã Nghĩa Lâm, Tỉnh Nghệ An",
+      "code": "16951",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nghĩa Thọ",
+      "type": "xa",
+      "slug": "nghia-tho",
+      "name_with_type": "Xã Nghĩa Thọ",
+      "path": "Nghĩa Thọ, Nghệ An",
+      "path_with_type": "Xã Nghĩa Thọ, Tỉnh Nghệ An",
+      "code": "16969",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nghĩa Hưng",
+      "type": "xa",
+      "slug": "nghia-hung",
+      "name_with_type": "Xã Nghĩa Hưng",
+      "path": "Nghĩa Hưng, Nghệ An",
+      "path_with_type": "Xã Nghĩa Hưng, Tỉnh Nghệ An",
+      "code": "16972",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nghĩa Mai",
+      "type": "xa",
+      "slug": "nghia-mai",
+      "name_with_type": "Xã Nghĩa Mai",
+      "path": "Nghĩa Mai, Nghệ An",
+      "path_with_type": "Xã Nghĩa Mai, Tỉnh Nghệ An",
+      "code": "16975",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tây Hiếu",
+      "type": "phuong",
+      "slug": "tay-hieu",
+      "name_with_type": "Phường Tây Hiếu",
+      "path": "Tây Hiếu, Nghệ An",
+      "path_with_type": "Phường Tây Hiếu, Tỉnh Nghệ An",
+      "code": "17011",
+      "parent_code": "40"
+    },
+    {
+      "name": "Đông Hiếu",
+      "type": "xa",
+      "slug": "dong-hieu",
+      "name_with_type": "Xã Đông Hiếu",
+      "path": "Đông Hiếu, Nghệ An",
+      "path_with_type": "Xã Đông Hiếu, Tỉnh Nghệ An",
+      "code": "17017",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nghĩa Lộc",
+      "type": "xa",
+      "slug": "nghia-loc",
+      "name_with_type": "Xã Nghĩa Lộc",
+      "path": "Nghĩa Lộc, Nghệ An",
+      "path_with_type": "Xã Nghĩa Lộc, Tỉnh Nghệ An",
+      "code": "17029",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nghĩa Khánh",
+      "type": "xa",
+      "slug": "nghia-khanh",
+      "name_with_type": "Xã Nghĩa Khánh",
+      "path": "Nghĩa Khánh, Nghệ An",
+      "path_with_type": "Xã Nghĩa Khánh, Tỉnh Nghệ An",
+      "code": "17032",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quỳ Hợp",
+      "type": "xa",
+      "slug": "quy-hop",
+      "name_with_type": "Xã Quỳ Hợp",
+      "path": "Quỳ Hợp, Nghệ An",
+      "path_with_type": "Xã Quỳ Hợp, Tỉnh Nghệ An",
+      "code": "17035",
+      "parent_code": "40"
+    },
+    {
+      "name": "Châu Hồng",
+      "type": "xa",
+      "slug": "chau-hong",
+      "name_with_type": "Xã Châu Hồng",
+      "path": "Châu Hồng, Nghệ An",
+      "path_with_type": "Xã Châu Hồng, Tỉnh Nghệ An",
+      "code": "17044",
+      "parent_code": "40"
+    },
+    {
+      "name": "Châu Lộc",
+      "type": "xa",
+      "slug": "chau-loc",
+      "name_with_type": "Xã Châu Lộc",
+      "path": "Châu Lộc, Nghệ An",
+      "path_with_type": "Xã Châu Lộc, Tỉnh Nghệ An",
+      "code": "17056",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tam Hợp",
+      "type": "xa",
+      "slug": "tam-hop",
+      "name_with_type": "Xã Tam Hợp",
+      "path": "Tam Hợp, Nghệ An",
+      "path_with_type": "Xã Tam Hợp, Tỉnh Nghệ An",
+      "code": "17059",
+      "parent_code": "40"
+    },
+    {
+      "name": "Minh Hợp",
+      "type": "xa",
+      "slug": "minh-hop",
+      "name_with_type": "Xã Minh Hợp",
+      "path": "Minh Hợp, Nghệ An",
+      "path_with_type": "Xã Minh Hợp, Tỉnh Nghệ An",
+      "code": "17071",
+      "parent_code": "40"
+    },
+    {
+      "name": "Mường Ham",
+      "type": "xa",
+      "slug": "muong-ham",
+      "name_with_type": "Xã Mường Ham",
+      "path": "Mường Ham, Nghệ An",
+      "path_with_type": "Xã Mường Ham, Tỉnh Nghệ An",
+      "code": "17077",
+      "parent_code": "40"
+    },
+    {
+      "name": "Mường Chọng",
+      "type": "xa",
+      "slug": "muong-chong",
+      "name_with_type": "Xã Mường Chọng",
+      "path": "Mường Chọng, Nghệ An",
+      "path_with_type": "Xã Mường Chọng, Tỉnh Nghệ An",
+      "code": "17089",
+      "parent_code": "40"
+    },
+    {
+      "name": "Hoàng Mai",
+      "type": "phuong",
+      "slug": "hoang-mai",
+      "name_with_type": "Phường Hoàng Mai",
+      "path": "Hoàng Mai, Nghệ An",
+      "path_with_type": "Phường Hoàng Mai, Tỉnh Nghệ An",
+      "code": "17110",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quỳnh Mai",
+      "type": "phuong",
+      "slug": "quynh-mai",
+      "name_with_type": "Phường Quỳnh Mai",
+      "path": "Quỳnh Mai, Nghệ An",
+      "path_with_type": "Phường Quỳnh Mai, Tỉnh Nghệ An",
+      "code": "17125",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tân Mai",
+      "type": "phuong",
+      "slug": "tan-mai",
+      "name_with_type": "Phường Tân Mai",
+      "path": "Tân Mai, Nghệ An",
+      "path_with_type": "Phường Tân Mai, Tỉnh Nghệ An",
+      "code": "17128",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quỳnh Văn",
+      "type": "xa",
+      "slug": "quynh-van",
+      "name_with_type": "Xã Quỳnh Văn",
+      "path": "Quỳnh Văn, Nghệ An",
+      "path_with_type": "Xã Quỳnh Văn, Tỉnh Nghệ An",
+      "code": "17143",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quỳnh Tam",
+      "type": "xa",
+      "slug": "quynh-tam",
+      "name_with_type": "Xã Quỳnh Tam",
+      "path": "Quỳnh Tam, Nghệ An",
+      "path_with_type": "Xã Quỳnh Tam, Tỉnh Nghệ An",
+      "code": "17149",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quỳnh Sơn",
+      "type": "xa",
+      "slug": "quynh-son",
+      "name_with_type": "Xã Quỳnh Sơn",
+      "path": "Quỳnh Sơn, Nghệ An",
+      "path_with_type": "Xã Quỳnh Sơn, Tỉnh Nghệ An",
+      "code": "17170",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quỳnh Anh",
+      "type": "xa",
+      "slug": "quynh-anh",
+      "name_with_type": "Xã Quỳnh Anh",
+      "path": "Quỳnh Anh, Nghệ An",
+      "path_with_type": "Xã Quỳnh Anh, Tỉnh Nghệ An",
+      "code": "17176",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quỳnh Lưu",
+      "type": "xa",
+      "slug": "quynh-luu",
+      "name_with_type": "Xã Quỳnh Lưu",
+      "path": "Quỳnh Lưu, Nghệ An",
+      "path_with_type": "Xã Quỳnh Lưu, Tỉnh Nghệ An",
+      "code": "17179",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quỳnh Phú",
+      "type": "xa",
+      "slug": "quynh-phu",
+      "name_with_type": "Xã Quỳnh Phú",
+      "path": "Quỳnh Phú, Nghệ An",
+      "path_with_type": "Xã Quỳnh Phú, Tỉnh Nghệ An",
+      "code": "17212",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quỳnh Thắng",
+      "type": "xa",
+      "slug": "quynh-thang",
+      "name_with_type": "Xã Quỳnh Thắng",
+      "path": "Quỳnh Thắng, Nghệ An",
+      "path_with_type": "Xã Quỳnh Thắng, Tỉnh Nghệ An",
+      "code": "17224",
+      "parent_code": "40"
+    },
+    {
+      "name": "Bình Chuẩn",
+      "type": "xa",
+      "slug": "binh-chuan",
+      "name_with_type": "Xã Bình Chuẩn",
+      "path": "Bình Chuẩn, Nghệ An",
+      "path_with_type": "Xã Bình Chuẩn, Tỉnh Nghệ An",
+      "code": "17230",
+      "parent_code": "40"
+    },
+    {
+      "name": "Mậu Thạch",
+      "type": "xa",
+      "slug": "mau-thach",
+      "name_with_type": "Xã Mậu Thạch",
+      "path": "Mậu Thạch, Nghệ An",
+      "path_with_type": "Xã Mậu Thạch, Tỉnh Nghệ An",
+      "code": "17239",
+      "parent_code": "40"
+    },
+    {
+      "name": "Cam Phục",
+      "type": "xa",
+      "slug": "cam-phuc",
+      "name_with_type": "Xã Cam Phục",
+      "path": "Cam Phục, Nghệ An",
+      "path_with_type": "Xã Cam Phục, Tỉnh Nghệ An",
+      "code": "17242",
+      "parent_code": "40"
+    },
+    {
+      "name": "Châu Khê",
+      "type": "xa",
+      "slug": "chau-khe",
+      "name_with_type": "Xã Châu Khê",
+      "path": "Châu Khê, Nghệ An",
+      "path_with_type": "Xã Châu Khê, Tỉnh Nghệ An",
+      "code": "17248",
+      "parent_code": "40"
+    },
+    {
+      "name": "Con Cuông",
+      "type": "xa",
+      "slug": "con-cuong",
+      "name_with_type": "Xã Con Cuông",
+      "path": "Con Cuông, Nghệ An",
+      "path_with_type": "Xã Con Cuông, Tỉnh Nghệ An",
+      "code": "17254",
+      "parent_code": "40"
+    },
+    {
+      "name": "Môn Sơn",
+      "type": "xa",
+      "slug": "mon-son",
+      "name_with_type": "Xã Môn Sơn",
+      "path": "Môn Sơn, Nghệ An",
+      "path_with_type": "Xã Môn Sơn, Tỉnh Nghệ An",
+      "code": "17263",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tân Kỳ",
+      "type": "xa",
+      "slug": "tan-ky",
+      "name_with_type": "Xã Tân Kỳ",
+      "path": "Tân Kỳ, Nghệ An",
+      "path_with_type": "Xã Tân Kỳ, Tỉnh Nghệ An",
+      "code": "17266",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tân Phú",
+      "type": "xa",
+      "slug": "tan-phu",
+      "name_with_type": "Xã Tân Phú",
+      "path": "Tân Phú, Nghệ An",
+      "path_with_type": "Xã Tân Phú, Tỉnh Nghệ An",
+      "code": "17272",
+      "parent_code": "40"
+    },
+    {
+      "name": "Giai Xuân",
+      "type": "xa",
+      "slug": "giai-xuan",
+      "name_with_type": "Xã Giai Xuân",
+      "path": "Giai Xuân, Nghệ An",
+      "path_with_type": "Xã Giai Xuân, Tỉnh Nghệ An",
+      "code": "17278",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nghĩa Đồng",
+      "type": "xa",
+      "slug": "nghia-dong",
+      "name_with_type": "Xã Nghĩa Đồng",
+      "path": "Nghĩa Đồng, Nghệ An",
+      "path_with_type": "Xã Nghĩa Đồng, Tỉnh Nghệ An",
+      "code": "17284",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tiên Đồng",
+      "type": "xa",
+      "slug": "tien-dong",
+      "name_with_type": "Xã Tiên Đồng",
+      "path": "Tiên Đồng, Nghệ An",
+      "path_with_type": "Xã Tiên Đồng, Tỉnh Nghệ An",
+      "code": "17287",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tân An",
+      "type": "xa",
+      "slug": "tan-an",
+      "name_with_type": "Xã Tân An",
+      "path": "Tân An, Nghệ An",
+      "path_with_type": "Xã Tân An, Tỉnh Nghệ An",
+      "code": "17305",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nghĩa Hành",
+      "type": "xa",
+      "slug": "nghia-hanh",
+      "name_with_type": "Xã Nghĩa Hành",
+      "path": "Nghĩa Hành, Nghệ An",
+      "path_with_type": "Xã Nghĩa Hành, Tỉnh Nghệ An",
+      "code": "17326",
+      "parent_code": "40"
+    },
+    {
+      "name": "Anh Sơn",
+      "type": "xa",
+      "slug": "anh-son",
+      "name_with_type": "Xã Anh Sơn",
+      "path": "Anh Sơn, Nghệ An",
+      "path_with_type": "Xã Anh Sơn, Tỉnh Nghệ An",
+      "code": "17329",
+      "parent_code": "40"
+    },
+    {
+      "name": "Thành Bình Thọ",
+      "type": "xa",
+      "slug": "thanh-binh-tho",
+      "name_with_type": "Xã Thành Bình Thọ",
+      "path": "Thành Bình Thọ, Nghệ An",
+      "path_with_type": "Xã Thành Bình Thọ, Tỉnh Nghệ An",
+      "code": "17335",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nhân Hòa",
+      "type": "xa",
+      "slug": "nhan-hoa",
+      "name_with_type": "Xã Nhân Hòa",
+      "path": "Nhân Hòa, Nghệ An",
+      "path_with_type": "Xã Nhân Hòa, Tỉnh Nghệ An",
+      "code": "17344",
+      "parent_code": "40"
+    },
+    {
+      "name": "Vĩnh Tường",
+      "type": "xa",
+      "slug": "vinh-tuong",
+      "name_with_type": "Xã Vĩnh Tường",
+      "path": "Vĩnh Tường, Nghệ An",
+      "path_with_type": "Xã Vĩnh Tường, Tỉnh Nghệ An",
+      "code": "17357",
+      "parent_code": "40"
+    },
+    {
+      "name": "Anh Sơn Đông",
+      "type": "xa",
+      "slug": "anh-son-dong",
+      "name_with_type": "Xã Anh Sơn Đông",
+      "path": "Anh Sơn Đông, Nghệ An",
+      "path_with_type": "Xã Anh Sơn Đông, Tỉnh Nghệ An",
+      "code": "17365",
+      "parent_code": "40"
+    },
+    {
+      "name": "Yên Xuân",
+      "type": "xa",
+      "slug": "yen-xuan",
+      "name_with_type": "Xã Yên Xuân",
+      "path": "Yên Xuân, Nghệ An",
+      "path_with_type": "Xã Yên Xuân, Tỉnh Nghệ An",
+      "code": "17380",
+      "parent_code": "40"
+    },
+    {
+      "name": "Hùng Châu",
+      "type": "xa",
+      "slug": "hung-chau",
+      "name_with_type": "Xã Hùng Châu",
+      "path": "Hùng Châu, Nghệ An",
+      "path_with_type": "Xã Hùng Châu, Tỉnh Nghệ An",
+      "code": "17395",
+      "parent_code": "40"
+    },
+    {
+      "name": "Đức Châu",
+      "type": "xa",
+      "slug": "duc-chau",
+      "name_with_type": "Xã Đức Châu",
+      "path": "Đức Châu, Nghệ An",
+      "path_with_type": "Xã Đức Châu, Tỉnh Nghệ An",
+      "code": "17416",
+      "parent_code": "40"
+    },
+    {
+      "name": "Hải Châu",
+      "type": "xa",
+      "slug": "hai-chau",
+      "name_with_type": "Xã Hải Châu",
+      "path": "Hải Châu, Nghệ An",
+      "path_with_type": "Xã Hải Châu, Tỉnh Nghệ An",
+      "code": "17419",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quảng Châu",
+      "type": "xa",
+      "slug": "quang-chau",
+      "name_with_type": "Xã Quảng Châu",
+      "path": "Quảng Châu, Nghệ An",
+      "path_with_type": "Xã Quảng Châu, Tỉnh Nghệ An",
+      "code": "17443",
+      "parent_code": "40"
+    },
+    {
+      "name": "Diễn Châu",
+      "type": "xa",
+      "slug": "dien-chau",
+      "name_with_type": "Xã Diễn Châu",
+      "path": "Diễn Châu, Nghệ An",
+      "path_with_type": "Xã Diễn Châu, Tỉnh Nghệ An",
+      "code": "17464",
+      "parent_code": "40"
+    },
+    {
+      "name": "Minh Châu",
+      "type": "xa",
+      "slug": "minh-chau",
+      "name_with_type": "Xã Minh Châu",
+      "path": "Minh Châu, Nghệ An",
+      "path_with_type": "Xã Minh Châu, Tỉnh Nghệ An",
+      "code": "17476",
+      "parent_code": "40"
+    },
+    {
+      "name": "An Châu",
+      "type": "xa",
+      "slug": "an-chau",
+      "name_with_type": "Xã An Châu",
+      "path": "An Châu, Nghệ An",
+      "path_with_type": "Xã An Châu, Tỉnh Nghệ An",
+      "code": "17479",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tân Châu",
+      "type": "xa",
+      "slug": "tan-chau",
+      "name_with_type": "Xã Tân Châu",
+      "path": "Tân Châu, Nghệ An",
+      "path_with_type": "Xã Tân Châu, Tỉnh Nghệ An",
+      "code": "17488",
+      "parent_code": "40"
+    },
+    {
+      "name": "Yên Thành",
+      "type": "xa",
+      "slug": "yen-thanh",
+      "name_with_type": "Xã Yên Thành",
+      "path": "Yên Thành, Nghệ An",
+      "path_with_type": "Xã Yên Thành, Tỉnh Nghệ An",
+      "code": "17506",
+      "parent_code": "40"
+    },
+    {
+      "name": "Bình Minh",
+      "type": "xa",
+      "slug": "binh-minh",
+      "name_with_type": "Xã Bình Minh",
+      "path": "Bình Minh, Nghệ An",
+      "path_with_type": "Xã Bình Minh, Tỉnh Nghệ An",
+      "code": "17515",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quang Đồng",
+      "type": "xa",
+      "slug": "quang-dong",
+      "name_with_type": "Xã Quang Đồng",
+      "path": "Quang Đồng, Nghệ An",
+      "path_with_type": "Xã Quang Đồng, Tỉnh Nghệ An",
+      "code": "17521",
+      "parent_code": "40"
+    },
+    {
+      "name": "Giai Lạc",
+      "type": "xa",
+      "slug": "giai-lac",
+      "name_with_type": "Xã Giai Lạc",
+      "path": "Giai Lạc, Nghệ An",
+      "path_with_type": "Xã Giai Lạc, Tỉnh Nghệ An",
+      "code": "17524",
+      "parent_code": "40"
+    },
+    {
+      "name": "Đông Thành",
+      "type": "xa",
+      "slug": "dong-thanh",
+      "name_with_type": "Xã Đông Thành",
+      "path": "Đông Thành, Nghệ An",
+      "path_with_type": "Xã Đông Thành, Tỉnh Nghệ An",
+      "code": "17530",
+      "parent_code": "40"
+    },
+    {
+      "name": "Vân Du",
+      "type": "xa",
+      "slug": "van-du",
+      "name_with_type": "Xã Vân Du",
+      "path": "Vân Du, Nghệ An",
+      "path_with_type": "Xã Vân Du, Tỉnh Nghệ An",
+      "code": "17560",
+      "parent_code": "40"
+    },
+    {
+      "name": "Quan Thành",
+      "type": "xa",
+      "slug": "quan-thanh",
+      "name_with_type": "Xã Quan Thành",
+      "path": "Quan Thành, Nghệ An",
+      "path_with_type": "Xã Quan Thành, Tỉnh Nghệ An",
+      "code": "17569",
+      "parent_code": "40"
+    },
+    {
+      "name": "Hợp Minh",
+      "type": "xa",
+      "slug": "hop-minh",
+      "name_with_type": "Xã Hợp Minh",
+      "path": "Hợp Minh, Nghệ An",
+      "path_with_type": "Xã Hợp Minh, Tỉnh Nghệ An",
+      "code": "17605",
+      "parent_code": "40"
+    },
+    {
+      "name": "Vân Tụ",
+      "type": "xa",
+      "slug": "van-tu",
+      "name_with_type": "Xã Vân Tụ",
+      "path": "Vân Tụ, Nghệ An",
+      "path_with_type": "Xã Vân Tụ, Tỉnh Nghệ An",
+      "code": "17611",
+      "parent_code": "40"
+    },
+    {
+      "name": "Bạch Ngọc",
+      "type": "xa",
+      "slug": "bach-ngoc",
+      "name_with_type": "Xã Bạch Ngọc",
+      "path": "Bạch Ngọc, Nghệ An",
+      "path_with_type": "Xã Bạch Ngọc, Tỉnh Nghệ An",
+      "code": "17623",
+      "parent_code": "40"
+    },
+    {
+      "name": "Lương Sơn",
+      "type": "xa",
+      "slug": "luong-son",
+      "name_with_type": "Xã Lương Sơn",
+      "path": "Lương Sơn, Nghệ An",
+      "path_with_type": "Xã Lương Sơn, Tỉnh Nghệ An",
+      "code": "17641",
+      "parent_code": "40"
+    },
+    {
+      "name": "Đô Lương",
+      "type": "xa",
+      "slug": "do-luong",
+      "name_with_type": "Xã Đô Lương",
+      "path": "Đô Lương, Nghệ An",
+      "path_with_type": "Xã Đô Lương, Tỉnh Nghệ An",
+      "code": "17662",
+      "parent_code": "40"
+    },
+    {
+      "name": "Văn Hiến",
+      "type": "xa",
+      "slug": "van-hien",
+      "name_with_type": "Xã Văn Hiến",
+      "path": "Văn Hiến, Nghệ An",
+      "path_with_type": "Xã Văn Hiến, Tỉnh Nghệ An",
+      "code": "17677",
+      "parent_code": "40"
+    },
+    {
+      "name": "Thuần Trung",
+      "type": "xa",
+      "slug": "thuan-trung",
+      "name_with_type": "Xã Thuần Trung",
+      "path": "Thuần Trung, Nghệ An",
+      "path_with_type": "Xã Thuần Trung, Tỉnh Nghệ An",
+      "code": "17689",
+      "parent_code": "40"
+    },
+    {
+      "name": "Bạch Hà",
+      "type": "xa",
+      "slug": "bach-ha",
+      "name_with_type": "Xã Bạch Hà",
+      "path": "Bạch Hà, Nghệ An",
+      "path_with_type": "Xã Bạch Hà, Tỉnh Nghệ An",
+      "code": "17707",
+      "parent_code": "40"
+    },
+    {
+      "name": "Đại Đồng",
+      "type": "xa",
+      "slug": "dai-dong",
+      "name_with_type": "Xã Đại Đồng",
+      "path": "Đại Đồng, Nghệ An",
+      "path_with_type": "Xã Đại Đồng, Tỉnh Nghệ An",
+      "code": "17713",
+      "parent_code": "40"
+    },
+    {
+      "name": "Hạnh Lâm",
+      "type": "xa",
+      "slug": "hanh-lam",
+      "name_with_type": "Xã Hạnh Lâm",
+      "path": "Hạnh Lâm, Nghệ An",
+      "path_with_type": "Xã Hạnh Lâm, Tỉnh Nghệ An",
+      "code": "17722",
+      "parent_code": "40"
+    },
+    {
+      "name": "Cát Ngạn",
+      "type": "xa",
+      "slug": "cat-ngan",
+      "name_with_type": "Xã Cát Ngạn",
+      "path": "Cát Ngạn, Nghệ An",
+      "path_with_type": "Xã Cát Ngạn, Tỉnh Nghệ An",
+      "code": "17728",
+      "parent_code": "40"
+    },
+    {
+      "name": "Tam Đồng",
+      "type": "xa",
+      "slug": "tam-dong",
+      "name_with_type": "Xã Tam Đồng",
+      "path": "Tam Đồng, Nghệ An",
+      "path_with_type": "Xã Tam Đồng, Tỉnh Nghệ An",
+      "code": "17743",
+      "parent_code": "40"
+    },
+    {
+      "name": "Sơn Lâm",
+      "type": "xa",
+      "slug": "son-lam",
+      "name_with_type": "Xã Sơn Lâm",
+      "path": "Sơn Lâm, Nghệ An",
+      "path_with_type": "Xã Sơn Lâm, Tỉnh Nghệ An",
+      "code": "17759",
+      "parent_code": "40"
+    },
+    {
+      "name": "Hoa Quân",
+      "type": "xa",
+      "slug": "hoa-quan",
+      "name_with_type": "Xã Hoa Quân",
+      "path": "Hoa Quân, Nghệ An",
+      "path_with_type": "Xã Hoa Quân, Tỉnh Nghệ An",
+      "code": "17770",
+      "parent_code": "40"
+    },
+    {
+      "name": "Xuân Lâm",
+      "type": "xa",
+      "slug": "xuan-lam",
+      "name_with_type": "Xã Xuân Lâm",
+      "path": "Xuân Lâm, Nghệ An",
+      "path_with_type": "Xã Xuân Lâm, Tỉnh Nghệ An",
+      "code": "17779",
+      "parent_code": "40"
+    },
+    {
+      "name": "Kim Bảng",
+      "type": "xa",
+      "slug": "kim-bang",
+      "name_with_type": "Xã Kim Bảng",
+      "path": "Kim Bảng, Nghệ An",
+      "path_with_type": "Xã Kim Bảng, Tỉnh Nghệ An",
+      "code": "17791",
+      "parent_code": "40"
+    },
+    {
+      "name": "Bích Hào",
+      "type": "xa",
+      "slug": "bich-hao",
+      "name_with_type": "Xã Bích Hào",
+      "path": "Bích Hào, Nghệ An",
+      "path_with_type": "Xã Bích Hào, Tỉnh Nghệ An",
+      "code": "17818",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nghi Lộc",
+      "type": "xa",
+      "slug": "nghi-loc",
+      "name_with_type": "Xã Nghi Lộc",
+      "path": "Nghi Lộc, Nghệ An",
+      "path_with_type": "Xã Nghi Lộc, Tỉnh Nghệ An",
+      "code": "17827",
+      "parent_code": "40"
+    },
+    {
+      "name": "Hải Lộc",
+      "type": "xa",
+      "slug": "hai-loc",
+      "name_with_type": "Xã Hải Lộc",
+      "path": "Hải Lộc, Nghệ An",
+      "path_with_type": "Xã Hải Lộc, Tỉnh Nghệ An",
+      "code": "17833",
+      "parent_code": "40"
+    },
+    {
+      "name": "Thần Lĩnh",
+      "type": "xa",
+      "slug": "than-linh",
+      "name_with_type": "Xã Thần Lĩnh",
+      "path": "Thần Lĩnh, Nghệ An",
+      "path_with_type": "Xã Thần Lĩnh, Tỉnh Nghệ An",
+      "code": "17842",
+      "parent_code": "40"
+    },
+    {
+      "name": "Văn Kiều",
+      "type": "xa",
+      "slug": "van-kieu",
+      "name_with_type": "Xã Văn Kiều",
+      "path": "Văn Kiều, Nghệ An",
+      "path_with_type": "Xã Văn Kiều, Tỉnh Nghệ An",
+      "code": "17854",
+      "parent_code": "40"
+    },
+    {
+      "name": "Phúc Lộc",
+      "type": "xa",
+      "slug": "phuc-loc",
+      "name_with_type": "Xã Phúc Lộc",
+      "path": "Phúc Lộc, Nghệ An",
+      "path_with_type": "Xã Phúc Lộc, Tỉnh Nghệ An",
+      "code": "17857",
+      "parent_code": "40"
+    },
+    {
+      "name": "Trung Lộc",
+      "type": "xa",
+      "slug": "trung-loc",
+      "name_with_type": "Xã Trung Lộc",
+      "path": "Trung Lộc, Nghệ An",
+      "path_with_type": "Xã Trung Lộc, Tỉnh Nghệ An",
+      "code": "17866",
+      "parent_code": "40"
+    },
+    {
+      "name": "Đông Lộc",
+      "type": "xa",
+      "slug": "dong-loc",
+      "name_with_type": "Xã Đông Lộc",
+      "path": "Đông Lộc, Nghệ An",
+      "path_with_type": "Xã Đông Lộc, Tỉnh Nghệ An",
+      "code": "17878",
+      "parent_code": "40"
+    },
+    {
+      "name": "Vinh Hưng",
+      "type": "phuong",
+      "slug": "vinh-hung",
+      "name_with_type": "Phường Vinh Hưng",
+      "path": "Vinh Hưng, Nghệ An",
+      "path_with_type": "Phường Vinh Hưng, Tỉnh Nghệ An",
+      "code": "17920",
+      "parent_code": "40"
+    },
+    {
+      "name": "Nam Đàn",
+      "type": "xa",
+      "slug": "nam-dan",
+      "name_with_type": "Xã Nam Đàn",
+      "path": "Nam Đàn, Nghệ An",
+      "path_with_type": "Xã Nam Đàn, Tỉnh Nghệ An",
+      "code": "17935",
+      "parent_code": "40"
+    },
+    {
+      "name": "Đại Huệ",
+      "type": "xa",
+      "slug": "dai-hue",
+      "name_with_type": "Xã Đại Huệ",
+      "path": "Đại Huệ, Nghệ An",
+      "path_with_type": "Xã Đại Huệ, Tỉnh Nghệ An",
+      "code": "17944",
+      "parent_code": "40"
+    },
+    {
+      "name": "Vạn An",
+      "type": "xa",
+      "slug": "van-an",
+      "name_with_type": "Xã Vạn An",
+      "path": "Vạn An, Nghệ An",
+      "path_with_type": "Xã Vạn An, Tỉnh Nghệ An",
+      "code": "17950",
+      "parent_code": "40"
+    },
+    {
+      "name": "Kim Liên",
+      "type": "xa",
+      "slug": "kim-lien",
+      "name_with_type": "Xã Kim Liên",
+      "path": "Kim Liên, Nghệ An",
+      "path_with_type": "Xã Kim Liên, Tỉnh Nghệ An",
+      "code": "17971",
+      "parent_code": "40"
+    },
+    {
+      "name": "Thiên Nhẫn",
+      "type": "xa",
+      "slug": "thien-nhan",
+      "name_with_type": "Xã Thiên Nhẫn",
+      "path": "Thiên Nhẫn, Nghệ An",
+      "path_with_type": "Xã Thiên Nhẫn, Tỉnh Nghệ An",
+      "code": "17989",
+      "parent_code": "40"
+    },
+    {
+      "name": "Hưng Nguyên",
+      "type": "xa",
+      "slug": "hung-nguyen",
+      "name_with_type": "Xã Hưng Nguyên",
+      "path": "Hưng Nguyên, Nghệ An",
+      "path_with_type": "Xã Hưng Nguyên, Tỉnh Nghệ An",
+      "code": "18001",
+      "parent_code": "40"
+    },
+    {
+      "name": "Yên Trung",
+      "type": "xa",
+      "slug": "yen-trung",
+      "name_with_type": "Xã Yên Trung",
+      "path": "Yên Trung, Nghệ An",
+      "path_with_type": "Xã Yên Trung, Tỉnh Nghệ An",
+      "code": "18007",
+      "parent_code": "40"
+    },
+    {
+      "name": "Hưng Nguyên Nam",
+      "type": "xa",
+      "slug": "hung-nguyen-nam",
+      "name_with_type": "Xã Hưng Nguyên Nam",
+      "path": "Hưng Nguyên Nam, Nghệ An",
+      "path_with_type": "Xã Hưng Nguyên Nam, Tỉnh Nghệ An",
+      "code": "18028",
+      "parent_code": "40"
+    },
+    {
+      "name": "Lam Thành",
+      "type": "xa",
+      "slug": "lam-thanh",
+      "name_with_type": "Xã Lam Thành",
+      "path": "Lam Thành, Nghệ An",
+      "path_with_type": "Xã Lam Thành, Tỉnh Nghệ An",
+      "code": "18040",
+      "parent_code": "40"
+    }
+  ],
+  "province": {
+    "name": "Nghệ An",
+    "slug": "nghe-an",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Nghệ An",
+    "code": "40"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #40"
+}

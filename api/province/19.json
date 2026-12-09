@@ -1,0 +1,933 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Đức Xuân",
+      "type": "phuong",
+      "slug": "duc-xuan",
+      "name_with_type": "Phường Đức Xuân",
+      "path": "Đức Xuân, Thái Nguyên",
+      "path_with_type": "Phường Đức Xuân, Tỉnh Thái Nguyên",
+      "code": "01840",
+      "parent_code": "19"
+    },
+    {
+      "name": "Bắc Kạn",
+      "type": "phuong",
+      "slug": "bac-kan",
+      "name_with_type": "Phường Bắc Kạn",
+      "path": "Bắc Kạn, Thái Nguyên",
+      "path_with_type": "Phường Bắc Kạn, Tỉnh Thái Nguyên",
+      "code": "01843",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phong Quang",
+      "type": "xa",
+      "slug": "phong-quang",
+      "name_with_type": "Xã Phong Quang",
+      "path": "Phong Quang, Thái Nguyên",
+      "path_with_type": "Xã Phong Quang, Tỉnh Thái Nguyên",
+      "code": "01849",
+      "parent_code": "19"
+    },
+    {
+      "name": "Bằng Thành",
+      "type": "xa",
+      "slug": "bang-thanh",
+      "name_with_type": "Xã Bằng Thành",
+      "path": "Bằng Thành, Thái Nguyên",
+      "path_with_type": "Xã Bằng Thành, Tỉnh Thái Nguyên",
+      "code": "01864",
+      "parent_code": "19"
+    },
+    {
+      "name": "Cao Minh",
+      "type": "xa",
+      "slug": "cao-minh",
+      "name_with_type": "Xã Cao Minh",
+      "path": "Cao Minh, Thái Nguyên",
+      "path_with_type": "Xã Cao Minh, Tỉnh Thái Nguyên",
+      "code": "01879",
+      "parent_code": "19"
+    },
+    {
+      "name": "Nghiên Loan",
+      "type": "xa",
+      "slug": "nghien-loan",
+      "name_with_type": "Xã Nghiên Loan",
+      "path": "Nghiên Loan, Thái Nguyên",
+      "path_with_type": "Xã Nghiên Loan, Tỉnh Thái Nguyên",
+      "code": "01882",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phúc Lộc",
+      "type": "xa",
+      "slug": "phuc-loc",
+      "name_with_type": "Xã Phúc Lộc",
+      "path": "Phúc Lộc, Thái Nguyên",
+      "path_with_type": "Xã Phúc Lộc, Tỉnh Thái Nguyên",
+      "code": "01894",
+      "parent_code": "19"
+    },
+    {
+      "name": "Ba Bể",
+      "type": "xa",
+      "slug": "ba-be",
+      "name_with_type": "Xã Ba Bể",
+      "path": "Ba Bể, Thái Nguyên",
+      "path_with_type": "Xã Ba Bể, Tỉnh Thái Nguyên",
+      "code": "01906",
+      "parent_code": "19"
+    },
+    {
+      "name": "Chợ Rã",
+      "type": "xa",
+      "slug": "cho-ra",
+      "name_with_type": "Xã Chợ Rã",
+      "path": "Chợ Rã, Thái Nguyên",
+      "path_with_type": "Xã Chợ Rã, Tỉnh Thái Nguyên",
+      "code": "01912",
+      "parent_code": "19"
+    },
+    {
+      "name": "Thượng Minh",
+      "type": "xa",
+      "slug": "thuong-minh",
+      "name_with_type": "Xã Thượng Minh",
+      "path": "Thượng Minh, Thái Nguyên",
+      "path_with_type": "Xã Thượng Minh, Tỉnh Thái Nguyên",
+      "code": "01921",
+      "parent_code": "19"
+    },
+    {
+      "name": "Đồng Phúc",
+      "type": "xa",
+      "slug": "dong-phuc",
+      "name_with_type": "Xã Đồng Phúc",
+      "path": "Đồng Phúc, Thái Nguyên",
+      "path_with_type": "Xã Đồng Phúc, Tỉnh Thái Nguyên",
+      "code": "01933",
+      "parent_code": "19"
+    },
+    {
+      "name": "Nà Phặc",
+      "type": "xa",
+      "slug": "na-phac",
+      "name_with_type": "Xã Nà Phặc",
+      "path": "Nà Phặc, Thái Nguyên",
+      "path_with_type": "Xã Nà Phặc, Tỉnh Thái Nguyên",
+      "code": "01936",
+      "parent_code": "19"
+    },
+    {
+      "name": "Bằng Vân",
+      "type": "xa",
+      "slug": "bang-van",
+      "name_with_type": "Xã Bằng Vân",
+      "path": "Bằng Vân, Thái Nguyên",
+      "path_with_type": "Xã Bằng Vân, Tỉnh Thái Nguyên",
+      "code": "01942",
+      "parent_code": "19"
+    },
+    {
+      "name": "Ngân Sơn",
+      "type": "xa",
+      "slug": "ngan-son",
+      "name_with_type": "Xã Ngân Sơn",
+      "path": "Ngân Sơn, Thái Nguyên",
+      "path_with_type": "Xã Ngân Sơn, Tỉnh Thái Nguyên",
+      "code": "01954",
+      "parent_code": "19"
+    },
+    {
+      "name": "Thượng Quan",
+      "type": "xa",
+      "slug": "thuong-quan",
+      "name_with_type": "Xã Thượng Quan",
+      "path": "Thượng Quan, Thái Nguyên",
+      "path_with_type": "Xã Thượng Quan, Tỉnh Thái Nguyên",
+      "code": "01957",
+      "parent_code": "19"
+    },
+    {
+      "name": "Hiệp Lực",
+      "type": "xa",
+      "slug": "hiep-luc",
+      "name_with_type": "Xã Hiệp Lực",
+      "path": "Hiệp Lực, Thái Nguyên",
+      "path_with_type": "Xã Hiệp Lực, Tỉnh Thái Nguyên",
+      "code": "01960",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phủ Thông",
+      "type": "xa",
+      "slug": "phu-thong",
+      "name_with_type": "Xã Phủ Thông",
+      "path": "Phủ Thông, Thái Nguyên",
+      "path_with_type": "Xã Phủ Thông, Tỉnh Thái Nguyên",
+      "code": "01969",
+      "parent_code": "19"
+    },
+    {
+      "name": "Vĩnh Thông",
+      "type": "xa",
+      "slug": "vinh-thong",
+      "name_with_type": "Xã Vĩnh Thông",
+      "path": "Vĩnh Thông, Thái Nguyên",
+      "path_with_type": "Xã Vĩnh Thông, Tỉnh Thái Nguyên",
+      "code": "01981",
+      "parent_code": "19"
+    },
+    {
+      "name": "Cẩm Giàng",
+      "type": "xa",
+      "slug": "cam-giang",
+      "name_with_type": "Xã Cẩm Giàng",
+      "path": "Cẩm Giàng, Thái Nguyên",
+      "path_with_type": "Xã Cẩm Giàng, Tỉnh Thái Nguyên",
+      "code": "02008",
+      "parent_code": "19"
+    },
+    {
+      "name": "Bạch Thông",
+      "type": "xa",
+      "slug": "bach-thong",
+      "name_with_type": "Xã Bạch Thông",
+      "path": "Bạch Thông, Thái Nguyên",
+      "path_with_type": "Xã Bạch Thông, Tỉnh Thái Nguyên",
+      "code": "02014",
+      "parent_code": "19"
+    },
+    {
+      "name": "Chợ Đồn",
+      "type": "xa",
+      "slug": "cho-don",
+      "name_with_type": "Xã Chợ Đồn",
+      "path": "Chợ Đồn, Thái Nguyên",
+      "path_with_type": "Xã Chợ Đồn, Tỉnh Thái Nguyên",
+      "code": "02020",
+      "parent_code": "19"
+    },
+    {
+      "name": "Nam Cường",
+      "type": "xa",
+      "slug": "nam-cuong",
+      "name_with_type": "Xã Nam Cường",
+      "path": "Nam Cường, Thái Nguyên",
+      "path_with_type": "Xã Nam Cường, Tỉnh Thái Nguyên",
+      "code": "02026",
+      "parent_code": "19"
+    },
+    {
+      "name": "Quảng Bạch",
+      "type": "xa",
+      "slug": "quang-bach",
+      "name_with_type": "Xã Quảng Bạch",
+      "path": "Quảng Bạch, Thái Nguyên",
+      "path_with_type": "Xã Quảng Bạch, Tỉnh Thái Nguyên",
+      "code": "02038",
+      "parent_code": "19"
+    },
+    {
+      "name": "Yên Thịnh",
+      "type": "xa",
+      "slug": "yen-thinh",
+      "name_with_type": "Xã Yên Thịnh",
+      "path": "Yên Thịnh, Thái Nguyên",
+      "path_with_type": "Xã Yên Thịnh, Tỉnh Thái Nguyên",
+      "code": "02044",
+      "parent_code": "19"
+    },
+    {
+      "name": "Nghĩa Tá",
+      "type": "xa",
+      "slug": "nghia-ta",
+      "name_with_type": "Xã Nghĩa Tá",
+      "path": "Nghĩa Tá, Thái Nguyên",
+      "path_with_type": "Xã Nghĩa Tá, Tỉnh Thái Nguyên",
+      "code": "02071",
+      "parent_code": "19"
+    },
+    {
+      "name": "Yên Phong",
+      "type": "xa",
+      "slug": "yen-phong",
+      "name_with_type": "Xã Yên Phong",
+      "path": "Yên Phong, Thái Nguyên",
+      "path_with_type": "Xã Yên Phong, Tỉnh Thái Nguyên",
+      "code": "02083",
+      "parent_code": "19"
+    },
+    {
+      "name": "Chợ Mới",
+      "type": "xa",
+      "slug": "cho-moi",
+      "name_with_type": "Xã Chợ Mới",
+      "path": "Chợ Mới, Thái Nguyên",
+      "path_with_type": "Xã Chợ Mới, Tỉnh Thái Nguyên",
+      "code": "02086",
+      "parent_code": "19"
+    },
+    {
+      "name": "Thanh Mai",
+      "type": "xa",
+      "slug": "thanh-mai",
+      "name_with_type": "Xã Thanh Mai",
+      "path": "Thanh Mai, Thái Nguyên",
+      "path_with_type": "Xã Thanh Mai, Tỉnh Thái Nguyên",
+      "code": "02101",
+      "parent_code": "19"
+    },
+    {
+      "name": "Tân Kỳ",
+      "type": "xa",
+      "slug": "tan-ky",
+      "name_with_type": "Xã Tân Kỳ",
+      "path": "Tân Kỳ, Thái Nguyên",
+      "path_with_type": "Xã Tân Kỳ, Tỉnh Thái Nguyên",
+      "code": "02104",
+      "parent_code": "19"
+    },
+    {
+      "name": "Thanh Thịnh",
+      "type": "xa",
+      "slug": "thanh-thinh",
+      "name_with_type": "Xã Thanh Thịnh",
+      "path": "Thanh Thịnh, Thái Nguyên",
+      "path_with_type": "Xã Thanh Thịnh, Tỉnh Thái Nguyên",
+      "code": "02107",
+      "parent_code": "19"
+    },
+    {
+      "name": "Yên Bình",
+      "type": "xa",
+      "slug": "yen-binh",
+      "name_with_type": "Xã Yên Bình",
+      "path": "Yên Bình, Thái Nguyên",
+      "path_with_type": "Xã Yên Bình, Tỉnh Thái Nguyên",
+      "code": "02116",
+      "parent_code": "19"
+    },
+    {
+      "name": "Văn Lang",
+      "type": "xa",
+      "slug": "van-lang",
+      "name_with_type": "Xã Văn Lang",
+      "path": "Văn Lang, Thái Nguyên",
+      "path_with_type": "Xã Văn Lang, Tỉnh Thái Nguyên",
+      "code": "02143",
+      "parent_code": "19"
+    },
+    {
+      "name": "Cường Lợi",
+      "type": "xa",
+      "slug": "cuong-loi",
+      "name_with_type": "Xã Cường Lợi",
+      "path": "Cường Lợi, Thái Nguyên",
+      "path_with_type": "Xã Cường Lợi, Tỉnh Thái Nguyên",
+      "code": "02152",
+      "parent_code": "19"
+    },
+    {
+      "name": "Na Rì",
+      "type": "xa",
+      "slug": "na-ri",
+      "name_with_type": "Xã Na Rì",
+      "path": "Na Rì, Thái Nguyên",
+      "path_with_type": "Xã Na Rì, Tỉnh Thái Nguyên",
+      "code": "02155",
+      "parent_code": "19"
+    },
+    {
+      "name": "Trần Phú",
+      "type": "xa",
+      "slug": "tran-phu",
+      "name_with_type": "Xã Trần Phú",
+      "path": "Trần Phú, Thái Nguyên",
+      "path_with_type": "Xã Trần Phú, Tỉnh Thái Nguyên",
+      "code": "02176",
+      "parent_code": "19"
+    },
+    {
+      "name": "Côn Minh",
+      "type": "xa",
+      "slug": "con-minh",
+      "name_with_type": "Xã Côn Minh",
+      "path": "Côn Minh, Thái Nguyên",
+      "path_with_type": "Xã Côn Minh, Tỉnh Thái Nguyên",
+      "code": "02185",
+      "parent_code": "19"
+    },
+    {
+      "name": "Xuân Dương",
+      "type": "xa",
+      "slug": "xuan-duong",
+      "name_with_type": "Xã Xuân Dương",
+      "path": "Xuân Dương, Thái Nguyên",
+      "path_with_type": "Xã Xuân Dương, Tỉnh Thái Nguyên",
+      "code": "02191",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phan Đình Phùng",
+      "type": "phuong",
+      "slug": "phan-dinh-phung",
+      "name_with_type": "Phường Phan Đình Phùng",
+      "path": "Phan Đình Phùng, Thái Nguyên",
+      "path_with_type": "Phường Phan Đình Phùng, Tỉnh Thái Nguyên",
+      "code": "05443",
+      "parent_code": "19"
+    },
+    {
+      "name": "Quyết Thắng",
+      "type": "phuong",
+      "slug": "quyet-thang",
+      "name_with_type": "Phường Quyết Thắng",
+      "path": "Quyết Thắng, Thái Nguyên",
+      "path_with_type": "Phường Quyết Thắng, Tỉnh Thái Nguyên",
+      "code": "05455",
+      "parent_code": "19"
+    },
+    {
+      "name": "Gia Sàng",
+      "type": "phuong",
+      "slug": "gia-sang",
+      "name_with_type": "Phường Gia Sàng",
+      "path": "Gia Sàng, Thái Nguyên",
+      "path_with_type": "Phường Gia Sàng, Tỉnh Thái Nguyên",
+      "code": "05467",
+      "parent_code": "19"
+    },
+    {
+      "name": "Quan Triều",
+      "type": "phuong",
+      "slug": "quan-trieu",
+      "name_with_type": "Phường Quan Triều",
+      "path": "Quan Triều, Thái Nguyên",
+      "path_with_type": "Phường Quan Triều, Tỉnh Thái Nguyên",
+      "code": "05482",
+      "parent_code": "19"
+    },
+    {
+      "name": "Đại Phúc",
+      "type": "xa",
+      "slug": "dai-phuc",
+      "name_with_type": "Xã Đại Phúc",
+      "path": "Đại Phúc, Thái Nguyên",
+      "path_with_type": "Xã Đại Phúc, Tỉnh Thái Nguyên",
+      "code": "05488",
+      "parent_code": "19"
+    },
+    {
+      "name": "Tích Lương",
+      "type": "phuong",
+      "slug": "tich-luong",
+      "name_with_type": "Phường Tích Lương",
+      "path": "Tích Lương, Thái Nguyên",
+      "path_with_type": "Phường Tích Lương, Tỉnh Thái Nguyên",
+      "code": "05500",
+      "parent_code": "19"
+    },
+    {
+      "name": "Tân Cương",
+      "type": "xa",
+      "slug": "tan-cuong",
+      "name_with_type": "Xã Tân Cương",
+      "path": "Tân Cương, Thái Nguyên",
+      "path_with_type": "Xã Tân Cương, Tỉnh Thái Nguyên",
+      "code": "05503",
+      "parent_code": "19"
+    },
+    {
+      "name": "Sông Công",
+      "type": "phuong",
+      "slug": "song-cong",
+      "name_with_type": "Phường Sông Công",
+      "path": "Sông Công, Thái Nguyên",
+      "path_with_type": "Phường Sông Công, Tỉnh Thái Nguyên",
+      "code": "05518",
+      "parent_code": "19"
+    },
+    {
+      "name": "Bách Quang",
+      "type": "phuong",
+      "slug": "bach-quang",
+      "name_with_type": "Phường Bách Quang",
+      "path": "Bách Quang, Thái Nguyên",
+      "path_with_type": "Phường Bách Quang, Tỉnh Thái Nguyên",
+      "code": "05528",
+      "parent_code": "19"
+    },
+    {
+      "name": "Bá Xuyên",
+      "type": "phuong",
+      "slug": "ba-xuyen",
+      "name_with_type": "Phường Bá Xuyên",
+      "path": "Bá Xuyên, Thái Nguyên",
+      "path_with_type": "Phường Bá Xuyên, Tỉnh Thái Nguyên",
+      "code": "05533",
+      "parent_code": "19"
+    },
+    {
+      "name": "Lam Vỹ",
+      "type": "xa",
+      "slug": "lam-vy",
+      "name_with_type": "Xã Lam Vỹ",
+      "path": "Lam Vỹ, Thái Nguyên",
+      "path_with_type": "Xã Lam Vỹ, Tỉnh Thái Nguyên",
+      "code": "05542",
+      "parent_code": "19"
+    },
+    {
+      "name": "Kim Phượng",
+      "type": "xa",
+      "slug": "kim-phuong",
+      "name_with_type": "Xã Kim Phượng",
+      "path": "Kim Phượng, Thái Nguyên",
+      "path_with_type": "Xã Kim Phượng, Tỉnh Thái Nguyên",
+      "code": "05551",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phượng Tiến",
+      "type": "xa",
+      "slug": "phuong-tien",
+      "name_with_type": "Xã Phượng Tiến",
+      "path": "Phượng Tiến, Thái Nguyên",
+      "path_with_type": "Xã Phượng Tiến, Tỉnh Thái Nguyên",
+      "code": "05563",
+      "parent_code": "19"
+    },
+    {
+      "name": "Định Hóa",
+      "type": "xa",
+      "slug": "dinh-hoa",
+      "name_with_type": "Xã Định Hóa",
+      "path": "Định Hóa, Thái Nguyên",
+      "path_with_type": "Xã Định Hóa, Tỉnh Thái Nguyên",
+      "code": "05569",
+      "parent_code": "19"
+    },
+    {
+      "name": "Trung Hội",
+      "type": "xa",
+      "slug": "trung-hoi",
+      "name_with_type": "Xã Trung Hội",
+      "path": "Trung Hội, Thái Nguyên",
+      "path_with_type": "Xã Trung Hội, Tỉnh Thái Nguyên",
+      "code": "05581",
+      "parent_code": "19"
+    },
+    {
+      "name": "Bình Yên",
+      "type": "xa",
+      "slug": "binh-yen",
+      "name_with_type": "Xã Bình Yên",
+      "path": "Bình Yên, Thái Nguyên",
+      "path_with_type": "Xã Bình Yên, Tỉnh Thái Nguyên",
+      "code": "05587",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phú Đình",
+      "type": "xa",
+      "slug": "phu-dinh",
+      "name_with_type": "Xã Phú Đình",
+      "path": "Phú Đình, Thái Nguyên",
+      "path_with_type": "Xã Phú Đình, Tỉnh Thái Nguyên",
+      "code": "05602",
+      "parent_code": "19"
+    },
+    {
+      "name": "Bình Thành",
+      "type": "xa",
+      "slug": "binh-thanh",
+      "name_with_type": "Xã Bình Thành",
+      "path": "Bình Thành, Thái Nguyên",
+      "path_with_type": "Xã Bình Thành, Tỉnh Thái Nguyên",
+      "code": "05605",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phú Lương",
+      "type": "xa",
+      "slug": "phu-luong",
+      "name_with_type": "Xã Phú Lương",
+      "path": "Phú Lương, Thái Nguyên",
+      "path_with_type": "Xã Phú Lương, Tỉnh Thái Nguyên",
+      "code": "05611",
+      "parent_code": "19"
+    },
+    {
+      "name": "Yên Trạch",
+      "type": "xa",
+      "slug": "yen-trach",
+      "name_with_type": "Xã Yên Trạch",
+      "path": "Yên Trạch, Thái Nguyên",
+      "path_with_type": "Xã Yên Trạch, Tỉnh Thái Nguyên",
+      "code": "05620",
+      "parent_code": "19"
+    },
+    {
+      "name": "Hợp Thành",
+      "type": "xa",
+      "slug": "hop-thanh",
+      "name_with_type": "Xã Hợp Thành",
+      "path": "Hợp Thành, Thái Nguyên",
+      "path_with_type": "Xã Hợp Thành, Tỉnh Thái Nguyên",
+      "code": "05632",
+      "parent_code": "19"
+    },
+    {
+      "name": "Vô Tranh",
+      "type": "xa",
+      "slug": "vo-tranh",
+      "name_with_type": "Xã Vô Tranh",
+      "path": "Vô Tranh, Thái Nguyên",
+      "path_with_type": "Xã Vô Tranh, Tỉnh Thái Nguyên",
+      "code": "05641",
+      "parent_code": "19"
+    },
+    {
+      "name": "Trại Cau",
+      "type": "xa",
+      "slug": "trai-cau",
+      "name_with_type": "Xã Trại Cau",
+      "path": "Trại Cau, Thái Nguyên",
+      "path_with_type": "Xã Trại Cau, Tỉnh Thái Nguyên",
+      "code": "05662",
+      "parent_code": "19"
+    },
+    {
+      "name": "Văn Lăng",
+      "type": "xa",
+      "slug": "van-lang",
+      "name_with_type": "Xã Văn Lăng",
+      "path": "Văn Lăng, Thái Nguyên",
+      "path_with_type": "Xã Văn Lăng, Tỉnh Thái Nguyên",
+      "code": "05665",
+      "parent_code": "19"
+    },
+    {
+      "name": "Quang Sơn",
+      "type": "xa",
+      "slug": "quang-son",
+      "name_with_type": "Xã Quang Sơn",
+      "path": "Quang Sơn, Thái Nguyên",
+      "path_with_type": "Xã Quang Sơn, Tỉnh Thái Nguyên",
+      "code": "05674",
+      "parent_code": "19"
+    },
+    {
+      "name": "Văn Hán",
+      "type": "xa",
+      "slug": "van-han",
+      "name_with_type": "Xã Văn Hán",
+      "path": "Văn Hán, Thái Nguyên",
+      "path_with_type": "Xã Văn Hán, Tỉnh Thái Nguyên",
+      "code": "05680",
+      "parent_code": "19"
+    },
+    {
+      "name": "Đồng Hỷ",
+      "type": "xa",
+      "slug": "dong-hy",
+      "name_with_type": "Xã Đồng Hỷ",
+      "path": "Đồng Hỷ, Thái Nguyên",
+      "path_with_type": "Xã Đồng Hỷ, Tỉnh Thái Nguyên",
+      "code": "05692",
+      "parent_code": "19"
+    },
+    {
+      "name": "Nam Hòa",
+      "type": "xa",
+      "slug": "nam-hoa",
+      "name_with_type": "Xã Nam Hòa",
+      "path": "Nam Hòa, Thái Nguyên",
+      "path_with_type": "Xã Nam Hòa, Tỉnh Thái Nguyên",
+      "code": "05707",
+      "parent_code": "19"
+    },
+    {
+      "name": "Linh Sơn",
+      "type": "phuong",
+      "slug": "linh-son",
+      "name_with_type": "Phường Linh Sơn",
+      "path": "Linh Sơn, Thái Nguyên",
+      "path_with_type": "Phường Linh Sơn, Tỉnh Thái Nguyên",
+      "code": "05710",
+      "parent_code": "19"
+    },
+    {
+      "name": "Võ Nhai",
+      "type": "xa",
+      "slug": "vo-nhai",
+      "name_with_type": "Xã Võ Nhai",
+      "path": "Võ Nhai, Thái Nguyên",
+      "path_with_type": "Xã Võ Nhai, Tỉnh Thái Nguyên",
+      "code": "05716",
+      "parent_code": "19"
+    },
+    {
+      "name": "Sảng Mộc",
+      "type": "xa",
+      "slug": "sang-moc",
+      "name_with_type": "Xã Sảng Mộc",
+      "path": "Sảng Mộc, Thái Nguyên",
+      "path_with_type": "Xã Sảng Mộc, Tỉnh Thái Nguyên",
+      "code": "05719",
+      "parent_code": "19"
+    },
+    {
+      "name": "Nghinh Tường",
+      "type": "xa",
+      "slug": "nghinh-tuong",
+      "name_with_type": "Xã Nghinh Tường",
+      "path": "Nghinh Tường, Thái Nguyên",
+      "path_with_type": "Xã Nghinh Tường, Tỉnh Thái Nguyên",
+      "code": "05722",
+      "parent_code": "19"
+    },
+    {
+      "name": "Thần Sa",
+      "type": "xa",
+      "slug": "than-sa",
+      "name_with_type": "Xã Thần Sa",
+      "path": "Thần Sa, Thái Nguyên",
+      "path_with_type": "Xã Thần Sa, Tỉnh Thái Nguyên",
+      "code": "05725",
+      "parent_code": "19"
+    },
+    {
+      "name": "La Hiên",
+      "type": "xa",
+      "slug": "la-hien",
+      "name_with_type": "Xã La Hiên",
+      "path": "La Hiên, Thái Nguyên",
+      "path_with_type": "Xã La Hiên, Tỉnh Thái Nguyên",
+      "code": "05740",
+      "parent_code": "19"
+    },
+    {
+      "name": "Tràng Xá",
+      "type": "xa",
+      "slug": "trang-xa",
+      "name_with_type": "Xã Tràng Xá",
+      "path": "Tràng Xá, Thái Nguyên",
+      "path_with_type": "Xã Tràng Xá, Tỉnh Thái Nguyên",
+      "code": "05746",
+      "parent_code": "19"
+    },
+    {
+      "name": "Dân Tiến",
+      "type": "xa",
+      "slug": "dan-tien",
+      "name_with_type": "Xã Dân Tiến",
+      "path": "Dân Tiến, Thái Nguyên",
+      "path_with_type": "Xã Dân Tiến, Tỉnh Thái Nguyên",
+      "code": "05755",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phú Xuyên",
+      "type": "xa",
+      "slug": "phu-xuyen",
+      "name_with_type": "Xã Phú Xuyên",
+      "path": "Phú Xuyên, Thái Nguyên",
+      "path_with_type": "Xã Phú Xuyên, Tỉnh Thái Nguyên",
+      "code": "05773",
+      "parent_code": "19"
+    },
+    {
+      "name": "Đức Lương",
+      "type": "xa",
+      "slug": "duc-luong",
+      "name_with_type": "Xã Đức Lương",
+      "path": "Đức Lương, Thái Nguyên",
+      "path_with_type": "Xã Đức Lương, Tỉnh Thái Nguyên",
+      "code": "05776",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phú Lạc",
+      "type": "xa",
+      "slug": "phu-lac",
+      "name_with_type": "Xã Phú Lạc",
+      "path": "Phú Lạc, Thái Nguyên",
+      "path_with_type": "Xã Phú Lạc, Tỉnh Thái Nguyên",
+      "code": "05788",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phú Thịnh",
+      "type": "xa",
+      "slug": "phu-thinh",
+      "name_with_type": "Xã Phú Thịnh",
+      "path": "Phú Thịnh, Thái Nguyên",
+      "path_with_type": "Xã Phú Thịnh, Tỉnh Thái Nguyên",
+      "code": "05800",
+      "parent_code": "19"
+    },
+    {
+      "name": "An Khánh",
+      "type": "xa",
+      "slug": "an-khanh",
+      "name_with_type": "Xã An Khánh",
+      "path": "An Khánh, Thái Nguyên",
+      "path_with_type": "Xã An Khánh, Tỉnh Thái Nguyên",
+      "code": "05809",
+      "parent_code": "19"
+    },
+    {
+      "name": "La Bằng",
+      "type": "xa",
+      "slug": "la-bang",
+      "name_with_type": "Xã La Bằng",
+      "path": "La Bằng, Thái Nguyên",
+      "path_with_type": "Xã La Bằng, Tỉnh Thái Nguyên",
+      "code": "05818",
+      "parent_code": "19"
+    },
+    {
+      "name": "Đại Từ",
+      "type": "xa",
+      "slug": "dai-tu",
+      "name_with_type": "Xã Đại Từ",
+      "path": "Đại Từ, Thái Nguyên",
+      "path_with_type": "Xã Đại Từ, Tỉnh Thái Nguyên",
+      "code": "05830",
+      "parent_code": "19"
+    },
+    {
+      "name": "Vạn Phú",
+      "type": "xa",
+      "slug": "van-phu",
+      "name_with_type": "Xã Vạn Phú",
+      "path": "Vạn Phú, Thái Nguyên",
+      "path_with_type": "Xã Vạn Phú, Tỉnh Thái Nguyên",
+      "code": "05845",
+      "parent_code": "19"
+    },
+    {
+      "name": "Quân Chu",
+      "type": "xa",
+      "slug": "quan-chu",
+      "name_with_type": "Xã Quân Chu",
+      "path": "Quân Chu, Thái Nguyên",
+      "path_with_type": "Xã Quân Chu, Tỉnh Thái Nguyên",
+      "code": "05851",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phúc Thuận",
+      "type": "phuong",
+      "slug": "phuc-thuan",
+      "name_with_type": "Phường Phúc Thuận",
+      "path": "Phúc Thuận, Thái Nguyên",
+      "path_with_type": "Phường Phúc Thuận, Tỉnh Thái Nguyên",
+      "code": "05857",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phổ Yên",
+      "type": "phuong",
+      "slug": "pho-yen",
+      "name_with_type": "Phường Phổ Yên",
+      "path": "Phổ Yên, Thái Nguyên",
+      "path_with_type": "Phường Phổ Yên, Tỉnh Thái Nguyên",
+      "code": "05860",
+      "parent_code": "19"
+    },
+    {
+      "name": "Thành Công",
+      "type": "xa",
+      "slug": "thanh-cong",
+      "name_with_type": "Xã Thành Công",
+      "path": "Thành Công, Thái Nguyên",
+      "path_with_type": "Xã Thành Công, Tỉnh Thái Nguyên",
+      "code": "05881",
+      "parent_code": "19"
+    },
+    {
+      "name": "Vạn Xuân",
+      "type": "phuong",
+      "slug": "van-xuan",
+      "name_with_type": "Phường Vạn Xuân",
+      "path": "Vạn Xuân, Thái Nguyên",
+      "path_with_type": "Phường Vạn Xuân, Tỉnh Thái Nguyên",
+      "code": "05890",
+      "parent_code": "19"
+    },
+    {
+      "name": "Trung Thành",
+      "type": "phuong",
+      "slug": "trung-thanh",
+      "name_with_type": "Phường Trung Thành",
+      "path": "Trung Thành, Thái Nguyên",
+      "path_with_type": "Phường Trung Thành, Tỉnh Thái Nguyên",
+      "code": "05899",
+      "parent_code": "19"
+    },
+    {
+      "name": "Phú Bình",
+      "type": "xa",
+      "slug": "phu-binh",
+      "name_with_type": "Xã Phú Bình",
+      "path": "Phú Bình, Thái Nguyên",
+      "path_with_type": "Xã Phú Bình, Tỉnh Thái Nguyên",
+      "code": "05908",
+      "parent_code": "19"
+    },
+    {
+      "name": "Tân Khánh",
+      "type": "xa",
+      "slug": "tan-khanh",
+      "name_with_type": "Xã Tân Khánh",
+      "path": "Tân Khánh, Thái Nguyên",
+      "path_with_type": "Xã Tân Khánh, Tỉnh Thái Nguyên",
+      "code": "05917",
+      "parent_code": "19"
+    },
+    {
+      "name": "Tân Thành",
+      "type": "xa",
+      "slug": "tan-thanh",
+      "name_with_type": "Xã Tân Thành",
+      "path": "Tân Thành, Thái Nguyên",
+      "path_with_type": "Xã Tân Thành, Tỉnh Thái Nguyên",
+      "code": "05923",
+      "parent_code": "19"
+    },
+    {
+      "name": "Điềm Thụy",
+      "type": "xa",
+      "slug": "diem-thuy",
+      "name_with_type": "Xã Điềm Thụy",
+      "path": "Điềm Thụy, Thái Nguyên",
+      "path_with_type": "Xã Điềm Thụy, Tỉnh Thái Nguyên",
+      "code": "05941",
+      "parent_code": "19"
+    },
+    {
+      "name": "Kha Sơn",
+      "type": "xa",
+      "slug": "kha-son",
+      "name_with_type": "Xã Kha Sơn",
+      "path": "Kha Sơn, Thái Nguyên",
+      "path_with_type": "Xã Kha Sơn, Tỉnh Thái Nguyên",
+      "code": "05953",
+      "parent_code": "19"
+    }
+  ],
+  "province": {
+    "name": "Thái Nguyên",
+    "slug": "thai-nguyen",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Thái Nguyên",
+    "code": "19"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #19"
+}

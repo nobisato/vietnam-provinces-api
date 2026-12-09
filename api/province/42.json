@@ -1,0 +1,703 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Thành Sen",
+      "type": "phuong",
+      "slug": "thanh-sen",
+      "name_with_type": "Phường Thành Sen",
+      "path": "Thành Sen, Hà Tĩnh",
+      "path_with_type": "Phường Thành Sen, Tỉnh Hà Tĩnh",
+      "code": "18073",
+      "parent_code": "42"
+    },
+    {
+      "name": "Trần Phú",
+      "type": "phuong",
+      "slug": "tran-phu",
+      "name_with_type": "Phường Trần Phú",
+      "path": "Trần Phú, Hà Tĩnh",
+      "path_with_type": "Phường Trần Phú, Tỉnh Hà Tĩnh",
+      "code": "18100",
+      "parent_code": "42"
+    },
+    {
+      "name": "Bắc Hồng Lĩnh",
+      "type": "phuong",
+      "slug": "bac-hong-linh",
+      "name_with_type": "Phường Bắc Hồng Lĩnh",
+      "path": "Bắc Hồng Lĩnh, Hà Tĩnh",
+      "path_with_type": "Phường Bắc Hồng Lĩnh, Tỉnh Hà Tĩnh",
+      "code": "18115",
+      "parent_code": "42"
+    },
+    {
+      "name": "Nam Hồng Lĩnh",
+      "type": "phuong",
+      "slug": "nam-hong-linh",
+      "name_with_type": "Phường Nam Hồng Lĩnh",
+      "path": "Nam Hồng Lĩnh, Hà Tĩnh",
+      "path_with_type": "Phường Nam Hồng Lĩnh, Tỉnh Hà Tĩnh",
+      "code": "18118",
+      "parent_code": "42"
+    },
+    {
+      "name": "Hương Sơn",
+      "type": "xa",
+      "slug": "huong-son",
+      "name_with_type": "Xã Hương Sơn",
+      "path": "Hương Sơn, Hà Tĩnh",
+      "path_with_type": "Xã Hương Sơn, Tỉnh Hà Tĩnh",
+      "code": "18133",
+      "parent_code": "42"
+    },
+    {
+      "name": "Sơn Hồng",
+      "type": "xa",
+      "slug": "son-hong",
+      "name_with_type": "Xã Sơn Hồng",
+      "path": "Sơn Hồng, Hà Tĩnh",
+      "path_with_type": "Xã Sơn Hồng, Tỉnh Hà Tĩnh",
+      "code": "18160",
+      "parent_code": "42"
+    },
+    {
+      "name": "Sơn Tiến",
+      "type": "xa",
+      "slug": "son-tien",
+      "name_with_type": "Xã Sơn Tiến",
+      "path": "Sơn Tiến, Hà Tĩnh",
+      "path_with_type": "Xã Sơn Tiến, Tỉnh Hà Tĩnh",
+      "code": "18163",
+      "parent_code": "42"
+    },
+    {
+      "name": "Sơn Tây",
+      "type": "xa",
+      "slug": "son-tay",
+      "name_with_type": "Xã Sơn Tây",
+      "path": "Sơn Tây, Hà Tĩnh",
+      "path_with_type": "Xã Sơn Tây, Tỉnh Hà Tĩnh",
+      "code": "18172",
+      "parent_code": "42"
+    },
+    {
+      "name": "Sơn Giang",
+      "type": "xa",
+      "slug": "son-giang",
+      "name_with_type": "Xã Sơn Giang",
+      "path": "Sơn Giang, Hà Tĩnh",
+      "path_with_type": "Xã Sơn Giang, Tỉnh Hà Tĩnh",
+      "code": "18184",
+      "parent_code": "42"
+    },
+    {
+      "name": "Sơn Kim 1",
+      "type": "xa",
+      "slug": "son-kim-1",
+      "name_with_type": "Xã Sơn Kim 1",
+      "path": "Sơn Kim 1, Hà Tĩnh",
+      "path_with_type": "Xã Sơn Kim 1, Tỉnh Hà Tĩnh",
+      "code": "18196",
+      "parent_code": "42"
+    },
+    {
+      "name": "Sơn Kim 2",
+      "type": "xa",
+      "slug": "son-kim-2",
+      "name_with_type": "Xã Sơn Kim 2",
+      "path": "Sơn Kim 2, Hà Tĩnh",
+      "path_with_type": "Xã Sơn Kim 2, Tỉnh Hà Tĩnh",
+      "code": "18199",
+      "parent_code": "42"
+    },
+    {
+      "name": "Tứ Mỹ",
+      "type": "xa",
+      "slug": "tu-my",
+      "name_with_type": "Xã Tứ Mỹ",
+      "path": "Tứ Mỹ, Hà Tĩnh",
+      "path_with_type": "Xã Tứ Mỹ, Tỉnh Hà Tĩnh",
+      "code": "18202",
+      "parent_code": "42"
+    },
+    {
+      "name": "Kim Hoa",
+      "type": "xa",
+      "slug": "kim-hoa",
+      "name_with_type": "Xã Kim Hoa",
+      "path": "Kim Hoa, Hà Tĩnh",
+      "path_with_type": "Xã Kim Hoa, Tỉnh Hà Tĩnh",
+      "code": "18223",
+      "parent_code": "42"
+    },
+    {
+      "name": "Đức Thọ",
+      "type": "xa",
+      "slug": "duc-tho",
+      "name_with_type": "Xã Đức Thọ",
+      "path": "Đức Thọ, Hà Tĩnh",
+      "path_with_type": "Xã Đức Thọ, Tỉnh Hà Tĩnh",
+      "code": "18229",
+      "parent_code": "42"
+    },
+    {
+      "name": "Đức Minh",
+      "type": "xa",
+      "slug": "duc-minh",
+      "name_with_type": "Xã Đức Minh",
+      "path": "Đức Minh, Hà Tĩnh",
+      "path_with_type": "Xã Đức Minh, Tỉnh Hà Tĩnh",
+      "code": "18244",
+      "parent_code": "42"
+    },
+    {
+      "name": "Đức Quang",
+      "type": "xa",
+      "slug": "duc-quang",
+      "name_with_type": "Xã Đức Quang",
+      "path": "Đức Quang, Hà Tĩnh",
+      "path_with_type": "Xã Đức Quang, Tỉnh Hà Tĩnh",
+      "code": "18262",
+      "parent_code": "42"
+    },
+    {
+      "name": "Đức Thịnh",
+      "type": "xa",
+      "slug": "duc-thinh",
+      "name_with_type": "Xã Đức Thịnh",
+      "path": "Đức Thịnh, Hà Tĩnh",
+      "path_with_type": "Xã Đức Thịnh, Tỉnh Hà Tĩnh",
+      "code": "18277",
+      "parent_code": "42"
+    },
+    {
+      "name": "Đức Đồng",
+      "type": "xa",
+      "slug": "duc-dong",
+      "name_with_type": "Xã Đức Đồng",
+      "path": "Đức Đồng, Hà Tĩnh",
+      "path_with_type": "Xã Đức Đồng, Tỉnh Hà Tĩnh",
+      "code": "18304",
+      "parent_code": "42"
+    },
+    {
+      "name": "Vũ Quang",
+      "type": "xa",
+      "slug": "vu-quang",
+      "name_with_type": "Xã Vũ Quang",
+      "path": "Vũ Quang, Hà Tĩnh",
+      "path_with_type": "Xã Vũ Quang, Tỉnh Hà Tĩnh",
+      "code": "18313",
+      "parent_code": "42"
+    },
+    {
+      "name": "Mai Hoa",
+      "type": "xa",
+      "slug": "mai-hoa",
+      "name_with_type": "Xã Mai Hoa",
+      "path": "Mai Hoa, Hà Tĩnh",
+      "path_with_type": "Xã Mai Hoa, Tỉnh Hà Tĩnh",
+      "code": "18322",
+      "parent_code": "42"
+    },
+    {
+      "name": "Thượng Đức",
+      "type": "xa",
+      "slug": "thuong-duc",
+      "name_with_type": "Xã Thượng Đức",
+      "path": "Thượng Đức, Hà Tĩnh",
+      "path_with_type": "Xã Thượng Đức, Tỉnh Hà Tĩnh",
+      "code": "18328",
+      "parent_code": "42"
+    },
+    {
+      "name": "Nghi Xuân",
+      "type": "xa",
+      "slug": "nghi-xuan",
+      "name_with_type": "Xã Nghi Xuân",
+      "path": "Nghi Xuân, Hà Tĩnh",
+      "path_with_type": "Xã Nghi Xuân, Tỉnh Hà Tĩnh",
+      "code": "18352",
+      "parent_code": "42"
+    },
+    {
+      "name": "Đan Hải",
+      "type": "xa",
+      "slug": "dan-hai",
+      "name_with_type": "Xã Đan Hải",
+      "path": "Đan Hải, Hà Tĩnh",
+      "path_with_type": "Xã Đan Hải, Tỉnh Hà Tĩnh",
+      "code": "18364",
+      "parent_code": "42"
+    },
+    {
+      "name": "Tiên Điền",
+      "type": "xa",
+      "slug": "tien-dien",
+      "name_with_type": "Xã Tiên Điền",
+      "path": "Tiên Điền, Hà Tĩnh",
+      "path_with_type": "Xã Tiên Điền, Tỉnh Hà Tĩnh",
+      "code": "18373",
+      "parent_code": "42"
+    },
+    {
+      "name": "Cổ Đạm",
+      "type": "xa",
+      "slug": "co-dam",
+      "name_with_type": "Xã Cổ Đạm",
+      "path": "Cổ Đạm, Hà Tĩnh",
+      "path_with_type": "Xã Cổ Đạm, Tỉnh Hà Tĩnh",
+      "code": "18394",
+      "parent_code": "42"
+    },
+    {
+      "name": "Can Lộc",
+      "type": "xa",
+      "slug": "can-loc",
+      "name_with_type": "Xã Can Lộc",
+      "path": "Can Lộc, Hà Tĩnh",
+      "path_with_type": "Xã Can Lộc, Tỉnh Hà Tĩnh",
+      "code": "18406",
+      "parent_code": "42"
+    },
+    {
+      "name": "Hồng Lộc",
+      "type": "xa",
+      "slug": "hong-loc",
+      "name_with_type": "Xã Hồng Lộc",
+      "path": "Hồng Lộc, Hà Tĩnh",
+      "path_with_type": "Xã Hồng Lộc, Tỉnh Hà Tĩnh",
+      "code": "18409",
+      "parent_code": "42"
+    },
+    {
+      "name": "Tùng Lộc",
+      "type": "xa",
+      "slug": "tung-loc",
+      "name_with_type": "Xã Tùng Lộc",
+      "path": "Tùng Lộc, Hà Tĩnh",
+      "path_with_type": "Xã Tùng Lộc, Tỉnh Hà Tĩnh",
+      "code": "18418",
+      "parent_code": "42"
+    },
+    {
+      "name": "Trường Lưu",
+      "type": "xa",
+      "slug": "truong-luu",
+      "name_with_type": "Xã Trường Lưu",
+      "path": "Trường Lưu, Hà Tĩnh",
+      "path_with_type": "Xã Trường Lưu, Tỉnh Hà Tĩnh",
+      "code": "18436",
+      "parent_code": "42"
+    },
+    {
+      "name": "Gia Hanh",
+      "type": "xa",
+      "slug": "gia-hanh",
+      "name_with_type": "Xã Gia Hanh",
+      "path": "Gia Hanh, Hà Tĩnh",
+      "path_with_type": "Xã Gia Hanh, Tỉnh Hà Tĩnh",
+      "code": "18466",
+      "parent_code": "42"
+    },
+    {
+      "name": "Xuân Lộc",
+      "type": "xa",
+      "slug": "xuan-loc",
+      "name_with_type": "Xã Xuân Lộc",
+      "path": "Xuân Lộc, Hà Tĩnh",
+      "path_with_type": "Xã Xuân Lộc, Tỉnh Hà Tĩnh",
+      "code": "18481",
+      "parent_code": "42"
+    },
+    {
+      "name": "Đồng Lộc",
+      "type": "xa",
+      "slug": "dong-loc",
+      "name_with_type": "Xã Đồng Lộc",
+      "path": "Đồng Lộc, Hà Tĩnh",
+      "path_with_type": "Xã Đồng Lộc, Tỉnh Hà Tĩnh",
+      "code": "18484",
+      "parent_code": "42"
+    },
+    {
+      "name": "Hương Khê",
+      "type": "xa",
+      "slug": "huong-khe",
+      "name_with_type": "Xã Hương Khê",
+      "path": "Hương Khê, Hà Tĩnh",
+      "path_with_type": "Xã Hương Khê, Tỉnh Hà Tĩnh",
+      "code": "18496",
+      "parent_code": "42"
+    },
+    {
+      "name": "Hà Linh",
+      "type": "xa",
+      "slug": "ha-linh",
+      "name_with_type": "Xã Hà Linh",
+      "path": "Hà Linh, Hà Tĩnh",
+      "path_with_type": "Xã Hà Linh, Tỉnh Hà Tĩnh",
+      "code": "18502",
+      "parent_code": "42"
+    },
+    {
+      "name": "Hương Bình",
+      "type": "xa",
+      "slug": "huong-binh",
+      "name_with_type": "Xã Hương Bình",
+      "path": "Hương Bình, Hà Tĩnh",
+      "path_with_type": "Xã Hương Bình, Tỉnh Hà Tĩnh",
+      "code": "18523",
+      "parent_code": "42"
+    },
+    {
+      "name": "Hương Phố",
+      "type": "xa",
+      "slug": "huong-pho",
+      "name_with_type": "Xã Hương Phố",
+      "path": "Hương Phố, Hà Tĩnh",
+      "path_with_type": "Xã Hương Phố, Tỉnh Hà Tĩnh",
+      "code": "18532",
+      "parent_code": "42"
+    },
+    {
+      "name": "Hương Xuân",
+      "type": "xa",
+      "slug": "huong-xuan",
+      "name_with_type": "Xã Hương Xuân",
+      "path": "Hương Xuân, Hà Tĩnh",
+      "path_with_type": "Xã Hương Xuân, Tỉnh Hà Tĩnh",
+      "code": "18544",
+      "parent_code": "42"
+    },
+    {
+      "name": "Phúc Trạch",
+      "type": "xa",
+      "slug": "phuc-trach",
+      "name_with_type": "Xã Phúc Trạch",
+      "path": "Phúc Trạch, Hà Tĩnh",
+      "path_with_type": "Xã Phúc Trạch, Tỉnh Hà Tĩnh",
+      "code": "18547",
+      "parent_code": "42"
+    },
+    {
+      "name": "Hương Đô",
+      "type": "xa",
+      "slug": "huong-do",
+      "name_with_type": "Xã Hương Đô",
+      "path": "Hương Đô, Hà Tĩnh",
+      "path_with_type": "Xã Hương Đô, Tỉnh Hà Tĩnh",
+      "code": "18550",
+      "parent_code": "42"
+    },
+    {
+      "name": "Thạch Hà",
+      "type": "xa",
+      "slug": "thach-ha",
+      "name_with_type": "Xã Thạch Hà",
+      "path": "Thạch Hà, Hà Tĩnh",
+      "path_with_type": "Xã Thạch Hà, Tỉnh Hà Tĩnh",
+      "code": "18562",
+      "parent_code": "42"
+    },
+    {
+      "name": "Lộc Hà",
+      "type": "xa",
+      "slug": "loc-ha",
+      "name_with_type": "Xã Lộc Hà",
+      "path": "Lộc Hà, Hà Tĩnh",
+      "path_with_type": "Xã Lộc Hà, Tỉnh Hà Tĩnh",
+      "code": "18568",
+      "parent_code": "42"
+    },
+    {
+      "name": "Mai Phụ",
+      "type": "xa",
+      "slug": "mai-phu",
+      "name_with_type": "Xã Mai Phụ",
+      "path": "Mai Phụ, Hà Tĩnh",
+      "path_with_type": "Xã Mai Phụ, Tỉnh Hà Tĩnh",
+      "code": "18583",
+      "parent_code": "42"
+    },
+    {
+      "name": "Đông Kinh",
+      "type": "xa",
+      "slug": "dong-kinh",
+      "name_with_type": "Xã Đông Kinh",
+      "path": "Đông Kinh, Hà Tĩnh",
+      "path_with_type": "Xã Đông Kinh, Tỉnh Hà Tĩnh",
+      "code": "18586",
+      "parent_code": "42"
+    },
+    {
+      "name": "Việt Xuyên",
+      "type": "xa",
+      "slug": "viet-xuyen",
+      "name_with_type": "Xã Việt Xuyên",
+      "path": "Việt Xuyên, Hà Tĩnh",
+      "path_with_type": "Xã Việt Xuyên, Tỉnh Hà Tĩnh",
+      "code": "18601",
+      "parent_code": "42"
+    },
+    {
+      "name": "Thạch Khê",
+      "type": "xa",
+      "slug": "thach-khe",
+      "name_with_type": "Xã Thạch Khê",
+      "path": "Thạch Khê, Hà Tĩnh",
+      "path_with_type": "Xã Thạch Khê, Tỉnh Hà Tĩnh",
+      "code": "18604",
+      "parent_code": "42"
+    },
+    {
+      "name": "Đồng Tiến",
+      "type": "xa",
+      "slug": "dong-tien",
+      "name_with_type": "Xã Đồng Tiến",
+      "path": "Đồng Tiến, Hà Tĩnh",
+      "path_with_type": "Xã Đồng Tiến, Tỉnh Hà Tĩnh",
+      "code": "18619",
+      "parent_code": "42"
+    },
+    {
+      "name": "Thạch Lạc",
+      "type": "xa",
+      "slug": "thach-lac",
+      "name_with_type": "Xã Thạch Lạc",
+      "path": "Thạch Lạc, Hà Tĩnh",
+      "path_with_type": "Xã Thạch Lạc, Tỉnh Hà Tĩnh",
+      "code": "18628",
+      "parent_code": "42"
+    },
+    {
+      "name": "Toàn Lưu",
+      "type": "xa",
+      "slug": "toan-luu",
+      "name_with_type": "Xã Toàn Lưu",
+      "path": "Toàn Lưu, Hà Tĩnh",
+      "path_with_type": "Xã Toàn Lưu, Tỉnh Hà Tĩnh",
+      "code": "18634",
+      "parent_code": "42"
+    },
+    {
+      "name": "Hà Huy Tập",
+      "type": "phuong",
+      "slug": "ha-huy-tap",
+      "name_with_type": "Phường Hà Huy Tập",
+      "path": "Hà Huy Tập, Hà Tĩnh",
+      "path_with_type": "Phường Hà Huy Tập, Tỉnh Hà Tĩnh",
+      "code": "18652",
+      "parent_code": "42"
+    },
+    {
+      "name": "Thạch Xuân",
+      "type": "xa",
+      "slug": "thach-xuan",
+      "name_with_type": "Xã Thạch Xuân",
+      "path": "Thạch Xuân, Hà Tĩnh",
+      "path_with_type": "Xã Thạch Xuân, Tỉnh Hà Tĩnh",
+      "code": "18667",
+      "parent_code": "42"
+    },
+    {
+      "name": "Cẩm Xuyên",
+      "type": "xa",
+      "slug": "cam-xuyen",
+      "name_with_type": "Xã Cẩm Xuyên",
+      "path": "Cẩm Xuyên, Hà Tĩnh",
+      "path_with_type": "Xã Cẩm Xuyên, Tỉnh Hà Tĩnh",
+      "code": "18673",
+      "parent_code": "42"
+    },
+    {
+      "name": "Thiên Cầm",
+      "type": "xa",
+      "slug": "thien-cam",
+      "name_with_type": "Xã Thiên Cầm",
+      "path": "Thiên Cầm, Hà Tĩnh",
+      "path_with_type": "Xã Thiên Cầm, Tỉnh Hà Tĩnh",
+      "code": "18676",
+      "parent_code": "42"
+    },
+    {
+      "name": "Yên Hòa",
+      "type": "xa",
+      "slug": "yen-hoa",
+      "name_with_type": "Xã Yên Hòa",
+      "path": "Yên Hòa, Hà Tĩnh",
+      "path_with_type": "Xã Yên Hòa, Tỉnh Hà Tĩnh",
+      "code": "18682",
+      "parent_code": "42"
+    },
+    {
+      "name": "Cẩm Bình",
+      "type": "xa",
+      "slug": "cam-binh",
+      "name_with_type": "Xã Cẩm Bình",
+      "path": "Cẩm Bình, Hà Tĩnh",
+      "path_with_type": "Xã Cẩm Bình, Tỉnh Hà Tĩnh",
+      "code": "18685",
+      "parent_code": "42"
+    },
+    {
+      "name": "Cẩm Hưng",
+      "type": "xa",
+      "slug": "cam-hung",
+      "name_with_type": "Xã Cẩm Hưng",
+      "path": "Cẩm Hưng, Hà Tĩnh",
+      "path_with_type": "Xã Cẩm Hưng, Tỉnh Hà Tĩnh",
+      "code": "18736",
+      "parent_code": "42"
+    },
+    {
+      "name": "Cẩm Duệ",
+      "type": "xa",
+      "slug": "cam-due",
+      "name_with_type": "Xã Cẩm Duệ",
+      "path": "Cẩm Duệ, Hà Tĩnh",
+      "path_with_type": "Xã Cẩm Duệ, Tỉnh Hà Tĩnh",
+      "code": "18739",
+      "parent_code": "42"
+    },
+    {
+      "name": "Cẩm Trung",
+      "type": "xa",
+      "slug": "cam-trung",
+      "name_with_type": "Xã Cẩm Trung",
+      "path": "Cẩm Trung, Hà Tĩnh",
+      "path_with_type": "Xã Cẩm Trung, Tỉnh Hà Tĩnh",
+      "code": "18742",
+      "parent_code": "42"
+    },
+    {
+      "name": "Cẩm Lạc",
+      "type": "xa",
+      "slug": "cam-lac",
+      "name_with_type": "Xã Cẩm Lạc",
+      "path": "Cẩm Lạc, Hà Tĩnh",
+      "path_with_type": "Xã Cẩm Lạc, Tỉnh Hà Tĩnh",
+      "code": "18748",
+      "parent_code": "42"
+    },
+    {
+      "name": "Sông Trí",
+      "type": "phuong",
+      "slug": "song-tri",
+      "name_with_type": "Phường Sông Trí",
+      "path": "Sông Trí, Hà Tĩnh",
+      "path_with_type": "Phường Sông Trí, Tỉnh Hà Tĩnh",
+      "code": "18754",
+      "parent_code": "42"
+    },
+    {
+      "name": "Kỳ Xuân",
+      "type": "xa",
+      "slug": "ky-xuan",
+      "name_with_type": "Xã Kỳ Xuân",
+      "path": "Kỳ Xuân, Hà Tĩnh",
+      "path_with_type": "Xã Kỳ Xuân, Tỉnh Hà Tĩnh",
+      "code": "18766",
+      "parent_code": "42"
+    },
+    {
+      "name": "Kỳ Anh",
+      "type": "xa",
+      "slug": "ky-anh",
+      "name_with_type": "Xã Kỳ Anh",
+      "path": "Kỳ Anh, Hà Tĩnh",
+      "path_with_type": "Xã Kỳ Anh, Tỉnh Hà Tĩnh",
+      "code": "18775",
+      "parent_code": "42"
+    },
+    {
+      "name": "Hải Ninh",
+      "type": "phuong",
+      "slug": "hai-ninh",
+      "name_with_type": "Phường Hải Ninh",
+      "path": "Hải Ninh, Hà Tĩnh",
+      "path_with_type": "Phường Hải Ninh, Tỉnh Hà Tĩnh",
+      "code": "18781",
+      "parent_code": "42"
+    },
+    {
+      "name": "Kỳ Văn",
+      "type": "xa",
+      "slug": "ky-van",
+      "name_with_type": "Xã Kỳ Văn",
+      "path": "Kỳ Văn, Hà Tĩnh",
+      "path_with_type": "Xã Kỳ Văn, Tỉnh Hà Tĩnh",
+      "code": "18787",
+      "parent_code": "42"
+    },
+    {
+      "name": "Kỳ Khang",
+      "type": "xa",
+      "slug": "ky-khang",
+      "name_with_type": "Xã Kỳ Khang",
+      "path": "Kỳ Khang, Hà Tĩnh",
+      "path_with_type": "Xã Kỳ Khang, Tỉnh Hà Tĩnh",
+      "code": "18790",
+      "parent_code": "42"
+    },
+    {
+      "name": "Kỳ Hoa",
+      "type": "xa",
+      "slug": "ky-hoa",
+      "name_with_type": "Xã Kỳ Hoa",
+      "path": "Kỳ Hoa, Hà Tĩnh",
+      "path_with_type": "Xã Kỳ Hoa, Tỉnh Hà Tĩnh",
+      "code": "18814",
+      "parent_code": "42"
+    },
+    {
+      "name": "Vũng Áng",
+      "type": "phuong",
+      "slug": "vung-ang",
+      "name_with_type": "Phường Vũng Áng",
+      "path": "Vũng Áng, Hà Tĩnh",
+      "path_with_type": "Phường Vũng Áng, Tỉnh Hà Tĩnh",
+      "code": "18823",
+      "parent_code": "42"
+    },
+    {
+      "name": "Hoành Sơn",
+      "type": "phuong",
+      "slug": "hoanh-son",
+      "name_with_type": "Phường Hoành Sơn",
+      "path": "Hoành Sơn, Hà Tĩnh",
+      "path_with_type": "Phường Hoành Sơn, Tỉnh Hà Tĩnh",
+      "code": "18832",
+      "parent_code": "42"
+    },
+    {
+      "name": "Kỳ Lạc",
+      "type": "xa",
+      "slug": "ky-lac",
+      "name_with_type": "Xã Kỳ Lạc",
+      "path": "Kỳ Lạc, Hà Tĩnh",
+      "path_with_type": "Xã Kỳ Lạc, Tỉnh Hà Tĩnh",
+      "code": "18838",
+      "parent_code": "42"
+    },
+    {
+      "name": "Kỳ Thượng",
+      "type": "xa",
+      "slug": "ky-thuong",
+      "name_with_type": "Xã Kỳ Thượng",
+      "path": "Kỳ Thượng, Hà Tĩnh",
+      "path_with_type": "Xã Kỳ Thượng, Tỉnh Hà Tĩnh",
+      "code": "18844",
+      "parent_code": "42"
+    }
+  ],
+  "province": {
+    "name": "Hà Tĩnh",
+    "slug": "ha-tinh",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Hà Tĩnh",
+    "code": "42"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #42"
+}

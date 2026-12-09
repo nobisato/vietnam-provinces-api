@@ -1,0 +1,653 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Bạc Liêu",
+      "type": "phuong",
+      "slug": "bac-lieu",
+      "name_with_type": "Phường Bạc Liêu",
+      "path": "Bạc Liêu, Cà Mau",
+      "path_with_type": "Phường Bạc Liêu, Tỉnh Cà Mau",
+      "code": "31825",
+      "parent_code": "96"
+    },
+    {
+      "name": "Vĩnh Trạch",
+      "type": "phuong",
+      "slug": "vinh-trach",
+      "name_with_type": "Phường Vĩnh Trạch",
+      "path": "Vĩnh Trạch, Cà Mau",
+      "path_with_type": "Phường Vĩnh Trạch, Tỉnh Cà Mau",
+      "code": "31834",
+      "parent_code": "96"
+    },
+    {
+      "name": "Hiệp Thành",
+      "type": "phuong",
+      "slug": "hiep-thanh",
+      "name_with_type": "Phường Hiệp Thành",
+      "path": "Hiệp Thành, Cà Mau",
+      "path_with_type": "Phường Hiệp Thành, Tỉnh Cà Mau",
+      "code": "31840",
+      "parent_code": "96"
+    },
+    {
+      "name": "Hồng Dân",
+      "type": "xa",
+      "slug": "hong-dan",
+      "name_with_type": "Xã Hồng Dân",
+      "path": "Hồng Dân, Cà Mau",
+      "path_with_type": "Xã Hồng Dân, Tỉnh Cà Mau",
+      "code": "31843",
+      "parent_code": "96"
+    },
+    {
+      "name": "Ninh Quới",
+      "type": "xa",
+      "slug": "ninh-quoi",
+      "name_with_type": "Xã Ninh Quới",
+      "path": "Ninh Quới, Cà Mau",
+      "path_with_type": "Xã Ninh Quới, Tỉnh Cà Mau",
+      "code": "31849",
+      "parent_code": "96"
+    },
+    {
+      "name": "Vĩnh Lộc",
+      "type": "xa",
+      "slug": "vinh-loc",
+      "name_with_type": "Xã Vĩnh Lộc",
+      "path": "Vĩnh Lộc, Cà Mau",
+      "path_with_type": "Xã Vĩnh Lộc, Tỉnh Cà Mau",
+      "code": "31858",
+      "parent_code": "96"
+    },
+    {
+      "name": "Ninh Thạnh Lợi",
+      "type": "xa",
+      "slug": "ninh-thanh-loi",
+      "name_with_type": "Xã Ninh Thạnh Lợi",
+      "path": "Ninh Thạnh Lợi, Cà Mau",
+      "path_with_type": "Xã Ninh Thạnh Lợi, Tỉnh Cà Mau",
+      "code": "31864",
+      "parent_code": "96"
+    },
+    {
+      "name": "Phước Long",
+      "type": "xa",
+      "slug": "phuoc-long",
+      "name_with_type": "Xã Phước Long",
+      "path": "Phước Long, Cà Mau",
+      "path_with_type": "Xã Phước Long, Tỉnh Cà Mau",
+      "code": "31867",
+      "parent_code": "96"
+    },
+    {
+      "name": "Vĩnh Phước",
+      "type": "xa",
+      "slug": "vinh-phuoc",
+      "name_with_type": "Xã Vĩnh Phước",
+      "path": "Vĩnh Phước, Cà Mau",
+      "path_with_type": "Xã Vĩnh Phước, Tỉnh Cà Mau",
+      "code": "31876",
+      "parent_code": "96"
+    },
+    {
+      "name": "Vĩnh Thanh",
+      "type": "xa",
+      "slug": "vinh-thanh",
+      "name_with_type": "Xã Vĩnh Thanh",
+      "path": "Vĩnh Thanh, Cà Mau",
+      "path_with_type": "Xã Vĩnh Thanh, Tỉnh Cà Mau",
+      "code": "31882",
+      "parent_code": "96"
+    },
+    {
+      "name": "Phong Hiệp",
+      "type": "xa",
+      "slug": "phong-hiep",
+      "name_with_type": "Xã Phong Hiệp",
+      "path": "Phong Hiệp, Cà Mau",
+      "path_with_type": "Xã Phong Hiệp, Tỉnh Cà Mau",
+      "code": "31885",
+      "parent_code": "96"
+    },
+    {
+      "name": "Hòa Bình",
+      "type": "xa",
+      "slug": "hoa-binh",
+      "name_with_type": "Xã Hòa Bình",
+      "path": "Hòa Bình, Cà Mau",
+      "path_with_type": "Xã Hòa Bình, Tỉnh Cà Mau",
+      "code": "31891",
+      "parent_code": "96"
+    },
+    {
+      "name": "Châu Thới",
+      "type": "xa",
+      "slug": "chau-thoi",
+      "name_with_type": "Xã Châu Thới",
+      "path": "Châu Thới, Cà Mau",
+      "path_with_type": "Xã Châu Thới, Tỉnh Cà Mau",
+      "code": "31894",
+      "parent_code": "96"
+    },
+    {
+      "name": "Vĩnh Lợi",
+      "type": "xa",
+      "slug": "vinh-loi",
+      "name_with_type": "Xã Vĩnh Lợi",
+      "path": "Vĩnh Lợi, Cà Mau",
+      "path_with_type": "Xã Vĩnh Lợi, Tỉnh Cà Mau",
+      "code": "31900",
+      "parent_code": "96"
+    },
+    {
+      "name": "Hưng Hội",
+      "type": "xa",
+      "slug": "hung-hoi",
+      "name_with_type": "Xã Hưng Hội",
+      "path": "Hưng Hội, Cà Mau",
+      "path_with_type": "Xã Hưng Hội, Tỉnh Cà Mau",
+      "code": "31906",
+      "parent_code": "96"
+    },
+    {
+      "name": "Vĩnh Mỹ",
+      "type": "xa",
+      "slug": "vinh-my",
+      "name_with_type": "Xã Vĩnh Mỹ",
+      "path": "Vĩnh Mỹ, Cà Mau",
+      "path_with_type": "Xã Vĩnh Mỹ, Tỉnh Cà Mau",
+      "code": "31918",
+      "parent_code": "96"
+    },
+    {
+      "name": "Vĩnh Hậu",
+      "type": "xa",
+      "slug": "vinh-hau",
+      "name_with_type": "Xã Vĩnh Hậu",
+      "path": "Vĩnh Hậu, Cà Mau",
+      "path_with_type": "Xã Vĩnh Hậu, Tỉnh Cà Mau",
+      "code": "31927",
+      "parent_code": "96"
+    },
+    {
+      "name": "Giá Rai",
+      "type": "phuong",
+      "slug": "gia-rai",
+      "name_with_type": "Phường Giá Rai",
+      "path": "Giá Rai, Cà Mau",
+      "path_with_type": "Phường Giá Rai, Tỉnh Cà Mau",
+      "code": "31942",
+      "parent_code": "96"
+    },
+    {
+      "name": "Láng Tròn",
+      "type": "phuong",
+      "slug": "lang-tron",
+      "name_with_type": "Phường Láng Tròn",
+      "path": "Láng Tròn, Cà Mau",
+      "path_with_type": "Phường Láng Tròn, Tỉnh Cà Mau",
+      "code": "31951",
+      "parent_code": "96"
+    },
+    {
+      "name": "Phong Thạnh",
+      "type": "xa",
+      "slug": "phong-thanh",
+      "name_with_type": "Xã Phong Thạnh",
+      "path": "Phong Thạnh, Cà Mau",
+      "path_with_type": "Xã Phong Thạnh, Tỉnh Cà Mau",
+      "code": "31957",
+      "parent_code": "96"
+    },
+    {
+      "name": "Gành Hào",
+      "type": "xa",
+      "slug": "ganh-hao",
+      "name_with_type": "Xã Gành Hào",
+      "path": "Gành Hào, Cà Mau",
+      "path_with_type": "Xã Gành Hào, Tỉnh Cà Mau",
+      "code": "31972",
+      "parent_code": "96"
+    },
+    {
+      "name": "Đông Hải",
+      "type": "xa",
+      "slug": "dong-hai",
+      "name_with_type": "Xã Đông Hải",
+      "path": "Đông Hải, Cà Mau",
+      "path_with_type": "Xã Đông Hải, Tỉnh Cà Mau",
+      "code": "31975",
+      "parent_code": "96"
+    },
+    {
+      "name": "Long Điền",
+      "type": "xa",
+      "slug": "long-dien",
+      "name_with_type": "Xã Long Điền",
+      "path": "Long Điền, Cà Mau",
+      "path_with_type": "Xã Long Điền, Tỉnh Cà Mau",
+      "code": "31985",
+      "parent_code": "96"
+    },
+    {
+      "name": "An Trạch",
+      "type": "xa",
+      "slug": "an-trach",
+      "name_with_type": "Xã An Trạch",
+      "path": "An Trạch, Cà Mau",
+      "path_with_type": "Xã An Trạch, Tỉnh Cà Mau",
+      "code": "31988",
+      "parent_code": "96"
+    },
+    {
+      "name": "Định Thành",
+      "type": "xa",
+      "slug": "dinh-thanh",
+      "name_with_type": "Xã Định Thành",
+      "path": "Định Thành, Cà Mau",
+      "path_with_type": "Xã Định Thành, Tỉnh Cà Mau",
+      "code": "31993",
+      "parent_code": "96"
+    },
+    {
+      "name": "An Xuyên",
+      "type": "phuong",
+      "slug": "an-xuyen",
+      "name_with_type": "Phường An Xuyên",
+      "path": "An Xuyên, Cà Mau",
+      "path_with_type": "Phường An Xuyên, Tỉnh Cà Mau",
+      "code": "32002",
+      "parent_code": "96"
+    },
+    {
+      "name": "Lý Văn Lâm",
+      "type": "phuong",
+      "slug": "ly-van-lam",
+      "name_with_type": "Phường Lý Văn Lâm",
+      "path": "Lý Văn Lâm, Cà Mau",
+      "path_with_type": "Phường Lý Văn Lâm, Tỉnh Cà Mau",
+      "code": "32014",
+      "parent_code": "96"
+    },
+    {
+      "name": "Tân Thành",
+      "type": "phuong",
+      "slug": "tan-thanh",
+      "name_with_type": "Phường Tân Thành",
+      "path": "Tân Thành, Cà Mau",
+      "path_with_type": "Phường Tân Thành, Tỉnh Cà Mau",
+      "code": "32025",
+      "parent_code": "96"
+    },
+    {
+      "name": "Hòa Thành",
+      "type": "phuong",
+      "slug": "hoa-thanh",
+      "name_with_type": "Phường Hòa Thành",
+      "path": "Hòa Thành, Cà Mau",
+      "path_with_type": "Phường Hòa Thành, Tỉnh Cà Mau",
+      "code": "32041",
+      "parent_code": "96"
+    },
+    {
+      "name": "Nguyễn Phích",
+      "type": "xa",
+      "slug": "nguyen-phich",
+      "name_with_type": "Xã Nguyễn Phích",
+      "path": "Nguyễn Phích, Cà Mau",
+      "path_with_type": "Xã Nguyễn Phích, Tỉnh Cà Mau",
+      "code": "32044",
+      "parent_code": "96"
+    },
+    {
+      "name": "U Minh",
+      "type": "xa",
+      "slug": "u-minh",
+      "name_with_type": "Xã U Minh",
+      "path": "U Minh, Cà Mau",
+      "path_with_type": "Xã U Minh, Tỉnh Cà Mau",
+      "code": "32047",
+      "parent_code": "96"
+    },
+    {
+      "name": "Khánh An",
+      "type": "xa",
+      "slug": "khanh-an",
+      "name_with_type": "Xã Khánh An",
+      "path": "Khánh An, Cà Mau",
+      "path_with_type": "Xã Khánh An, Tỉnh Cà Mau",
+      "code": "32059",
+      "parent_code": "96"
+    },
+    {
+      "name": "Khánh Lâm",
+      "type": "xa",
+      "slug": "khanh-lam",
+      "name_with_type": "Xã Khánh Lâm",
+      "path": "Khánh Lâm, Cà Mau",
+      "path_with_type": "Xã Khánh Lâm, Tỉnh Cà Mau",
+      "code": "32062",
+      "parent_code": "96"
+    },
+    {
+      "name": "Thới Bình",
+      "type": "xa",
+      "slug": "thoi-binh",
+      "name_with_type": "Xã Thới Bình",
+      "path": "Thới Bình, Cà Mau",
+      "path_with_type": "Xã Thới Bình, Tỉnh Cà Mau",
+      "code": "32065",
+      "parent_code": "96"
+    },
+    {
+      "name": "Biển Bạch",
+      "type": "xa",
+      "slug": "bien-bach",
+      "name_with_type": "Xã Biển Bạch",
+      "path": "Biển Bạch, Cà Mau",
+      "path_with_type": "Xã Biển Bạch, Tỉnh Cà Mau",
+      "code": "32069",
+      "parent_code": "96"
+    },
+    {
+      "name": "Trí Phải",
+      "type": "xa",
+      "slug": "tri-phai",
+      "name_with_type": "Xã Trí Phải",
+      "path": "Trí Phải, Cà Mau",
+      "path_with_type": "Xã Trí Phải, Tỉnh Cà Mau",
+      "code": "32071",
+      "parent_code": "96"
+    },
+    {
+      "name": "Tân Lộc",
+      "type": "xa",
+      "slug": "tan-loc",
+      "name_with_type": "Xã Tân Lộc",
+      "path": "Tân Lộc, Cà Mau",
+      "path_with_type": "Xã Tân Lộc, Tỉnh Cà Mau",
+      "code": "32083",
+      "parent_code": "96"
+    },
+    {
+      "name": "Hồ Thị Kỷ",
+      "type": "xa",
+      "slug": "ho-thi-ky",
+      "name_with_type": "Xã Hồ Thị Kỷ",
+      "path": "Hồ Thị Kỷ, Cà Mau",
+      "path_with_type": "Xã Hồ Thị Kỷ, Tỉnh Cà Mau",
+      "code": "32092",
+      "parent_code": "96"
+    },
+    {
+      "name": "Trần Văn Thời",
+      "type": "xa",
+      "slug": "tran-van-thoi",
+      "name_with_type": "Xã Trần Văn Thời",
+      "path": "Trần Văn Thời, Cà Mau",
+      "path_with_type": "Xã Trần Văn Thời, Tỉnh Cà Mau",
+      "code": "32095",
+      "parent_code": "96"
+    },
+    {
+      "name": "Sông Đốc",
+      "type": "xa",
+      "slug": "song-doc",
+      "name_with_type": "Xã Sông Đốc",
+      "path": "Sông Đốc, Cà Mau",
+      "path_with_type": "Xã Sông Đốc, Tỉnh Cà Mau",
+      "code": "32098",
+      "parent_code": "96"
+    },
+    {
+      "name": "Đá Bạc",
+      "type": "xa",
+      "slug": "da-bac",
+      "name_with_type": "Xã Đá Bạc",
+      "path": "Đá Bạc, Cà Mau",
+      "path_with_type": "Xã Đá Bạc, Tỉnh Cà Mau",
+      "code": "32104",
+      "parent_code": "96"
+    },
+    {
+      "name": "Khánh Bình",
+      "type": "xa",
+      "slug": "khanh-binh",
+      "name_with_type": "Xã Khánh Bình",
+      "path": "Khánh Bình, Cà Mau",
+      "path_with_type": "Xã Khánh Bình, Tỉnh Cà Mau",
+      "code": "32110",
+      "parent_code": "96"
+    },
+    {
+      "name": "Khánh Hưng",
+      "type": "xa",
+      "slug": "khanh-hung",
+      "name_with_type": "Xã Khánh Hưng",
+      "path": "Khánh Hưng, Cà Mau",
+      "path_with_type": "Xã Khánh Hưng, Tỉnh Cà Mau",
+      "code": "32119",
+      "parent_code": "96"
+    },
+    {
+      "name": "Cái Nước",
+      "type": "xa",
+      "slug": "cai-nuoc",
+      "name_with_type": "Xã Cái Nước",
+      "path": "Cái Nước, Cà Mau",
+      "path_with_type": "Xã Cái Nước, Tỉnh Cà Mau",
+      "code": "32128",
+      "parent_code": "96"
+    },
+    {
+      "name": "Lương Thế Trân",
+      "type": "xa",
+      "slug": "luong-the-tran",
+      "name_with_type": "Xã Lương Thế Trân",
+      "path": "Lương Thế Trân, Cà Mau",
+      "path_with_type": "Xã Lương Thế Trân, Tỉnh Cà Mau",
+      "code": "32134",
+      "parent_code": "96"
+    },
+    {
+      "name": "Tân Hưng",
+      "type": "xa",
+      "slug": "tan-hung",
+      "name_with_type": "Xã Tân Hưng",
+      "path": "Tân Hưng, Cà Mau",
+      "path_with_type": "Xã Tân Hưng, Tỉnh Cà Mau",
+      "code": "32137",
+      "parent_code": "96"
+    },
+    {
+      "name": "Hưng Mỹ",
+      "type": "xa",
+      "slug": "hung-my",
+      "name_with_type": "Xã Hưng Mỹ",
+      "path": "Hưng Mỹ, Cà Mau",
+      "path_with_type": "Xã Hưng Mỹ, Tỉnh Cà Mau",
+      "code": "32140",
+      "parent_code": "96"
+    },
+    {
+      "name": "Đầm Dơi",
+      "type": "xa",
+      "slug": "dam-doi",
+      "name_with_type": "Xã Đầm Dơi",
+      "path": "Đầm Dơi, Cà Mau",
+      "path_with_type": "Xã Đầm Dơi, Tỉnh Cà Mau",
+      "code": "32152",
+      "parent_code": "96"
+    },
+    {
+      "name": "Tạ An Khương",
+      "type": "xa",
+      "slug": "ta-an-khuong",
+      "name_with_type": "Xã Tạ An Khương",
+      "path": "Tạ An Khương, Cà Mau",
+      "path_with_type": "Xã Tạ An Khương, Tỉnh Cà Mau",
+      "code": "32155",
+      "parent_code": "96"
+    },
+    {
+      "name": "Trần Phán",
+      "type": "xa",
+      "slug": "tran-phan",
+      "name_with_type": "Xã Trần Phán",
+      "path": "Trần Phán, Cà Mau",
+      "path_with_type": "Xã Trần Phán, Tỉnh Cà Mau",
+      "code": "32161",
+      "parent_code": "96"
+    },
+    {
+      "name": "Tân Thuận",
+      "type": "xa",
+      "slug": "tan-thuan",
+      "name_with_type": "Xã Tân Thuận",
+      "path": "Tân Thuận, Cà Mau",
+      "path_with_type": "Xã Tân Thuận, Tỉnh Cà Mau",
+      "code": "32167",
+      "parent_code": "96"
+    },
+    {
+      "name": "Quách Phẩm",
+      "type": "xa",
+      "slug": "quach-pham",
+      "name_with_type": "Xã Quách Phẩm",
+      "path": "Quách Phẩm, Cà Mau",
+      "path_with_type": "Xã Quách Phẩm, Tỉnh Cà Mau",
+      "code": "32182",
+      "parent_code": "96"
+    },
+    {
+      "name": "Thanh Tùng",
+      "type": "xa",
+      "slug": "thanh-tung",
+      "name_with_type": "Xã Thanh Tùng",
+      "path": "Thanh Tùng, Cà Mau",
+      "path_with_type": "Xã Thanh Tùng, Tỉnh Cà Mau",
+      "code": "32185",
+      "parent_code": "96"
+    },
+    {
+      "name": "Tân Tiến",
+      "type": "xa",
+      "slug": "tan-tien",
+      "name_with_type": "Xã Tân Tiến",
+      "path": "Tân Tiến, Cà Mau",
+      "path_with_type": "Xã Tân Tiến, Tỉnh Cà Mau",
+      "code": "32188",
+      "parent_code": "96"
+    },
+    {
+      "name": "Năm Căn",
+      "type": "xa",
+      "slug": "nam-can",
+      "name_with_type": "Xã Năm Căn",
+      "path": "Năm Căn, Cà Mau",
+      "path_with_type": "Xã Năm Căn, Tỉnh Cà Mau",
+      "code": "32191",
+      "parent_code": "96"
+    },
+    {
+      "name": "Đất Mới",
+      "type": "xa",
+      "slug": "dat-moi",
+      "name_with_type": "Xã Đất Mới",
+      "path": "Đất Mới, Cà Mau",
+      "path_with_type": "Xã Đất Mới, Tỉnh Cà Mau",
+      "code": "32201",
+      "parent_code": "96"
+    },
+    {
+      "name": "Tam Giang",
+      "type": "xa",
+      "slug": "tam-giang",
+      "name_with_type": "Xã Tam Giang",
+      "path": "Tam Giang, Cà Mau",
+      "path_with_type": "Xã Tam Giang, Tỉnh Cà Mau",
+      "code": "32206",
+      "parent_code": "96"
+    },
+    {
+      "name": "Cái Đôi Vàm",
+      "type": "xa",
+      "slug": "cai-doi-vam",
+      "name_with_type": "Xã Cái Đôi Vàm",
+      "path": "Cái Đôi Vàm, Cà Mau",
+      "path_with_type": "Xã Cái Đôi Vàm, Tỉnh Cà Mau",
+      "code": "32212",
+      "parent_code": "96"
+    },
+    {
+      "name": "Phú Mỹ",
+      "type": "xa",
+      "slug": "phu-my",
+      "name_with_type": "Xã Phú Mỹ",
+      "path": "Phú Mỹ, Cà Mau",
+      "path_with_type": "Xã Phú Mỹ, Tỉnh Cà Mau",
+      "code": "32214",
+      "parent_code": "96"
+    },
+    {
+      "name": "Phú Tân",
+      "type": "xa",
+      "slug": "phu-tan",
+      "name_with_type": "Xã Phú Tân",
+      "path": "Phú Tân, Cà Mau",
+      "path_with_type": "Xã Phú Tân, Tỉnh Cà Mau",
+      "code": "32218",
+      "parent_code": "96"
+    },
+    {
+      "name": "Nguyễn Việt Khái",
+      "type": "xa",
+      "slug": "nguyen-viet-khai",
+      "name_with_type": "Xã Nguyễn Việt Khái",
+      "path": "Nguyễn Việt Khái, Cà Mau",
+      "path_with_type": "Xã Nguyễn Việt Khái, Tỉnh Cà Mau",
+      "code": "32227",
+      "parent_code": "96"
+    },
+    {
+      "name": "Tân Ân",
+      "type": "xa",
+      "slug": "tan-an",
+      "name_with_type": "Xã Tân Ân",
+      "path": "Tân Ân, Cà Mau",
+      "path_with_type": "Xã Tân Ân, Tỉnh Cà Mau",
+      "code": "32236",
+      "parent_code": "96"
+    },
+    {
+      "name": "Phan Ngọc Hiển",
+      "type": "xa",
+      "slug": "phan-ngoc-hien",
+      "name_with_type": "Xã Phan Ngọc Hiển",
+      "path": "Phan Ngọc Hiển, Cà Mau",
+      "path_with_type": "Xã Phan Ngọc Hiển, Tỉnh Cà Mau",
+      "code": "32244",
+      "parent_code": "96"
+    },
+    {
+      "name": "Đất Mũi",
+      "type": "xa",
+      "slug": "dat-mui",
+      "name_with_type": "Xã Đất Mũi",
+      "path": "Đất Mũi, Cà Mau",
+      "path_with_type": "Xã Đất Mũi, Tỉnh Cà Mau",
+      "code": "32248",
+      "parent_code": "96"
+    }
+  ],
+  "province": {
+    "name": "Cà Mau",
+    "slug": "ca-mau",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Cà Mau",
+    "code": "96"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #96"
+}

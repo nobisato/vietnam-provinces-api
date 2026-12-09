@@ -1,0 +1,553 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Hà Tu",
+      "type": "phuong",
+      "slug": "ha-tu",
+      "name_with_type": "Phường Hà Tu",
+      "path": "Hà Tu, Quảng Ninh",
+      "path_with_type": "Phường Hà Tu, Thành phố Quảng Ninh",
+      "code": "06652",
+      "parent_code": "22"
+    },
+    {
+      "name": "Cao Xanh",
+      "type": "phuong",
+      "slug": "cao-xanh",
+      "name_with_type": "Phường Cao Xanh",
+      "path": "Cao Xanh, Quảng Ninh",
+      "path_with_type": "Phường Cao Xanh, Thành phố Quảng Ninh",
+      "code": "06658",
+      "parent_code": "22"
+    },
+    {
+      "name": "Việt Hưng",
+      "type": "phuong",
+      "slug": "viet-hung",
+      "name_with_type": "Phường Việt Hưng",
+      "path": "Việt Hưng, Quảng Ninh",
+      "path_with_type": "Phường Việt Hưng, Thành phố Quảng Ninh",
+      "code": "06661",
+      "parent_code": "22"
+    },
+    {
+      "name": "Bãi Cháy",
+      "type": "phuong",
+      "slug": "bai-chay",
+      "name_with_type": "Phường Bãi Cháy",
+      "path": "Bãi Cháy, Quảng Ninh",
+      "path_with_type": "Phường Bãi Cháy, Thành phố Quảng Ninh",
+      "code": "06673",
+      "parent_code": "22"
+    },
+    {
+      "name": "Hà Lầm",
+      "type": "phuong",
+      "slug": "ha-lam",
+      "name_with_type": "Phường Hà Lầm",
+      "path": "Hà Lầm, Quảng Ninh",
+      "path_with_type": "Phường Hà Lầm, Thành phố Quảng Ninh",
+      "code": "06676",
+      "parent_code": "22"
+    },
+    {
+      "name": "Hồng Gai",
+      "type": "phuong",
+      "slug": "hong-gai",
+      "name_with_type": "Phường Hồng Gai",
+      "path": "Hồng Gai, Quảng Ninh",
+      "path_with_type": "Phường Hồng Gai, Thành phố Quảng Ninh",
+      "code": "06685",
+      "parent_code": "22"
+    },
+    {
+      "name": "Hạ Long",
+      "type": "phuong",
+      "slug": "ha-long",
+      "name_with_type": "Phường Hạ Long",
+      "path": "Hạ Long, Quảng Ninh",
+      "path_with_type": "Phường Hạ Long, Thành phố Quảng Ninh",
+      "code": "06688",
+      "parent_code": "22"
+    },
+    {
+      "name": "Tuần Châu",
+      "type": "phuong",
+      "slug": "tuan-chau",
+      "name_with_type": "Phường Tuần Châu",
+      "path": "Tuần Châu, Quảng Ninh",
+      "path_with_type": "Phường Tuần Châu, Thành phố Quảng Ninh",
+      "code": "06706",
+      "parent_code": "22"
+    },
+    {
+      "name": "Móng Cái 2",
+      "type": "phuong",
+      "slug": "mong-cai-2",
+      "name_with_type": "Phường Móng Cái 2",
+      "path": "Móng Cái 2, Quảng Ninh",
+      "path_with_type": "Phường Móng Cái 2, Thành phố Quảng Ninh",
+      "code": "06709",
+      "parent_code": "22"
+    },
+    {
+      "name": "Móng Cái 1",
+      "type": "phuong",
+      "slug": "mong-cai-1",
+      "name_with_type": "Phường Móng Cái 1",
+      "path": "Móng Cái 1, Quảng Ninh",
+      "path_with_type": "Phường Móng Cái 1, Thành phố Quảng Ninh",
+      "code": "06712",
+      "parent_code": "22"
+    },
+    {
+      "name": "Hải Sơn",
+      "type": "xa",
+      "slug": "hai-son",
+      "name_with_type": "Xã Hải Sơn",
+      "path": "Hải Sơn, Quảng Ninh",
+      "path_with_type": "Xã Hải Sơn, Thành phố Quảng Ninh",
+      "code": "06724",
+      "parent_code": "22"
+    },
+    {
+      "name": "Hải Ninh",
+      "type": "xa",
+      "slug": "hai-ninh",
+      "name_with_type": "Xã Hải Ninh",
+      "path": "Hải Ninh, Quảng Ninh",
+      "path_with_type": "Xã Hải Ninh, Thành phố Quảng Ninh",
+      "code": "06733",
+      "parent_code": "22"
+    },
+    {
+      "name": "Móng Cái 3",
+      "type": "phuong",
+      "slug": "mong-cai-3",
+      "name_with_type": "Phường Móng Cái 3",
+      "path": "Móng Cái 3, Quảng Ninh",
+      "path_with_type": "Phường Móng Cái 3, Thành phố Quảng Ninh",
+      "code": "06736",
+      "parent_code": "22"
+    },
+    {
+      "name": "Vĩnh Thực",
+      "type": "xa",
+      "slug": "vinh-thuc",
+      "name_with_type": "Xã Vĩnh Thực",
+      "path": "Vĩnh Thực, Quảng Ninh",
+      "path_with_type": "Xã Vĩnh Thực, Thành phố Quảng Ninh",
+      "code": "06757",
+      "parent_code": "22"
+    },
+    {
+      "name": "Mông Dương",
+      "type": "phuong",
+      "slug": "mong-duong",
+      "name_with_type": "Phường Mông Dương",
+      "path": "Mông Dương, Quảng Ninh",
+      "path_with_type": "Phường Mông Dương, Thành phố Quảng Ninh",
+      "code": "06760",
+      "parent_code": "22"
+    },
+    {
+      "name": "Quang Hanh",
+      "type": "phuong",
+      "slug": "quang-hanh",
+      "name_with_type": "Phường Quang Hanh",
+      "path": "Quang Hanh, Quảng Ninh",
+      "path_with_type": "Phường Quang Hanh, Thành phố Quảng Ninh",
+      "code": "06778",
+      "parent_code": "22"
+    },
+    {
+      "name": "Cửa Ông",
+      "type": "phuong",
+      "slug": "cua-ong",
+      "name_with_type": "Phường Cửa Ông",
+      "path": "Cửa Ông, Quảng Ninh",
+      "path_with_type": "Phường Cửa Ông, Thành phố Quảng Ninh",
+      "code": "06781",
+      "parent_code": "22"
+    },
+    {
+      "name": "Cẩm Phả",
+      "type": "phuong",
+      "slug": "cam-pha",
+      "name_with_type": "Phường Cẩm Phả",
+      "path": "Cẩm Phả, Quảng Ninh",
+      "path_with_type": "Phường Cẩm Phả, Thành phố Quảng Ninh",
+      "code": "06793",
+      "parent_code": "22"
+    },
+    {
+      "name": "Hải Hòa",
+      "type": "xa",
+      "slug": "hai-hoa",
+      "name_with_type": "Xã Hải Hòa",
+      "path": "Hải Hòa, Quảng Ninh",
+      "path_with_type": "Xã Hải Hòa, Thành phố Quảng Ninh",
+      "code": "06799",
+      "parent_code": "22"
+    },
+    {
+      "name": "Uông Bí",
+      "type": "phuong",
+      "slug": "uong-bi",
+      "name_with_type": "Phường Uông Bí",
+      "path": "Uông Bí, Quảng Ninh",
+      "path_with_type": "Phường Uông Bí, Thành phố Quảng Ninh",
+      "code": "06811",
+      "parent_code": "22"
+    },
+    {
+      "name": "Vàng Danh",
+      "type": "phuong",
+      "slug": "vang-danh",
+      "name_with_type": "Phường Vàng Danh",
+      "path": "Vàng Danh, Quảng Ninh",
+      "path_with_type": "Phường Vàng Danh, Thành phố Quảng Ninh",
+      "code": "06820",
+      "parent_code": "22"
+    },
+    {
+      "name": "Yên Tử",
+      "type": "phuong",
+      "slug": "yen-tu",
+      "name_with_type": "Phường Yên Tử",
+      "path": "Yên Tử, Quảng Ninh",
+      "path_with_type": "Phường Yên Tử, Thành phố Quảng Ninh",
+      "code": "06832",
+      "parent_code": "22"
+    },
+    {
+      "name": "Bình Liêu",
+      "type": "xa",
+      "slug": "binh-lieu",
+      "name_with_type": "Xã Bình Liêu",
+      "path": "Bình Liêu, Quảng Ninh",
+      "path_with_type": "Xã Bình Liêu, Thành phố Quảng Ninh",
+      "code": "06838",
+      "parent_code": "22"
+    },
+    {
+      "name": "Hoành Mô",
+      "type": "xa",
+      "slug": "hoanh-mo",
+      "name_with_type": "Xã Hoành Mô",
+      "path": "Hoành Mô, Quảng Ninh",
+      "path_with_type": "Xã Hoành Mô, Thành phố Quảng Ninh",
+      "code": "06841",
+      "parent_code": "22"
+    },
+    {
+      "name": "Lục Hồn",
+      "type": "xa",
+      "slug": "luc-hon",
+      "name_with_type": "Xã Lục Hồn",
+      "path": "Lục Hồn, Quảng Ninh",
+      "path_with_type": "Xã Lục Hồn, Thành phố Quảng Ninh",
+      "code": "06856",
+      "parent_code": "22"
+    },
+    {
+      "name": "Tiên Yên",
+      "type": "xa",
+      "slug": "tien-yen",
+      "name_with_type": "Xã Tiên Yên",
+      "path": "Tiên Yên, Quảng Ninh",
+      "path_with_type": "Xã Tiên Yên, Thành phố Quảng Ninh",
+      "code": "06862",
+      "parent_code": "22"
+    },
+    {
+      "name": "Điền Xá",
+      "type": "xa",
+      "slug": "dien-xa",
+      "name_with_type": "Xã Điền Xá",
+      "path": "Điền Xá, Quảng Ninh",
+      "path_with_type": "Xã Điền Xá, Thành phố Quảng Ninh",
+      "code": "06874",
+      "parent_code": "22"
+    },
+    {
+      "name": "Đông Ngũ",
+      "type": "xa",
+      "slug": "dong-ngu",
+      "name_with_type": "Xã Đông Ngũ",
+      "path": "Đông Ngũ, Quảng Ninh",
+      "path_with_type": "Xã Đông Ngũ, Thành phố Quảng Ninh",
+      "code": "06877",
+      "parent_code": "22"
+    },
+    {
+      "name": "Hải Lạng",
+      "type": "xa",
+      "slug": "hai-lang",
+      "name_with_type": "Xã Hải Lạng",
+      "path": "Hải Lạng, Quảng Ninh",
+      "path_with_type": "Xã Hải Lạng, Thành phố Quảng Ninh",
+      "code": "06886",
+      "parent_code": "22"
+    },
+    {
+      "name": "Đầm Hà",
+      "type": "xa",
+      "slug": "dam-ha",
+      "name_with_type": "Xã Đầm Hà",
+      "path": "Đầm Hà, Quảng Ninh",
+      "path_with_type": "Xã Đầm Hà, Thành phố Quảng Ninh",
+      "code": "06895",
+      "parent_code": "22"
+    },
+    {
+      "name": "Quảng Tân",
+      "type": "xa",
+      "slug": "quang-tan",
+      "name_with_type": "Xã Quảng Tân",
+      "path": "Quảng Tân, Quảng Ninh",
+      "path_with_type": "Xã Quảng Tân, Thành phố Quảng Ninh",
+      "code": "06913",
+      "parent_code": "22"
+    },
+    {
+      "name": "Quảng Hà",
+      "type": "xa",
+      "slug": "quang-ha",
+      "name_with_type": "Xã Quảng Hà",
+      "path": "Quảng Hà, Quảng Ninh",
+      "path_with_type": "Xã Quảng Hà, Thành phố Quảng Ninh",
+      "code": "06922",
+      "parent_code": "22"
+    },
+    {
+      "name": "Quảng Đức",
+      "type": "xa",
+      "slug": "quang-duc",
+      "name_with_type": "Xã Quảng Đức",
+      "path": "Quảng Đức, Quảng Ninh",
+      "path_with_type": "Xã Quảng Đức, Thành phố Quảng Ninh",
+      "code": "06931",
+      "parent_code": "22"
+    },
+    {
+      "name": "Đường Hoa",
+      "type": "xa",
+      "slug": "duong-hoa",
+      "name_with_type": "Xã Đường Hoa",
+      "path": "Đường Hoa, Quảng Ninh",
+      "path_with_type": "Xã Đường Hoa, Thành phố Quảng Ninh",
+      "code": "06946",
+      "parent_code": "22"
+    },
+    {
+      "name": "Cái Chiên",
+      "type": "xa",
+      "slug": "cai-chien",
+      "name_with_type": "Xã Cái Chiên",
+      "path": "Cái Chiên, Quảng Ninh",
+      "path_with_type": "Xã Cái Chiên, Thành phố Quảng Ninh",
+      "code": "06967",
+      "parent_code": "22"
+    },
+    {
+      "name": "Ba Chẽ",
+      "type": "xa",
+      "slug": "ba-che",
+      "name_with_type": "Xã Ba Chẽ",
+      "path": "Ba Chẽ, Quảng Ninh",
+      "path_with_type": "Xã Ba Chẽ, Thành phố Quảng Ninh",
+      "code": "06970",
+      "parent_code": "22"
+    },
+    {
+      "name": "Kỳ Thượng",
+      "type": "xa",
+      "slug": "ky-thuong",
+      "name_with_type": "Xã Kỳ Thượng",
+      "path": "Kỳ Thượng, Quảng Ninh",
+      "path_with_type": "Xã Kỳ Thượng, Thành phố Quảng Ninh",
+      "code": "06979",
+      "parent_code": "22"
+    },
+    {
+      "name": "Lương Minh",
+      "type": "xa",
+      "slug": "luong-minh",
+      "name_with_type": "Xã Lương Minh",
+      "path": "Lương Minh, Quảng Ninh",
+      "path_with_type": "Xã Lương Minh, Thành phố Quảng Ninh",
+      "code": "06985",
+      "parent_code": "22"
+    },
+    {
+      "name": "Vân Đồn",
+      "type": "dac-khu",
+      "slug": "van-don",
+      "name_with_type": "Đặc khu Vân Đồn",
+      "path": "Vân Đồn, Quảng Ninh",
+      "path_with_type": "Đặc khu Vân Đồn, Thành phố Quảng Ninh",
+      "code": "06994",
+      "parent_code": "22"
+    },
+    {
+      "name": "Hoành Bồ",
+      "type": "phuong",
+      "slug": "hoanh-bo",
+      "name_with_type": "Phường Hoành Bồ",
+      "path": "Hoành Bồ, Quảng Ninh",
+      "path_with_type": "Phường Hoành Bồ, Thành phố Quảng Ninh",
+      "code": "07030",
+      "parent_code": "22"
+    },
+    {
+      "name": "Quảng La",
+      "type": "xa",
+      "slug": "quang-la",
+      "name_with_type": "Xã Quảng La",
+      "path": "Quảng La, Quảng Ninh",
+      "path_with_type": "Xã Quảng La, Thành phố Quảng Ninh",
+      "code": "07054",
+      "parent_code": "22"
+    },
+    {
+      "name": "Thống Nhất",
+      "type": "xa",
+      "slug": "thong-nhat",
+      "name_with_type": "Xã Thống Nhất",
+      "path": "Thống Nhất, Quảng Ninh",
+      "path_with_type": "Xã Thống Nhất, Thành phố Quảng Ninh",
+      "code": "07060",
+      "parent_code": "22"
+    },
+    {
+      "name": "Mạo Khê",
+      "type": "phuong",
+      "slug": "mao-khe",
+      "name_with_type": "Phường Mạo Khê",
+      "path": "Mạo Khê, Quảng Ninh",
+      "path_with_type": "Phường Mạo Khê, Thành phố Quảng Ninh",
+      "code": "07069",
+      "parent_code": "22"
+    },
+    {
+      "name": "Bình Khê",
+      "type": "phuong",
+      "slug": "binh-khe",
+      "name_with_type": "Phường Bình Khê",
+      "path": "Bình Khê, Quảng Ninh",
+      "path_with_type": "Phường Bình Khê, Thành phố Quảng Ninh",
+      "code": "07081",
+      "parent_code": "22"
+    },
+    {
+      "name": "An Sinh",
+      "type": "phuong",
+      "slug": "an-sinh",
+      "name_with_type": "Phường An Sinh",
+      "path": "An Sinh, Quảng Ninh",
+      "path_with_type": "Phường An Sinh, Thành phố Quảng Ninh",
+      "code": "07090",
+      "parent_code": "22"
+    },
+    {
+      "name": "Đông Triều",
+      "type": "phuong",
+      "slug": "dong-trieu",
+      "name_with_type": "Phường Đông Triều",
+      "path": "Đông Triều, Quảng Ninh",
+      "path_with_type": "Phường Đông Triều, Thành phố Quảng Ninh",
+      "code": "07093",
+      "parent_code": "22"
+    },
+    {
+      "name": "Hoàng Quế",
+      "type": "phuong",
+      "slug": "hoang-que",
+      "name_with_type": "Phường Hoàng Quế",
+      "path": "Hoàng Quế, Quảng Ninh",
+      "path_with_type": "Phường Hoàng Quế, Thành phố Quảng Ninh",
+      "code": "07114",
+      "parent_code": "22"
+    },
+    {
+      "name": "Quảng Yên",
+      "type": "phuong",
+      "slug": "quang-yen",
+      "name_with_type": "Phường Quảng Yên",
+      "path": "Quảng Yên, Quảng Ninh",
+      "path_with_type": "Phường Quảng Yên, Thành phố Quảng Ninh",
+      "code": "07132",
+      "parent_code": "22"
+    },
+    {
+      "name": "Đông Mai",
+      "type": "phuong",
+      "slug": "dong-mai",
+      "name_with_type": "Phường Đông Mai",
+      "path": "Đông Mai, Quảng Ninh",
+      "path_with_type": "Phường Đông Mai, Thành phố Quảng Ninh",
+      "code": "07135",
+      "parent_code": "22"
+    },
+    {
+      "name": "Hiệp Hòa",
+      "type": "phuong",
+      "slug": "hiep-hoa",
+      "name_with_type": "Phường Hiệp Hòa",
+      "path": "Hiệp Hòa, Quảng Ninh",
+      "path_with_type": "Phường Hiệp Hòa, Thành phố Quảng Ninh",
+      "code": "07147",
+      "parent_code": "22"
+    },
+    {
+      "name": "Hà An",
+      "type": "phuong",
+      "slug": "ha-an",
+      "name_with_type": "Phường Hà An",
+      "path": "Hà An, Quảng Ninh",
+      "path_with_type": "Phường Hà An, Thành phố Quảng Ninh",
+      "code": "07168",
+      "parent_code": "22"
+    },
+    {
+      "name": "Liên Hòa",
+      "type": "phuong",
+      "slug": "lien-hoa",
+      "name_with_type": "Phường Liên Hòa",
+      "path": "Liên Hòa, Quảng Ninh",
+      "path_with_type": "Phường Liên Hòa, Thành phố Quảng Ninh",
+      "code": "07180",
+      "parent_code": "22"
+    },
+    {
+      "name": "Phong Cốc",
+      "type": "phuong",
+      "slug": "phong-coc",
+      "name_with_type": "Phường Phong Cốc",
+      "path": "Phong Cốc, Quảng Ninh",
+      "path_with_type": "Phường Phong Cốc, Thành phố Quảng Ninh",
+      "code": "07183",
+      "parent_code": "22"
+    },
+    {
+      "name": "Cô Tô",
+      "type": "dac-khu",
+      "slug": "co-to",
+      "name_with_type": "Đặc khu Cô Tô",
+      "path": "Cô Tô, Quảng Ninh",
+      "path_with_type": "Đặc khu Cô Tô, Thành phố Quảng Ninh",
+      "code": "07192",
+      "parent_code": "22"
+    }
+  ],
+  "province": {
+    "name": "Quảng Ninh",
+    "slug": "quang-ninh",
+    "type": "thanh-pho",
+    "name_with_type": "Thành phố Quảng Ninh",
+    "code": "22"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #22"
+}

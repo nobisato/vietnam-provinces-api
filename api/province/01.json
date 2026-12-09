@@ -1,0 +1,1273 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Ba Đình",
+      "type": "phuong",
+      "slug": "ba-dinh",
+      "name_with_type": "Phường Ba Đình",
+      "path": "Ba Đình, Hà Nội",
+      "path_with_type": "Phường Ba Đình, Thành phố Hà Nội",
+      "code": "00004",
+      "parent_code": "01"
+    },
+    {
+      "name": "Ngọc Hà",
+      "type": "phuong",
+      "slug": "ngoc-ha",
+      "name_with_type": "Phường Ngọc Hà",
+      "path": "Ngọc Hà, Hà Nội",
+      "path_with_type": "Phường Ngọc Hà, Thành phố Hà Nội",
+      "code": "00008",
+      "parent_code": "01"
+    },
+    {
+      "name": "Giảng Võ",
+      "type": "phuong",
+      "slug": "giang-vo",
+      "name_with_type": "Phường Giảng Võ",
+      "path": "Giảng Võ, Hà Nội",
+      "path_with_type": "Phường Giảng Võ, Thành phố Hà Nội",
+      "code": "00025",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hoàn Kiếm",
+      "type": "phuong",
+      "slug": "hoan-kiem",
+      "name_with_type": "Phường Hoàn Kiếm",
+      "path": "Hoàn Kiếm, Hà Nội",
+      "path_with_type": "Phường Hoàn Kiếm, Thành phố Hà Nội",
+      "code": "00070",
+      "parent_code": "01"
+    },
+    {
+      "name": "Cửa Nam",
+      "type": "phuong",
+      "slug": "cua-nam",
+      "name_with_type": "Phường Cửa Nam",
+      "path": "Cửa Nam, Hà Nội",
+      "path_with_type": "Phường Cửa Nam, Thành phố Hà Nội",
+      "code": "00082",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phú Thượng",
+      "type": "phuong",
+      "slug": "phu-thuong",
+      "name_with_type": "Phường Phú Thượng",
+      "path": "Phú Thượng, Hà Nội",
+      "path_with_type": "Phường Phú Thượng, Thành phố Hà Nội",
+      "code": "00091",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hồng Hà",
+      "type": "phuong",
+      "slug": "hong-ha",
+      "name_with_type": "Phường Hồng Hà",
+      "path": "Hồng Hà, Hà Nội",
+      "path_with_type": "Phường Hồng Hà, Thành phố Hà Nội",
+      "code": "00097",
+      "parent_code": "01"
+    },
+    {
+      "name": "Tây Hồ",
+      "type": "phuong",
+      "slug": "tay-ho",
+      "name_with_type": "Phường Tây Hồ",
+      "path": "Tây Hồ, Hà Nội",
+      "path_with_type": "Phường Tây Hồ, Thành phố Hà Nội",
+      "code": "00103",
+      "parent_code": "01"
+    },
+    {
+      "name": "Bồ Đề",
+      "type": "phuong",
+      "slug": "bo-de",
+      "name_with_type": "Phường Bồ Đề",
+      "path": "Bồ Đề, Hà Nội",
+      "path_with_type": "Phường Bồ Đề, Thành phố Hà Nội",
+      "code": "00118",
+      "parent_code": "01"
+    },
+    {
+      "name": "Việt Hưng",
+      "type": "phuong",
+      "slug": "viet-hung",
+      "name_with_type": "Phường Việt Hưng",
+      "path": "Việt Hưng, Hà Nội",
+      "path_with_type": "Phường Việt Hưng, Thành phố Hà Nội",
+      "code": "00127",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phúc Lợi",
+      "type": "phuong",
+      "slug": "phuc-loi",
+      "name_with_type": "Phường Phúc Lợi",
+      "path": "Phúc Lợi, Hà Nội",
+      "path_with_type": "Phường Phúc Lợi, Thành phố Hà Nội",
+      "code": "00136",
+      "parent_code": "01"
+    },
+    {
+      "name": "Long Biên",
+      "type": "phuong",
+      "slug": "long-bien",
+      "name_with_type": "Phường Long Biên",
+      "path": "Long Biên, Hà Nội",
+      "path_with_type": "Phường Long Biên, Thành phố Hà Nội",
+      "code": "00145",
+      "parent_code": "01"
+    },
+    {
+      "name": "Nghĩa Đô",
+      "type": "phuong",
+      "slug": "nghia-do",
+      "name_with_type": "Phường Nghĩa Đô",
+      "path": "Nghĩa Đô, Hà Nội",
+      "path_with_type": "Phường Nghĩa Đô, Thành phố Hà Nội",
+      "code": "00160",
+      "parent_code": "01"
+    },
+    {
+      "name": "Cầu Giấy",
+      "type": "phuong",
+      "slug": "cau-giay",
+      "name_with_type": "Phường Cầu Giấy",
+      "path": "Cầu Giấy, Hà Nội",
+      "path_with_type": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "code": "00166",
+      "parent_code": "01"
+    },
+    {
+      "name": "Yên Hòa",
+      "type": "phuong",
+      "slug": "yen-hoa",
+      "name_with_type": "Phường Yên Hòa",
+      "path": "Yên Hòa, Hà Nội",
+      "path_with_type": "Phường Yên Hòa, Thành phố Hà Nội",
+      "code": "00175",
+      "parent_code": "01"
+    },
+    {
+      "name": "Ô Chợ Dừa",
+      "type": "phuong",
+      "slug": "o-cho-dua",
+      "name_with_type": "Phường Ô Chợ Dừa",
+      "path": "Ô Chợ Dừa, Hà Nội",
+      "path_with_type": "Phường Ô Chợ Dừa, Thành phố Hà Nội",
+      "code": "00190",
+      "parent_code": "01"
+    },
+    {
+      "name": "Láng",
+      "type": "phuong",
+      "slug": "lang",
+      "name_with_type": "Phường Láng",
+      "path": "Láng, Hà Nội",
+      "path_with_type": "Phường Láng, Thành phố Hà Nội",
+      "code": "00199",
+      "parent_code": "01"
+    },
+    {
+      "name": "Văn Miếu - Quốc Tử Giám",
+      "type": "phuong",
+      "slug": "van-mieu-quoc-tu-giam",
+      "name_with_type": "Phường Văn Miếu - Quốc Tử Giám",
+      "path": "Văn Miếu - Quốc Tử Giám, Hà Nội",
+      "path_with_type": "Phường Văn Miếu - Quốc Tử Giám, Thành phố Hà Nội",
+      "code": "00226",
+      "parent_code": "01"
+    },
+    {
+      "name": "Kim Liên",
+      "type": "phuong",
+      "slug": "kim-lien",
+      "name_with_type": "Phường Kim Liên",
+      "path": "Kim Liên, Hà Nội",
+      "path_with_type": "Phường Kim Liên, Thành phố Hà Nội",
+      "code": "00229",
+      "parent_code": "01"
+    },
+    {
+      "name": "Đống Đa",
+      "type": "phuong",
+      "slug": "dong-da",
+      "name_with_type": "Phường Đống Đa",
+      "path": "Đống Đa, Hà Nội",
+      "path_with_type": "Phường Đống Đa, Thành phố Hà Nội",
+      "code": "00235",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hai Bà Trưng",
+      "type": "phuong",
+      "slug": "hai-ba-trung",
+      "name_with_type": "Phường Hai Bà Trưng",
+      "path": "Hai Bà Trưng, Hà Nội",
+      "path_with_type": "Phường Hai Bà Trưng, Thành phố Hà Nội",
+      "code": "00256",
+      "parent_code": "01"
+    },
+    {
+      "name": "Vĩnh Tuy",
+      "type": "phuong",
+      "slug": "vinh-tuy",
+      "name_with_type": "Phường Vĩnh Tuy",
+      "path": "Vĩnh Tuy, Hà Nội",
+      "path_with_type": "Phường Vĩnh Tuy, Thành phố Hà Nội",
+      "code": "00283",
+      "parent_code": "01"
+    },
+    {
+      "name": "Bạch Mai",
+      "type": "phuong",
+      "slug": "bach-mai",
+      "name_with_type": "Phường Bạch Mai",
+      "path": "Bạch Mai, Hà Nội",
+      "path_with_type": "Phường Bạch Mai, Thành phố Hà Nội",
+      "code": "00292",
+      "parent_code": "01"
+    },
+    {
+      "name": "Vĩnh Hưng",
+      "type": "phuong",
+      "slug": "vinh-hung",
+      "name_with_type": "Phường Vĩnh Hưng",
+      "path": "Vĩnh Hưng, Hà Nội",
+      "path_with_type": "Phường Vĩnh Hưng, Thành phố Hà Nội",
+      "code": "00301",
+      "parent_code": "01"
+    },
+    {
+      "name": "Định Công",
+      "type": "phuong",
+      "slug": "dinh-cong",
+      "name_with_type": "Phường Định Công",
+      "path": "Định Công, Hà Nội",
+      "path_with_type": "Phường Định Công, Thành phố Hà Nội",
+      "code": "00316",
+      "parent_code": "01"
+    },
+    {
+      "name": "Tương Mai",
+      "type": "phuong",
+      "slug": "tuong-mai",
+      "name_with_type": "Phường Tương Mai",
+      "path": "Tương Mai, Hà Nội",
+      "path_with_type": "Phường Tương Mai, Thành phố Hà Nội",
+      "code": "00322",
+      "parent_code": "01"
+    },
+    {
+      "name": "Lĩnh Nam",
+      "type": "phuong",
+      "slug": "linh-nam",
+      "name_with_type": "Phường Lĩnh Nam",
+      "path": "Lĩnh Nam, Hà Nội",
+      "path_with_type": "Phường Lĩnh Nam, Thành phố Hà Nội",
+      "code": "00328",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hoàng Mai",
+      "type": "phuong",
+      "slug": "hoang-mai",
+      "name_with_type": "Phường Hoàng Mai",
+      "path": "Hoàng Mai, Hà Nội",
+      "path_with_type": "Phường Hoàng Mai, Thành phố Hà Nội",
+      "code": "00331",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hoàng Liệt",
+      "type": "phuong",
+      "slug": "hoang-liet",
+      "name_with_type": "Phường Hoàng Liệt",
+      "path": "Hoàng Liệt, Hà Nội",
+      "path_with_type": "Phường Hoàng Liệt, Thành phố Hà Nội",
+      "code": "00337",
+      "parent_code": "01"
+    },
+    {
+      "name": "Yên Sở",
+      "type": "phuong",
+      "slug": "yen-so",
+      "name_with_type": "Phường Yên Sở",
+      "path": "Yên Sở, Hà Nội",
+      "path_with_type": "Phường Yên Sở, Thành phố Hà Nội",
+      "code": "00340",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phương Liệt",
+      "type": "phuong",
+      "slug": "phuong-liet",
+      "name_with_type": "Phường Phương Liệt",
+      "path": "Phương Liệt, Hà Nội",
+      "path_with_type": "Phường Phương Liệt, Thành phố Hà Nội",
+      "code": "00352",
+      "parent_code": "01"
+    },
+    {
+      "name": "Khương Đình",
+      "type": "phuong",
+      "slug": "khuong-dinh",
+      "name_with_type": "Phường Khương Đình",
+      "path": "Khương Đình, Hà Nội",
+      "path_with_type": "Phường Khương Đình, Thành phố Hà Nội",
+      "code": "00364",
+      "parent_code": "01"
+    },
+    {
+      "name": "Thanh Xuân",
+      "type": "phuong",
+      "slug": "thanh-xuan",
+      "name_with_type": "Phường Thanh Xuân",
+      "path": "Thanh Xuân, Hà Nội",
+      "path_with_type": "Phường Thanh Xuân, Thành phố Hà Nội",
+      "code": "00367",
+      "parent_code": "01"
+    },
+    {
+      "name": "Sóc Sơn",
+      "type": "xa",
+      "slug": "soc-son",
+      "name_with_type": "Xã Sóc Sơn",
+      "path": "Sóc Sơn, Hà Nội",
+      "path_with_type": "Xã Sóc Sơn, Thành phố Hà Nội",
+      "code": "00376",
+      "parent_code": "01"
+    },
+    {
+      "name": "Kim Anh",
+      "type": "xa",
+      "slug": "kim-anh",
+      "name_with_type": "Xã Kim Anh",
+      "path": "Kim Anh, Hà Nội",
+      "path_with_type": "Xã Kim Anh, Thành phố Hà Nội",
+      "code": "00382",
+      "parent_code": "01"
+    },
+    {
+      "name": "Trung Giã",
+      "type": "xa",
+      "slug": "trung-gia",
+      "name_with_type": "Xã Trung Giã",
+      "path": "Trung Giã, Hà Nội",
+      "path_with_type": "Xã Trung Giã, Thành phố Hà Nội",
+      "code": "00385",
+      "parent_code": "01"
+    },
+    {
+      "name": "Đa Phúc",
+      "type": "xa",
+      "slug": "da-phuc",
+      "name_with_type": "Xã Đa Phúc",
+      "path": "Đa Phúc, Hà Nội",
+      "path_with_type": "Xã Đa Phúc, Thành phố Hà Nội",
+      "code": "00430",
+      "parent_code": "01"
+    },
+    {
+      "name": "Nội Bài",
+      "type": "xa",
+      "slug": "noi-bai",
+      "name_with_type": "Xã Nội Bài",
+      "path": "Nội Bài, Hà Nội",
+      "path_with_type": "Xã Nội Bài, Thành phố Hà Nội",
+      "code": "00433",
+      "parent_code": "01"
+    },
+    {
+      "name": "Đông Anh",
+      "type": "xa",
+      "slug": "dong-anh",
+      "name_with_type": "Xã Đông Anh",
+      "path": "Đông Anh, Hà Nội",
+      "path_with_type": "Xã Đông Anh, Thành phố Hà Nội",
+      "code": "00454",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phúc Thịnh",
+      "type": "xa",
+      "slug": "phuc-thinh",
+      "name_with_type": "Xã Phúc Thịnh",
+      "path": "Phúc Thịnh, Hà Nội",
+      "path_with_type": "Xã Phúc Thịnh, Thành phố Hà Nội",
+      "code": "00466",
+      "parent_code": "01"
+    },
+    {
+      "name": "Thư Lâm",
+      "type": "xa",
+      "slug": "thu-lam",
+      "name_with_type": "Xã Thư Lâm",
+      "path": "Thư Lâm, Hà Nội",
+      "path_with_type": "Xã Thư Lâm, Thành phố Hà Nội",
+      "code": "00475",
+      "parent_code": "01"
+    },
+    {
+      "name": "Thiên Lộc",
+      "type": "xa",
+      "slug": "thien-loc",
+      "name_with_type": "Xã Thiên Lộc",
+      "path": "Thiên Lộc, Hà Nội",
+      "path_with_type": "Xã Thiên Lộc, Thành phố Hà Nội",
+      "code": "00493",
+      "parent_code": "01"
+    },
+    {
+      "name": "Vĩnh Thanh",
+      "type": "xa",
+      "slug": "vinh-thanh",
+      "name_with_type": "Xã Vĩnh Thanh",
+      "path": "Vĩnh Thanh, Hà Nội",
+      "path_with_type": "Xã Vĩnh Thanh, Thành phố Hà Nội",
+      "code": "00508",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phù Đổng",
+      "type": "xa",
+      "slug": "phu-dong",
+      "name_with_type": "Xã Phù Đổng",
+      "path": "Phù Đổng, Hà Nội",
+      "path_with_type": "Xã Phù Đổng, Thành phố Hà Nội",
+      "code": "00541",
+      "parent_code": "01"
+    },
+    {
+      "name": "Thuận An",
+      "type": "xa",
+      "slug": "thuan-an",
+      "name_with_type": "Xã Thuận An",
+      "path": "Thuận An, Hà Nội",
+      "path_with_type": "Xã Thuận An, Thành phố Hà Nội",
+      "code": "00562",
+      "parent_code": "01"
+    },
+    {
+      "name": "Gia Lâm",
+      "type": "xa",
+      "slug": "gia-lam",
+      "name_with_type": "Xã Gia Lâm",
+      "path": "Gia Lâm, Hà Nội",
+      "path_with_type": "Xã Gia Lâm, Thành phố Hà Nội",
+      "code": "00565",
+      "parent_code": "01"
+    },
+    {
+      "name": "Bát Tràng",
+      "type": "xa",
+      "slug": "bat-trang",
+      "name_with_type": "Xã Bát Tràng",
+      "path": "Bát Tràng, Hà Nội",
+      "path_with_type": "Xã Bát Tràng, Thành phố Hà Nội",
+      "code": "00577",
+      "parent_code": "01"
+    },
+    {
+      "name": "Từ Liêm",
+      "type": "phuong",
+      "slug": "tu-liem",
+      "name_with_type": "Phường Từ Liêm",
+      "path": "Từ Liêm, Hà Nội",
+      "path_with_type": "Phường Từ Liêm, Thành phố Hà Nội",
+      "code": "00592",
+      "parent_code": "01"
+    },
+    {
+      "name": "Thượng Cát",
+      "type": "phuong",
+      "slug": "thuong-cat",
+      "name_with_type": "Phường Thượng Cát",
+      "path": "Thượng Cát, Hà Nội",
+      "path_with_type": "Phường Thượng Cát, Thành phố Hà Nội",
+      "code": "00598",
+      "parent_code": "01"
+    },
+    {
+      "name": "Đông Ngạc",
+      "type": "phuong",
+      "slug": "dong-ngac",
+      "name_with_type": "Phường Đông Ngạc",
+      "path": "Đông Ngạc, Hà Nội",
+      "path_with_type": "Phường Đông Ngạc, Thành phố Hà Nội",
+      "code": "00602",
+      "parent_code": "01"
+    },
+    {
+      "name": "Xuân Đỉnh",
+      "type": "phuong",
+      "slug": "xuan-dinh",
+      "name_with_type": "Phường Xuân Đỉnh",
+      "path": "Xuân Đỉnh, Hà Nội",
+      "path_with_type": "Phường Xuân Đỉnh, Thành phố Hà Nội",
+      "code": "00611",
+      "parent_code": "01"
+    },
+    {
+      "name": "Tây Tựu",
+      "type": "phuong",
+      "slug": "tay-tuu",
+      "name_with_type": "Phường Tây Tựu",
+      "path": "Tây Tựu, Hà Nội",
+      "path_with_type": "Phường Tây Tựu, Thành phố Hà Nội",
+      "code": "00613",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phú Diễn",
+      "type": "phuong",
+      "slug": "phu-dien",
+      "name_with_type": "Phường Phú Diễn",
+      "path": "Phú Diễn, Hà Nội",
+      "path_with_type": "Phường Phú Diễn, Thành phố Hà Nội",
+      "code": "00619",
+      "parent_code": "01"
+    },
+    {
+      "name": "Xuân Phương",
+      "type": "phuong",
+      "slug": "xuan-phuong",
+      "name_with_type": "Phường Xuân Phương",
+      "path": "Xuân Phương, Hà Nội",
+      "path_with_type": "Phường Xuân Phương, Thành phố Hà Nội",
+      "code": "00622",
+      "parent_code": "01"
+    },
+    {
+      "name": "Tây Mỗ",
+      "type": "phuong",
+      "slug": "tay-mo",
+      "name_with_type": "Phường Tây Mỗ",
+      "path": "Tây Mỗ, Hà Nội",
+      "path_with_type": "Phường Tây Mỗ, Thành phố Hà Nội",
+      "code": "00634",
+      "parent_code": "01"
+    },
+    {
+      "name": "Đại Mỗ",
+      "type": "phuong",
+      "slug": "dai-mo",
+      "name_with_type": "Phường Đại Mỗ",
+      "path": "Đại Mỗ, Hà Nội",
+      "path_with_type": "Phường Đại Mỗ, Thành phố Hà Nội",
+      "code": "00637",
+      "parent_code": "01"
+    },
+    {
+      "name": "Thanh Trì",
+      "type": "xa",
+      "slug": "thanh-tri",
+      "name_with_type": "Xã Thanh Trì",
+      "path": "Thanh Trì, Hà Nội",
+      "path_with_type": "Xã Thanh Trì, Thành phố Hà Nội",
+      "code": "00640",
+      "parent_code": "01"
+    },
+    {
+      "name": "Thanh Liệt",
+      "type": "phuong",
+      "slug": "thanh-liet",
+      "name_with_type": "Phường Thanh Liệt",
+      "path": "Thanh Liệt, Hà Nội",
+      "path_with_type": "Phường Thanh Liệt, Thành phố Hà Nội",
+      "code": "00643",
+      "parent_code": "01"
+    },
+    {
+      "name": "Đại Thanh",
+      "type": "xa",
+      "slug": "dai-thanh",
+      "name_with_type": "Xã Đại Thanh",
+      "path": "Đại Thanh, Hà Nội",
+      "path_with_type": "Xã Đại Thanh, Thành phố Hà Nội",
+      "code": "00664",
+      "parent_code": "01"
+    },
+    {
+      "name": "Ngọc Hồi",
+      "type": "xa",
+      "slug": "ngoc-hoi",
+      "name_with_type": "Xã Ngọc Hồi",
+      "path": "Ngọc Hồi, Hà Nội",
+      "path_with_type": "Xã Ngọc Hồi, Thành phố Hà Nội",
+      "code": "00679",
+      "parent_code": "01"
+    },
+    {
+      "name": "Nam Phù",
+      "type": "xa",
+      "slug": "nam-phu",
+      "name_with_type": "Xã Nam Phù",
+      "path": "Nam Phù, Hà Nội",
+      "path_with_type": "Xã Nam Phù, Thành phố Hà Nội",
+      "code": "00685",
+      "parent_code": "01"
+    },
+    {
+      "name": "Yên Xuân",
+      "type": "xa",
+      "slug": "yen-xuan",
+      "name_with_type": "Xã Yên Xuân",
+      "path": "Yên Xuân, Hà Nội",
+      "path_with_type": "Xã Yên Xuân, Thành phố Hà Nội",
+      "code": "04930",
+      "parent_code": "01"
+    },
+    {
+      "name": "Quang Minh",
+      "type": "xa",
+      "slug": "quang-minh",
+      "name_with_type": "Xã Quang Minh",
+      "path": "Quang Minh, Hà Nội",
+      "path_with_type": "Xã Quang Minh, Thành phố Hà Nội",
+      "code": "08974",
+      "parent_code": "01"
+    },
+    {
+      "name": "Yên Lãng",
+      "type": "xa",
+      "slug": "yen-lang",
+      "name_with_type": "Xã Yên Lãng",
+      "path": "Yên Lãng, Hà Nội",
+      "path_with_type": "Xã Yên Lãng, Thành phố Hà Nội",
+      "code": "08980",
+      "parent_code": "01"
+    },
+    {
+      "name": "Tiến Thắng",
+      "type": "xa",
+      "slug": "tien-thang",
+      "name_with_type": "Xã Tiến Thắng",
+      "path": "Tiến Thắng, Hà Nội",
+      "path_with_type": "Xã Tiến Thắng, Thành phố Hà Nội",
+      "code": "08995",
+      "parent_code": "01"
+    },
+    {
+      "name": "Mê Linh",
+      "type": "xa",
+      "slug": "me-linh",
+      "name_with_type": "Xã Mê Linh",
+      "path": "Mê Linh, Hà Nội",
+      "path_with_type": "Xã Mê Linh, Thành phố Hà Nội",
+      "code": "09022",
+      "parent_code": "01"
+    },
+    {
+      "name": "Kiến Hưng",
+      "type": "phuong",
+      "slug": "kien-hung",
+      "name_with_type": "Phường Kiến Hưng",
+      "path": "Kiến Hưng, Hà Nội",
+      "path_with_type": "Phường Kiến Hưng, Thành phố Hà Nội",
+      "code": "09552",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hà Đông",
+      "type": "phuong",
+      "slug": "ha-dong",
+      "name_with_type": "Phường Hà Đông",
+      "path": "Hà Đông, Hà Nội",
+      "path_with_type": "Phường Hà Đông, Thành phố Hà Nội",
+      "code": "09556",
+      "parent_code": "01"
+    },
+    {
+      "name": "Yên Nghĩa",
+      "type": "phuong",
+      "slug": "yen-nghia",
+      "name_with_type": "Phường Yên Nghĩa",
+      "path": "Yên Nghĩa, Hà Nội",
+      "path_with_type": "Phường Yên Nghĩa, Thành phố Hà Nội",
+      "code": "09562",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phú Lương",
+      "type": "phuong",
+      "slug": "phu-luong",
+      "name_with_type": "Phường Phú Lương",
+      "path": "Phú Lương, Hà Nội",
+      "path_with_type": "Phường Phú Lương, Thành phố Hà Nội",
+      "code": "09568",
+      "parent_code": "01"
+    },
+    {
+      "name": "Sơn Tây",
+      "type": "phuong",
+      "slug": "son-tay",
+      "name_with_type": "Phường Sơn Tây",
+      "path": "Sơn Tây, Hà Nội",
+      "path_with_type": "Phường Sơn Tây, Thành phố Hà Nội",
+      "code": "09574",
+      "parent_code": "01"
+    },
+    {
+      "name": "Tùng Thiện",
+      "type": "phuong",
+      "slug": "tung-thien",
+      "name_with_type": "Phường Tùng Thiện",
+      "path": "Tùng Thiện, Hà Nội",
+      "path_with_type": "Phường Tùng Thiện, Thành phố Hà Nội",
+      "code": "09604",
+      "parent_code": "01"
+    },
+    {
+      "name": "Đoài Phương",
+      "type": "xa",
+      "slug": "doai-phuong",
+      "name_with_type": "Xã Đoài Phương",
+      "path": "Đoài Phương, Hà Nội",
+      "path_with_type": "Xã Đoài Phương, Thành phố Hà Nội",
+      "code": "09616",
+      "parent_code": "01"
+    },
+    {
+      "name": "Quảng Oai",
+      "type": "xa",
+      "slug": "quang-oai",
+      "name_with_type": "Xã Quảng Oai",
+      "path": "Quảng Oai, Hà Nội",
+      "path_with_type": "Xã Quảng Oai, Thành phố Hà Nội",
+      "code": "09619",
+      "parent_code": "01"
+    },
+    {
+      "name": "Cổ Đô",
+      "type": "xa",
+      "slug": "co-do",
+      "name_with_type": "Xã Cổ Đô",
+      "path": "Cổ Đô, Hà Nội",
+      "path_with_type": "Xã Cổ Đô, Thành phố Hà Nội",
+      "code": "09634",
+      "parent_code": "01"
+    },
+    {
+      "name": "Minh Châu",
+      "type": "xa",
+      "slug": "minh-chau",
+      "name_with_type": "Xã Minh Châu",
+      "path": "Minh Châu, Hà Nội",
+      "path_with_type": "Xã Minh Châu, Thành phố Hà Nội",
+      "code": "09661",
+      "parent_code": "01"
+    },
+    {
+      "name": "Vật Lại",
+      "type": "xa",
+      "slug": "vat-lai",
+      "name_with_type": "Xã Vật Lại",
+      "path": "Vật Lại, Hà Nội",
+      "path_with_type": "Xã Vật Lại, Thành phố Hà Nội",
+      "code": "09664",
+      "parent_code": "01"
+    },
+    {
+      "name": "Bất Bạt",
+      "type": "xa",
+      "slug": "bat-bat",
+      "name_with_type": "Xã Bất Bạt",
+      "path": "Bất Bạt, Hà Nội",
+      "path_with_type": "Xã Bất Bạt, Thành phố Hà Nội",
+      "code": "09676",
+      "parent_code": "01"
+    },
+    {
+      "name": "Suối Hai",
+      "type": "xa",
+      "slug": "suoi-hai",
+      "name_with_type": "Xã Suối Hai",
+      "path": "Suối Hai, Hà Nội",
+      "path_with_type": "Xã Suối Hai, Thành phố Hà Nội",
+      "code": "09694",
+      "parent_code": "01"
+    },
+    {
+      "name": "Ba Vì",
+      "type": "xa",
+      "slug": "ba-vi",
+      "name_with_type": "Xã Ba Vì",
+      "path": "Ba Vì, Hà Nội",
+      "path_with_type": "Xã Ba Vì, Thành phố Hà Nội",
+      "code": "09700",
+      "parent_code": "01"
+    },
+    {
+      "name": "Yên Bài",
+      "type": "xa",
+      "slug": "yen-bai",
+      "name_with_type": "Xã Yên Bài",
+      "path": "Yên Bài, Hà Nội",
+      "path_with_type": "Xã Yên Bài, Thành phố Hà Nội",
+      "code": "09706",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phúc Thọ",
+      "type": "xa",
+      "slug": "phuc-tho",
+      "name_with_type": "Xã Phúc Thọ",
+      "path": "Phúc Thọ, Hà Nội",
+      "path_with_type": "Xã Phúc Thọ, Thành phố Hà Nội",
+      "code": "09715",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phúc Lộc",
+      "type": "xa",
+      "slug": "phuc-loc",
+      "name_with_type": "Xã Phúc Lộc",
+      "path": "Phúc Lộc, Hà Nội",
+      "path_with_type": "Xã Phúc Lộc, Thành phố Hà Nội",
+      "code": "09739",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hát Môn",
+      "type": "xa",
+      "slug": "hat-mon",
+      "name_with_type": "Xã Hát Môn",
+      "path": "Hát Môn, Hà Nội",
+      "path_with_type": "Xã Hát Môn, Thành phố Hà Nội",
+      "code": "09772",
+      "parent_code": "01"
+    },
+    {
+      "name": "Đan Phượng",
+      "type": "xa",
+      "slug": "dan-phuong",
+      "name_with_type": "Xã Đan Phượng",
+      "path": "Đan Phượng, Hà Nội",
+      "path_with_type": "Xã Đan Phượng, Thành phố Hà Nội",
+      "code": "09784",
+      "parent_code": "01"
+    },
+    {
+      "name": "Liên Minh",
+      "type": "xa",
+      "slug": "lien-minh",
+      "name_with_type": "Xã Liên Minh",
+      "path": "Liên Minh, Hà Nội",
+      "path_with_type": "Xã Liên Minh, Thành phố Hà Nội",
+      "code": "09787",
+      "parent_code": "01"
+    },
+    {
+      "name": "Ô Diên",
+      "type": "xa",
+      "slug": "o-dien",
+      "name_with_type": "Xã Ô Diên",
+      "path": "Ô Diên, Hà Nội",
+      "path_with_type": "Xã Ô Diên, Thành phố Hà Nội",
+      "code": "09817",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hoài Đức",
+      "type": "xa",
+      "slug": "hoai-duc",
+      "name_with_type": "Xã Hoài Đức",
+      "path": "Hoài Đức, Hà Nội",
+      "path_with_type": "Xã Hoài Đức, Thành phố Hà Nội",
+      "code": "09832",
+      "parent_code": "01"
+    },
+    {
+      "name": "Dương Hòa",
+      "type": "xa",
+      "slug": "duong-hoa",
+      "name_with_type": "Xã Dương Hòa",
+      "path": "Dương Hòa, Hà Nội",
+      "path_with_type": "Xã Dương Hòa, Thành phố Hà Nội",
+      "code": "09856",
+      "parent_code": "01"
+    },
+    {
+      "name": "Sơn Đồng",
+      "type": "xa",
+      "slug": "son-dong",
+      "name_with_type": "Xã Sơn Đồng",
+      "path": "Sơn Đồng, Hà Nội",
+      "path_with_type": "Xã Sơn Đồng, Thành phố Hà Nội",
+      "code": "09871",
+      "parent_code": "01"
+    },
+    {
+      "name": "An Khánh",
+      "type": "xa",
+      "slug": "an-khanh",
+      "name_with_type": "Xã An Khánh",
+      "path": "An Khánh, Hà Nội",
+      "path_with_type": "Xã An Khánh, Thành phố Hà Nội",
+      "code": "09877",
+      "parent_code": "01"
+    },
+    {
+      "name": "Dương Nội",
+      "type": "phuong",
+      "slug": "duong-noi",
+      "name_with_type": "Phường Dương Nội",
+      "path": "Dương Nội, Hà Nội",
+      "path_with_type": "Phường Dương Nội, Thành phố Hà Nội",
+      "code": "09886",
+      "parent_code": "01"
+    },
+    {
+      "name": "Quốc Oai",
+      "type": "xa",
+      "slug": "quoc-oai",
+      "name_with_type": "Xã Quốc Oai",
+      "path": "Quốc Oai, Hà Nội",
+      "path_with_type": "Xã Quốc Oai, Thành phố Hà Nội",
+      "code": "09895",
+      "parent_code": "01"
+    },
+    {
+      "name": "Kiều Phú",
+      "type": "xa",
+      "slug": "kieu-phu",
+      "name_with_type": "Xã Kiều Phú",
+      "path": "Kiều Phú, Hà Nội",
+      "path_with_type": "Xã Kiều Phú, Thành phố Hà Nội",
+      "code": "09910",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hưng Đạo",
+      "type": "xa",
+      "slug": "hung-dao",
+      "name_with_type": "Xã Hưng Đạo",
+      "path": "Hưng Đạo, Hà Nội",
+      "path_with_type": "Xã Hưng Đạo, Thành phố Hà Nội",
+      "code": "09931",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phú Cát",
+      "type": "xa",
+      "slug": "phu-cat",
+      "name_with_type": "Xã Phú Cát",
+      "path": "Phú Cát, Hà Nội",
+      "path_with_type": "Xã Phú Cát, Thành phố Hà Nội",
+      "code": "09952",
+      "parent_code": "01"
+    },
+    {
+      "name": "Thạch Thất",
+      "type": "xa",
+      "slug": "thach-that",
+      "name_with_type": "Xã Thạch Thất",
+      "path": "Thạch Thất, Hà Nội",
+      "path_with_type": "Xã Thạch Thất, Thành phố Hà Nội",
+      "code": "09955",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hạ Bằng",
+      "type": "xa",
+      "slug": "ha-bang",
+      "name_with_type": "Xã Hạ Bằng",
+      "path": "Hạ Bằng, Hà Nội",
+      "path_with_type": "Xã Hạ Bằng, Thành phố Hà Nội",
+      "code": "09982",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hòa Lạc",
+      "type": "xa",
+      "slug": "hoa-lac",
+      "name_with_type": "Xã Hòa Lạc",
+      "path": "Hòa Lạc, Hà Nội",
+      "path_with_type": "Xã Hòa Lạc, Thành phố Hà Nội",
+      "code": "09988",
+      "parent_code": "01"
+    },
+    {
+      "name": "Tây Phương",
+      "type": "xa",
+      "slug": "tay-phuong",
+      "name_with_type": "Xã Tây Phương",
+      "path": "Tây Phương, Hà Nội",
+      "path_with_type": "Xã Tây Phương, Thành phố Hà Nội",
+      "code": "10003",
+      "parent_code": "01"
+    },
+    {
+      "name": "Chương Mỹ",
+      "type": "phuong",
+      "slug": "chuong-my",
+      "name_with_type": "Phường Chương Mỹ",
+      "path": "Chương Mỹ, Hà Nội",
+      "path_with_type": "Phường Chương Mỹ, Thành phố Hà Nội",
+      "code": "10015",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phú Nghĩa",
+      "type": "xa",
+      "slug": "phu-nghia",
+      "name_with_type": "Xã Phú Nghĩa",
+      "path": "Phú Nghĩa, Hà Nội",
+      "path_with_type": "Xã Phú Nghĩa, Thành phố Hà Nội",
+      "code": "10030",
+      "parent_code": "01"
+    },
+    {
+      "name": "Xuân Mai",
+      "type": "xa",
+      "slug": "xuan-mai",
+      "name_with_type": "Xã Xuân Mai",
+      "path": "Xuân Mai, Hà Nội",
+      "path_with_type": "Xã Xuân Mai, Thành phố Hà Nội",
+      "code": "10045",
+      "parent_code": "01"
+    },
+    {
+      "name": "Quảng Bị",
+      "type": "xa",
+      "slug": "quang-bi",
+      "name_with_type": "Xã Quảng Bị",
+      "path": "Quảng Bị, Hà Nội",
+      "path_with_type": "Xã Quảng Bị, Thành phố Hà Nội",
+      "code": "10072",
+      "parent_code": "01"
+    },
+    {
+      "name": "Trần Phú",
+      "type": "xa",
+      "slug": "tran-phu",
+      "name_with_type": "Xã Trần Phú",
+      "path": "Trần Phú, Hà Nội",
+      "path_with_type": "Xã Trần Phú, Thành phố Hà Nội",
+      "code": "10081",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hòa Phú",
+      "type": "xa",
+      "slug": "hoa-phu",
+      "name_with_type": "Xã Hòa Phú",
+      "path": "Hòa Phú, Hà Nội",
+      "path_with_type": "Xã Hòa Phú, Thành phố Hà Nội",
+      "code": "10096",
+      "parent_code": "01"
+    },
+    {
+      "name": "Thanh Oai",
+      "type": "xa",
+      "slug": "thanh-oai",
+      "name_with_type": "Xã Thanh Oai",
+      "path": "Thanh Oai, Hà Nội",
+      "path_with_type": "Xã Thanh Oai, Thành phố Hà Nội",
+      "code": "10114",
+      "parent_code": "01"
+    },
+    {
+      "name": "Bình Minh",
+      "type": "xa",
+      "slug": "binh-minh",
+      "name_with_type": "Xã Bình Minh",
+      "path": "Bình Minh, Hà Nội",
+      "path_with_type": "Xã Bình Minh, Thành phố Hà Nội",
+      "code": "10126",
+      "parent_code": "01"
+    },
+    {
+      "name": "Tam Hưng",
+      "type": "xa",
+      "slug": "tam-hung",
+      "name_with_type": "Xã Tam Hưng",
+      "path": "Tam Hưng, Hà Nội",
+      "path_with_type": "Xã Tam Hưng, Thành phố Hà Nội",
+      "code": "10144",
+      "parent_code": "01"
+    },
+    {
+      "name": "Dân Hòa",
+      "type": "xa",
+      "slug": "dan-hoa",
+      "name_with_type": "Xã Dân Hòa",
+      "path": "Dân Hòa, Hà Nội",
+      "path_with_type": "Xã Dân Hòa, Thành phố Hà Nội",
+      "code": "10180",
+      "parent_code": "01"
+    },
+    {
+      "name": "Thường Tín",
+      "type": "xa",
+      "slug": "thuong-tin",
+      "name_with_type": "Xã Thường Tín",
+      "path": "Thường Tín, Hà Nội",
+      "path_with_type": "Xã Thường Tín, Thành phố Hà Nội",
+      "code": "10183",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hồng Vân",
+      "type": "xa",
+      "slug": "hong-van",
+      "name_with_type": "Xã Hồng Vân",
+      "path": "Hồng Vân, Hà Nội",
+      "path_with_type": "Xã Hồng Vân, Thành phố Hà Nội",
+      "code": "10210",
+      "parent_code": "01"
+    },
+    {
+      "name": "Thượng Phúc",
+      "type": "xa",
+      "slug": "thuong-phuc",
+      "name_with_type": "Xã Thượng Phúc",
+      "path": "Thượng Phúc, Hà Nội",
+      "path_with_type": "Xã Thượng Phúc, Thành phố Hà Nội",
+      "code": "10231",
+      "parent_code": "01"
+    },
+    {
+      "name": "Chương Dương",
+      "type": "xa",
+      "slug": "chuong-duong",
+      "name_with_type": "Xã Chương Dương",
+      "path": "Chương Dương, Hà Nội",
+      "path_with_type": "Xã Chương Dương, Thành phố Hà Nội",
+      "code": "10237",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phú Xuyên",
+      "type": "xa",
+      "slug": "phu-xuyen",
+      "name_with_type": "Xã Phú Xuyên",
+      "path": "Phú Xuyên, Hà Nội",
+      "path_with_type": "Xã Phú Xuyên, Thành phố Hà Nội",
+      "code": "10273",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phượng Dực",
+      "type": "xa",
+      "slug": "phuong-duc",
+      "name_with_type": "Xã Phượng Dực",
+      "path": "Phượng Dực, Hà Nội",
+      "path_with_type": "Xã Phượng Dực, Thành phố Hà Nội",
+      "code": "10279",
+      "parent_code": "01"
+    },
+    {
+      "name": "Chuyên Mỹ",
+      "type": "xa",
+      "slug": "chuyen-my",
+      "name_with_type": "Xã Chuyên Mỹ",
+      "path": "Chuyên Mỹ, Hà Nội",
+      "path_with_type": "Xã Chuyên Mỹ, Thành phố Hà Nội",
+      "code": "10330",
+      "parent_code": "01"
+    },
+    {
+      "name": "Đại Xuyên",
+      "type": "xa",
+      "slug": "dai-xuyen",
+      "name_with_type": "Xã Đại Xuyên",
+      "path": "Đại Xuyên, Hà Nội",
+      "path_with_type": "Xã Đại Xuyên, Thành phố Hà Nội",
+      "code": "10342",
+      "parent_code": "01"
+    },
+    {
+      "name": "Vân Đình",
+      "type": "xa",
+      "slug": "van-dinh",
+      "name_with_type": "Xã Vân Đình",
+      "path": "Vân Đình, Hà Nội",
+      "path_with_type": "Xã Vân Đình, Thành phố Hà Nội",
+      "code": "10354",
+      "parent_code": "01"
+    },
+    {
+      "name": "Ứng Thiên",
+      "type": "xa",
+      "slug": "ung-thien",
+      "name_with_type": "Xã Ứng Thiên",
+      "path": "Ứng Thiên, Hà Nội",
+      "path_with_type": "Xã Ứng Thiên, Thành phố Hà Nội",
+      "code": "10369",
+      "parent_code": "01"
+    },
+    {
+      "name": "Ứng Hòa",
+      "type": "xa",
+      "slug": "ung-hoa",
+      "name_with_type": "Xã Ứng Hòa",
+      "path": "Ứng Hòa, Hà Nội",
+      "path_with_type": "Xã Ứng Hòa, Thành phố Hà Nội",
+      "code": "10402",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hòa Xá",
+      "type": "xa",
+      "slug": "hoa-xa",
+      "name_with_type": "Xã Hòa Xá",
+      "path": "Hòa Xá, Hà Nội",
+      "path_with_type": "Xã Hòa Xá, Thành phố Hà Nội",
+      "code": "10417",
+      "parent_code": "01"
+    },
+    {
+      "name": "Mỹ Đức",
+      "type": "xa",
+      "slug": "my-duc",
+      "name_with_type": "Xã Mỹ Đức",
+      "path": "Mỹ Đức, Hà Nội",
+      "path_with_type": "Xã Mỹ Đức, Thành phố Hà Nội",
+      "code": "10441",
+      "parent_code": "01"
+    },
+    {
+      "name": "Phúc Sơn",
+      "type": "xa",
+      "slug": "phuc-son",
+      "name_with_type": "Xã Phúc Sơn",
+      "path": "Phúc Sơn, Hà Nội",
+      "path_with_type": "Xã Phúc Sơn, Thành phố Hà Nội",
+      "code": "10459",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hồng Sơn",
+      "type": "xa",
+      "slug": "hong-son",
+      "name_with_type": "Xã Hồng Sơn",
+      "path": "Hồng Sơn, Hà Nội",
+      "path_with_type": "Xã Hồng Sơn, Thành phố Hà Nội",
+      "code": "10465",
+      "parent_code": "01"
+    },
+    {
+      "name": "Hương Sơn",
+      "type": "xa",
+      "slug": "huong-son",
+      "name_with_type": "Xã Hương Sơn",
+      "path": "Hương Sơn, Hà Nội",
+      "path_with_type": "Xã Hương Sơn, Thành phố Hà Nội",
+      "code": "10489",
+      "parent_code": "01"
+    }
+  ],
+  "province": {
+    "name": "Hà Nội",
+    "slug": "ha-noi",
+    "type": "thanh-pho",
+    "name_with_type": "Thành phố Hà Nội",
+    "code": "01"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #01"
+}

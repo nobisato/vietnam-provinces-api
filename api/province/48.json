@@ -1,0 +1,953 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Hải Vân",
+      "type": "phuong",
+      "slug": "hai-van",
+      "name_with_type": "Phường Hải Vân",
+      "path": "Hải Vân, Đà Nẵng",
+      "path_with_type": "Phường Hải Vân, Thành phố Đà Nẵng",
+      "code": "20194",
+      "parent_code": "48"
+    },
+    {
+      "name": "Liên Chiểu",
+      "type": "phuong",
+      "slug": "lien-chieu",
+      "name_with_type": "Phường Liên Chiểu",
+      "path": "Liên Chiểu, Đà Nẵng",
+      "path_with_type": "Phường Liên Chiểu, Thành phố Đà Nẵng",
+      "code": "20197",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hòa Khánh",
+      "type": "phuong",
+      "slug": "hoa-khanh",
+      "name_with_type": "Phường Hòa Khánh",
+      "path": "Hòa Khánh, Đà Nẵng",
+      "path_with_type": "Phường Hòa Khánh, Thành phố Đà Nẵng",
+      "code": "20200",
+      "parent_code": "48"
+    },
+    {
+      "name": "Thanh Khê",
+      "type": "phuong",
+      "slug": "thanh-khe",
+      "name_with_type": "Phường Thanh Khê",
+      "path": "Thanh Khê, Đà Nẵng",
+      "path_with_type": "Phường Thanh Khê, Thành phố Đà Nẵng",
+      "code": "20209",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hải Châu",
+      "type": "phuong",
+      "slug": "hai-chau",
+      "name_with_type": "Phường Hải Châu",
+      "path": "Hải Châu, Đà Nẵng",
+      "path_with_type": "Phường Hải Châu, Thành phố Đà Nẵng",
+      "code": "20242",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hòa Cường",
+      "type": "phuong",
+      "slug": "hoa-cuong",
+      "name_with_type": "Phường Hòa Cường",
+      "path": "Hòa Cường, Đà Nẵng",
+      "path_with_type": "Phường Hòa Cường, Thành phố Đà Nẵng",
+      "code": "20257",
+      "parent_code": "48"
+    },
+    {
+      "name": "Cẩm Lệ",
+      "type": "phuong",
+      "slug": "cam-le",
+      "name_with_type": "Phường Cẩm Lệ",
+      "path": "Cẩm Lệ, Đà Nẵng",
+      "path_with_type": "Phường Cẩm Lệ, Thành phố Đà Nẵng",
+      "code": "20260",
+      "parent_code": "48"
+    },
+    {
+      "name": "Sơn Trà",
+      "type": "phuong",
+      "slug": "son-tra",
+      "name_with_type": "Phường Sơn Trà",
+      "path": "Sơn Trà, Đà Nẵng",
+      "path_with_type": "Phường Sơn Trà, Thành phố Đà Nẵng",
+      "code": "20263",
+      "parent_code": "48"
+    },
+    {
+      "name": "An Hải",
+      "type": "phuong",
+      "slug": "an-hai",
+      "name_with_type": "Phường An Hải",
+      "path": "An Hải, Đà Nẵng",
+      "path_with_type": "Phường An Hải, Thành phố Đà Nẵng",
+      "code": "20275",
+      "parent_code": "48"
+    },
+    {
+      "name": "Ngũ Hành Sơn",
+      "type": "phuong",
+      "slug": "ngu-hanh-son",
+      "name_with_type": "Phường Ngũ Hành Sơn",
+      "path": "Ngũ Hành Sơn, Đà Nẵng",
+      "path_with_type": "Phường Ngũ Hành Sơn, Thành phố Đà Nẵng",
+      "code": "20285",
+      "parent_code": "48"
+    },
+    {
+      "name": "An Khê",
+      "type": "phuong",
+      "slug": "an-khe",
+      "name_with_type": "Phường An Khê",
+      "path": "An Khê, Đà Nẵng",
+      "path_with_type": "Phường An Khê, Thành phố Đà Nẵng",
+      "code": "20305",
+      "parent_code": "48"
+    },
+    {
+      "name": "Bà Nà",
+      "type": "xa",
+      "slug": "ba-na",
+      "name_with_type": "Xã Bà Nà",
+      "path": "Bà Nà, Đà Nẵng",
+      "path_with_type": "Xã Bà Nà, Thành phố Đà Nẵng",
+      "code": "20308",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hòa Xuân",
+      "type": "phuong",
+      "slug": "hoa-xuan",
+      "name_with_type": "Phường Hòa Xuân",
+      "path": "Hòa Xuân, Đà Nẵng",
+      "path_with_type": "Phường Hòa Xuân, Thành phố Đà Nẵng",
+      "code": "20314",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hòa Vang",
+      "type": "xa",
+      "slug": "hoa-vang",
+      "name_with_type": "Xã Hòa Vang",
+      "path": "Hòa Vang, Đà Nẵng",
+      "path_with_type": "Xã Hòa Vang, Thành phố Đà Nẵng",
+      "code": "20320",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hòa Tiến",
+      "type": "xa",
+      "slug": "hoa-tien",
+      "name_with_type": "Xã Hòa Tiến",
+      "path": "Hòa Tiến, Đà Nẵng",
+      "path_with_type": "Xã Hòa Tiến, Thành phố Đà Nẵng",
+      "code": "20332",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hoàng Sa",
+      "type": "dac-khu",
+      "slug": "hoang-sa",
+      "name_with_type": "Đặc khu Hoàng Sa",
+      "path": "Hoàng Sa, Đà Nẵng",
+      "path_with_type": "Đặc khu Hoàng Sa, Thành phố Đà Nẵng",
+      "code": "20333",
+      "parent_code": "48"
+    },
+    {
+      "name": "Bàn Thạch",
+      "type": "phuong",
+      "slug": "ban-thach",
+      "name_with_type": "Phường Bàn Thạch",
+      "path": "Bàn Thạch, Đà Nẵng",
+      "path_with_type": "Phường Bàn Thạch, Thành phố Đà Nẵng",
+      "code": "20335",
+      "parent_code": "48"
+    },
+    {
+      "name": "Tam Kỳ",
+      "type": "phuong",
+      "slug": "tam-ky",
+      "name_with_type": "Phường Tam Kỳ",
+      "path": "Tam Kỳ, Đà Nẵng",
+      "path_with_type": "Phường Tam Kỳ, Thành phố Đà Nẵng",
+      "code": "20341",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hương Trà",
+      "type": "phuong",
+      "slug": "huong-tra",
+      "name_with_type": "Phường Hương Trà",
+      "path": "Hương Trà, Đà Nẵng",
+      "path_with_type": "Phường Hương Trà, Thành phố Đà Nẵng",
+      "code": "20350",
+      "parent_code": "48"
+    },
+    {
+      "name": "Quảng Phú",
+      "type": "phuong",
+      "slug": "quang-phu",
+      "name_with_type": "Phường Quảng Phú",
+      "path": "Quảng Phú, Đà Nẵng",
+      "path_with_type": "Phường Quảng Phú, Thành phố Đà Nẵng",
+      "code": "20356",
+      "parent_code": "48"
+    },
+    {
+      "name": "Chiên Đàn",
+      "type": "xa",
+      "slug": "chien-dan",
+      "name_with_type": "Xã Chiên Đàn",
+      "path": "Chiên Đàn, Đà Nẵng",
+      "path_with_type": "Xã Chiên Đàn, Thành phố Đà Nẵng",
+      "code": "20364",
+      "parent_code": "48"
+    },
+    {
+      "name": "Tây Hồ",
+      "type": "xa",
+      "slug": "tay-ho",
+      "name_with_type": "Xã Tây Hồ",
+      "path": "Tây Hồ, Đà Nẵng",
+      "path_with_type": "Xã Tây Hồ, Thành phố Đà Nẵng",
+      "code": "20380",
+      "parent_code": "48"
+    },
+    {
+      "name": "Phú Ninh",
+      "type": "xa",
+      "slug": "phu-ninh",
+      "name_with_type": "Xã Phú Ninh",
+      "path": "Phú Ninh, Đà Nẵng",
+      "path_with_type": "Xã Phú Ninh, Thành phố Đà Nẵng",
+      "code": "20392",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hội An Tây",
+      "type": "phuong",
+      "slug": "hoi-an-tay",
+      "name_with_type": "Phường Hội An Tây",
+      "path": "Hội An Tây, Đà Nẵng",
+      "path_with_type": "Phường Hội An Tây, Thành phố Đà Nẵng",
+      "code": "20401",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hội An",
+      "type": "phuong",
+      "slug": "hoi-an",
+      "name_with_type": "Phường Hội An",
+      "path": "Hội An, Đà Nẵng",
+      "path_with_type": "Phường Hội An, Thành phố Đà Nẵng",
+      "code": "20410",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hội An Đông",
+      "type": "phuong",
+      "slug": "hoi-an-dong",
+      "name_with_type": "Phường Hội An Đông",
+      "path": "Hội An Đông, Đà Nẵng",
+      "path_with_type": "Phường Hội An Đông, Thành phố Đà Nẵng",
+      "code": "20413",
+      "parent_code": "48"
+    },
+    {
+      "name": "Tân Hiệp",
+      "type": "xa",
+      "slug": "tan-hiep",
+      "name_with_type": "Xã Tân Hiệp",
+      "path": "Tân Hiệp, Đà Nẵng",
+      "path_with_type": "Xã Tân Hiệp, Thành phố Đà Nẵng",
+      "code": "20434",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hùng Sơn",
+      "type": "xa",
+      "slug": "hung-son",
+      "name_with_type": "Xã Hùng Sơn",
+      "path": "Hùng Sơn, Đà Nẵng",
+      "path_with_type": "Xã Hùng Sơn, Thành phố Đà Nẵng",
+      "code": "20443",
+      "parent_code": "48"
+    },
+    {
+      "name": "Tây Giang",
+      "type": "xa",
+      "slug": "tay-giang",
+      "name_with_type": "Xã Tây Giang",
+      "path": "Tây Giang, Đà Nẵng",
+      "path_with_type": "Xã Tây Giang, Thành phố Đà Nẵng",
+      "code": "20455",
+      "parent_code": "48"
+    },
+    {
+      "name": "Avương",
+      "type": "xa",
+      "slug": "avuong",
+      "name_with_type": "Xã Avương",
+      "path": "Avương, Đà Nẵng",
+      "path_with_type": "Xã Avương, Thành phố Đà Nẵng",
+      "code": "20458",
+      "parent_code": "48"
+    },
+    {
+      "name": "Đông Giang",
+      "type": "xa",
+      "slug": "dong-giang",
+      "name_with_type": "Xã Đông Giang",
+      "path": "Đông Giang, Đà Nẵng",
+      "path_with_type": "Xã Đông Giang, Thành phố Đà Nẵng",
+      "code": "20467",
+      "parent_code": "48"
+    },
+    {
+      "name": "Sông Kôn",
+      "type": "xa",
+      "slug": "song-kon",
+      "name_with_type": "Xã Sông Kôn",
+      "path": "Sông Kôn, Đà Nẵng",
+      "path_with_type": "Xã Sông Kôn, Thành phố Đà Nẵng",
+      "code": "20476",
+      "parent_code": "48"
+    },
+    {
+      "name": "Sông Vàng",
+      "type": "xa",
+      "slug": "song-vang",
+      "name_with_type": "Xã Sông Vàng",
+      "path": "Sông Vàng, Đà Nẵng",
+      "path_with_type": "Xã Sông Vàng, Thành phố Đà Nẵng",
+      "code": "20485",
+      "parent_code": "48"
+    },
+    {
+      "name": "Bến Hiên",
+      "type": "xa",
+      "slug": "ben-hien",
+      "name_with_type": "Xã Bến Hiên",
+      "path": "Bến Hiên, Đà Nẵng",
+      "path_with_type": "Xã Bến Hiên, Thành phố Đà Nẵng",
+      "code": "20494",
+      "parent_code": "48"
+    },
+    {
+      "name": "Đại Lộc",
+      "type": "xa",
+      "slug": "dai-loc",
+      "name_with_type": "Xã Đại Lộc",
+      "path": "Đại Lộc, Đà Nẵng",
+      "path_with_type": "Xã Đại Lộc, Thành phố Đà Nẵng",
+      "code": "20500",
+      "parent_code": "48"
+    },
+    {
+      "name": "Thượng Đức",
+      "type": "xa",
+      "slug": "thuong-duc",
+      "name_with_type": "Xã Thượng Đức",
+      "path": "Thượng Đức, Đà Nẵng",
+      "path_with_type": "Xã Thượng Đức, Thành phố Đà Nẵng",
+      "code": "20506",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hà Nha",
+      "type": "xa",
+      "slug": "ha-nha",
+      "name_with_type": "Xã Hà Nha",
+      "path": "Hà Nha, Đà Nẵng",
+      "path_with_type": "Xã Hà Nha, Thành phố Đà Nẵng",
+      "code": "20515",
+      "parent_code": "48"
+    },
+    {
+      "name": "Vu Gia",
+      "type": "xa",
+      "slug": "vu-gia",
+      "name_with_type": "Xã Vu Gia",
+      "path": "Vu Gia, Đà Nẵng",
+      "path_with_type": "Xã Vu Gia, Thành phố Đà Nẵng",
+      "code": "20539",
+      "parent_code": "48"
+    },
+    {
+      "name": "Phú Thuận",
+      "type": "xa",
+      "slug": "phu-thuan",
+      "name_with_type": "Xã Phú Thuận",
+      "path": "Phú Thuận, Đà Nẵng",
+      "path_with_type": "Xã Phú Thuận, Thành phố Đà Nẵng",
+      "code": "20542",
+      "parent_code": "48"
+    },
+    {
+      "name": "Điện Bàn",
+      "type": "phuong",
+      "slug": "dien-ban",
+      "name_with_type": "Phường Điện Bàn",
+      "path": "Điện Bàn, Đà Nẵng",
+      "path_with_type": "Phường Điện Bàn, Thành phố Đà Nẵng",
+      "code": "20551",
+      "parent_code": "48"
+    },
+    {
+      "name": "Điện Bàn Bắc",
+      "type": "phuong",
+      "slug": "dien-ban-bac",
+      "name_with_type": "Phường Điện Bàn Bắc",
+      "path": "Điện Bàn Bắc, Đà Nẵng",
+      "path_with_type": "Phường Điện Bàn Bắc, Thành phố Đà Nẵng",
+      "code": "20557",
+      "parent_code": "48"
+    },
+    {
+      "name": "Điện Bàn Tây",
+      "type": "xa",
+      "slug": "dien-ban-tay",
+      "name_with_type": "Xã Điện Bàn Tây",
+      "path": "Điện Bàn Tây, Đà Nẵng",
+      "path_with_type": "Xã Điện Bàn Tây, Thành phố Đà Nẵng",
+      "code": "20569",
+      "parent_code": "48"
+    },
+    {
+      "name": "An Thắng",
+      "type": "phuong",
+      "slug": "an-thang",
+      "name_with_type": "Phường An Thắng",
+      "path": "An Thắng, Đà Nẵng",
+      "path_with_type": "Phường An Thắng, Thành phố Đà Nẵng",
+      "code": "20575",
+      "parent_code": "48"
+    },
+    {
+      "name": "Điện Bàn Đông",
+      "type": "phuong",
+      "slug": "dien-ban-dong",
+      "name_with_type": "Phường Điện Bàn Đông",
+      "path": "Điện Bàn Đông, Đà Nẵng",
+      "path_with_type": "Phường Điện Bàn Đông, Thành phố Đà Nẵng",
+      "code": "20579",
+      "parent_code": "48"
+    },
+    {
+      "name": "Gò Nổi",
+      "type": "xa",
+      "slug": "go-noi",
+      "name_with_type": "Xã Gò Nổi",
+      "path": "Gò Nổi, Đà Nẵng",
+      "path_with_type": "Xã Gò Nổi, Thành phố Đà Nẵng",
+      "code": "20587",
+      "parent_code": "48"
+    },
+    {
+      "name": "Nam Phước",
+      "type": "xa",
+      "slug": "nam-phuoc",
+      "name_with_type": "Xã Nam Phước",
+      "path": "Nam Phước, Đà Nẵng",
+      "path_with_type": "Xã Nam Phước, Thành phố Đà Nẵng",
+      "code": "20599",
+      "parent_code": "48"
+    },
+    {
+      "name": "Thu Bồn",
+      "type": "xa",
+      "slug": "thu-bon",
+      "name_with_type": "Xã Thu Bồn",
+      "path": "Thu Bồn, Đà Nẵng",
+      "path_with_type": "Xã Thu Bồn, Thành phố Đà Nẵng",
+      "code": "20611",
+      "parent_code": "48"
+    },
+    {
+      "name": "Duy Xuyên",
+      "type": "xa",
+      "slug": "duy-xuyen",
+      "name_with_type": "Xã Duy Xuyên",
+      "path": "Duy Xuyên, Đà Nẵng",
+      "path_with_type": "Xã Duy Xuyên, Thành phố Đà Nẵng",
+      "code": "20623",
+      "parent_code": "48"
+    },
+    {
+      "name": "Duy Nghĩa",
+      "type": "xa",
+      "slug": "duy-nghia",
+      "name_with_type": "Xã Duy Nghĩa",
+      "path": "Duy Nghĩa, Đà Nẵng",
+      "path_with_type": "Xã Duy Nghĩa, Thành phố Đà Nẵng",
+      "code": "20635",
+      "parent_code": "48"
+    },
+    {
+      "name": "Quế Sơn",
+      "type": "xa",
+      "slug": "que-son",
+      "name_with_type": "Xã Quế Sơn",
+      "path": "Quế Sơn, Đà Nẵng",
+      "path_with_type": "Xã Quế Sơn, Thành phố Đà Nẵng",
+      "code": "20641",
+      "parent_code": "48"
+    },
+    {
+      "name": "Xuân Phú",
+      "type": "xa",
+      "slug": "xuan-phu",
+      "name_with_type": "Xã Xuân Phú",
+      "path": "Xuân Phú, Đà Nẵng",
+      "path_with_type": "Xã Xuân Phú, Thành phố Đà Nẵng",
+      "code": "20650",
+      "parent_code": "48"
+    },
+    {
+      "name": "Nông Sơn",
+      "type": "xa",
+      "slug": "nong-son",
+      "name_with_type": "Xã Nông Sơn",
+      "path": "Nông Sơn, Đà Nẵng",
+      "path_with_type": "Xã Nông Sơn, Thành phố Đà Nẵng",
+      "code": "20656",
+      "parent_code": "48"
+    },
+    {
+      "name": "Quế Sơn Trung",
+      "type": "xa",
+      "slug": "que-son-trung",
+      "name_with_type": "Xã Quế Sơn Trung",
+      "path": "Quế Sơn Trung, Đà Nẵng",
+      "path_with_type": "Xã Quế Sơn Trung, Thành phố Đà Nẵng",
+      "code": "20662",
+      "parent_code": "48"
+    },
+    {
+      "name": "Quế Phước",
+      "type": "xa",
+      "slug": "que-phuoc",
+      "name_with_type": "Xã Quế Phước",
+      "path": "Quế Phước, Đà Nẵng",
+      "path_with_type": "Xã Quế Phước, Thành phố Đà Nẵng",
+      "code": "20669",
+      "parent_code": "48"
+    },
+    {
+      "name": "Thạnh Mỹ",
+      "type": "xa",
+      "slug": "thanh-my",
+      "name_with_type": "Xã Thạnh Mỹ",
+      "path": "Thạnh Mỹ, Đà Nẵng",
+      "path_with_type": "Xã Thạnh Mỹ, Thành phố Đà Nẵng",
+      "code": "20695",
+      "parent_code": "48"
+    },
+    {
+      "name": "La Êê",
+      "type": "xa",
+      "slug": "la-ee",
+      "name_with_type": "Xã La Êê",
+      "path": "La Êê, Đà Nẵng",
+      "path_with_type": "Xã La Êê, Thành phố Đà Nẵng",
+      "code": "20698",
+      "parent_code": "48"
+    },
+    {
+      "name": "La Dêê",
+      "type": "xa",
+      "slug": "la-dee",
+      "name_with_type": "Xã La Dêê",
+      "path": "La Dêê, Đà Nẵng",
+      "path_with_type": "Xã La Dêê, Thành phố Đà Nẵng",
+      "code": "20704",
+      "parent_code": "48"
+    },
+    {
+      "name": "Nam Giang",
+      "type": "xa",
+      "slug": "nam-giang",
+      "name_with_type": "Xã Nam Giang",
+      "path": "Nam Giang, Đà Nẵng",
+      "path_with_type": "Xã Nam Giang, Thành phố Đà Nẵng",
+      "code": "20707",
+      "parent_code": "48"
+    },
+    {
+      "name": "Bến Giằng",
+      "type": "xa",
+      "slug": "ben-giang",
+      "name_with_type": "Xã Bến Giằng",
+      "path": "Bến Giằng, Đà Nẵng",
+      "path_with_type": "Xã Bến Giằng, Thành phố Đà Nẵng",
+      "code": "20710",
+      "parent_code": "48"
+    },
+    {
+      "name": "Đắc Pring",
+      "type": "xa",
+      "slug": "dac-pring",
+      "name_with_type": "Xã Đắc Pring",
+      "path": "Đắc Pring, Đà Nẵng",
+      "path_with_type": "Xã Đắc Pring, Thành phố Đà Nẵng",
+      "code": "20716",
+      "parent_code": "48"
+    },
+    {
+      "name": "Khâm Đức",
+      "type": "xa",
+      "slug": "kham-duc",
+      "name_with_type": "Xã Khâm Đức",
+      "path": "Khâm Đức, Đà Nẵng",
+      "path_with_type": "Xã Khâm Đức, Thành phố Đà Nẵng",
+      "code": "20722",
+      "parent_code": "48"
+    },
+    {
+      "name": "Phước Hiệp",
+      "type": "xa",
+      "slug": "phuoc-hiep",
+      "name_with_type": "Xã Phước Hiệp",
+      "path": "Phước Hiệp, Đà Nẵng",
+      "path_with_type": "Xã Phước Hiệp, Thành phố Đà Nẵng",
+      "code": "20728",
+      "parent_code": "48"
+    },
+    {
+      "name": "Phước Năng",
+      "type": "xa",
+      "slug": "phuoc-nang",
+      "name_with_type": "Xã Phước Năng",
+      "path": "Phước Năng, Đà Nẵng",
+      "path_with_type": "Xã Phước Năng, Thành phố Đà Nẵng",
+      "code": "20734",
+      "parent_code": "48"
+    },
+    {
+      "name": "Phước Chánh",
+      "type": "xa",
+      "slug": "phuoc-chanh",
+      "name_with_type": "Xã Phước Chánh",
+      "path": "Phước Chánh, Đà Nẵng",
+      "path_with_type": "Xã Phước Chánh, Thành phố Đà Nẵng",
+      "code": "20740",
+      "parent_code": "48"
+    },
+    {
+      "name": "Phước Thành",
+      "type": "xa",
+      "slug": "phuoc-thanh",
+      "name_with_type": "Xã Phước Thành",
+      "path": "Phước Thành, Đà Nẵng",
+      "path_with_type": "Xã Phước Thành, Thành phố Đà Nẵng",
+      "code": "20752",
+      "parent_code": "48"
+    },
+    {
+      "name": "Việt An",
+      "type": "xa",
+      "slug": "viet-an",
+      "name_with_type": "Xã Việt An",
+      "path": "Việt An, Đà Nẵng",
+      "path_with_type": "Xã Việt An, Thành phố Đà Nẵng",
+      "code": "20767",
+      "parent_code": "48"
+    },
+    {
+      "name": "Phước Trà",
+      "type": "xa",
+      "slug": "phuoc-tra",
+      "name_with_type": "Xã Phước Trà",
+      "path": "Phước Trà, Đà Nẵng",
+      "path_with_type": "Xã Phước Trà, Thành phố Đà Nẵng",
+      "code": "20770",
+      "parent_code": "48"
+    },
+    {
+      "name": "Hiệp Đức",
+      "type": "xa",
+      "slug": "hiep-duc",
+      "name_with_type": "Xã Hiệp Đức",
+      "path": "Hiệp Đức, Đà Nẵng",
+      "path_with_type": "Xã Hiệp Đức, Thành phố Đà Nẵng",
+      "code": "20779",
+      "parent_code": "48"
+    },
+    {
+      "name": "Thăng Bình",
+      "type": "xa",
+      "slug": "thang-binh",
+      "name_with_type": "Xã Thăng Bình",
+      "path": "Thăng Bình, Đà Nẵng",
+      "path_with_type": "Xã Thăng Bình, Thành phố Đà Nẵng",
+      "code": "20791",
+      "parent_code": "48"
+    },
+    {
+      "name": "Thăng An",
+      "type": "xa",
+      "slug": "thang-an",
+      "name_with_type": "Xã Thăng An",
+      "path": "Thăng An, Đà Nẵng",
+      "path_with_type": "Xã Thăng An, Thành phố Đà Nẵng",
+      "code": "20794",
+      "parent_code": "48"
+    },
+    {
+      "name": "Đồng Dương",
+      "type": "xa",
+      "slug": "dong-duong",
+      "name_with_type": "Xã Đồng Dương",
+      "path": "Đồng Dương, Đà Nẵng",
+      "path_with_type": "Xã Đồng Dương, Thành phố Đà Nẵng",
+      "code": "20818",
+      "parent_code": "48"
+    },
+    {
+      "name": "Thăng Phú",
+      "type": "xa",
+      "slug": "thang-phu",
+      "name_with_type": "Xã Thăng Phú",
+      "path": "Thăng Phú, Đà Nẵng",
+      "path_with_type": "Xã Thăng Phú, Thành phố Đà Nẵng",
+      "code": "20827",
+      "parent_code": "48"
+    },
+    {
+      "name": "Thăng Trường",
+      "type": "xa",
+      "slug": "thang-truong",
+      "name_with_type": "Xã Thăng Trường",
+      "path": "Thăng Trường, Đà Nẵng",
+      "path_with_type": "Xã Thăng Trường, Thành phố Đà Nẵng",
+      "code": "20836",
+      "parent_code": "48"
+    },
+    {
+      "name": "Thăng Điền",
+      "type": "xa",
+      "slug": "thang-dien",
+      "name_with_type": "Xã Thăng Điền",
+      "path": "Thăng Điền, Đà Nẵng",
+      "path_with_type": "Xã Thăng Điền, Thành phố Đà Nẵng",
+      "code": "20848",
+      "parent_code": "48"
+    },
+    {
+      "name": "Tiên Phước",
+      "type": "xa",
+      "slug": "tien-phuoc",
+      "name_with_type": "Xã Tiên Phước",
+      "path": "Tiên Phước, Đà Nẵng",
+      "path_with_type": "Xã Tiên Phước, Thành phố Đà Nẵng",
+      "code": "20854",
+      "parent_code": "48"
+    },
+    {
+      "name": "Sơn Cẩm Hà",
+      "type": "xa",
+      "slug": "son-cam-ha",
+      "name_with_type": "Xã Sơn Cẩm Hà",
+      "path": "Sơn Cẩm Hà, Đà Nẵng",
+      "path_with_type": "Xã Sơn Cẩm Hà, Thành phố Đà Nẵng",
+      "code": "20857",
+      "parent_code": "48"
+    },
+    {
+      "name": "Lãnh Ngọc",
+      "type": "xa",
+      "slug": "lanh-ngoc",
+      "name_with_type": "Xã Lãnh Ngọc",
+      "path": "Lãnh Ngọc, Đà Nẵng",
+      "path_with_type": "Xã Lãnh Ngọc, Thành phố Đà Nẵng",
+      "code": "20875",
+      "parent_code": "48"
+    },
+    {
+      "name": "Thạnh Bình",
+      "type": "xa",
+      "slug": "thanh-binh",
+      "name_with_type": "Xã Thạnh Bình",
+      "path": "Thạnh Bình, Đà Nẵng",
+      "path_with_type": "Xã Thạnh Bình, Thành phố Đà Nẵng",
+      "code": "20878",
+      "parent_code": "48"
+    },
+    {
+      "name": "Trà My",
+      "type": "xa",
+      "slug": "tra-my",
+      "name_with_type": "Xã Trà My",
+      "path": "Trà My, Đà Nẵng",
+      "path_with_type": "Xã Trà My, Thành phố Đà Nẵng",
+      "code": "20900",
+      "parent_code": "48"
+    },
+    {
+      "name": "Trà Liên",
+      "type": "xa",
+      "slug": "tra-lien",
+      "name_with_type": "Xã Trà Liên",
+      "path": "Trà Liên, Đà Nẵng",
+      "path_with_type": "Xã Trà Liên, Thành phố Đà Nẵng",
+      "code": "20908",
+      "parent_code": "48"
+    },
+    {
+      "name": "Trà Đốc",
+      "type": "xa",
+      "slug": "tra-doc",
+      "name_with_type": "Xã Trà Đốc",
+      "path": "Trà Đốc, Đà Nẵng",
+      "path_with_type": "Xã Trà Đốc, Thành phố Đà Nẵng",
+      "code": "20920",
+      "parent_code": "48"
+    },
+    {
+      "name": "Trà Tân",
+      "type": "xa",
+      "slug": "tra-tan",
+      "name_with_type": "Xã Trà Tân",
+      "path": "Trà Tân, Đà Nẵng",
+      "path_with_type": "Xã Trà Tân, Thành phố Đà Nẵng",
+      "code": "20923",
+      "parent_code": "48"
+    },
+    {
+      "name": "Trà Giáp",
+      "type": "xa",
+      "slug": "tra-giap",
+      "name_with_type": "Xã Trà Giáp",
+      "path": "Trà Giáp, Đà Nẵng",
+      "path_with_type": "Xã Trà Giáp, Thành phố Đà Nẵng",
+      "code": "20929",
+      "parent_code": "48"
+    },
+    {
+      "name": "Trà Leng",
+      "type": "xa",
+      "slug": "tra-leng",
+      "name_with_type": "Xã Trà Leng",
+      "path": "Trà Leng, Đà Nẵng",
+      "path_with_type": "Xã Trà Leng, Thành phố Đà Nẵng",
+      "code": "20938",
+      "parent_code": "48"
+    },
+    {
+      "name": "Trà Tập",
+      "type": "xa",
+      "slug": "tra-tap",
+      "name_with_type": "Xã Trà Tập",
+      "path": "Trà Tập, Đà Nẵng",
+      "path_with_type": "Xã Trà Tập, Thành phố Đà Nẵng",
+      "code": "20941",
+      "parent_code": "48"
+    },
+    {
+      "name": "Nam Trà My",
+      "type": "xa",
+      "slug": "nam-tra-my",
+      "name_with_type": "Xã Nam Trà My",
+      "path": "Nam Trà My, Đà Nẵng",
+      "path_with_type": "Xã Nam Trà My, Thành phố Đà Nẵng",
+      "code": "20944",
+      "parent_code": "48"
+    },
+    {
+      "name": "Trà Linh",
+      "type": "xa",
+      "slug": "tra-linh",
+      "name_with_type": "Xã Trà Linh",
+      "path": "Trà Linh, Đà Nẵng",
+      "path_with_type": "Xã Trà Linh, Thành phố Đà Nẵng",
+      "code": "20950",
+      "parent_code": "48"
+    },
+    {
+      "name": "Trà Vân",
+      "type": "xa",
+      "slug": "tra-van",
+      "name_with_type": "Xã Trà Vân",
+      "path": "Trà Vân, Đà Nẵng",
+      "path_with_type": "Xã Trà Vân, Thành phố Đà Nẵng",
+      "code": "20959",
+      "parent_code": "48"
+    },
+    {
+      "name": "Núi Thành",
+      "type": "xa",
+      "slug": "nui-thanh",
+      "name_with_type": "Xã Núi Thành",
+      "path": "Núi Thành, Đà Nẵng",
+      "path_with_type": "Xã Núi Thành, Thành phố Đà Nẵng",
+      "code": "20965",
+      "parent_code": "48"
+    },
+    {
+      "name": "Tam Xuân",
+      "type": "xa",
+      "slug": "tam-xuan",
+      "name_with_type": "Xã Tam Xuân",
+      "path": "Tam Xuân, Đà Nẵng",
+      "path_with_type": "Xã Tam Xuân, Thành phố Đà Nẵng",
+      "code": "20971",
+      "parent_code": "48"
+    },
+    {
+      "name": "Đức Phú",
+      "type": "xa",
+      "slug": "duc-phu",
+      "name_with_type": "Xã Đức Phú",
+      "path": "Đức Phú, Đà Nẵng",
+      "path_with_type": "Xã Đức Phú, Thành phố Đà Nẵng",
+      "code": "20977",
+      "parent_code": "48"
+    },
+    {
+      "name": "Tam Anh",
+      "type": "xa",
+      "slug": "tam-anh",
+      "name_with_type": "Xã Tam Anh",
+      "path": "Tam Anh, Đà Nẵng",
+      "path_with_type": "Xã Tam Anh, Thành phố Đà Nẵng",
+      "code": "20984",
+      "parent_code": "48"
+    },
+    {
+      "name": "Tam Hải",
+      "type": "xa",
+      "slug": "tam-hai",
+      "name_with_type": "Xã Tam Hải",
+      "path": "Tam Hải, Đà Nẵng",
+      "path_with_type": "Xã Tam Hải, Thành phố Đà Nẵng",
+      "code": "20992",
+      "parent_code": "48"
+    },
+    {
+      "name": "Tam Mỹ",
+      "type": "xa",
+      "slug": "tam-my",
+      "name_with_type": "Xã Tam Mỹ",
+      "path": "Tam Mỹ, Đà Nẵng",
+      "path_with_type": "Xã Tam Mỹ, Thành phố Đà Nẵng",
+      "code": "21004",
+      "parent_code": "48"
+    }
+  ],
+  "province": {
+    "name": "Đà Nẵng",
+    "slug": "da-nang",
+    "type": "thanh-pho",
+    "name_with_type": "Thành phố Đà Nẵng",
+    "code": "48"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #48"
+}

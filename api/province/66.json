@@ -1,0 +1,1033 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Tuy Hòa",
+      "type": "phuong",
+      "slug": "tuy-hoa",
+      "name_with_type": "Phường Tuy Hòa",
+      "path": "Tuy Hòa, Đắk Lắk",
+      "path_with_type": "Phường Tuy Hòa, Tỉnh Đắk Lắk",
+      "code": "22015",
+      "parent_code": "66"
+    },
+    {
+      "name": "Bình Kiến",
+      "type": "phuong",
+      "slug": "binh-kien",
+      "name_with_type": "Phường Bình Kiến",
+      "path": "Bình Kiến, Đắk Lắk",
+      "path_with_type": "Phường Bình Kiến, Tỉnh Đắk Lắk",
+      "code": "22045",
+      "parent_code": "66"
+    },
+    {
+      "name": "Sông Cầu",
+      "type": "phuong",
+      "slug": "song-cau",
+      "name_with_type": "Phường Sông Cầu",
+      "path": "Sông Cầu, Đắk Lắk",
+      "path_with_type": "Phường Sông Cầu, Tỉnh Đắk Lắk",
+      "code": "22051",
+      "parent_code": "66"
+    },
+    {
+      "name": "Xuân Lộc",
+      "type": "xa",
+      "slug": "xuan-loc",
+      "name_with_type": "Xã Xuân Lộc",
+      "path": "Xuân Lộc, Đắk Lắk",
+      "path_with_type": "Xã Xuân Lộc, Tỉnh Đắk Lắk",
+      "code": "22057",
+      "parent_code": "66"
+    },
+    {
+      "name": "Xuân Cảnh",
+      "type": "xa",
+      "slug": "xuan-canh",
+      "name_with_type": "Xã Xuân Cảnh",
+      "path": "Xuân Cảnh, Đắk Lắk",
+      "path_with_type": "Xã Xuân Cảnh, Tỉnh Đắk Lắk",
+      "code": "22060",
+      "parent_code": "66"
+    },
+    {
+      "name": "Xuân Thọ",
+      "type": "xa",
+      "slug": "xuan-tho",
+      "name_with_type": "Xã Xuân Thọ",
+      "path": "Xuân Thọ, Đắk Lắk",
+      "path_with_type": "Xã Xuân Thọ, Tỉnh Đắk Lắk",
+      "code": "22075",
+      "parent_code": "66"
+    },
+    {
+      "name": "Xuân Đài",
+      "type": "phuong",
+      "slug": "xuan-dai",
+      "name_with_type": "Phường Xuân Đài",
+      "path": "Xuân Đài, Đắk Lắk",
+      "path_with_type": "Phường Xuân Đài, Tỉnh Đắk Lắk",
+      "code": "22076",
+      "parent_code": "66"
+    },
+    {
+      "name": "Đồng Xuân",
+      "type": "xa",
+      "slug": "dong-xuan",
+      "name_with_type": "Xã Đồng Xuân",
+      "path": "Đồng Xuân, Đắk Lắk",
+      "path_with_type": "Xã Đồng Xuân, Tỉnh Đắk Lắk",
+      "code": "22081",
+      "parent_code": "66"
+    },
+    {
+      "name": "Xuân Lãnh",
+      "type": "xa",
+      "slug": "xuan-lanh",
+      "name_with_type": "Xã Xuân Lãnh",
+      "path": "Xuân Lãnh, Đắk Lắk",
+      "path_with_type": "Xã Xuân Lãnh, Tỉnh Đắk Lắk",
+      "code": "22090",
+      "parent_code": "66"
+    },
+    {
+      "name": "Phú Mỡ",
+      "type": "xa",
+      "slug": "phu-mo",
+      "name_with_type": "Xã Phú Mỡ",
+      "path": "Phú Mỡ, Đắk Lắk",
+      "path_with_type": "Xã Phú Mỡ, Tỉnh Đắk Lắk",
+      "code": "22096",
+      "parent_code": "66"
+    },
+    {
+      "name": "Xuân Phước",
+      "type": "xa",
+      "slug": "xuan-phuoc",
+      "name_with_type": "Xã Xuân Phước",
+      "path": "Xuân Phước, Đắk Lắk",
+      "path_with_type": "Xã Xuân Phước, Tỉnh Đắk Lắk",
+      "code": "22111",
+      "parent_code": "66"
+    },
+    {
+      "name": "Tuy An Bắc",
+      "type": "xa",
+      "slug": "tuy-an-bac",
+      "name_with_type": "Xã Tuy An Bắc",
+      "path": "Tuy An Bắc, Đắk Lắk",
+      "path_with_type": "Xã Tuy An Bắc, Tỉnh Đắk Lắk",
+      "code": "22114",
+      "parent_code": "66"
+    },
+    {
+      "name": "Tuy An Đông",
+      "type": "xa",
+      "slug": "tuy-an-dong",
+      "name_with_type": "Xã Tuy An Đông",
+      "path": "Tuy An Đông, Đắk Lắk",
+      "path_with_type": "Xã Tuy An Đông, Tỉnh Đắk Lắk",
+      "code": "22120",
+      "parent_code": "66"
+    },
+    {
+      "name": "Tuy An Tây",
+      "type": "xa",
+      "slug": "tuy-an-tay",
+      "name_with_type": "Xã Tuy An Tây",
+      "path": "Tuy An Tây, Đắk Lắk",
+      "path_with_type": "Xã Tuy An Tây, Tỉnh Đắk Lắk",
+      "code": "22132",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ô Loan",
+      "type": "xa",
+      "slug": "o-loan",
+      "name_with_type": "Xã Ô Loan",
+      "path": "Ô Loan, Đắk Lắk",
+      "path_with_type": "Xã Ô Loan, Tỉnh Đắk Lắk",
+      "code": "22147",
+      "parent_code": "66"
+    },
+    {
+      "name": "Tuy An Nam",
+      "type": "xa",
+      "slug": "tuy-an-nam",
+      "name_with_type": "Xã Tuy An Nam",
+      "path": "Tuy An Nam, Đắk Lắk",
+      "path_with_type": "Xã Tuy An Nam, Tỉnh Đắk Lắk",
+      "code": "22153",
+      "parent_code": "66"
+    },
+    {
+      "name": "Sơn Hòa",
+      "type": "xa",
+      "slug": "son-hoa",
+      "name_with_type": "Xã Sơn Hòa",
+      "path": "Sơn Hòa, Đắk Lắk",
+      "path_with_type": "Xã Sơn Hòa, Tỉnh Đắk Lắk",
+      "code": "22165",
+      "parent_code": "66"
+    },
+    {
+      "name": "Tây Sơn",
+      "type": "xa",
+      "slug": "tay-son",
+      "name_with_type": "Xã Tây Sơn",
+      "path": "Tây Sơn, Đắk Lắk",
+      "path_with_type": "Xã Tây Sơn, Tỉnh Đắk Lắk",
+      "code": "22171",
+      "parent_code": "66"
+    },
+    {
+      "name": "Vân Hòa",
+      "type": "xa",
+      "slug": "van-hoa",
+      "name_with_type": "Xã Vân Hòa",
+      "path": "Vân Hòa, Đắk Lắk",
+      "path_with_type": "Xã Vân Hòa, Tỉnh Đắk Lắk",
+      "code": "22177",
+      "parent_code": "66"
+    },
+    {
+      "name": "Suối Trai",
+      "type": "xa",
+      "slug": "suoi-trai",
+      "name_with_type": "Xã Suối Trai",
+      "path": "Suối Trai, Đắk Lắk",
+      "path_with_type": "Xã Suối Trai, Tỉnh Đắk Lắk",
+      "code": "22192",
+      "parent_code": "66"
+    },
+    {
+      "name": "Sông Hinh",
+      "type": "xa",
+      "slug": "song-hinh",
+      "name_with_type": "Xã Sông Hinh",
+      "path": "Sông Hinh, Đắk Lắk",
+      "path_with_type": "Xã Sông Hinh, Tỉnh Đắk Lắk",
+      "code": "22207",
+      "parent_code": "66"
+    },
+    {
+      "name": "Đức Bình",
+      "type": "xa",
+      "slug": "duc-binh",
+      "name_with_type": "Xã Đức Bình",
+      "path": "Đức Bình, Đắk Lắk",
+      "path_with_type": "Xã Đức Bình, Tỉnh Đắk Lắk",
+      "code": "22222",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Bá",
+      "type": "xa",
+      "slug": "ea-ba",
+      "name_with_type": "Xã Ea Bá",
+      "path": "Ea Bá, Đắk Lắk",
+      "path_with_type": "Xã Ea Bá, Tỉnh Đắk Lắk",
+      "code": "22225",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Ly",
+      "type": "xa",
+      "slug": "ea-ly",
+      "name_with_type": "Xã Ea Ly",
+      "path": "Ea Ly, Đắk Lắk",
+      "path_with_type": "Xã Ea Ly, Tỉnh Đắk Lắk",
+      "code": "22237",
+      "parent_code": "66"
+    },
+    {
+      "name": "Phú Yên",
+      "type": "phuong",
+      "slug": "phu-yen",
+      "name_with_type": "Phường Phú Yên",
+      "path": "Phú Yên, Đắk Lắk",
+      "path_with_type": "Phường Phú Yên, Tỉnh Đắk Lắk",
+      "code": "22240",
+      "parent_code": "66"
+    },
+    {
+      "name": "Sơn Thành",
+      "type": "xa",
+      "slug": "son-thanh",
+      "name_with_type": "Xã Sơn Thành",
+      "path": "Sơn Thành, Đắk Lắk",
+      "path_with_type": "Xã Sơn Thành, Tỉnh Đắk Lắk",
+      "code": "22250",
+      "parent_code": "66"
+    },
+    {
+      "name": "Tây Hòa",
+      "type": "xa",
+      "slug": "tay-hoa",
+      "name_with_type": "Xã Tây Hòa",
+      "path": "Tây Hòa, Đắk Lắk",
+      "path_with_type": "Xã Tây Hòa, Tỉnh Đắk Lắk",
+      "code": "22255",
+      "parent_code": "66"
+    },
+    {
+      "name": "Đông Hòa",
+      "type": "phuong",
+      "slug": "dong-hoa",
+      "name_with_type": "Phường Đông Hòa",
+      "path": "Đông Hòa, Đắk Lắk",
+      "path_with_type": "Phường Đông Hòa, Tỉnh Đắk Lắk",
+      "code": "22258",
+      "parent_code": "66"
+    },
+    {
+      "name": "Hòa Hiệp",
+      "type": "phuong",
+      "slug": "hoa-hiep",
+      "name_with_type": "Phường Hòa Hiệp",
+      "path": "Hòa Hiệp, Đắk Lắk",
+      "path_with_type": "Phường Hòa Hiệp, Tỉnh Đắk Lắk",
+      "code": "22261",
+      "parent_code": "66"
+    },
+    {
+      "name": "Hòa Thịnh",
+      "type": "xa",
+      "slug": "hoa-thinh",
+      "name_with_type": "Xã Hòa Thịnh",
+      "path": "Hòa Thịnh, Đắk Lắk",
+      "path_with_type": "Xã Hòa Thịnh, Tỉnh Đắk Lắk",
+      "code": "22276",
+      "parent_code": "66"
+    },
+    {
+      "name": "Hòa Mỹ",
+      "type": "xa",
+      "slug": "hoa-my",
+      "name_with_type": "Xã Hòa Mỹ",
+      "path": "Hòa Mỹ, Đắk Lắk",
+      "path_with_type": "Xã Hòa Mỹ, Tỉnh Đắk Lắk",
+      "code": "22285",
+      "parent_code": "66"
+    },
+    {
+      "name": "Hòa Xuân",
+      "type": "xa",
+      "slug": "hoa-xuan",
+      "name_with_type": "Xã Hòa Xuân",
+      "path": "Hòa Xuân, Đắk Lắk",
+      "path_with_type": "Xã Hòa Xuân, Tỉnh Đắk Lắk",
+      "code": "22291",
+      "parent_code": "66"
+    },
+    {
+      "name": "Phú Hòa 2",
+      "type": "xa",
+      "slug": "phu-hoa-2",
+      "name_with_type": "Xã Phú Hòa 2",
+      "path": "Phú Hòa 2, Đắk Lắk",
+      "path_with_type": "Xã Phú Hòa 2, Tỉnh Đắk Lắk",
+      "code": "22303",
+      "parent_code": "66"
+    },
+    {
+      "name": "Phú Hòa 1",
+      "type": "xa",
+      "slug": "phu-hoa-1",
+      "name_with_type": "Xã Phú Hòa 1",
+      "path": "Phú Hòa 1, Đắk Lắk",
+      "path_with_type": "Xã Phú Hòa 1, Tỉnh Đắk Lắk",
+      "code": "22319",
+      "parent_code": "66"
+    },
+    {
+      "name": "Tân Lập",
+      "type": "phuong",
+      "slug": "tan-lap",
+      "name_with_type": "Phường Tân Lập",
+      "path": "Tân Lập, Đắk Lắk",
+      "path_with_type": "Phường Tân Lập, Tỉnh Đắk Lắk",
+      "code": "24121",
+      "parent_code": "66"
+    },
+    {
+      "name": "Buôn Ma Thuột",
+      "type": "phuong",
+      "slug": "buon-ma-thuot",
+      "name_with_type": "Phường Buôn Ma Thuột",
+      "path": "Buôn Ma Thuột, Đắk Lắk",
+      "path_with_type": "Phường Buôn Ma Thuột, Tỉnh Đắk Lắk",
+      "code": "24133",
+      "parent_code": "66"
+    },
+    {
+      "name": "Thành Nhất",
+      "type": "phuong",
+      "slug": "thanh-nhat",
+      "name_with_type": "Phường Thành Nhất",
+      "path": "Thành Nhất, Đắk Lắk",
+      "path_with_type": "Phường Thành Nhất, Tỉnh Đắk Lắk",
+      "code": "24154",
+      "parent_code": "66"
+    },
+    {
+      "name": "Tân An",
+      "type": "phuong",
+      "slug": "tan-an",
+      "name_with_type": "Phường Tân An",
+      "path": "Tân An, Đắk Lắk",
+      "path_with_type": "Phường Tân An, Tỉnh Đắk Lắk",
+      "code": "24163",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Kao",
+      "type": "phuong",
+      "slug": "ea-kao",
+      "name_with_type": "Phường Ea Kao",
+      "path": "Ea Kao, Đắk Lắk",
+      "path_with_type": "Phường Ea Kao, Tỉnh Đắk Lắk",
+      "code": "24169",
+      "parent_code": "66"
+    },
+    {
+      "name": "Hòa Phú",
+      "type": "xa",
+      "slug": "hoa-phu",
+      "name_with_type": "Xã Hòa Phú",
+      "path": "Hòa Phú, Đắk Lắk",
+      "path_with_type": "Xã Hòa Phú, Tỉnh Đắk Lắk",
+      "code": "24175",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Drăng",
+      "type": "xa",
+      "slug": "ea-drang",
+      "name_with_type": "Xã Ea Drăng",
+      "path": "Ea Drăng, Đắk Lắk",
+      "path_with_type": "Xã Ea Drăng, Tỉnh Đắk Lắk",
+      "code": "24181",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea H’Leo",
+      "type": "xa",
+      "slug": "ea-h-leo",
+      "name_with_type": "Xã Ea H’Leo",
+      "path": "Ea H’Leo, Đắk Lắk",
+      "path_with_type": "Xã Ea H’Leo, Tỉnh Đắk Lắk",
+      "code": "24184",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Hiao",
+      "type": "xa",
+      "slug": "ea-hiao",
+      "name_with_type": "Xã Ea Hiao",
+      "path": "Ea Hiao, Đắk Lắk",
+      "path_with_type": "Xã Ea Hiao, Tỉnh Đắk Lắk",
+      "code": "24187",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Wy",
+      "type": "xa",
+      "slug": "ea-wy",
+      "name_with_type": "Xã Ea Wy",
+      "path": "Ea Wy, Đắk Lắk",
+      "path_with_type": "Xã Ea Wy, Tỉnh Đắk Lắk",
+      "code": "24193",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Khăl",
+      "type": "xa",
+      "slug": "ea-khal",
+      "name_with_type": "Xã Ea Khăl",
+      "path": "Ea Khăl, Đắk Lắk",
+      "path_with_type": "Xã Ea Khăl, Tỉnh Đắk Lắk",
+      "code": "24208",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Súp",
+      "type": "xa",
+      "slug": "ea-sup",
+      "name_with_type": "Xã Ea Súp",
+      "path": "Ea Súp, Đắk Lắk",
+      "path_with_type": "Xã Ea Súp, Tỉnh Đắk Lắk",
+      "code": "24211",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ia Lốp",
+      "type": "xa",
+      "slug": "ia-lop",
+      "name_with_type": "Xã Ia Lốp",
+      "path": "Ia Lốp, Đắk Lắk",
+      "path_with_type": "Xã Ia Lốp, Tỉnh Đắk Lắk",
+      "code": "24214",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Rốk",
+      "type": "xa",
+      "slug": "ea-rok",
+      "name_with_type": "Xã Ea Rốk",
+      "path": "Ea Rốk, Đắk Lắk",
+      "path_with_type": "Xã Ea Rốk, Tỉnh Đắk Lắk",
+      "code": "24217",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ia Rvê",
+      "type": "xa",
+      "slug": "ia-rve",
+      "name_with_type": "Xã Ia Rvê",
+      "path": "Ia Rvê, Đắk Lắk",
+      "path_with_type": "Xã Ia Rvê, Tỉnh Đắk Lắk",
+      "code": "24221",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Bung",
+      "type": "xa",
+      "slug": "ea-bung",
+      "name_with_type": "Xã Ea Bung",
+      "path": "Ea Bung, Đắk Lắk",
+      "path_with_type": "Xã Ea Bung, Tỉnh Đắk Lắk",
+      "code": "24229",
+      "parent_code": "66"
+    },
+    {
+      "name": "Buôn Đôn",
+      "type": "xa",
+      "slug": "buon-don",
+      "name_with_type": "Xã Buôn Đôn",
+      "path": "Buôn Đôn, Đắk Lắk",
+      "path_with_type": "Xã Buôn Đôn, Tỉnh Đắk Lắk",
+      "code": "24235",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Wer",
+      "type": "xa",
+      "slug": "ea-wer",
+      "name_with_type": "Xã Ea Wer",
+      "path": "Ea Wer, Đắk Lắk",
+      "path_with_type": "Xã Ea Wer, Tỉnh Đắk Lắk",
+      "code": "24241",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Nuôl",
+      "type": "xa",
+      "slug": "ea-nuol",
+      "name_with_type": "Xã Ea Nuôl",
+      "path": "Ea Nuôl, Đắk Lắk",
+      "path_with_type": "Xã Ea Nuôl, Tỉnh Đắk Lắk",
+      "code": "24250",
+      "parent_code": "66"
+    },
+    {
+      "name": "Quảng Phú",
+      "type": "xa",
+      "slug": "quang-phu",
+      "name_with_type": "Xã Quảng Phú",
+      "path": "Quảng Phú, Đắk Lắk",
+      "path_with_type": "Xã Quảng Phú, Tỉnh Đắk Lắk",
+      "code": "24259",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Kiết",
+      "type": "xa",
+      "slug": "ea-kiet",
+      "name_with_type": "Xã Ea Kiết",
+      "path": "Ea Kiết, Đắk Lắk",
+      "path_with_type": "Xã Ea Kiết, Tỉnh Đắk Lắk",
+      "code": "24265",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Tul",
+      "type": "xa",
+      "slug": "ea-tul",
+      "name_with_type": "Xã Ea Tul",
+      "path": "Ea Tul, Đắk Lắk",
+      "path_with_type": "Xã Ea Tul, Tỉnh Đắk Lắk",
+      "code": "24277",
+      "parent_code": "66"
+    },
+    {
+      "name": "Cư M’gar",
+      "type": "xa",
+      "slug": "cu-m-gar",
+      "name_with_type": "Xã Cư M’gar",
+      "path": "Cư M’gar, Đắk Lắk",
+      "path_with_type": "Xã Cư M’gar, Tỉnh Đắk Lắk",
+      "code": "24280",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea M’Droh",
+      "type": "xa",
+      "slug": "ea-m-droh",
+      "name_with_type": "Xã Ea M’Droh",
+      "path": "Ea M’Droh, Đắk Lắk",
+      "path_with_type": "Xã Ea M’Droh, Tỉnh Đắk Lắk",
+      "code": "24286",
+      "parent_code": "66"
+    },
+    {
+      "name": "Cuôr Đăng",
+      "type": "xa",
+      "slug": "cuor-dang",
+      "name_with_type": "Xã Cuôr Đăng",
+      "path": "Cuôr Đăng, Đắk Lắk",
+      "path_with_type": "Xã Cuôr Đăng, Tỉnh Đắk Lắk",
+      "code": "24301",
+      "parent_code": "66"
+    },
+    {
+      "name": "Buôn Hồ",
+      "type": "phuong",
+      "slug": "buon-ho",
+      "name_with_type": "Phường Buôn Hồ",
+      "path": "Buôn Hồ, Đắk Lắk",
+      "path_with_type": "Phường Buôn Hồ, Tỉnh Đắk Lắk",
+      "code": "24305",
+      "parent_code": "66"
+    },
+    {
+      "name": "Krông Búk",
+      "type": "xa",
+      "slug": "krong-buk",
+      "name_with_type": "Xã Krông Búk",
+      "path": "Krông Búk, Đắk Lắk",
+      "path_with_type": "Xã Krông Búk, Tỉnh Đắk Lắk",
+      "code": "24310",
+      "parent_code": "66"
+    },
+    {
+      "name": "Cư Pơng",
+      "type": "xa",
+      "slug": "cu-pong",
+      "name_with_type": "Xã Cư Pơng",
+      "path": "Cư Pơng, Đắk Lắk",
+      "path_with_type": "Xã Cư Pơng, Tỉnh Đắk Lắk",
+      "code": "24313",
+      "parent_code": "66"
+    },
+    {
+      "name": "Pơng Drang",
+      "type": "xa",
+      "slug": "pong-drang",
+      "name_with_type": "Xã Pơng Drang",
+      "path": "Pơng Drang, Đắk Lắk",
+      "path_with_type": "Xã Pơng Drang, Tỉnh Đắk Lắk",
+      "code": "24316",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Drông",
+      "type": "xa",
+      "slug": "ea-drong",
+      "name_with_type": "Xã Ea Drông",
+      "path": "Ea Drông, Đắk Lắk",
+      "path_with_type": "Xã Ea Drông, Tỉnh Đắk Lắk",
+      "code": "24328",
+      "parent_code": "66"
+    },
+    {
+      "name": "Cư Bao",
+      "type": "phuong",
+      "slug": "cu-bao",
+      "name_with_type": "Phường Cư Bao",
+      "path": "Cư Bao, Đắk Lắk",
+      "path_with_type": "Phường Cư Bao, Tỉnh Đắk Lắk",
+      "code": "24340",
+      "parent_code": "66"
+    },
+    {
+      "name": "Krông Năng",
+      "type": "xa",
+      "slug": "krong-nang",
+      "name_with_type": "Xã Krông Năng",
+      "path": "Krông Năng, Đắk Lắk",
+      "path_with_type": "Xã Krông Năng, Tỉnh Đắk Lắk",
+      "code": "24343",
+      "parent_code": "66"
+    },
+    {
+      "name": "Dliê Ya",
+      "type": "xa",
+      "slug": "dlie-ya",
+      "name_with_type": "Xã Dliê Ya",
+      "path": "Dliê Ya, Đắk Lắk",
+      "path_with_type": "Xã Dliê Ya, Tỉnh Đắk Lắk",
+      "code": "24346",
+      "parent_code": "66"
+    },
+    {
+      "name": "Tam Giang",
+      "type": "xa",
+      "slug": "tam-giang",
+      "name_with_type": "Xã Tam Giang",
+      "path": "Tam Giang, Đắk Lắk",
+      "path_with_type": "Xã Tam Giang, Tỉnh Đắk Lắk",
+      "code": "24352",
+      "parent_code": "66"
+    },
+    {
+      "name": "Phú Xuân",
+      "type": "xa",
+      "slug": "phu-xuan",
+      "name_with_type": "Xã Phú Xuân",
+      "path": "Phú Xuân, Đắk Lắk",
+      "path_with_type": "Xã Phú Xuân, Tỉnh Đắk Lắk",
+      "code": "24364",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Kar",
+      "type": "xa",
+      "slug": "ea-kar",
+      "name_with_type": "Xã Ea Kar",
+      "path": "Ea Kar, Đắk Lắk",
+      "path_with_type": "Xã Ea Kar, Tỉnh Đắk Lắk",
+      "code": "24373",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Knốp",
+      "type": "xa",
+      "slug": "ea-knop",
+      "name_with_type": "Xã Ea Knốp",
+      "path": "Ea Knốp, Đắk Lắk",
+      "path_with_type": "Xã Ea Knốp, Tỉnh Đắk Lắk",
+      "code": "24376",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Păl",
+      "type": "xa",
+      "slug": "ea-pal",
+      "name_with_type": "Xã Ea Păl",
+      "path": "Ea Păl, Đắk Lắk",
+      "path_with_type": "Xã Ea Păl, Tỉnh Đắk Lắk",
+      "code": "24400",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Ô",
+      "type": "xa",
+      "slug": "ea-o",
+      "name_with_type": "Xã Ea Ô",
+      "path": "Ea Ô, Đắk Lắk",
+      "path_with_type": "Xã Ea Ô, Tỉnh Đắk Lắk",
+      "code": "24403",
+      "parent_code": "66"
+    },
+    {
+      "name": "Cư Yang",
+      "type": "xa",
+      "slug": "cu-yang",
+      "name_with_type": "Xã Cư Yang",
+      "path": "Cư Yang, Đắk Lắk",
+      "path_with_type": "Xã Cư Yang, Tỉnh Đắk Lắk",
+      "code": "24406",
+      "parent_code": "66"
+    },
+    {
+      "name": "M’Drắk",
+      "type": "xa",
+      "slug": "m-drak",
+      "name_with_type": "Xã M’Drắk",
+      "path": "M’Drắk, Đắk Lắk",
+      "path_with_type": "Xã M’Drắk, Tỉnh Đắk Lắk",
+      "code": "24412",
+      "parent_code": "66"
+    },
+    {
+      "name": "Cư Prao",
+      "type": "xa",
+      "slug": "cu-prao",
+      "name_with_type": "Xã Cư Prao",
+      "path": "Cư Prao, Đắk Lắk",
+      "path_with_type": "Xã Cư Prao, Tỉnh Đắk Lắk",
+      "code": "24415",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Riêng",
+      "type": "xa",
+      "slug": "ea-rieng",
+      "name_with_type": "Xã Ea Riêng",
+      "path": "Ea Riêng, Đắk Lắk",
+      "path_with_type": "Xã Ea Riêng, Tỉnh Đắk Lắk",
+      "code": "24433",
+      "parent_code": "66"
+    },
+    {
+      "name": "Cư M’ta",
+      "type": "xa",
+      "slug": "cu-m-ta",
+      "name_with_type": "Xã Cư M’ta",
+      "path": "Cư M’ta, Đắk Lắk",
+      "path_with_type": "Xã Cư M’ta, Tỉnh Đắk Lắk",
+      "code": "24436",
+      "parent_code": "66"
+    },
+    {
+      "name": "Krông Á",
+      "type": "xa",
+      "slug": "krong-a",
+      "name_with_type": "Xã Krông Á",
+      "path": "Krông Á, Đắk Lắk",
+      "path_with_type": "Xã Krông Á, Tỉnh Đắk Lắk",
+      "code": "24444",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Trang",
+      "type": "xa",
+      "slug": "ea-trang",
+      "name_with_type": "Xã Ea Trang",
+      "path": "Ea Trang, Đắk Lắk",
+      "path_with_type": "Xã Ea Trang, Tỉnh Đắk Lắk",
+      "code": "24445",
+      "parent_code": "66"
+    },
+    {
+      "name": "Krông Bông",
+      "type": "xa",
+      "slug": "krong-bong",
+      "name_with_type": "Xã Krông Bông",
+      "path": "Krông Bông, Đắk Lắk",
+      "path_with_type": "Xã Krông Bông, Tỉnh Đắk Lắk",
+      "code": "24448",
+      "parent_code": "66"
+    },
+    {
+      "name": "Dang Kang",
+      "type": "xa",
+      "slug": "dang-kang",
+      "name_with_type": "Xã Dang Kang",
+      "path": "Dang Kang, Đắk Lắk",
+      "path_with_type": "Xã Dang Kang, Tỉnh Đắk Lắk",
+      "code": "24454",
+      "parent_code": "66"
+    },
+    {
+      "name": "Hòa Sơn",
+      "type": "xa",
+      "slug": "hoa-son",
+      "name_with_type": "Xã Hòa Sơn",
+      "path": "Hòa Sơn, Đắk Lắk",
+      "path_with_type": "Xã Hòa Sơn, Tỉnh Đắk Lắk",
+      "code": "24472",
+      "parent_code": "66"
+    },
+    {
+      "name": "Cư Pui",
+      "type": "xa",
+      "slug": "cu-pui",
+      "name_with_type": "Xã Cư Pui",
+      "path": "Cư Pui, Đắk Lắk",
+      "path_with_type": "Xã Cư Pui, Tỉnh Đắk Lắk",
+      "code": "24478",
+      "parent_code": "66"
+    },
+    {
+      "name": "Yang Mao",
+      "type": "xa",
+      "slug": "yang-mao",
+      "name_with_type": "Xã Yang Mao",
+      "path": "Yang Mao, Đắk Lắk",
+      "path_with_type": "Xã Yang Mao, Tỉnh Đắk Lắk",
+      "code": "24484",
+      "parent_code": "66"
+    },
+    {
+      "name": "Krông Pắc",
+      "type": "xa",
+      "slug": "krong-pac",
+      "name_with_type": "Xã Krông Pắc",
+      "path": "Krông Pắc, Đắk Lắk",
+      "path_with_type": "Xã Krông Pắc, Tỉnh Đắk Lắk",
+      "code": "24490",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Kly",
+      "type": "xa",
+      "slug": "ea-kly",
+      "name_with_type": "Xã Ea Kly",
+      "path": "Ea Kly, Đắk Lắk",
+      "path_with_type": "Xã Ea Kly, Tỉnh Đắk Lắk",
+      "code": "24496",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Phê",
+      "type": "xa",
+      "slug": "ea-phe",
+      "name_with_type": "Xã Ea Phê",
+      "path": "Ea Phê, Đắk Lắk",
+      "path_with_type": "Xã Ea Phê, Tỉnh Đắk Lắk",
+      "code": "24502",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Knuếc",
+      "type": "xa",
+      "slug": "ea-knuec",
+      "name_with_type": "Xã Ea Knuếc",
+      "path": "Ea Knuếc, Đắk Lắk",
+      "path_with_type": "Xã Ea Knuếc, Tỉnh Đắk Lắk",
+      "code": "24505",
+      "parent_code": "66"
+    },
+    {
+      "name": "Tân Tiến",
+      "type": "xa",
+      "slug": "tan-tien",
+      "name_with_type": "Xã Tân Tiến",
+      "path": "Tân Tiến, Đắk Lắk",
+      "path_with_type": "Xã Tân Tiến, Tỉnh Đắk Lắk",
+      "code": "24526",
+      "parent_code": "66"
+    },
+    {
+      "name": "Vụ Bổn",
+      "type": "xa",
+      "slug": "vu-bon",
+      "name_with_type": "Xã Vụ Bổn",
+      "path": "Vụ Bổn, Đắk Lắk",
+      "path_with_type": "Xã Vụ Bổn, Tỉnh Đắk Lắk",
+      "code": "24529",
+      "parent_code": "66"
+    },
+    {
+      "name": "Krông Ana",
+      "type": "xa",
+      "slug": "krong-ana",
+      "name_with_type": "Xã Krông Ana",
+      "path": "Krông Ana, Đắk Lắk",
+      "path_with_type": "Xã Krông Ana, Tỉnh Đắk Lắk",
+      "code": "24538",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Ning",
+      "type": "xa",
+      "slug": "ea-ning",
+      "name_with_type": "Xã Ea Ning",
+      "path": "Ea Ning, Đắk Lắk",
+      "path_with_type": "Xã Ea Ning, Tỉnh Đắk Lắk",
+      "code": "24540",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Ktur",
+      "type": "xa",
+      "slug": "ea-ktur",
+      "name_with_type": "Xã Ea Ktur",
+      "path": "Ea Ktur, Đắk Lắk",
+      "path_with_type": "Xã Ea Ktur, Tỉnh Đắk Lắk",
+      "code": "24544",
+      "parent_code": "66"
+    },
+    {
+      "name": "Ea Na",
+      "type": "xa",
+      "slug": "ea-na",
+      "name_with_type": "Xã Ea Na",
+      "path": "Ea Na, Đắk Lắk",
+      "path_with_type": "Xã Ea Na, Tỉnh Đắk Lắk",
+      "code": "24559",
+      "parent_code": "66"
+    },
+    {
+      "name": "Dray Bhăng",
+      "type": "xa",
+      "slug": "dray-bhang",
+      "name_with_type": "Xã Dray Bhăng",
+      "path": "Dray Bhăng, Đắk Lắk",
+      "path_with_type": "Xã Dray Bhăng, Tỉnh Đắk Lắk",
+      "code": "24561",
+      "parent_code": "66"
+    },
+    {
+      "name": "Dur Kmăl",
+      "type": "xa",
+      "slug": "dur-kmal",
+      "name_with_type": "Xã Dur Kmăl",
+      "path": "Dur Kmăl, Đắk Lắk",
+      "path_with_type": "Xã Dur Kmăl, Tỉnh Đắk Lắk",
+      "code": "24568",
+      "parent_code": "66"
+    },
+    {
+      "name": "Liên Sơn Lắk",
+      "type": "xa",
+      "slug": "lien-son-lak",
+      "name_with_type": "Xã Liên Sơn Lắk",
+      "path": "Liên Sơn Lắk, Đắk Lắk",
+      "path_with_type": "Xã Liên Sơn Lắk, Tỉnh Đắk Lắk",
+      "code": "24580",
+      "parent_code": "66"
+    },
+    {
+      "name": "Đắk Liêng",
+      "type": "xa",
+      "slug": "dak-lieng",
+      "name_with_type": "Xã Đắk Liêng",
+      "path": "Đắk Liêng, Đắk Lắk",
+      "path_with_type": "Xã Đắk Liêng, Tỉnh Đắk Lắk",
+      "code": "24595",
+      "parent_code": "66"
+    },
+    {
+      "name": "Đắk Phơi",
+      "type": "xa",
+      "slug": "dak-phoi",
+      "name_with_type": "Xã Đắk Phơi",
+      "path": "Đắk Phơi, Đắk Lắk",
+      "path_with_type": "Xã Đắk Phơi, Tỉnh Đắk Lắk",
+      "code": "24598",
+      "parent_code": "66"
+    },
+    {
+      "name": "Krông Nô",
+      "type": "xa",
+      "slug": "krong-no",
+      "name_with_type": "Xã Krông Nô",
+      "path": "Krông Nô, Đắk Lắk",
+      "path_with_type": "Xã Krông Nô, Tỉnh Đắk Lắk",
+      "code": "24604",
+      "parent_code": "66"
+    },
+    {
+      "name": "Nam Ka",
+      "type": "xa",
+      "slug": "nam-ka",
+      "name_with_type": "Xã Nam Ka",
+      "path": "Nam Ka, Đắk Lắk",
+      "path_with_type": "Xã Nam Ka, Tỉnh Đắk Lắk",
+      "code": "24607",
+      "parent_code": "66"
+    }
+  ],
+  "province": {
+    "name": "Đắk Lắk",
+    "slug": "dak-lak",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Đắk Lắk",
+    "code": "66"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #66"
+}

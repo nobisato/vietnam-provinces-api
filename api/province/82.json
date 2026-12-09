@@ -1,0 +1,1033 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Đạo Thạnh",
+      "type": "phuong",
+      "slug": "dao-thanh",
+      "name_with_type": "Phường Đạo Thạnh",
+      "path": "Đạo Thạnh, Đồng Tháp",
+      "path_with_type": "Phường Đạo Thạnh, Tỉnh Đồng Tháp",
+      "code": "28249",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Tho",
+      "type": "phuong",
+      "slug": "my-tho",
+      "name_with_type": "Phường Mỹ Tho",
+      "path": "Mỹ Tho, Đồng Tháp",
+      "path_with_type": "Phường Mỹ Tho, Tỉnh Đồng Tháp",
+      "code": "28261",
+      "parent_code": "82"
+    },
+    {
+      "name": "Thới Sơn",
+      "type": "phuong",
+      "slug": "thoi-son",
+      "name_with_type": "Phường Thới Sơn",
+      "path": "Thới Sơn, Đồng Tháp",
+      "path_with_type": "Phường Thới Sơn, Tỉnh Đồng Tháp",
+      "code": "28270",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Phong",
+      "type": "phuong",
+      "slug": "my-phong",
+      "name_with_type": "Phường Mỹ Phong",
+      "path": "Mỹ Phong, Đồng Tháp",
+      "path_with_type": "Phường Mỹ Phong, Tỉnh Đồng Tháp",
+      "code": "28273",
+      "parent_code": "82"
+    },
+    {
+      "name": "Trung An",
+      "type": "phuong",
+      "slug": "trung-an",
+      "name_with_type": "Phường Trung An",
+      "path": "Trung An, Đồng Tháp",
+      "path_with_type": "Phường Trung An, Tỉnh Đồng Tháp",
+      "code": "28285",
+      "parent_code": "82"
+    },
+    {
+      "name": "Long Thuận",
+      "type": "phuong",
+      "slug": "long-thuan",
+      "name_with_type": "Phường Long Thuận",
+      "path": "Long Thuận, Đồng Tháp",
+      "path_with_type": "Phường Long Thuận, Tỉnh Đồng Tháp",
+      "code": "28297",
+      "parent_code": "82"
+    },
+    {
+      "name": "Gò Công",
+      "type": "phuong",
+      "slug": "go-cong",
+      "name_with_type": "Phường Gò Công",
+      "path": "Gò Công, Đồng Tháp",
+      "path_with_type": "Phường Gò Công, Tỉnh Đồng Tháp",
+      "code": "28306",
+      "parent_code": "82"
+    },
+    {
+      "name": "Bình Xuân",
+      "type": "phuong",
+      "slug": "binh-xuan",
+      "name_with_type": "Phường Bình Xuân",
+      "path": "Bình Xuân, Đồng Tháp",
+      "path_with_type": "Phường Bình Xuân, Tỉnh Đồng Tháp",
+      "code": "28315",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Phước 1",
+      "type": "xa",
+      "slug": "tan-phuoc-1",
+      "name_with_type": "Xã Tân Phước 1",
+      "path": "Tân Phước 1, Đồng Tháp",
+      "path_with_type": "Xã Tân Phước 1, Tỉnh Đồng Tháp",
+      "code": "28321",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Phước 2",
+      "type": "xa",
+      "slug": "tan-phuoc-2",
+      "name_with_type": "Xã Tân Phước 2",
+      "path": "Tân Phước 2, Đồng Tháp",
+      "path_with_type": "Xã Tân Phước 2, Tỉnh Đồng Tháp",
+      "code": "28327",
+      "parent_code": "82"
+    },
+    {
+      "name": "Hưng Thạnh",
+      "type": "xa",
+      "slug": "hung-thanh",
+      "name_with_type": "Xã Hưng Thạnh",
+      "path": "Hưng Thạnh, Đồng Tháp",
+      "path_with_type": "Xã Hưng Thạnh, Tỉnh Đồng Tháp",
+      "code": "28336",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Phước 3",
+      "type": "xa",
+      "slug": "tan-phuoc-3",
+      "name_with_type": "Xã Tân Phước 3",
+      "path": "Tân Phước 3, Đồng Tháp",
+      "path_with_type": "Xã Tân Phước 3, Tỉnh Đồng Tháp",
+      "code": "28345",
+      "parent_code": "82"
+    },
+    {
+      "name": "Cái Bè",
+      "type": "xa",
+      "slug": "cai-be",
+      "name_with_type": "Xã Cái Bè",
+      "path": "Cái Bè, Đồng Tháp",
+      "path_with_type": "Xã Cái Bè, Tỉnh Đồng Tháp",
+      "code": "28360",
+      "parent_code": "82"
+    },
+    {
+      "name": "Hậu Mỹ",
+      "type": "xa",
+      "slug": "hau-my",
+      "name_with_type": "Xã Hậu Mỹ",
+      "path": "Hậu Mỹ, Đồng Tháp",
+      "path_with_type": "Xã Hậu Mỹ, Tỉnh Đồng Tháp",
+      "code": "28366",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Thiện",
+      "type": "xa",
+      "slug": "my-thien",
+      "name_with_type": "Xã Mỹ Thiện",
+      "path": "Mỹ Thiện, Đồng Tháp",
+      "path_with_type": "Xã Mỹ Thiện, Tỉnh Đồng Tháp",
+      "code": "28378",
+      "parent_code": "82"
+    },
+    {
+      "name": "Hội Cư",
+      "type": "xa",
+      "slug": "hoi-cu",
+      "name_with_type": "Xã Hội Cư",
+      "path": "Hội Cư, Đồng Tháp",
+      "path_with_type": "Xã Hội Cư, Tỉnh Đồng Tháp",
+      "code": "28393",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Đức Tây",
+      "type": "xa",
+      "slug": "my-duc-tay",
+      "name_with_type": "Xã Mỹ Đức Tây",
+      "path": "Mỹ Đức Tây, Đồng Tháp",
+      "path_with_type": "Xã Mỹ Đức Tây, Tỉnh Đồng Tháp",
+      "code": "28405",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Lợi",
+      "type": "xa",
+      "slug": "my-loi",
+      "name_with_type": "Xã Mỹ Lợi",
+      "path": "Mỹ Lợi, Đồng Tháp",
+      "path_with_type": "Xã Mỹ Lợi, Tỉnh Đồng Tháp",
+      "code": "28414",
+      "parent_code": "82"
+    },
+    {
+      "name": "Thanh Hưng",
+      "type": "xa",
+      "slug": "thanh-hung",
+      "name_with_type": "Xã Thanh Hưng",
+      "path": "Thanh Hưng, Đồng Tháp",
+      "path_with_type": "Xã Thanh Hưng, Tỉnh Đồng Tháp",
+      "code": "28426",
+      "parent_code": "82"
+    },
+    {
+      "name": "An Hữu",
+      "type": "xa",
+      "slug": "an-huu",
+      "name_with_type": "Xã An Hữu",
+      "path": "An Hữu, Đồng Tháp",
+      "path_with_type": "Xã An Hữu, Tỉnh Đồng Tháp",
+      "code": "28429",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Phước Tây",
+      "type": "phuong",
+      "slug": "my-phuoc-tay",
+      "name_with_type": "Phường Mỹ Phước Tây",
+      "path": "Mỹ Phước Tây, Đồng Tháp",
+      "path_with_type": "Phường Mỹ Phước Tây, Tỉnh Đồng Tháp",
+      "code": "28435",
+      "parent_code": "82"
+    },
+    {
+      "name": "Thanh Hòa",
+      "type": "phuong",
+      "slug": "thanh-hoa",
+      "name_with_type": "Phường Thanh Hòa",
+      "path": "Thanh Hòa, Đồng Tháp",
+      "path_with_type": "Phường Thanh Hòa, Tỉnh Đồng Tháp",
+      "code": "28436",
+      "parent_code": "82"
+    },
+    {
+      "name": "Cai Lậy",
+      "type": "phuong",
+      "slug": "cai-lay",
+      "name_with_type": "Phường Cai Lậy",
+      "path": "Cai Lậy, Đồng Tháp",
+      "path_with_type": "Phường Cai Lậy, Tỉnh Đồng Tháp",
+      "code": "28439",
+      "parent_code": "82"
+    },
+    {
+      "name": "Thạnh Phú",
+      "type": "xa",
+      "slug": "thanh-phu",
+      "name_with_type": "Xã Thạnh Phú",
+      "path": "Thạnh Phú, Đồng Tháp",
+      "path_with_type": "Xã Thạnh Phú, Tỉnh Đồng Tháp",
+      "code": "28444",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Thành",
+      "type": "xa",
+      "slug": "my-thanh",
+      "name_with_type": "Xã Mỹ Thành",
+      "path": "Mỹ Thành, Đồng Tháp",
+      "path_with_type": "Xã Mỹ Thành, Tỉnh Đồng Tháp",
+      "code": "28456",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Phú",
+      "type": "xa",
+      "slug": "tan-phu",
+      "name_with_type": "Xã Tân Phú",
+      "path": "Tân Phú, Đồng Tháp",
+      "path_with_type": "Xã Tân Phú, Tỉnh Đồng Tháp",
+      "code": "28468",
+      "parent_code": "82"
+    },
+    {
+      "name": "Bình Phú",
+      "type": "xa",
+      "slug": "binh-phu",
+      "name_with_type": "Xã Bình Phú",
+      "path": "Bình Phú, Đồng Tháp",
+      "path_with_type": "Xã Bình Phú, Tỉnh Đồng Tháp",
+      "code": "28471",
+      "parent_code": "82"
+    },
+    {
+      "name": "Nhị Quý",
+      "type": "phuong",
+      "slug": "nhi-quy",
+      "name_with_type": "Phường Nhị Quý",
+      "path": "Nhị Quý, Đồng Tháp",
+      "path_with_type": "Phường Nhị Quý, Tỉnh Đồng Tháp",
+      "code": "28477",
+      "parent_code": "82"
+    },
+    {
+      "name": "Hiệp Đức",
+      "type": "xa",
+      "slug": "hiep-duc",
+      "name_with_type": "Xã Hiệp Đức",
+      "path": "Hiệp Đức, Đồng Tháp",
+      "path_with_type": "Xã Hiệp Đức, Tỉnh Đồng Tháp",
+      "code": "28501",
+      "parent_code": "82"
+    },
+    {
+      "name": "Long Tiên",
+      "type": "xa",
+      "slug": "long-tien",
+      "name_with_type": "Xã Long Tiên",
+      "path": "Long Tiên, Đồng Tháp",
+      "path_with_type": "Xã Long Tiên, Tỉnh Đồng Tháp",
+      "code": "28504",
+      "parent_code": "82"
+    },
+    {
+      "name": "Ngũ Hiệp",
+      "type": "xa",
+      "slug": "ngu-hiep",
+      "name_with_type": "Xã Ngũ Hiệp",
+      "path": "Ngũ Hiệp, Đồng Tháp",
+      "path_with_type": "Xã Ngũ Hiệp, Tỉnh Đồng Tháp",
+      "code": "28516",
+      "parent_code": "82"
+    },
+    {
+      "name": "Châu Thành",
+      "type": "xa",
+      "slug": "chau-thanh",
+      "name_with_type": "Xã Châu Thành",
+      "path": "Châu Thành, Đồng Tháp",
+      "path_with_type": "Xã Châu Thành, Tỉnh Đồng Tháp",
+      "code": "28519",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Hương",
+      "type": "xa",
+      "slug": "tan-huong",
+      "name_with_type": "Xã Tân Hương",
+      "path": "Tân Hương, Đồng Tháp",
+      "path_with_type": "Xã Tân Hương, Tỉnh Đồng Tháp",
+      "code": "28525",
+      "parent_code": "82"
+    },
+    {
+      "name": "Long Hưng",
+      "type": "xa",
+      "slug": "long-hung",
+      "name_with_type": "Xã Long Hưng",
+      "path": "Long Hưng, Đồng Tháp",
+      "path_with_type": "Xã Long Hưng, Tỉnh Đồng Tháp",
+      "code": "28537",
+      "parent_code": "82"
+    },
+    {
+      "name": "Long Định",
+      "type": "xa",
+      "slug": "long-dinh",
+      "name_with_type": "Xã Long Định",
+      "path": "Long Định, Đồng Tháp",
+      "path_with_type": "Xã Long Định, Tỉnh Đồng Tháp",
+      "code": "28543",
+      "parent_code": "82"
+    },
+    {
+      "name": "Bình Trưng",
+      "type": "xa",
+      "slug": "binh-trung",
+      "name_with_type": "Xã Bình Trưng",
+      "path": "Bình Trưng, Đồng Tháp",
+      "path_with_type": "Xã Bình Trưng, Tỉnh Đồng Tháp",
+      "code": "28564",
+      "parent_code": "82"
+    },
+    {
+      "name": "Vĩnh Kim",
+      "type": "xa",
+      "slug": "vinh-kim",
+      "name_with_type": "Xã Vĩnh Kim",
+      "path": "Vĩnh Kim, Đồng Tháp",
+      "path_with_type": "Xã Vĩnh Kim, Tỉnh Đồng Tháp",
+      "code": "28576",
+      "parent_code": "82"
+    },
+    {
+      "name": "Kim Sơn",
+      "type": "xa",
+      "slug": "kim-son",
+      "name_with_type": "Xã Kim Sơn",
+      "path": "Kim Sơn, Đồng Tháp",
+      "path_with_type": "Xã Kim Sơn, Tỉnh Đồng Tháp",
+      "code": "28582",
+      "parent_code": "82"
+    },
+    {
+      "name": "Chợ Gạo",
+      "type": "xa",
+      "slug": "cho-gao",
+      "name_with_type": "Xã Chợ Gạo",
+      "path": "Chợ Gạo, Đồng Tháp",
+      "path_with_type": "Xã Chợ Gạo, Tỉnh Đồng Tháp",
+      "code": "28594",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Tịnh An",
+      "type": "xa",
+      "slug": "my-tinh-an",
+      "name_with_type": "Xã Mỹ Tịnh An",
+      "path": "Mỹ Tịnh An, Đồng Tháp",
+      "path_with_type": "Xã Mỹ Tịnh An, Tỉnh Đồng Tháp",
+      "code": "28603",
+      "parent_code": "82"
+    },
+    {
+      "name": "Lương Hòa Lạc",
+      "type": "xa",
+      "slug": "luong-hoa-lac",
+      "name_with_type": "Xã Lương Hòa Lạc",
+      "path": "Lương Hòa Lạc, Đồng Tháp",
+      "path_with_type": "Xã Lương Hòa Lạc, Tỉnh Đồng Tháp",
+      "code": "28615",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Thuận Bình",
+      "type": "xa",
+      "slug": "tan-thuan-binh",
+      "name_with_type": "Xã Tân Thuận Bình",
+      "path": "Tân Thuận Bình, Đồng Tháp",
+      "path_with_type": "Xã Tân Thuận Bình, Tỉnh Đồng Tháp",
+      "code": "28627",
+      "parent_code": "82"
+    },
+    {
+      "name": "An Thạnh Thủy",
+      "type": "xa",
+      "slug": "an-thanh-thuy",
+      "name_with_type": "Xã An Thạnh Thủy",
+      "path": "An Thạnh Thủy, Đồng Tháp",
+      "path_with_type": "Xã An Thạnh Thủy, Tỉnh Đồng Tháp",
+      "code": "28633",
+      "parent_code": "82"
+    },
+    {
+      "name": "Bình Ninh",
+      "type": "xa",
+      "slug": "binh-ninh",
+      "name_with_type": "Xã Bình Ninh",
+      "path": "Bình Ninh, Đồng Tháp",
+      "path_with_type": "Xã Bình Ninh, Tỉnh Đồng Tháp",
+      "code": "28648",
+      "parent_code": "82"
+    },
+    {
+      "name": "Vĩnh Bình",
+      "type": "xa",
+      "slug": "vinh-binh",
+      "name_with_type": "Xã Vĩnh Bình",
+      "path": "Vĩnh Bình, Đồng Tháp",
+      "path_with_type": "Xã Vĩnh Bình, Tỉnh Đồng Tháp",
+      "code": "28651",
+      "parent_code": "82"
+    },
+    {
+      "name": "Đồng Sơn",
+      "type": "xa",
+      "slug": "dong-son",
+      "name_with_type": "Xã Đồng Sơn",
+      "path": "Đồng Sơn, Đồng Tháp",
+      "path_with_type": "Xã Đồng Sơn, Tỉnh Đồng Tháp",
+      "code": "28660",
+      "parent_code": "82"
+    },
+    {
+      "name": "Phú Thành",
+      "type": "xa",
+      "slug": "phu-thanh",
+      "name_with_type": "Xã Phú Thành",
+      "path": "Phú Thành, Đồng Tháp",
+      "path_with_type": "Xã Phú Thành, Tỉnh Đồng Tháp",
+      "code": "28663",
+      "parent_code": "82"
+    },
+    {
+      "name": "Vĩnh Hựu",
+      "type": "xa",
+      "slug": "vinh-huu",
+      "name_with_type": "Xã Vĩnh Hựu",
+      "path": "Vĩnh Hựu, Đồng Tháp",
+      "path_with_type": "Xã Vĩnh Hựu, Tỉnh Đồng Tháp",
+      "code": "28678",
+      "parent_code": "82"
+    },
+    {
+      "name": "Long Bình",
+      "type": "xa",
+      "slug": "long-binh",
+      "name_with_type": "Xã Long Bình",
+      "path": "Long Bình, Đồng Tháp",
+      "path_with_type": "Xã Long Bình, Tỉnh Đồng Tháp",
+      "code": "28687",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Thới",
+      "type": "xa",
+      "slug": "tan-thoi",
+      "name_with_type": "Xã Tân Thới",
+      "path": "Tân Thới, Đồng Tháp",
+      "path_with_type": "Xã Tân Thới, Tỉnh Đồng Tháp",
+      "code": "28693",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Phú Đông",
+      "type": "xa",
+      "slug": "tan-phu-dong",
+      "name_with_type": "Xã Tân Phú Đông",
+      "path": "Tân Phú Đông, Đồng Tháp",
+      "path_with_type": "Xã Tân Phú Đông, Tỉnh Đồng Tháp",
+      "code": "28696",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Hòa",
+      "type": "xa",
+      "slug": "tan-hoa",
+      "name_with_type": "Xã Tân Hòa",
+      "path": "Tân Hòa, Đồng Tháp",
+      "path_with_type": "Xã Tân Hòa, Tỉnh Đồng Tháp",
+      "code": "28702",
+      "parent_code": "82"
+    },
+    {
+      "name": "Gia Thuận",
+      "type": "xa",
+      "slug": "gia-thuan",
+      "name_with_type": "Xã Gia Thuận",
+      "path": "Gia Thuận, Đồng Tháp",
+      "path_with_type": "Xã Gia Thuận, Tỉnh Đồng Tháp",
+      "code": "28720",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Đông",
+      "type": "xa",
+      "slug": "tan-dong",
+      "name_with_type": "Xã Tân Đông",
+      "path": "Tân Đông, Đồng Tháp",
+      "path_with_type": "Xã Tân Đông, Tỉnh Đồng Tháp",
+      "code": "28723",
+      "parent_code": "82"
+    },
+    {
+      "name": "Sơn Qui",
+      "type": "phuong",
+      "slug": "son-qui",
+      "name_with_type": "Phường Sơn Qui",
+      "path": "Sơn Qui, Đồng Tháp",
+      "path_with_type": "Phường Sơn Qui, Tỉnh Đồng Tháp",
+      "code": "28729",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Điền",
+      "type": "xa",
+      "slug": "tan-dien",
+      "name_with_type": "Xã Tân Điền",
+      "path": "Tân Điền, Đồng Tháp",
+      "path_with_type": "Xã Tân Điền, Tỉnh Đồng Tháp",
+      "code": "28738",
+      "parent_code": "82"
+    },
+    {
+      "name": "Gò Công Đông",
+      "type": "xa",
+      "slug": "go-cong-dong",
+      "name_with_type": "Xã Gò Công Đông",
+      "path": "Gò Công Đông, Đồng Tháp",
+      "path_with_type": "Xã Gò Công Đông, Tỉnh Đồng Tháp",
+      "code": "28747",
+      "parent_code": "82"
+    },
+    {
+      "name": "Cao Lãnh",
+      "type": "phuong",
+      "slug": "cao-lanh",
+      "name_with_type": "Phường Cao Lãnh",
+      "path": "Cao Lãnh, Đồng Tháp",
+      "path_with_type": "Phường Cao Lãnh, Tỉnh Đồng Tháp",
+      "code": "29869",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Ngãi",
+      "type": "phuong",
+      "slug": "my-ngai",
+      "name_with_type": "Phường Mỹ Ngãi",
+      "path": "Mỹ Ngãi, Đồng Tháp",
+      "path_with_type": "Phường Mỹ Ngãi, Tỉnh Đồng Tháp",
+      "code": "29884",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Trà",
+      "type": "phuong",
+      "slug": "my-tra",
+      "name_with_type": "Phường Mỹ Trà",
+      "path": "Mỹ Trà, Đồng Tháp",
+      "path_with_type": "Phường Mỹ Trà, Tỉnh Đồng Tháp",
+      "code": "29888",
+      "parent_code": "82"
+    },
+    {
+      "name": "Sa Đéc",
+      "type": "phuong",
+      "slug": "sa-dec",
+      "name_with_type": "Phường Sa Đéc",
+      "path": "Sa Đéc, Đồng Tháp",
+      "path_with_type": "Phường Sa Đéc, Tỉnh Đồng Tháp",
+      "code": "29905",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Hồng",
+      "type": "xa",
+      "slug": "tan-hong",
+      "name_with_type": "Xã Tân Hồng",
+      "path": "Tân Hồng, Đồng Tháp",
+      "path_with_type": "Xã Tân Hồng, Tỉnh Đồng Tháp",
+      "code": "29926",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Hộ Cơ",
+      "type": "xa",
+      "slug": "tan-ho-co",
+      "name_with_type": "Xã Tân Hộ Cơ",
+      "path": "Tân Hộ Cơ, Đồng Tháp",
+      "path_with_type": "Xã Tân Hộ Cơ, Tỉnh Đồng Tháp",
+      "code": "29929",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Thành",
+      "type": "xa",
+      "slug": "tan-thanh",
+      "name_with_type": "Xã Tân Thành",
+      "path": "Tân Thành, Đồng Tháp",
+      "path_with_type": "Xã Tân Thành, Tỉnh Đồng Tháp",
+      "code": "29938",
+      "parent_code": "82"
+    },
+    {
+      "name": "An Phước",
+      "type": "xa",
+      "slug": "an-phuoc",
+      "name_with_type": "Xã An Phước",
+      "path": "An Phước, Đồng Tháp",
+      "path_with_type": "Xã An Phước, Tỉnh Đồng Tháp",
+      "code": "29944",
+      "parent_code": "82"
+    },
+    {
+      "name": "An Bình",
+      "type": "phuong",
+      "slug": "an-binh",
+      "name_with_type": "Phường An Bình",
+      "path": "An Bình, Đồng Tháp",
+      "path_with_type": "Phường An Bình, Tỉnh Đồng Tháp",
+      "code": "29954",
+      "parent_code": "82"
+    },
+    {
+      "name": "Hồng Ngự",
+      "type": "phuong",
+      "slug": "hong-ngu",
+      "name_with_type": "Phường Hồng Ngự",
+      "path": "Hồng Ngự, Đồng Tháp",
+      "path_with_type": "Phường Hồng Ngự, Tỉnh Đồng Tháp",
+      "code": "29955",
+      "parent_code": "82"
+    },
+    {
+      "name": "Thường Phước",
+      "type": "xa",
+      "slug": "thuong-phuoc",
+      "name_with_type": "Xã Thường Phước",
+      "path": "Thường Phước, Đồng Tháp",
+      "path_with_type": "Xã Thường Phước, Tỉnh Đồng Tháp",
+      "code": "29971",
+      "parent_code": "82"
+    },
+    {
+      "name": "Thường Lạc",
+      "type": "phuong",
+      "slug": "thuong-lac",
+      "name_with_type": "Phường Thường Lạc",
+      "path": "Thường Lạc, Đồng Tháp",
+      "path_with_type": "Phường Thường Lạc, Tỉnh Đồng Tháp",
+      "code": "29978",
+      "parent_code": "82"
+    },
+    {
+      "name": "Long Khánh",
+      "type": "xa",
+      "slug": "long-khanh",
+      "name_with_type": "Xã Long Khánh",
+      "path": "Long Khánh, Đồng Tháp",
+      "path_with_type": "Xã Long Khánh, Tỉnh Đồng Tháp",
+      "code": "29983",
+      "parent_code": "82"
+    },
+    {
+      "name": "Long Phú Thuận",
+      "type": "xa",
+      "slug": "long-phu-thuan",
+      "name_with_type": "Xã Long Phú Thuận",
+      "path": "Long Phú Thuận, Đồng Tháp",
+      "path_with_type": "Xã Long Phú Thuận, Tỉnh Đồng Tháp",
+      "code": "29992",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tràm Chim",
+      "type": "xa",
+      "slug": "tram-chim",
+      "name_with_type": "Xã Tràm Chim",
+      "path": "Tràm Chim, Đồng Tháp",
+      "path_with_type": "Xã Tràm Chim, Tỉnh Đồng Tháp",
+      "code": "30001",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tam Nông",
+      "type": "xa",
+      "slug": "tam-nong",
+      "name_with_type": "Xã Tam Nông",
+      "path": "Tam Nông, Đồng Tháp",
+      "path_with_type": "Xã Tam Nông, Tỉnh Đồng Tháp",
+      "code": "30010",
+      "parent_code": "82"
+    },
+    {
+      "name": "An Hòa",
+      "type": "xa",
+      "slug": "an-hoa",
+      "name_with_type": "Xã An Hòa",
+      "path": "An Hòa, Đồng Tháp",
+      "path_with_type": "Xã An Hòa, Tỉnh Đồng Tháp",
+      "code": "30019",
+      "parent_code": "82"
+    },
+    {
+      "name": "Phú Cường",
+      "type": "xa",
+      "slug": "phu-cuong",
+      "name_with_type": "Xã Phú Cường",
+      "path": "Phú Cường, Đồng Tháp",
+      "path_with_type": "Xã Phú Cường, Tỉnh Đồng Tháp",
+      "code": "30025",
+      "parent_code": "82"
+    },
+    {
+      "name": "An Long",
+      "type": "xa",
+      "slug": "an-long",
+      "name_with_type": "Xã An Long",
+      "path": "An Long, Đồng Tháp",
+      "path_with_type": "Xã An Long, Tỉnh Đồng Tháp",
+      "code": "30028",
+      "parent_code": "82"
+    },
+    {
+      "name": "Phú Thọ",
+      "type": "xa",
+      "slug": "phu-tho",
+      "name_with_type": "Xã Phú Thọ",
+      "path": "Phú Thọ, Đồng Tháp",
+      "path_with_type": "Xã Phú Thọ, Tỉnh Đồng Tháp",
+      "code": "30034",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tháp Mười",
+      "type": "xa",
+      "slug": "thap-muoi",
+      "name_with_type": "Xã Tháp Mười",
+      "path": "Tháp Mười, Đồng Tháp",
+      "path_with_type": "Xã Tháp Mười, Tỉnh Đồng Tháp",
+      "code": "30037",
+      "parent_code": "82"
+    },
+    {
+      "name": "Phương Thịnh",
+      "type": "xa",
+      "slug": "phuong-thinh",
+      "name_with_type": "Xã Phương Thịnh",
+      "path": "Phương Thịnh, Đồng Tháp",
+      "path_with_type": "Xã Phương Thịnh, Tỉnh Đồng Tháp",
+      "code": "30043",
+      "parent_code": "82"
+    },
+    {
+      "name": "Trường Xuân",
+      "type": "xa",
+      "slug": "truong-xuan",
+      "name_with_type": "Xã Trường Xuân",
+      "path": "Trường Xuân, Đồng Tháp",
+      "path_with_type": "Xã Trường Xuân, Tỉnh Đồng Tháp",
+      "code": "30046",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Quí",
+      "type": "xa",
+      "slug": "my-qui",
+      "name_with_type": "Xã Mỹ Quí",
+      "path": "Mỹ Quí, Đồng Tháp",
+      "path_with_type": "Xã Mỹ Quí, Tỉnh Đồng Tháp",
+      "code": "30055",
+      "parent_code": "82"
+    },
+    {
+      "name": "Đốc Binh Kiều",
+      "type": "xa",
+      "slug": "doc-binh-kieu",
+      "name_with_type": "Xã Đốc Binh Kiều",
+      "path": "Đốc Binh Kiều, Đồng Tháp",
+      "path_with_type": "Xã Đốc Binh Kiều, Tỉnh Đồng Tháp",
+      "code": "30061",
+      "parent_code": "82"
+    },
+    {
+      "name": "Thanh Mỹ",
+      "type": "xa",
+      "slug": "thanh-my",
+      "name_with_type": "Xã Thanh Mỹ",
+      "path": "Thanh Mỹ, Đồng Tháp",
+      "path_with_type": "Xã Thanh Mỹ, Tỉnh Đồng Tháp",
+      "code": "30073",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Thọ",
+      "type": "xa",
+      "slug": "my-tho",
+      "name_with_type": "Xã Mỹ Thọ",
+      "path": "Mỹ Thọ, Đồng Tháp",
+      "path_with_type": "Xã Mỹ Thọ, Tỉnh Đồng Tháp",
+      "code": "30076",
+      "parent_code": "82"
+    },
+    {
+      "name": "Ba Sao",
+      "type": "xa",
+      "slug": "ba-sao",
+      "name_with_type": "Xã Ba Sao",
+      "path": "Ba Sao, Đồng Tháp",
+      "path_with_type": "Xã Ba Sao, Tỉnh Đồng Tháp",
+      "code": "30085",
+      "parent_code": "82"
+    },
+    {
+      "name": "Phong Mỹ",
+      "type": "xa",
+      "slug": "phong-my",
+      "name_with_type": "Xã Phong Mỹ",
+      "path": "Phong Mỹ, Đồng Tháp",
+      "path_with_type": "Xã Phong Mỹ, Tỉnh Đồng Tháp",
+      "code": "30088",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ Hiệp",
+      "type": "xa",
+      "slug": "my-hiep",
+      "name_with_type": "Xã Mỹ Hiệp",
+      "path": "Mỹ Hiệp, Đồng Tháp",
+      "path_with_type": "Xã Mỹ Hiệp, Tỉnh Đồng Tháp",
+      "code": "30112",
+      "parent_code": "82"
+    },
+    {
+      "name": "Bình Hàng Trung",
+      "type": "xa",
+      "slug": "binh-hang-trung",
+      "name_with_type": "Xã Bình Hàng Trung",
+      "path": "Bình Hàng Trung, Đồng Tháp",
+      "path_with_type": "Xã Bình Hàng Trung, Tỉnh Đồng Tháp",
+      "code": "30118",
+      "parent_code": "82"
+    },
+    {
+      "name": "Thanh Bình",
+      "type": "xa",
+      "slug": "thanh-binh",
+      "name_with_type": "Xã Thanh Bình",
+      "path": "Thanh Bình, Đồng Tháp",
+      "path_with_type": "Xã Thanh Bình, Tỉnh Đồng Tháp",
+      "code": "30130",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Long",
+      "type": "xa",
+      "slug": "tan-long",
+      "name_with_type": "Xã Tân Long",
+      "path": "Tân Long, Đồng Tháp",
+      "path_with_type": "Xã Tân Long, Tỉnh Đồng Tháp",
+      "code": "30154",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Thạnh",
+      "type": "xa",
+      "slug": "tan-thanh",
+      "name_with_type": "Xã Tân Thạnh",
+      "path": "Tân Thạnh, Đồng Tháp",
+      "path_with_type": "Xã Tân Thạnh, Tỉnh Đồng Tháp",
+      "code": "30157",
+      "parent_code": "82"
+    },
+    {
+      "name": "Bình Thành",
+      "type": "xa",
+      "slug": "binh-thanh",
+      "name_with_type": "Xã Bình Thành",
+      "path": "Bình Thành, Đồng Tháp",
+      "path_with_type": "Xã Bình Thành, Tỉnh Đồng Tháp",
+      "code": "30163",
+      "parent_code": "82"
+    },
+    {
+      "name": "Lấp Vò",
+      "type": "xa",
+      "slug": "lap-vo",
+      "name_with_type": "Xã Lấp Vò",
+      "path": "Lấp Vò, Đồng Tháp",
+      "path_with_type": "Xã Lấp Vò, Tỉnh Đồng Tháp",
+      "code": "30169",
+      "parent_code": "82"
+    },
+    {
+      "name": "Mỹ An Hưng",
+      "type": "xa",
+      "slug": "my-an-hung",
+      "name_with_type": "Xã Mỹ An Hưng",
+      "path": "Mỹ An Hưng, Đồng Tháp",
+      "path_with_type": "Xã Mỹ An Hưng, Tỉnh Đồng Tháp",
+      "code": "30178",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Khánh Trung",
+      "type": "xa",
+      "slug": "tan-khanh-trung",
+      "name_with_type": "Xã Tân Khánh Trung",
+      "path": "Tân Khánh Trung, Đồng Tháp",
+      "path_with_type": "Xã Tân Khánh Trung, Tỉnh Đồng Tháp",
+      "code": "30184",
+      "parent_code": "82"
+    },
+    {
+      "name": "Hòa Long",
+      "type": "xa",
+      "slug": "hoa-long",
+      "name_with_type": "Xã Hòa Long",
+      "path": "Hòa Long, Đồng Tháp",
+      "path_with_type": "Xã Hòa Long, Tỉnh Đồng Tháp",
+      "code": "30208",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Dương",
+      "type": "xa",
+      "slug": "tan-duong",
+      "name_with_type": "Xã Tân Dương",
+      "path": "Tân Dương, Đồng Tháp",
+      "path_with_type": "Xã Tân Dương, Tỉnh Đồng Tháp",
+      "code": "30214",
+      "parent_code": "82"
+    },
+    {
+      "name": "Lai Vung",
+      "type": "xa",
+      "slug": "lai-vung",
+      "name_with_type": "Xã Lai Vung",
+      "path": "Lai Vung, Đồng Tháp",
+      "path_with_type": "Xã Lai Vung, Tỉnh Đồng Tháp",
+      "code": "30226",
+      "parent_code": "82"
+    },
+    {
+      "name": "Phong Hòa",
+      "type": "xa",
+      "slug": "phong-hoa",
+      "name_with_type": "Xã Phong Hòa",
+      "path": "Phong Hòa, Đồng Tháp",
+      "path_with_type": "Xã Phong Hòa, Tỉnh Đồng Tháp",
+      "code": "30235",
+      "parent_code": "82"
+    },
+    {
+      "name": "Phú Hựu",
+      "type": "xa",
+      "slug": "phu-huu",
+      "name_with_type": "Xã Phú Hựu",
+      "path": "Phú Hựu, Đồng Tháp",
+      "path_with_type": "Xã Phú Hựu, Tỉnh Đồng Tháp",
+      "code": "30244",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Nhuận Đông",
+      "type": "xa",
+      "slug": "tan-nhuan-dong",
+      "name_with_type": "Xã Tân Nhuận Đông",
+      "path": "Tân Nhuận Đông, Đồng Tháp",
+      "path_with_type": "Xã Tân Nhuận Đông, Tỉnh Đồng Tháp",
+      "code": "30253",
+      "parent_code": "82"
+    },
+    {
+      "name": "Tân Phú Trung",
+      "type": "xa",
+      "slug": "tan-phu-trung",
+      "name_with_type": "Xã Tân Phú Trung",
+      "path": "Tân Phú Trung, Đồng Tháp",
+      "path_with_type": "Xã Tân Phú Trung, Tỉnh Đồng Tháp",
+      "code": "30259",
+      "parent_code": "82"
+    }
+  ],
+  "province": {
+    "name": "Đồng Tháp",
+    "slug": "dong-thap",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Đồng Tháp",
+    "code": "82"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #82"
+}

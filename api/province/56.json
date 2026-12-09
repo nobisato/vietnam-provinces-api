@@ -1,0 +1,663 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Bắc Nha Trang",
+      "type": "phuong",
+      "slug": "bac-nha-trang",
+      "name_with_type": "Phường Bắc Nha Trang",
+      "path": "Bắc Nha Trang, Khánh Hòa",
+      "path_with_type": "Phường Bắc Nha Trang, Tỉnh Khánh Hòa",
+      "code": "22333",
+      "parent_code": "56"
+    },
+    {
+      "name": "Nha Trang",
+      "type": "phuong",
+      "slug": "nha-trang",
+      "name_with_type": "Phường Nha Trang",
+      "path": "Nha Trang, Khánh Hòa",
+      "path_with_type": "Phường Nha Trang, Tỉnh Khánh Hòa",
+      "code": "22366",
+      "parent_code": "56"
+    },
+    {
+      "name": "Tây Nha Trang",
+      "type": "phuong",
+      "slug": "tay-nha-trang",
+      "name_with_type": "Phường Tây Nha Trang",
+      "path": "Tây Nha Trang, Khánh Hòa",
+      "path_with_type": "Phường Tây Nha Trang, Tỉnh Khánh Hòa",
+      "code": "22390",
+      "parent_code": "56"
+    },
+    {
+      "name": "Nam Nha Trang",
+      "type": "phuong",
+      "slug": "nam-nha-trang",
+      "name_with_type": "Phường Nam Nha Trang",
+      "path": "Nam Nha Trang, Khánh Hòa",
+      "path_with_type": "Phường Nam Nha Trang, Tỉnh Khánh Hòa",
+      "code": "22402",
+      "parent_code": "56"
+    },
+    {
+      "name": "Bắc Cam Ranh",
+      "type": "phuong",
+      "slug": "bac-cam-ranh",
+      "name_with_type": "Phường Bắc Cam Ranh",
+      "path": "Bắc Cam Ranh, Khánh Hòa",
+      "path_with_type": "Phường Bắc Cam Ranh, Tỉnh Khánh Hòa",
+      "code": "22411",
+      "parent_code": "56"
+    },
+    {
+      "name": "Cam Ranh",
+      "type": "phuong",
+      "slug": "cam-ranh",
+      "name_with_type": "Phường Cam Ranh",
+      "path": "Cam Ranh, Khánh Hòa",
+      "path_with_type": "Phường Cam Ranh, Tỉnh Khánh Hòa",
+      "code": "22420",
+      "parent_code": "56"
+    },
+    {
+      "name": "Ba Ngòi",
+      "type": "phuong",
+      "slug": "ba-ngoi",
+      "name_with_type": "Phường Ba Ngòi",
+      "path": "Ba Ngòi, Khánh Hòa",
+      "path_with_type": "Phường Ba Ngòi, Tỉnh Khánh Hòa",
+      "code": "22423",
+      "parent_code": "56"
+    },
+    {
+      "name": "Cam Linh",
+      "type": "phuong",
+      "slug": "cam-linh",
+      "name_with_type": "Phường Cam Linh",
+      "path": "Cam Linh, Khánh Hòa",
+      "path_with_type": "Phường Cam Linh, Tỉnh Khánh Hòa",
+      "code": "22432",
+      "parent_code": "56"
+    },
+    {
+      "name": "Cam Hiệp",
+      "type": "xa",
+      "slug": "cam-hiep",
+      "name_with_type": "Xã Cam Hiệp",
+      "path": "Cam Hiệp, Khánh Hòa",
+      "path_with_type": "Xã Cam Hiệp, Tỉnh Khánh Hòa",
+      "code": "22435",
+      "parent_code": "56"
+    },
+    {
+      "name": "Cam Lâm",
+      "type": "xa",
+      "slug": "cam-lam",
+      "name_with_type": "Xã Cam Lâm",
+      "path": "Cam Lâm, Khánh Hòa",
+      "path_with_type": "Xã Cam Lâm, Tỉnh Khánh Hòa",
+      "code": "22453",
+      "parent_code": "56"
+    },
+    {
+      "name": "Cam An",
+      "type": "xa",
+      "slug": "cam-an",
+      "name_with_type": "Xã Cam An",
+      "path": "Cam An, Khánh Hòa",
+      "path_with_type": "Xã Cam An, Tỉnh Khánh Hòa",
+      "code": "22465",
+      "parent_code": "56"
+    },
+    {
+      "name": "Nam Cam Ranh",
+      "type": "xa",
+      "slug": "nam-cam-ranh",
+      "name_with_type": "Xã Nam Cam Ranh",
+      "path": "Nam Cam Ranh, Khánh Hòa",
+      "path_with_type": "Xã Nam Cam Ranh, Tỉnh Khánh Hòa",
+      "code": "22480",
+      "parent_code": "56"
+    },
+    {
+      "name": "Vạn Ninh",
+      "type": "xa",
+      "slug": "van-ninh",
+      "name_with_type": "Xã Vạn Ninh",
+      "path": "Vạn Ninh, Khánh Hòa",
+      "path_with_type": "Xã Vạn Ninh, Tỉnh Khánh Hòa",
+      "code": "22489",
+      "parent_code": "56"
+    },
+    {
+      "name": "Tu Bông",
+      "type": "xa",
+      "slug": "tu-bong",
+      "name_with_type": "Xã Tu Bông",
+      "path": "Tu Bông, Khánh Hòa",
+      "path_with_type": "Xã Tu Bông, Tỉnh Khánh Hòa",
+      "code": "22498",
+      "parent_code": "56"
+    },
+    {
+      "name": "Đại Lãnh",
+      "type": "xa",
+      "slug": "dai-lanh",
+      "name_with_type": "Xã Đại Lãnh",
+      "path": "Đại Lãnh, Khánh Hòa",
+      "path_with_type": "Xã Đại Lãnh, Tỉnh Khánh Hòa",
+      "code": "22504",
+      "parent_code": "56"
+    },
+    {
+      "name": "Vạn Thắng",
+      "type": "xa",
+      "slug": "van-thang",
+      "name_with_type": "Xã Vạn Thắng",
+      "path": "Vạn Thắng, Khánh Hòa",
+      "path_with_type": "Xã Vạn Thắng, Tỉnh Khánh Hòa",
+      "code": "22516",
+      "parent_code": "56"
+    },
+    {
+      "name": "Vạn Hưng",
+      "type": "xa",
+      "slug": "van-hung",
+      "name_with_type": "Xã Vạn Hưng",
+      "path": "Vạn Hưng, Khánh Hòa",
+      "path_with_type": "Xã Vạn Hưng, Tỉnh Khánh Hòa",
+      "code": "22525",
+      "parent_code": "56"
+    },
+    {
+      "name": "Ninh Hòa",
+      "type": "phuong",
+      "slug": "ninh-hoa",
+      "name_with_type": "Phường Ninh Hòa",
+      "path": "Ninh Hòa, Khánh Hòa",
+      "path_with_type": "Phường Ninh Hòa, Tỉnh Khánh Hòa",
+      "code": "22528",
+      "parent_code": "56"
+    },
+    {
+      "name": "Bắc Ninh Hòa",
+      "type": "xa",
+      "slug": "bac-ninh-hoa",
+      "name_with_type": "Xã Bắc Ninh Hòa",
+      "path": "Bắc Ninh Hòa, Khánh Hòa",
+      "path_with_type": "Xã Bắc Ninh Hòa, Tỉnh Khánh Hòa",
+      "code": "22546",
+      "parent_code": "56"
+    },
+    {
+      "name": "Tây Ninh Hòa",
+      "type": "xa",
+      "slug": "tay-ninh-hoa",
+      "name_with_type": "Xã Tây Ninh Hòa",
+      "path": "Tây Ninh Hòa, Khánh Hòa",
+      "path_with_type": "Xã Tây Ninh Hòa, Tỉnh Khánh Hòa",
+      "code": "22552",
+      "parent_code": "56"
+    },
+    {
+      "name": "Hòa Trí",
+      "type": "xa",
+      "slug": "hoa-tri",
+      "name_with_type": "Xã Hòa Trí",
+      "path": "Hòa Trí, Khánh Hòa",
+      "path_with_type": "Xã Hòa Trí, Tỉnh Khánh Hòa",
+      "code": "22558",
+      "parent_code": "56"
+    },
+    {
+      "name": "Đông Ninh Hòa",
+      "type": "phuong",
+      "slug": "dong-ninh-hoa",
+      "name_with_type": "Phường Đông Ninh Hòa",
+      "path": "Đông Ninh Hòa, Khánh Hòa",
+      "path_with_type": "Phường Đông Ninh Hòa, Tỉnh Khánh Hòa",
+      "code": "22561",
+      "parent_code": "56"
+    },
+    {
+      "name": "Tân Định",
+      "type": "xa",
+      "slug": "tan-dinh",
+      "name_with_type": "Xã Tân Định",
+      "path": "Tân Định, Khánh Hòa",
+      "path_with_type": "Xã Tân Định, Tỉnh Khánh Hòa",
+      "code": "22576",
+      "parent_code": "56"
+    },
+    {
+      "name": "Hòa Thắng",
+      "type": "phuong",
+      "slug": "hoa-thang",
+      "name_with_type": "Phường Hòa Thắng",
+      "path": "Hòa Thắng, Khánh Hòa",
+      "path_with_type": "Phường Hòa Thắng, Tỉnh Khánh Hòa",
+      "code": "22591",
+      "parent_code": "56"
+    },
+    {
+      "name": "Nam Ninh Hòa",
+      "type": "xa",
+      "slug": "nam-ninh-hoa",
+      "name_with_type": "Xã Nam Ninh Hòa",
+      "path": "Nam Ninh Hòa, Khánh Hòa",
+      "path_with_type": "Xã Nam Ninh Hòa, Tỉnh Khánh Hòa",
+      "code": "22597",
+      "parent_code": "56"
+    },
+    {
+      "name": "Khánh Vĩnh",
+      "type": "xa",
+      "slug": "khanh-vinh",
+      "name_with_type": "Xã Khánh Vĩnh",
+      "path": "Khánh Vĩnh, Khánh Hòa",
+      "path_with_type": "Xã Khánh Vĩnh, Tỉnh Khánh Hòa",
+      "code": "22609",
+      "parent_code": "56"
+    },
+    {
+      "name": "Trung Khánh Vĩnh",
+      "type": "xa",
+      "slug": "trung-khanh-vinh",
+      "name_with_type": "Xã Trung Khánh Vĩnh",
+      "path": "Trung Khánh Vĩnh, Khánh Hòa",
+      "path_with_type": "Xã Trung Khánh Vĩnh, Tỉnh Khánh Hòa",
+      "code": "22612",
+      "parent_code": "56"
+    },
+    {
+      "name": "Bắc Khánh Vĩnh",
+      "type": "xa",
+      "slug": "bac-khanh-vinh",
+      "name_with_type": "Xã Bắc Khánh Vĩnh",
+      "path": "Bắc Khánh Vĩnh, Khánh Hòa",
+      "path_with_type": "Xã Bắc Khánh Vĩnh, Tỉnh Khánh Hòa",
+      "code": "22615",
+      "parent_code": "56"
+    },
+    {
+      "name": "Tây Khánh Vĩnh",
+      "type": "xa",
+      "slug": "tay-khanh-vinh",
+      "name_with_type": "Xã Tây Khánh Vĩnh",
+      "path": "Tây Khánh Vĩnh, Khánh Hòa",
+      "path_with_type": "Xã Tây Khánh Vĩnh, Tỉnh Khánh Hòa",
+      "code": "22624",
+      "parent_code": "56"
+    },
+    {
+      "name": "Nam Khánh Vĩnh",
+      "type": "xa",
+      "slug": "nam-khanh-vinh",
+      "name_with_type": "Xã Nam Khánh Vĩnh",
+      "path": "Nam Khánh Vĩnh, Khánh Hòa",
+      "path_with_type": "Xã Nam Khánh Vĩnh, Tỉnh Khánh Hòa",
+      "code": "22648",
+      "parent_code": "56"
+    },
+    {
+      "name": "Diên Khánh",
+      "type": "xa",
+      "slug": "dien-khanh",
+      "name_with_type": "Xã Diên Khánh",
+      "path": "Diên Khánh, Khánh Hòa",
+      "path_with_type": "Xã Diên Khánh, Tỉnh Khánh Hòa",
+      "code": "22651",
+      "parent_code": "56"
+    },
+    {
+      "name": "Diên Điền",
+      "type": "xa",
+      "slug": "dien-dien",
+      "name_with_type": "Xã Diên Điền",
+      "path": "Diên Điền, Khánh Hòa",
+      "path_with_type": "Xã Diên Điền, Tỉnh Khánh Hòa",
+      "code": "22657",
+      "parent_code": "56"
+    },
+    {
+      "name": "Diên Lâm",
+      "type": "xa",
+      "slug": "dien-lam",
+      "name_with_type": "Xã Diên Lâm",
+      "path": "Diên Lâm, Khánh Hòa",
+      "path_with_type": "Xã Diên Lâm, Tỉnh Khánh Hòa",
+      "code": "22660",
+      "parent_code": "56"
+    },
+    {
+      "name": "Diên Thọ",
+      "type": "xa",
+      "slug": "dien-tho",
+      "name_with_type": "Xã Diên Thọ",
+      "path": "Diên Thọ, Khánh Hòa",
+      "path_with_type": "Xã Diên Thọ, Tỉnh Khánh Hòa",
+      "code": "22672",
+      "parent_code": "56"
+    },
+    {
+      "name": "Diên Lạc",
+      "type": "xa",
+      "slug": "dien-lac",
+      "name_with_type": "Xã Diên Lạc",
+      "path": "Diên Lạc, Khánh Hòa",
+      "path_with_type": "Xã Diên Lạc, Tỉnh Khánh Hòa",
+      "code": "22678",
+      "parent_code": "56"
+    },
+    {
+      "name": "Suối Hiệp",
+      "type": "xa",
+      "slug": "suoi-hiep",
+      "name_with_type": "Xã Suối Hiệp",
+      "path": "Suối Hiệp, Khánh Hòa",
+      "path_with_type": "Xã Suối Hiệp, Tỉnh Khánh Hòa",
+      "code": "22702",
+      "parent_code": "56"
+    },
+    {
+      "name": "Suối Dầu",
+      "type": "xa",
+      "slug": "suoi-dau",
+      "name_with_type": "Xã Suối Dầu",
+      "path": "Suối Dầu, Khánh Hòa",
+      "path_with_type": "Xã Suối Dầu, Tỉnh Khánh Hòa",
+      "code": "22708",
+      "parent_code": "56"
+    },
+    {
+      "name": "Khánh Sơn",
+      "type": "xa",
+      "slug": "khanh-son",
+      "name_with_type": "Xã Khánh Sơn",
+      "path": "Khánh Sơn, Khánh Hòa",
+      "path_with_type": "Xã Khánh Sơn, Tỉnh Khánh Hòa",
+      "code": "22714",
+      "parent_code": "56"
+    },
+    {
+      "name": "Tây Khánh Sơn",
+      "type": "xa",
+      "slug": "tay-khanh-son",
+      "name_with_type": "Xã Tây Khánh Sơn",
+      "path": "Tây Khánh Sơn, Khánh Hòa",
+      "path_with_type": "Xã Tây Khánh Sơn, Tỉnh Khánh Hòa",
+      "code": "22720",
+      "parent_code": "56"
+    },
+    {
+      "name": "Đông Khánh Sơn",
+      "type": "xa",
+      "slug": "dong-khanh-son",
+      "name_with_type": "Xã Đông Khánh Sơn",
+      "path": "Đông Khánh Sơn, Khánh Hòa",
+      "path_with_type": "Xã Đông Khánh Sơn, Tỉnh Khánh Hòa",
+      "code": "22732",
+      "parent_code": "56"
+    },
+    {
+      "name": "Trường Sa",
+      "type": "dac-khu",
+      "slug": "truong-sa",
+      "name_with_type": "Đặc khu Trường Sa",
+      "path": "Trường Sa, Khánh Hòa",
+      "path_with_type": "Đặc khu Trường Sa, Tỉnh Khánh Hòa",
+      "code": "22736",
+      "parent_code": "56"
+    },
+    {
+      "name": "Đô Vinh",
+      "type": "phuong",
+      "slug": "do-vinh",
+      "name_with_type": "Phường Đô Vinh",
+      "path": "Đô Vinh, Khánh Hòa",
+      "path_with_type": "Phường Đô Vinh, Tỉnh Khánh Hòa",
+      "code": "22738",
+      "parent_code": "56"
+    },
+    {
+      "name": "Bảo An",
+      "type": "phuong",
+      "slug": "bao-an",
+      "name_with_type": "Phường Bảo An",
+      "path": "Bảo An, Khánh Hòa",
+      "path_with_type": "Phường Bảo An, Tỉnh Khánh Hòa",
+      "code": "22741",
+      "parent_code": "56"
+    },
+    {
+      "name": "Phan Rang",
+      "type": "phuong",
+      "slug": "phan-rang",
+      "name_with_type": "Phường Phan Rang",
+      "path": "Phan Rang, Khánh Hòa",
+      "path_with_type": "Phường Phan Rang, Tỉnh Khánh Hòa",
+      "code": "22759",
+      "parent_code": "56"
+    },
+    {
+      "name": "Đông Hải",
+      "type": "phuong",
+      "slug": "dong-hai",
+      "name_with_type": "Phường Đông Hải",
+      "path": "Đông Hải, Khánh Hòa",
+      "path_with_type": "Phường Đông Hải, Tỉnh Khánh Hòa",
+      "code": "22780",
+      "parent_code": "56"
+    },
+    {
+      "name": "Bác Ái Tây",
+      "type": "xa",
+      "slug": "bac-ai-tay",
+      "name_with_type": "Xã Bác Ái Tây",
+      "path": "Bác Ái Tây, Khánh Hòa",
+      "path_with_type": "Xã Bác Ái Tây, Tỉnh Khánh Hòa",
+      "code": "22786",
+      "parent_code": "56"
+    },
+    {
+      "name": "Bác Ái",
+      "type": "xa",
+      "slug": "bac-ai",
+      "name_with_type": "Xã Bác Ái",
+      "path": "Bác Ái, Khánh Hòa",
+      "path_with_type": "Xã Bác Ái, Tỉnh Khánh Hòa",
+      "code": "22795",
+      "parent_code": "56"
+    },
+    {
+      "name": "Bác Ái Đông",
+      "type": "xa",
+      "slug": "bac-ai-dong",
+      "name_with_type": "Xã Bác Ái Đông",
+      "path": "Bác Ái Đông, Khánh Hòa",
+      "path_with_type": "Xã Bác Ái Đông, Tỉnh Khánh Hòa",
+      "code": "22801",
+      "parent_code": "56"
+    },
+    {
+      "name": "Ninh Sơn",
+      "type": "xa",
+      "slug": "ninh-son",
+      "name_with_type": "Xã Ninh Sơn",
+      "path": "Ninh Sơn, Khánh Hòa",
+      "path_with_type": "Xã Ninh Sơn, Tỉnh Khánh Hòa",
+      "code": "22810",
+      "parent_code": "56"
+    },
+    {
+      "name": "Lâm Sơn",
+      "type": "xa",
+      "slug": "lam-son",
+      "name_with_type": "Xã Lâm Sơn",
+      "path": "Lâm Sơn, Khánh Hòa",
+      "path_with_type": "Xã Lâm Sơn, Tỉnh Khánh Hòa",
+      "code": "22813",
+      "parent_code": "56"
+    },
+    {
+      "name": "Mỹ Sơn",
+      "type": "xa",
+      "slug": "my-son",
+      "name_with_type": "Xã Mỹ Sơn",
+      "path": "Mỹ Sơn, Khánh Hòa",
+      "path_with_type": "Xã Mỹ Sơn, Tỉnh Khánh Hòa",
+      "code": "22822",
+      "parent_code": "56"
+    },
+    {
+      "name": "Anh Dũng",
+      "type": "xa",
+      "slug": "anh-dung",
+      "name_with_type": "Xã Anh Dũng",
+      "path": "Anh Dũng, Khánh Hòa",
+      "path_with_type": "Xã Anh Dũng, Tỉnh Khánh Hòa",
+      "code": "22828",
+      "parent_code": "56"
+    },
+    {
+      "name": "Ninh Chử",
+      "type": "phuong",
+      "slug": "ninh-chu",
+      "name_with_type": "Phường Ninh Chử",
+      "path": "Ninh Chử, Khánh Hòa",
+      "path_with_type": "Phường Ninh Chử, Tỉnh Khánh Hòa",
+      "code": "22834",
+      "parent_code": "56"
+    },
+    {
+      "name": "Công Hải",
+      "type": "xa",
+      "slug": "cong-hai",
+      "name_with_type": "Xã Công Hải",
+      "path": "Công Hải, Khánh Hòa",
+      "path_with_type": "Xã Công Hải, Tỉnh Khánh Hòa",
+      "code": "22840",
+      "parent_code": "56"
+    },
+    {
+      "name": "Vĩnh Hải",
+      "type": "xa",
+      "slug": "vinh-hai",
+      "name_with_type": "Xã Vĩnh Hải",
+      "path": "Vĩnh Hải, Khánh Hòa",
+      "path_with_type": "Xã Vĩnh Hải, Tỉnh Khánh Hòa",
+      "code": "22846",
+      "parent_code": "56"
+    },
+    {
+      "name": "Thuận Bắc",
+      "type": "xa",
+      "slug": "thuan-bac",
+      "name_with_type": "Xã Thuận Bắc",
+      "path": "Thuận Bắc, Khánh Hòa",
+      "path_with_type": "Xã Thuận Bắc, Tỉnh Khánh Hòa",
+      "code": "22849",
+      "parent_code": "56"
+    },
+    {
+      "name": "Ninh Hải",
+      "type": "xa",
+      "slug": "ninh-hai",
+      "name_with_type": "Xã Ninh Hải",
+      "path": "Ninh Hải, Khánh Hòa",
+      "path_with_type": "Xã Ninh Hải, Tỉnh Khánh Hòa",
+      "code": "22852",
+      "parent_code": "56"
+    },
+    {
+      "name": "Xuân Hải",
+      "type": "xa",
+      "slug": "xuan-hai",
+      "name_with_type": "Xã Xuân Hải",
+      "path": "Xuân Hải, Khánh Hòa",
+      "path_with_type": "Xã Xuân Hải, Tỉnh Khánh Hòa",
+      "code": "22861",
+      "parent_code": "56"
+    },
+    {
+      "name": "Ninh Phước",
+      "type": "xa",
+      "slug": "ninh-phuoc",
+      "name_with_type": "Xã Ninh Phước",
+      "path": "Ninh Phước, Khánh Hòa",
+      "path_with_type": "Xã Ninh Phước, Tỉnh Khánh Hòa",
+      "code": "22870",
+      "parent_code": "56"
+    },
+    {
+      "name": "Phước Hậu",
+      "type": "xa",
+      "slug": "phuoc-hau",
+      "name_with_type": "Xã Phước Hậu",
+      "path": "Phước Hậu, Khánh Hòa",
+      "path_with_type": "Xã Phước Hậu, Tỉnh Khánh Hòa",
+      "code": "22873",
+      "parent_code": "56"
+    },
+    {
+      "name": "Phước Dinh",
+      "type": "xa",
+      "slug": "phuoc-dinh",
+      "name_with_type": "Xã Phước Dinh",
+      "path": "Phước Dinh, Khánh Hòa",
+      "path_with_type": "Xã Phước Dinh, Tỉnh Khánh Hòa",
+      "code": "22888",
+      "parent_code": "56"
+    },
+    {
+      "name": "Phước Hữu",
+      "type": "xa",
+      "slug": "phuoc-huu",
+      "name_with_type": "Xã Phước Hữu",
+      "path": "Phước Hữu, Khánh Hòa",
+      "path_with_type": "Xã Phước Hữu, Tỉnh Khánh Hòa",
+      "code": "22891",
+      "parent_code": "56"
+    },
+    {
+      "name": "Thuận Nam",
+      "type": "xa",
+      "slug": "thuan-nam",
+      "name_with_type": "Xã Thuận Nam",
+      "path": "Thuận Nam, Khánh Hòa",
+      "path_with_type": "Xã Thuận Nam, Tỉnh Khánh Hòa",
+      "code": "22897",
+      "parent_code": "56"
+    },
+    {
+      "name": "Phước Hà",
+      "type": "xa",
+      "slug": "phuoc-ha",
+      "name_with_type": "Xã Phước Hà",
+      "path": "Phước Hà, Khánh Hòa",
+      "path_with_type": "Xã Phước Hà, Tỉnh Khánh Hòa",
+      "code": "22900",
+      "parent_code": "56"
+    },
+    {
+      "name": "Cà Ná",
+      "type": "xa",
+      "slug": "ca-na",
+      "name_with_type": "Xã Cà Ná",
+      "path": "Cà Ná, Khánh Hòa",
+      "path_with_type": "Xã Cà Ná, Tỉnh Khánh Hòa",
+      "code": "22909",
+      "parent_code": "56"
+    }
+  ],
+  "province": {
+    "name": "Khánh Hòa",
+    "slug": "khanh-hoa",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Khánh Hòa",
+    "code": "56"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #56"
+}

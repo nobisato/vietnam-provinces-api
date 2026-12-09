@@ -1,0 +1,413 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Phú Xuân",
+      "type": "phuong",
+      "slug": "phu-xuan",
+      "name_with_type": "Phường Phú Xuân",
+      "path": "Phú Xuân, Huế",
+      "path_with_type": "Phường Phú Xuân, Thành phố Huế",
+      "code": "19753",
+      "parent_code": "46"
+    },
+    {
+      "name": "Kim Long",
+      "type": "phuong",
+      "slug": "kim-long",
+      "name_with_type": "Phường Kim Long",
+      "path": "Kim Long, Huế",
+      "path_with_type": "Phường Kim Long, Thành phố Huế",
+      "code": "19774",
+      "parent_code": "46"
+    },
+    {
+      "name": "Vỹ Dạ",
+      "type": "phuong",
+      "slug": "vy-da",
+      "name_with_type": "Phường Vỹ Dạ",
+      "path": "Vỹ Dạ, Huế",
+      "path_with_type": "Phường Vỹ Dạ, Thành phố Huế",
+      "code": "19777",
+      "parent_code": "46"
+    },
+    {
+      "name": "Thuận Hóa",
+      "type": "phuong",
+      "slug": "thuan-hoa",
+      "name_with_type": "Phường Thuận Hóa",
+      "path": "Thuận Hóa, Huế",
+      "path_with_type": "Phường Thuận Hóa, Thành phố Huế",
+      "code": "19789",
+      "parent_code": "46"
+    },
+    {
+      "name": "Hương An",
+      "type": "phuong",
+      "slug": "huong-an",
+      "name_with_type": "Phường Hương An",
+      "path": "Hương An, Huế",
+      "path_with_type": "Phường Hương An, Thành phố Huế",
+      "code": "19804",
+      "parent_code": "46"
+    },
+    {
+      "name": "Thủy Xuân",
+      "type": "phuong",
+      "slug": "thuy-xuan",
+      "name_with_type": "Phường Thủy Xuân",
+      "path": "Thủy Xuân, Huế",
+      "path_with_type": "Phường Thủy Xuân, Thành phố Huế",
+      "code": "19813",
+      "parent_code": "46"
+    },
+    {
+      "name": "An Cựu",
+      "type": "phuong",
+      "slug": "an-cuu",
+      "name_with_type": "Phường An Cựu",
+      "path": "An Cựu, Huế",
+      "path_with_type": "Phường An Cựu, Thành phố Huế",
+      "code": "19815",
+      "parent_code": "46"
+    },
+    {
+      "name": "Phong Điền",
+      "type": "phuong",
+      "slug": "phong-dien",
+      "name_with_type": "Phường Phong Điền",
+      "path": "Phong Điền, Huế",
+      "path_with_type": "Phường Phong Điền, Thành phố Huế",
+      "code": "19819",
+      "parent_code": "46"
+    },
+    {
+      "name": "Phong Phú",
+      "type": "phuong",
+      "slug": "phong-phu",
+      "name_with_type": "Phường Phong Phú",
+      "path": "Phong Phú, Huế",
+      "path_with_type": "Phường Phong Phú, Thành phố Huế",
+      "code": "19828",
+      "parent_code": "46"
+    },
+    {
+      "name": "Phong Dinh",
+      "type": "phuong",
+      "slug": "phong-dinh",
+      "name_with_type": "Phường Phong Dinh",
+      "path": "Phong Dinh, Huế",
+      "path_with_type": "Phường Phong Dinh, Thành phố Huế",
+      "code": "19831",
+      "parent_code": "46"
+    },
+    {
+      "name": "Phong Thái",
+      "type": "phuong",
+      "slug": "phong-thai",
+      "name_with_type": "Phường Phong Thái",
+      "path": "Phong Thái, Huế",
+      "path_with_type": "Phường Phong Thái, Thành phố Huế",
+      "code": "19858",
+      "parent_code": "46"
+    },
+    {
+      "name": "Quảng Điền",
+      "type": "xa",
+      "slug": "quang-dien",
+      "name_with_type": "Xã Quảng Điền",
+      "path": "Quảng Điền, Huế",
+      "path_with_type": "Xã Quảng Điền, Thành phố Huế",
+      "code": "19867",
+      "parent_code": "46"
+    },
+    {
+      "name": "Phong Quảng",
+      "type": "phuong",
+      "slug": "phong-quang",
+      "name_with_type": "Phường Phong Quảng",
+      "path": "Phong Quảng, Huế",
+      "path_with_type": "Phường Phong Quảng, Thành phố Huế",
+      "code": "19873",
+      "parent_code": "46"
+    },
+    {
+      "name": "Đan Điền",
+      "type": "xa",
+      "slug": "dan-dien",
+      "name_with_type": "Xã Đan Điền",
+      "path": "Đan Điền, Huế",
+      "path_with_type": "Xã Đan Điền, Thành phố Huế",
+      "code": "19885",
+      "parent_code": "46"
+    },
+    {
+      "name": "Thuận An",
+      "type": "phuong",
+      "slug": "thuan-an",
+      "name_with_type": "Phường Thuận An",
+      "path": "Thuận An, Huế",
+      "path_with_type": "Phường Thuận An, Thành phố Huế",
+      "code": "19900",
+      "parent_code": "46"
+    },
+    {
+      "name": "Dương Nỗ",
+      "type": "phuong",
+      "slug": "duong-no",
+      "name_with_type": "Phường Dương Nỗ",
+      "path": "Dương Nỗ, Huế",
+      "path_with_type": "Phường Dương Nỗ, Thành phố Huế",
+      "code": "19909",
+      "parent_code": "46"
+    },
+    {
+      "name": "Phú Hồ",
+      "type": "xa",
+      "slug": "phu-ho",
+      "name_with_type": "Xã Phú Hồ",
+      "path": "Phú Hồ, Huế",
+      "path_with_type": "Xã Phú Hồ, Thành phố Huế",
+      "code": "19918",
+      "parent_code": "46"
+    },
+    {
+      "name": "Mỹ Thượng",
+      "type": "phuong",
+      "slug": "my-thuong",
+      "name_with_type": "Phường Mỹ Thượng",
+      "path": "Mỹ Thượng, Huế",
+      "path_with_type": "Phường Mỹ Thượng, Thành phố Huế",
+      "code": "19930",
+      "parent_code": "46"
+    },
+    {
+      "name": "Phú Vang",
+      "type": "xa",
+      "slug": "phu-vang",
+      "name_with_type": "Xã Phú Vang",
+      "path": "Phú Vang, Huế",
+      "path_with_type": "Xã Phú Vang, Thành phố Huế",
+      "code": "19942",
+      "parent_code": "46"
+    },
+    {
+      "name": "Phú Vinh",
+      "type": "xa",
+      "slug": "phu-vinh",
+      "name_with_type": "Xã Phú Vinh",
+      "path": "Phú Vinh, Huế",
+      "path_with_type": "Xã Phú Vinh, Thành phố Huế",
+      "code": "19945",
+      "parent_code": "46"
+    },
+    {
+      "name": "Phú Bài",
+      "type": "phuong",
+      "slug": "phu-bai",
+      "name_with_type": "Phường Phú Bài",
+      "path": "Phú Bài, Huế",
+      "path_with_type": "Phường Phú Bài, Thành phố Huế",
+      "code": "19960",
+      "parent_code": "46"
+    },
+    {
+      "name": "Thanh Thủy",
+      "type": "phuong",
+      "slug": "thanh-thuy",
+      "name_with_type": "Phường Thanh Thủy",
+      "path": "Thanh Thủy, Huế",
+      "path_with_type": "Phường Thanh Thủy, Thành phố Huế",
+      "code": "19969",
+      "parent_code": "46"
+    },
+    {
+      "name": "Hương Thủy",
+      "type": "phuong",
+      "slug": "huong-thuy",
+      "name_with_type": "Phường Hương Thủy",
+      "path": "Hương Thủy, Huế",
+      "path_with_type": "Phường Hương Thủy, Thành phố Huế",
+      "code": "19975",
+      "parent_code": "46"
+    },
+    {
+      "name": "Hương Trà",
+      "type": "phuong",
+      "slug": "huong-tra",
+      "name_with_type": "Phường Hương Trà",
+      "path": "Hương Trà, Huế",
+      "path_with_type": "Phường Hương Trà, Thành phố Huế",
+      "code": "19996",
+      "parent_code": "46"
+    },
+    {
+      "name": "Hóa Châu",
+      "type": "phuong",
+      "slug": "hoa-chau",
+      "name_with_type": "Phường Hóa Châu",
+      "path": "Hóa Châu, Huế",
+      "path_with_type": "Phường Hóa Châu, Thành phố Huế",
+      "code": "20014",
+      "parent_code": "46"
+    },
+    {
+      "name": "Kim Trà",
+      "type": "phuong",
+      "slug": "kim-tra",
+      "name_with_type": "Phường Kim Trà",
+      "path": "Kim Trà, Huế",
+      "path_with_type": "Phường Kim Trà, Thành phố Huế",
+      "code": "20017",
+      "parent_code": "46"
+    },
+    {
+      "name": "Bình Điền",
+      "type": "xa",
+      "slug": "binh-dien",
+      "name_with_type": "Xã Bình Điền",
+      "path": "Bình Điền, Huế",
+      "path_with_type": "Xã Bình Điền, Thành phố Huế",
+      "code": "20035",
+      "parent_code": "46"
+    },
+    {
+      "name": "A Lưới 2",
+      "type": "xa",
+      "slug": "a-luoi-2",
+      "name_with_type": "Xã A Lưới 2",
+      "path": "A Lưới 2, Huế",
+      "path_with_type": "Xã A Lưới 2, Thành phố Huế",
+      "code": "20044",
+      "parent_code": "46"
+    },
+    {
+      "name": "A Lưới 5",
+      "type": "xa",
+      "slug": "a-luoi-5",
+      "name_with_type": "Xã A Lưới 5",
+      "path": "A Lưới 5, Huế",
+      "path_with_type": "Xã A Lưới 5, Thành phố Huế",
+      "code": "20050",
+      "parent_code": "46"
+    },
+    {
+      "name": "A Lưới 1",
+      "type": "xa",
+      "slug": "a-luoi-1",
+      "name_with_type": "Xã A Lưới 1",
+      "path": "A Lưới 1, Huế",
+      "path_with_type": "Xã A Lưới 1, Thành phố Huế",
+      "code": "20056",
+      "parent_code": "46"
+    },
+    {
+      "name": "A Lưới 3",
+      "type": "xa",
+      "slug": "a-luoi-3",
+      "name_with_type": "Xã A Lưới 3",
+      "path": "A Lưới 3, Huế",
+      "path_with_type": "Xã A Lưới 3, Thành phố Huế",
+      "code": "20071",
+      "parent_code": "46"
+    },
+    {
+      "name": "A Lưới 4",
+      "type": "xa",
+      "slug": "a-luoi-4",
+      "name_with_type": "Xã A Lưới 4",
+      "path": "A Lưới 4, Huế",
+      "path_with_type": "Xã A Lưới 4, Thành phố Huế",
+      "code": "20101",
+      "parent_code": "46"
+    },
+    {
+      "name": "Phú Lộc",
+      "type": "xa",
+      "slug": "phu-loc",
+      "name_with_type": "Xã Phú Lộc",
+      "path": "Phú Lộc, Huế",
+      "path_with_type": "Xã Phú Lộc, Thành phố Huế",
+      "code": "20107",
+      "parent_code": "46"
+    },
+    {
+      "name": "Vinh Lộc",
+      "type": "xa",
+      "slug": "vinh-loc",
+      "name_with_type": "Xã Vinh Lộc",
+      "path": "Vinh Lộc, Huế",
+      "path_with_type": "Xã Vinh Lộc, Thành phố Huế",
+      "code": "20122",
+      "parent_code": "46"
+    },
+    {
+      "name": "Hưng Lộc",
+      "type": "xa",
+      "slug": "hung-loc",
+      "name_with_type": "Xã Hưng Lộc",
+      "path": "Hưng Lộc, Huế",
+      "path_with_type": "Xã Hưng Lộc, Thành phố Huế",
+      "code": "20131",
+      "parent_code": "46"
+    },
+    {
+      "name": "Chân Mây - Lăng Cô",
+      "type": "xa",
+      "slug": "chan-may-lang-co",
+      "name_with_type": "Xã Chân Mây - Lăng Cô",
+      "path": "Chân Mây - Lăng Cô, Huế",
+      "path_with_type": "Xã Chân Mây - Lăng Cô, Thành phố Huế",
+      "code": "20137",
+      "parent_code": "46"
+    },
+    {
+      "name": "Lộc An",
+      "type": "xa",
+      "slug": "loc-an",
+      "name_with_type": "Xã Lộc An",
+      "path": "Lộc An, Huế",
+      "path_with_type": "Xã Lộc An, Thành phố Huế",
+      "code": "20140",
+      "parent_code": "46"
+    },
+    {
+      "name": "Khe Tre",
+      "type": "xa",
+      "slug": "khe-tre",
+      "name_with_type": "Xã Khe Tre",
+      "path": "Khe Tre, Huế",
+      "path_with_type": "Xã Khe Tre, Thành phố Huế",
+      "code": "20161",
+      "parent_code": "46"
+    },
+    {
+      "name": "Nam Đông",
+      "type": "xa",
+      "slug": "nam-dong",
+      "name_with_type": "Xã Nam Đông",
+      "path": "Nam Đông, Huế",
+      "path_with_type": "Xã Nam Đông, Thành phố Huế",
+      "code": "20179",
+      "parent_code": "46"
+    },
+    {
+      "name": "Long Quảng",
+      "type": "xa",
+      "slug": "long-quang",
+      "name_with_type": "Xã Long Quảng",
+      "path": "Long Quảng, Huế",
+      "path_with_type": "Xã Long Quảng, Thành phố Huế",
+      "code": "20182",
+      "parent_code": "46"
+    }
+  ],
+  "province": {
+    "name": "Huế",
+    "slug": "hue",
+    "type": "thanh-pho",
+    "name_with_type": "Thành phố Huế",
+    "code": "46"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #46"
+}

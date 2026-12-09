@@ -1,0 +1,1363 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Quy Nhơn Bắc",
+      "type": "phuong",
+      "slug": "quy-nhon-bac",
+      "name_with_type": "Phường Quy Nhơn Bắc",
+      "path": "Quy Nhơn Bắc, Gia Lai",
+      "path_with_type": "Phường Quy Nhơn Bắc, Tỉnh Gia Lai",
+      "code": "21553",
+      "parent_code": "52"
+    },
+    {
+      "name": "Quy Nhơn",
+      "type": "phuong",
+      "slug": "quy-nhon",
+      "name_with_type": "Phường Quy Nhơn",
+      "path": "Quy Nhơn, Gia Lai",
+      "path_with_type": "Phường Quy Nhơn, Tỉnh Gia Lai",
+      "code": "21583",
+      "parent_code": "52"
+    },
+    {
+      "name": "Quy Nhơn Tây",
+      "type": "phuong",
+      "slug": "quy-nhon-tay",
+      "name_with_type": "Phường Quy Nhơn Tây",
+      "path": "Quy Nhơn Tây, Gia Lai",
+      "path_with_type": "Phường Quy Nhơn Tây, Tỉnh Gia Lai",
+      "code": "21589",
+      "parent_code": "52"
+    },
+    {
+      "name": "Quy Nhơn Nam",
+      "type": "phuong",
+      "slug": "quy-nhon-nam",
+      "name_with_type": "Phường Quy Nhơn Nam",
+      "path": "Quy Nhơn Nam, Gia Lai",
+      "path_with_type": "Phường Quy Nhơn Nam, Tỉnh Gia Lai",
+      "code": "21592",
+      "parent_code": "52"
+    },
+    {
+      "name": "Quy Nhơn Đông",
+      "type": "phuong",
+      "slug": "quy-nhon-dong",
+      "name_with_type": "Phường Quy Nhơn Đông",
+      "path": "Quy Nhơn Đông, Gia Lai",
+      "path_with_type": "Phường Quy Nhơn Đông, Tỉnh Gia Lai",
+      "code": "21601",
+      "parent_code": "52"
+    },
+    {
+      "name": "Nhơn Châu",
+      "type": "xa",
+      "slug": "nhon-chau",
+      "name_with_type": "Xã Nhơn Châu",
+      "path": "Nhơn Châu, Gia Lai",
+      "path_with_type": "Xã Nhơn Châu, Tỉnh Gia Lai",
+      "code": "21607",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Lão",
+      "type": "xa",
+      "slug": "an-lao",
+      "name_with_type": "Xã An Lão",
+      "path": "An Lão, Gia Lai",
+      "path_with_type": "Xã An Lão, Tỉnh Gia Lai",
+      "code": "21609",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Vinh",
+      "type": "xa",
+      "slug": "an-vinh",
+      "name_with_type": "Xã An Vinh",
+      "path": "An Vinh, Gia Lai",
+      "path_with_type": "Xã An Vinh, Tỉnh Gia Lai",
+      "code": "21616",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Toàn",
+      "type": "xa",
+      "slug": "an-toan",
+      "name_with_type": "Xã An Toàn",
+      "path": "An Toàn, Gia Lai",
+      "path_with_type": "Xã An Toàn, Tỉnh Gia Lai",
+      "code": "21622",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Hòa",
+      "type": "xa",
+      "slug": "an-hoa",
+      "name_with_type": "Xã An Hòa",
+      "path": "An Hòa, Gia Lai",
+      "path_with_type": "Xã An Hòa, Tỉnh Gia Lai",
+      "code": "21628",
+      "parent_code": "52"
+    },
+    {
+      "name": "Tam Quan",
+      "type": "phuong",
+      "slug": "tam-quan",
+      "name_with_type": "Phường Tam Quan",
+      "path": "Tam Quan, Gia Lai",
+      "path_with_type": "Phường Tam Quan, Tỉnh Gia Lai",
+      "code": "21637",
+      "parent_code": "52"
+    },
+    {
+      "name": "Bồng Sơn",
+      "type": "phuong",
+      "slug": "bong-son",
+      "name_with_type": "Phường Bồng Sơn",
+      "path": "Bồng Sơn, Gia Lai",
+      "path_with_type": "Phường Bồng Sơn, Tỉnh Gia Lai",
+      "code": "21640",
+      "parent_code": "52"
+    },
+    {
+      "name": "Hoài Nhơn Bắc",
+      "type": "phuong",
+      "slug": "hoai-nhon-bac",
+      "name_with_type": "Phường Hoài Nhơn Bắc",
+      "path": "Hoài Nhơn Bắc, Gia Lai",
+      "path_with_type": "Phường Hoài Nhơn Bắc, Tỉnh Gia Lai",
+      "code": "21655",
+      "parent_code": "52"
+    },
+    {
+      "name": "Hoài Nhơn Tây",
+      "type": "phuong",
+      "slug": "hoai-nhon-tay",
+      "name_with_type": "Phường Hoài Nhơn Tây",
+      "path": "Hoài Nhơn Tây, Gia Lai",
+      "path_with_type": "Phường Hoài Nhơn Tây, Tỉnh Gia Lai",
+      "code": "21661",
+      "parent_code": "52"
+    },
+    {
+      "name": "Hoài Nhơn",
+      "type": "phuong",
+      "slug": "hoai-nhon",
+      "name_with_type": "Phường Hoài Nhơn",
+      "path": "Hoài Nhơn, Gia Lai",
+      "path_with_type": "Phường Hoài Nhơn, Tỉnh Gia Lai",
+      "code": "21664",
+      "parent_code": "52"
+    },
+    {
+      "name": "Hoài Nhơn Đông",
+      "type": "phuong",
+      "slug": "hoai-nhon-dong",
+      "name_with_type": "Phường Hoài Nhơn Đông",
+      "path": "Hoài Nhơn Đông, Gia Lai",
+      "path_with_type": "Phường Hoài Nhơn Đông, Tỉnh Gia Lai",
+      "code": "21670",
+      "parent_code": "52"
+    },
+    {
+      "name": "Hoài Nhơn Nam",
+      "type": "phuong",
+      "slug": "hoai-nhon-nam",
+      "name_with_type": "Phường Hoài Nhơn Nam",
+      "path": "Hoài Nhơn Nam, Gia Lai",
+      "path_with_type": "Phường Hoài Nhơn Nam, Tỉnh Gia Lai",
+      "code": "21673",
+      "parent_code": "52"
+    },
+    {
+      "name": "Hoài Ân",
+      "type": "xa",
+      "slug": "hoai-an",
+      "name_with_type": "Xã Hoài Ân",
+      "path": "Hoài Ân, Gia Lai",
+      "path_with_type": "Xã Hoài Ân, Tỉnh Gia Lai",
+      "code": "21688",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ân Hảo",
+      "type": "xa",
+      "slug": "an-hao",
+      "name_with_type": "Xã Ân Hảo",
+      "path": "Ân Hảo, Gia Lai",
+      "path_with_type": "Xã Ân Hảo, Tỉnh Gia Lai",
+      "code": "21697",
+      "parent_code": "52"
+    },
+    {
+      "name": "Vạn Đức",
+      "type": "xa",
+      "slug": "van-duc",
+      "name_with_type": "Xã Vạn Đức",
+      "path": "Vạn Đức, Gia Lai",
+      "path_with_type": "Xã Vạn Đức, Tỉnh Gia Lai",
+      "code": "21703",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ân Tường",
+      "type": "xa",
+      "slug": "an-tuong",
+      "name_with_type": "Xã Ân Tường",
+      "path": "Ân Tường, Gia Lai",
+      "path_with_type": "Xã Ân Tường, Tỉnh Gia Lai",
+      "code": "21715",
+      "parent_code": "52"
+    },
+    {
+      "name": "Kim Sơn",
+      "type": "xa",
+      "slug": "kim-son",
+      "name_with_type": "Xã Kim Sơn",
+      "path": "Kim Sơn, Gia Lai",
+      "path_with_type": "Xã Kim Sơn, Tỉnh Gia Lai",
+      "code": "21727",
+      "parent_code": "52"
+    },
+    {
+      "name": "Phù Mỹ",
+      "type": "xa",
+      "slug": "phu-my",
+      "name_with_type": "Xã Phù Mỹ",
+      "path": "Phù Mỹ, Gia Lai",
+      "path_with_type": "Xã Phù Mỹ, Tỉnh Gia Lai",
+      "code": "21730",
+      "parent_code": "52"
+    },
+    {
+      "name": "Bình Dương",
+      "type": "xa",
+      "slug": "binh-duong",
+      "name_with_type": "Xã Bình Dương",
+      "path": "Bình Dương, Gia Lai",
+      "path_with_type": "Xã Bình Dương, Tỉnh Gia Lai",
+      "code": "21733",
+      "parent_code": "52"
+    },
+    {
+      "name": "Phù Mỹ Bắc",
+      "type": "xa",
+      "slug": "phu-my-bac",
+      "name_with_type": "Xã Phù Mỹ Bắc",
+      "path": "Phù Mỹ Bắc, Gia Lai",
+      "path_with_type": "Xã Phù Mỹ Bắc, Tỉnh Gia Lai",
+      "code": "21739",
+      "parent_code": "52"
+    },
+    {
+      "name": "Phù Mỹ Đông",
+      "type": "xa",
+      "slug": "phu-my-dong",
+      "name_with_type": "Xã Phù Mỹ Đông",
+      "path": "Phù Mỹ Đông, Gia Lai",
+      "path_with_type": "Xã Phù Mỹ Đông, Tỉnh Gia Lai",
+      "code": "21751",
+      "parent_code": "52"
+    },
+    {
+      "name": "Phù Mỹ Tây",
+      "type": "xa",
+      "slug": "phu-my-tay",
+      "name_with_type": "Xã Phù Mỹ Tây",
+      "path": "Phù Mỹ Tây, Gia Lai",
+      "path_with_type": "Xã Phù Mỹ Tây, Tỉnh Gia Lai",
+      "code": "21757",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Lương",
+      "type": "xa",
+      "slug": "an-luong",
+      "name_with_type": "Xã An Lương",
+      "path": "An Lương, Gia Lai",
+      "path_with_type": "Xã An Lương, Tỉnh Gia Lai",
+      "code": "21769",
+      "parent_code": "52"
+    },
+    {
+      "name": "Phù Mỹ Nam",
+      "type": "xa",
+      "slug": "phu-my-nam",
+      "name_with_type": "Xã Phù Mỹ Nam",
+      "path": "Phù Mỹ Nam, Gia Lai",
+      "path_with_type": "Xã Phù Mỹ Nam, Tỉnh Gia Lai",
+      "code": "21775",
+      "parent_code": "52"
+    },
+    {
+      "name": "Vĩnh Thạnh",
+      "type": "xa",
+      "slug": "vinh-thanh",
+      "name_with_type": "Xã Vĩnh Thạnh",
+      "path": "Vĩnh Thạnh, Gia Lai",
+      "path_with_type": "Xã Vĩnh Thạnh, Tỉnh Gia Lai",
+      "code": "21786",
+      "parent_code": "52"
+    },
+    {
+      "name": "Vĩnh Sơn",
+      "type": "xa",
+      "slug": "vinh-son",
+      "name_with_type": "Xã Vĩnh Sơn",
+      "path": "Vĩnh Sơn, Gia Lai",
+      "path_with_type": "Xã Vĩnh Sơn, Tỉnh Gia Lai",
+      "code": "21787",
+      "parent_code": "52"
+    },
+    {
+      "name": "Vĩnh Thịnh",
+      "type": "xa",
+      "slug": "vinh-thinh",
+      "name_with_type": "Xã Vĩnh Thịnh",
+      "path": "Vĩnh Thịnh, Gia Lai",
+      "path_with_type": "Xã Vĩnh Thịnh, Tỉnh Gia Lai",
+      "code": "21796",
+      "parent_code": "52"
+    },
+    {
+      "name": "Vĩnh Quang",
+      "type": "xa",
+      "slug": "vinh-quang",
+      "name_with_type": "Xã Vĩnh Quang",
+      "path": "Vĩnh Quang, Gia Lai",
+      "path_with_type": "Xã Vĩnh Quang, Tỉnh Gia Lai",
+      "code": "21805",
+      "parent_code": "52"
+    },
+    {
+      "name": "Tây Sơn",
+      "type": "xa",
+      "slug": "tay-son",
+      "name_with_type": "Xã Tây Sơn",
+      "path": "Tây Sơn, Gia Lai",
+      "path_with_type": "Xã Tây Sơn, Tỉnh Gia Lai",
+      "code": "21808",
+      "parent_code": "52"
+    },
+    {
+      "name": "Bình Hiệp",
+      "type": "xa",
+      "slug": "binh-hiep",
+      "name_with_type": "Xã Bình Hiệp",
+      "path": "Bình Hiệp, Gia Lai",
+      "path_with_type": "Xã Bình Hiệp, Tỉnh Gia Lai",
+      "code": "21817",
+      "parent_code": "52"
+    },
+    {
+      "name": "Bình Khê",
+      "type": "xa",
+      "slug": "binh-khe",
+      "name_with_type": "Xã Bình Khê",
+      "path": "Bình Khê, Gia Lai",
+      "path_with_type": "Xã Bình Khê, Tỉnh Gia Lai",
+      "code": "21820",
+      "parent_code": "52"
+    },
+    {
+      "name": "Bình An",
+      "type": "xa",
+      "slug": "binh-an",
+      "name_with_type": "Xã Bình An",
+      "path": "Bình An, Gia Lai",
+      "path_with_type": "Xã Bình An, Tỉnh Gia Lai",
+      "code": "21829",
+      "parent_code": "52"
+    },
+    {
+      "name": "Bình Phú",
+      "type": "xa",
+      "slug": "binh-phu",
+      "name_with_type": "Xã Bình Phú",
+      "path": "Bình Phú, Gia Lai",
+      "path_with_type": "Xã Bình Phú, Tỉnh Gia Lai",
+      "code": "21835",
+      "parent_code": "52"
+    },
+    {
+      "name": "Phù Cát",
+      "type": "xa",
+      "slug": "phu-cat",
+      "name_with_type": "Xã Phù Cát",
+      "path": "Phù Cát, Gia Lai",
+      "path_with_type": "Xã Phù Cát, Tỉnh Gia Lai",
+      "code": "21853",
+      "parent_code": "52"
+    },
+    {
+      "name": "Đề Gi",
+      "type": "xa",
+      "slug": "de-gi",
+      "name_with_type": "Xã Đề Gi",
+      "path": "Đề Gi, Gia Lai",
+      "path_with_type": "Xã Đề Gi, Tỉnh Gia Lai",
+      "code": "21859",
+      "parent_code": "52"
+    },
+    {
+      "name": "Hội Sơn",
+      "type": "xa",
+      "slug": "hoi-son",
+      "name_with_type": "Xã Hội Sơn",
+      "path": "Hội Sơn, Gia Lai",
+      "path_with_type": "Xã Hội Sơn, Tỉnh Gia Lai",
+      "code": "21868",
+      "parent_code": "52"
+    },
+    {
+      "name": "Hòa Hội",
+      "type": "xa",
+      "slug": "hoa-hoi",
+      "name_with_type": "Xã Hòa Hội",
+      "path": "Hòa Hội, Gia Lai",
+      "path_with_type": "Xã Hòa Hội, Tỉnh Gia Lai",
+      "code": "21871",
+      "parent_code": "52"
+    },
+    {
+      "name": "Cát Tiến",
+      "type": "xa",
+      "slug": "cat-tien",
+      "name_with_type": "Xã Cát Tiến",
+      "path": "Cát Tiến, Gia Lai",
+      "path_with_type": "Xã Cát Tiến, Tỉnh Gia Lai",
+      "code": "21880",
+      "parent_code": "52"
+    },
+    {
+      "name": "Xuân An",
+      "type": "xa",
+      "slug": "xuan-an",
+      "name_with_type": "Xã Xuân An",
+      "path": "Xuân An, Gia Lai",
+      "path_with_type": "Xã Xuân An, Tỉnh Gia Lai",
+      "code": "21892",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ngô Mây",
+      "type": "xa",
+      "slug": "ngo-may",
+      "name_with_type": "Xã Ngô Mây",
+      "path": "Ngô Mây, Gia Lai",
+      "path_with_type": "Xã Ngô Mây, Tỉnh Gia Lai",
+      "code": "21901",
+      "parent_code": "52"
+    },
+    {
+      "name": "Bình Định",
+      "type": "phuong",
+      "slug": "binh-dinh",
+      "name_with_type": "Phường Bình Định",
+      "path": "Bình Định, Gia Lai",
+      "path_with_type": "Phường Bình Định, Tỉnh Gia Lai",
+      "code": "21907",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Nhơn",
+      "type": "phuong",
+      "slug": "an-nhon",
+      "name_with_type": "Phường An Nhơn",
+      "path": "An Nhơn, Gia Lai",
+      "path_with_type": "Phường An Nhơn, Tỉnh Gia Lai",
+      "code": "21910",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Nhơn Bắc",
+      "type": "phuong",
+      "slug": "an-nhon-bac",
+      "name_with_type": "Phường An Nhơn Bắc",
+      "path": "An Nhơn Bắc, Gia Lai",
+      "path_with_type": "Phường An Nhơn Bắc, Tỉnh Gia Lai",
+      "code": "21925",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Nhơn Đông",
+      "type": "phuong",
+      "slug": "an-nhon-dong",
+      "name_with_type": "Phường An Nhơn Đông",
+      "path": "An Nhơn Đông, Gia Lai",
+      "path_with_type": "Phường An Nhơn Đông, Tỉnh Gia Lai",
+      "code": "21934",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Nhơn Tây",
+      "type": "xa",
+      "slug": "an-nhon-tay",
+      "name_with_type": "Xã An Nhơn Tây",
+      "path": "An Nhơn Tây, Gia Lai",
+      "path_with_type": "Xã An Nhơn Tây, Tỉnh Gia Lai",
+      "code": "21940",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Nhơn Nam",
+      "type": "phuong",
+      "slug": "an-nhon-nam",
+      "name_with_type": "Phường An Nhơn Nam",
+      "path": "An Nhơn Nam, Gia Lai",
+      "path_with_type": "Phường An Nhơn Nam, Tỉnh Gia Lai",
+      "code": "21943",
+      "parent_code": "52"
+    },
+    {
+      "name": "Tuy Phước",
+      "type": "xa",
+      "slug": "tuy-phuoc",
+      "name_with_type": "Xã Tuy Phước",
+      "path": "Tuy Phước, Gia Lai",
+      "path_with_type": "Xã Tuy Phước, Tỉnh Gia Lai",
+      "code": "21952",
+      "parent_code": "52"
+    },
+    {
+      "name": "Tuy Phước Bắc",
+      "type": "xa",
+      "slug": "tuy-phuoc-bac",
+      "name_with_type": "Xã Tuy Phước Bắc",
+      "path": "Tuy Phước Bắc, Gia Lai",
+      "path_with_type": "Xã Tuy Phước Bắc, Tỉnh Gia Lai",
+      "code": "21964",
+      "parent_code": "52"
+    },
+    {
+      "name": "Tuy Phước Đông",
+      "type": "xa",
+      "slug": "tuy-phuoc-dong",
+      "name_with_type": "Xã Tuy Phước Đông",
+      "path": "Tuy Phước Đông, Gia Lai",
+      "path_with_type": "Xã Tuy Phước Đông, Tỉnh Gia Lai",
+      "code": "21970",
+      "parent_code": "52"
+    },
+    {
+      "name": "Tuy Phước Tây",
+      "type": "xa",
+      "slug": "tuy-phuoc-tay",
+      "name_with_type": "Xã Tuy Phước Tây",
+      "path": "Tuy Phước Tây, Gia Lai",
+      "path_with_type": "Xã Tuy Phước Tây, Tỉnh Gia Lai",
+      "code": "21985",
+      "parent_code": "52"
+    },
+    {
+      "name": "Vân Canh",
+      "type": "xa",
+      "slug": "van-canh",
+      "name_with_type": "Xã Vân Canh",
+      "path": "Vân Canh, Gia Lai",
+      "path_with_type": "Xã Vân Canh, Tỉnh Gia Lai",
+      "code": "21994",
+      "parent_code": "52"
+    },
+    {
+      "name": "Canh Liên",
+      "type": "xa",
+      "slug": "canh-lien",
+      "name_with_type": "Xã Canh Liên",
+      "path": "Canh Liên, Gia Lai",
+      "path_with_type": "Xã Canh Liên, Tỉnh Gia Lai",
+      "code": "21997",
+      "parent_code": "52"
+    },
+    {
+      "name": "Canh Vinh",
+      "type": "xa",
+      "slug": "canh-vinh",
+      "name_with_type": "Xã Canh Vinh",
+      "path": "Canh Vinh, Gia Lai",
+      "path_with_type": "Xã Canh Vinh, Tỉnh Gia Lai",
+      "code": "22006",
+      "parent_code": "52"
+    },
+    {
+      "name": "Diên Hồng",
+      "type": "phuong",
+      "slug": "dien-hong",
+      "name_with_type": "Phường Diên Hồng",
+      "path": "Diên Hồng, Gia Lai",
+      "path_with_type": "Phường Diên Hồng, Tỉnh Gia Lai",
+      "code": "23563",
+      "parent_code": "52"
+    },
+    {
+      "name": "Pleiku",
+      "type": "phuong",
+      "slug": "pleiku",
+      "name_with_type": "Phường Pleiku",
+      "path": "Pleiku, Gia Lai",
+      "path_with_type": "Phường Pleiku, Tỉnh Gia Lai",
+      "code": "23575",
+      "parent_code": "52"
+    },
+    {
+      "name": "Thống Nhất",
+      "type": "phuong",
+      "slug": "thong-nhat",
+      "name_with_type": "Phường Thống Nhất",
+      "path": "Thống Nhất, Gia Lai",
+      "path_with_type": "Phường Thống Nhất, Tỉnh Gia Lai",
+      "code": "23584",
+      "parent_code": "52"
+    },
+    {
+      "name": "Hội Phú",
+      "type": "phuong",
+      "slug": "hoi-phu",
+      "name_with_type": "Phường Hội Phú",
+      "path": "Hội Phú, Gia Lai",
+      "path_with_type": "Phường Hội Phú, Tỉnh Gia Lai",
+      "code": "23586",
+      "parent_code": "52"
+    },
+    {
+      "name": "Biển Hồ",
+      "type": "xa",
+      "slug": "bien-ho",
+      "name_with_type": "Xã Biển Hồ",
+      "path": "Biển Hồ, Gia Lai",
+      "path_with_type": "Xã Biển Hồ, Tỉnh Gia Lai",
+      "code": "23590",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Phú",
+      "type": "phuong",
+      "slug": "an-phu",
+      "name_with_type": "Phường An Phú",
+      "path": "An Phú, Gia Lai",
+      "path_with_type": "Phường An Phú, Tỉnh Gia Lai",
+      "code": "23602",
+      "parent_code": "52"
+    },
+    {
+      "name": "Gào",
+      "type": "xa",
+      "slug": "gao",
+      "name_with_type": "Xã Gào",
+      "path": "Gào, Gia Lai",
+      "path_with_type": "Xã Gào, Tỉnh Gia Lai",
+      "code": "23611",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Bình",
+      "type": "phuong",
+      "slug": "an-binh",
+      "name_with_type": "Phường An Bình",
+      "path": "An Bình, Gia Lai",
+      "path_with_type": "Phường An Bình, Tỉnh Gia Lai",
+      "code": "23614",
+      "parent_code": "52"
+    },
+    {
+      "name": "An Khê",
+      "type": "phuong",
+      "slug": "an-khe",
+      "name_with_type": "Phường An Khê",
+      "path": "An Khê, Gia Lai",
+      "path_with_type": "Phường An Khê, Tỉnh Gia Lai",
+      "code": "23617",
+      "parent_code": "52"
+    },
+    {
+      "name": "Cửu An",
+      "type": "xa",
+      "slug": "cuu-an",
+      "name_with_type": "Xã Cửu An",
+      "path": "Cửu An, Gia Lai",
+      "path_with_type": "Xã Cửu An, Tỉnh Gia Lai",
+      "code": "23629",
+      "parent_code": "52"
+    },
+    {
+      "name": "Kbang",
+      "type": "xa",
+      "slug": "kbang",
+      "name_with_type": "Xã Kbang",
+      "path": "Kbang, Gia Lai",
+      "path_with_type": "Xã Kbang, Tỉnh Gia Lai",
+      "code": "23638",
+      "parent_code": "52"
+    },
+    {
+      "name": "Đak Rong",
+      "type": "xa",
+      "slug": "dak-rong",
+      "name_with_type": "Xã Đak Rong",
+      "path": "Đak Rong, Gia Lai",
+      "path_with_type": "Xã Đak Rong, Tỉnh Gia Lai",
+      "code": "23644",
+      "parent_code": "52"
+    },
+    {
+      "name": "Sơn Lang",
+      "type": "xa",
+      "slug": "son-lang",
+      "name_with_type": "Xã Sơn Lang",
+      "path": "Sơn Lang, Gia Lai",
+      "path_with_type": "Xã Sơn Lang, Tỉnh Gia Lai",
+      "code": "23647",
+      "parent_code": "52"
+    },
+    {
+      "name": "Krong",
+      "type": "xa",
+      "slug": "krong",
+      "name_with_type": "Xã Krong",
+      "path": "Krong, Gia Lai",
+      "path_with_type": "Xã Krong, Tỉnh Gia Lai",
+      "code": "23650",
+      "parent_code": "52"
+    },
+    {
+      "name": "Tơ Tung",
+      "type": "xa",
+      "slug": "to-tung",
+      "name_with_type": "Xã Tơ Tung",
+      "path": "Tơ Tung, Gia Lai",
+      "path_with_type": "Xã Tơ Tung, Tỉnh Gia Lai",
+      "code": "23668",
+      "parent_code": "52"
+    },
+    {
+      "name": "Kông Bơ La",
+      "type": "xa",
+      "slug": "kong-bo-la",
+      "name_with_type": "Xã Kông Bơ La",
+      "path": "Kông Bơ La, Gia Lai",
+      "path_with_type": "Xã Kông Bơ La, Tỉnh Gia Lai",
+      "code": "23674",
+      "parent_code": "52"
+    },
+    {
+      "name": "Đak Đoa",
+      "type": "xa",
+      "slug": "dak-doa",
+      "name_with_type": "Xã Đak Đoa",
+      "path": "Đak Đoa, Gia Lai",
+      "path_with_type": "Xã Đak Đoa, Tỉnh Gia Lai",
+      "code": "23677",
+      "parent_code": "52"
+    },
+    {
+      "name": "Đak Sơmei",
+      "type": "xa",
+      "slug": "dak-somei",
+      "name_with_type": "Xã Đak Sơmei",
+      "path": "Đak Sơmei, Gia Lai",
+      "path_with_type": "Xã Đak Sơmei, Tỉnh Gia Lai",
+      "code": "23683",
+      "parent_code": "52"
+    },
+    {
+      "name": "Kon Gang",
+      "type": "xa",
+      "slug": "kon-gang",
+      "name_with_type": "Xã Kon Gang",
+      "path": "Kon Gang, Gia Lai",
+      "path_with_type": "Xã Kon Gang, Tỉnh Gia Lai",
+      "code": "23701",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Băng",
+      "type": "xa",
+      "slug": "ia-bang",
+      "name_with_type": "Xã Ia Băng",
+      "path": "Ia Băng, Gia Lai",
+      "path_with_type": "Xã Ia Băng, Tỉnh Gia Lai",
+      "code": "23710",
+      "parent_code": "52"
+    },
+    {
+      "name": "KDang",
+      "type": "xa",
+      "slug": "kdang",
+      "name_with_type": "Xã KDang",
+      "path": "KDang, Gia Lai",
+      "path_with_type": "Xã KDang, Tỉnh Gia Lai",
+      "code": "23714",
+      "parent_code": "52"
+    },
+    {
+      "name": "Chư Păh",
+      "type": "xa",
+      "slug": "chu-pah",
+      "name_with_type": "Xã Chư Păh",
+      "path": "Chư Păh, Gia Lai",
+      "path_with_type": "Xã Chư Păh, Tỉnh Gia Lai",
+      "code": "23722",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Khươl",
+      "type": "xa",
+      "slug": "ia-khuol",
+      "name_with_type": "Xã Ia Khươl",
+      "path": "Ia Khươl, Gia Lai",
+      "path_with_type": "Xã Ia Khươl, Tỉnh Gia Lai",
+      "code": "23728",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Ly",
+      "type": "xa",
+      "slug": "ia-ly",
+      "name_with_type": "Xã Ia Ly",
+      "path": "Ia Ly, Gia Lai",
+      "path_with_type": "Xã Ia Ly, Tỉnh Gia Lai",
+      "code": "23734",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Phí",
+      "type": "xa",
+      "slug": "ia-phi",
+      "name_with_type": "Xã Ia Phí",
+      "path": "Ia Phí, Gia Lai",
+      "path_with_type": "Xã Ia Phí, Tỉnh Gia Lai",
+      "code": "23749",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Grai",
+      "type": "xa",
+      "slug": "ia-grai",
+      "name_with_type": "Xã Ia Grai",
+      "path": "Ia Grai, Gia Lai",
+      "path_with_type": "Xã Ia Grai, Tỉnh Gia Lai",
+      "code": "23764",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Hrung",
+      "type": "xa",
+      "slug": "ia-hrung",
+      "name_with_type": "Xã Ia Hrung",
+      "path": "Ia Hrung, Gia Lai",
+      "path_with_type": "Xã Ia Hrung, Tỉnh Gia Lai",
+      "code": "23767",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Krái",
+      "type": "xa",
+      "slug": "ia-krai",
+      "name_with_type": "Xã Ia Krái",
+      "path": "Ia Krái, Gia Lai",
+      "path_with_type": "Xã Ia Krái, Tỉnh Gia Lai",
+      "code": "23776",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia O",
+      "type": "xa",
+      "slug": "ia-o",
+      "name_with_type": "Xã Ia O",
+      "path": "Ia O, Gia Lai",
+      "path_with_type": "Xã Ia O, Tỉnh Gia Lai",
+      "code": "23782",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Chia",
+      "type": "xa",
+      "slug": "ia-chia",
+      "name_with_type": "Xã Ia Chia",
+      "path": "Ia Chia, Gia Lai",
+      "path_with_type": "Xã Ia Chia, Tỉnh Gia Lai",
+      "code": "23788",
+      "parent_code": "52"
+    },
+    {
+      "name": "Mang Yang",
+      "type": "xa",
+      "slug": "mang-yang",
+      "name_with_type": "Xã Mang Yang",
+      "path": "Mang Yang, Gia Lai",
+      "path_with_type": "Xã Mang Yang, Tỉnh Gia Lai",
+      "code": "23794",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ayun",
+      "type": "xa",
+      "slug": "ayun",
+      "name_with_type": "Xã Ayun",
+      "path": "Ayun, Gia Lai",
+      "path_with_type": "Xã Ayun, Tỉnh Gia Lai",
+      "code": "23798",
+      "parent_code": "52"
+    },
+    {
+      "name": "Hra",
+      "type": "xa",
+      "slug": "hra",
+      "name_with_type": "Xã Hra",
+      "path": "Hra, Gia Lai",
+      "path_with_type": "Xã Hra, Tỉnh Gia Lai",
+      "code": "23799",
+      "parent_code": "52"
+    },
+    {
+      "name": "Lơ Pang",
+      "type": "xa",
+      "slug": "lo-pang",
+      "name_with_type": "Xã Lơ Pang",
+      "path": "Lơ Pang, Gia Lai",
+      "path_with_type": "Xã Lơ Pang, Tỉnh Gia Lai",
+      "code": "23812",
+      "parent_code": "52"
+    },
+    {
+      "name": "Kon Chiêng",
+      "type": "xa",
+      "slug": "kon-chieng",
+      "name_with_type": "Xã Kon Chiêng",
+      "path": "Kon Chiêng, Gia Lai",
+      "path_with_type": "Xã Kon Chiêng, Tỉnh Gia Lai",
+      "code": "23818",
+      "parent_code": "52"
+    },
+    {
+      "name": "Kông Chro",
+      "type": "xa",
+      "slug": "kong-chro",
+      "name_with_type": "Xã Kông Chro",
+      "path": "Kông Chro, Gia Lai",
+      "path_with_type": "Xã Kông Chro, Tỉnh Gia Lai",
+      "code": "23824",
+      "parent_code": "52"
+    },
+    {
+      "name": "Chư Krey",
+      "type": "xa",
+      "slug": "chu-krey",
+      "name_with_type": "Xã Chư Krey",
+      "path": "Chư Krey, Gia Lai",
+      "path_with_type": "Xã Chư Krey, Tỉnh Gia Lai",
+      "code": "23830",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ya Ma",
+      "type": "xa",
+      "slug": "ya-ma",
+      "name_with_type": "Xã Ya Ma",
+      "path": "Ya Ma, Gia Lai",
+      "path_with_type": "Xã Ya Ma, Tỉnh Gia Lai",
+      "code": "23833",
+      "parent_code": "52"
+    },
+    {
+      "name": "SRó",
+      "type": "xa",
+      "slug": "sro",
+      "name_with_type": "Xã SRó",
+      "path": "SRó, Gia Lai",
+      "path_with_type": "Xã SRó, Tỉnh Gia Lai",
+      "code": "23839",
+      "parent_code": "52"
+    },
+    {
+      "name": "Đăk Song",
+      "type": "xa",
+      "slug": "dak-song",
+      "name_with_type": "Xã Đăk Song",
+      "path": "Đăk Song, Gia Lai",
+      "path_with_type": "Xã Đăk Song, Tỉnh Gia Lai",
+      "code": "23842",
+      "parent_code": "52"
+    },
+    {
+      "name": "Chơ Long",
+      "type": "xa",
+      "slug": "cho-long",
+      "name_with_type": "Xã Chơ Long",
+      "path": "Chơ Long, Gia Lai",
+      "path_with_type": "Xã Chơ Long, Tỉnh Gia Lai",
+      "code": "23851",
+      "parent_code": "52"
+    },
+    {
+      "name": "Đức Cơ",
+      "type": "xa",
+      "slug": "duc-co",
+      "name_with_type": "Xã Đức Cơ",
+      "path": "Đức Cơ, Gia Lai",
+      "path_with_type": "Xã Đức Cơ, Tỉnh Gia Lai",
+      "code": "23857",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Krêl",
+      "type": "xa",
+      "slug": "ia-krel",
+      "name_with_type": "Xã Ia Krêl",
+      "path": "Ia Krêl, Gia Lai",
+      "path_with_type": "Xã Ia Krêl, Tỉnh Gia Lai",
+      "code": "23866",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Dơk",
+      "type": "xa",
+      "slug": "ia-dok",
+      "name_with_type": "Xã Ia Dơk",
+      "path": "Ia Dơk, Gia Lai",
+      "path_with_type": "Xã Ia Dơk, Tỉnh Gia Lai",
+      "code": "23869",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Dom",
+      "type": "xa",
+      "slug": "ia-dom",
+      "name_with_type": "Xã Ia Dom",
+      "path": "Ia Dom, Gia Lai",
+      "path_with_type": "Xã Ia Dom, Tỉnh Gia Lai",
+      "code": "23872",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Pnôn",
+      "type": "xa",
+      "slug": "ia-pnon",
+      "name_with_type": "Xã Ia Pnôn",
+      "path": "Ia Pnôn, Gia Lai",
+      "path_with_type": "Xã Ia Pnôn, Tỉnh Gia Lai",
+      "code": "23881",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Nan",
+      "type": "xa",
+      "slug": "ia-nan",
+      "name_with_type": "Xã Ia Nan",
+      "path": "Ia Nan, Gia Lai",
+      "path_with_type": "Xã Ia Nan, Tỉnh Gia Lai",
+      "code": "23884",
+      "parent_code": "52"
+    },
+    {
+      "name": "Chư Prông",
+      "type": "xa",
+      "slug": "chu-prong",
+      "name_with_type": "Xã Chư Prông",
+      "path": "Chư Prông, Gia Lai",
+      "path_with_type": "Xã Chư Prông, Tỉnh Gia Lai",
+      "code": "23887",
+      "parent_code": "52"
+    },
+    {
+      "name": "Bàu Cạn",
+      "type": "xa",
+      "slug": "bau-can",
+      "name_with_type": "Xã Bàu Cạn",
+      "path": "Bàu Cạn, Gia Lai",
+      "path_with_type": "Xã Bàu Cạn, Tỉnh Gia Lai",
+      "code": "23896",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Tôr",
+      "type": "xa",
+      "slug": "ia-tor",
+      "name_with_type": "Xã Ia Tôr",
+      "path": "Ia Tôr, Gia Lai",
+      "path_with_type": "Xã Ia Tôr, Tỉnh Gia Lai",
+      "code": "23908",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Boòng",
+      "type": "xa",
+      "slug": "ia-boong",
+      "name_with_type": "Xã Ia Boòng",
+      "path": "Ia Boòng, Gia Lai",
+      "path_with_type": "Xã Ia Boòng, Tỉnh Gia Lai",
+      "code": "23911",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Púch",
+      "type": "xa",
+      "slug": "ia-puch",
+      "name_with_type": "Xã Ia Púch",
+      "path": "Ia Púch, Gia Lai",
+      "path_with_type": "Xã Ia Púch, Tỉnh Gia Lai",
+      "code": "23917",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Pia",
+      "type": "xa",
+      "slug": "ia-pia",
+      "name_with_type": "Xã Ia Pia",
+      "path": "Ia Pia, Gia Lai",
+      "path_with_type": "Xã Ia Pia, Tỉnh Gia Lai",
+      "code": "23926",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Lâu",
+      "type": "xa",
+      "slug": "ia-lau",
+      "name_with_type": "Xã Ia Lâu",
+      "path": "Ia Lâu, Gia Lai",
+      "path_with_type": "Xã Ia Lâu, Tỉnh Gia Lai",
+      "code": "23935",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Mơ",
+      "type": "xa",
+      "slug": "ia-mo",
+      "name_with_type": "Xã Ia Mơ",
+      "path": "Ia Mơ, Gia Lai",
+      "path_with_type": "Xã Ia Mơ, Tỉnh Gia Lai",
+      "code": "23938",
+      "parent_code": "52"
+    },
+    {
+      "name": "Chư Sê",
+      "type": "xa",
+      "slug": "chu-se",
+      "name_with_type": "Xã Chư Sê",
+      "path": "Chư Sê, Gia Lai",
+      "path_with_type": "Xã Chư Sê, Tỉnh Gia Lai",
+      "code": "23941",
+      "parent_code": "52"
+    },
+    {
+      "name": "Chư Pưh",
+      "type": "xa",
+      "slug": "chu-puh",
+      "name_with_type": "Xã Chư Pưh",
+      "path": "Chư Pưh, Gia Lai",
+      "path_with_type": "Xã Chư Pưh, Tỉnh Gia Lai",
+      "code": "23942",
+      "parent_code": "52"
+    },
+    {
+      "name": "Bờ Ngoong",
+      "type": "xa",
+      "slug": "bo-ngoong",
+      "name_with_type": "Xã Bờ Ngoong",
+      "path": "Bờ Ngoong, Gia Lai",
+      "path_with_type": "Xã Bờ Ngoong, Tỉnh Gia Lai",
+      "code": "23947",
+      "parent_code": "52"
+    },
+    {
+      "name": "Al Bá",
+      "type": "xa",
+      "slug": "al-ba",
+      "name_with_type": "Xã Al Bá",
+      "path": "Al Bá, Gia Lai",
+      "path_with_type": "Xã Al Bá, Tỉnh Gia Lai",
+      "code": "23954",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Hrú",
+      "type": "xa",
+      "slug": "ia-hru",
+      "name_with_type": "Xã Ia Hrú",
+      "path": "Ia Hrú, Gia Lai",
+      "path_with_type": "Xã Ia Hrú, Tỉnh Gia Lai",
+      "code": "23971",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Ko",
+      "type": "xa",
+      "slug": "ia-ko",
+      "name_with_type": "Xã Ia Ko",
+      "path": "Ia Ko, Gia Lai",
+      "path_with_type": "Xã Ia Ko, Tỉnh Gia Lai",
+      "code": "23977",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Le",
+      "type": "xa",
+      "slug": "ia-le",
+      "name_with_type": "Xã Ia Le",
+      "path": "Ia Le, Gia Lai",
+      "path_with_type": "Xã Ia Le, Tỉnh Gia Lai",
+      "code": "23986",
+      "parent_code": "52"
+    },
+    {
+      "name": "Đak Pơ",
+      "type": "xa",
+      "slug": "dak-po",
+      "name_with_type": "Xã Đak Pơ",
+      "path": "Đak Pơ, Gia Lai",
+      "path_with_type": "Xã Đak Pơ, Tỉnh Gia Lai",
+      "code": "23995",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ya Hội",
+      "type": "xa",
+      "slug": "ya-hoi",
+      "name_with_type": "Xã Ya Hội",
+      "path": "Ya Hội, Gia Lai",
+      "path_with_type": "Xã Ya Hội, Tỉnh Gia Lai",
+      "code": "24007",
+      "parent_code": "52"
+    },
+    {
+      "name": "Pờ Tó",
+      "type": "xa",
+      "slug": "po-to",
+      "name_with_type": "Xã Pờ Tó",
+      "path": "Pờ Tó, Gia Lai",
+      "path_with_type": "Xã Pờ Tó, Tỉnh Gia Lai",
+      "code": "24013",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Pa",
+      "type": "xa",
+      "slug": "ia-pa",
+      "name_with_type": "Xã Ia Pa",
+      "path": "Ia Pa, Gia Lai",
+      "path_with_type": "Xã Ia Pa, Tỉnh Gia Lai",
+      "code": "24022",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Tul",
+      "type": "xa",
+      "slug": "ia-tul",
+      "name_with_type": "Xã Ia Tul",
+      "path": "Ia Tul, Gia Lai",
+      "path_with_type": "Xã Ia Tul, Tỉnh Gia Lai",
+      "code": "24028",
+      "parent_code": "52"
+    },
+    {
+      "name": "Phú Thiện",
+      "type": "xa",
+      "slug": "phu-thien",
+      "name_with_type": "Xã Phú Thiện",
+      "path": "Phú Thiện, Gia Lai",
+      "path_with_type": "Xã Phú Thiện, Tỉnh Gia Lai",
+      "code": "24043",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ayun Pa",
+      "type": "phuong",
+      "slug": "ayun-pa",
+      "name_with_type": "Phường Ayun Pa",
+      "path": "Ayun Pa, Gia Lai",
+      "path_with_type": "Phường Ayun Pa, Tỉnh Gia Lai",
+      "code": "24044",
+      "parent_code": "52"
+    },
+    {
+      "name": "Chư A Thai",
+      "type": "xa",
+      "slug": "chu-a-thai",
+      "name_with_type": "Xã Chư A Thai",
+      "path": "Chư A Thai, Gia Lai",
+      "path_with_type": "Xã Chư A Thai, Tỉnh Gia Lai",
+      "code": "24049",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Hiao",
+      "type": "xa",
+      "slug": "ia-hiao",
+      "name_with_type": "Xã Ia Hiao",
+      "path": "Ia Hiao, Gia Lai",
+      "path_with_type": "Xã Ia Hiao, Tỉnh Gia Lai",
+      "code": "24061",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Rbol",
+      "type": "xa",
+      "slug": "ia-rbol",
+      "name_with_type": "Xã Ia Rbol",
+      "path": "Ia Rbol, Gia Lai",
+      "path_with_type": "Xã Ia Rbol, Tỉnh Gia Lai",
+      "code": "24065",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Sao",
+      "type": "xa",
+      "slug": "ia-sao",
+      "name_with_type": "Xã Ia Sao",
+      "path": "Ia Sao, Gia Lai",
+      "path_with_type": "Xã Ia Sao, Tỉnh Gia Lai",
+      "code": "24073",
+      "parent_code": "52"
+    },
+    {
+      "name": "Phú Túc",
+      "type": "xa",
+      "slug": "phu-tuc",
+      "name_with_type": "Xã Phú Túc",
+      "path": "Phú Túc, Gia Lai",
+      "path_with_type": "Xã Phú Túc, Tỉnh Gia Lai",
+      "code": "24076",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Dreh",
+      "type": "xa",
+      "slug": "ia-dreh",
+      "name_with_type": "Xã Ia Dreh",
+      "path": "Ia Dreh, Gia Lai",
+      "path_with_type": "Xã Ia Dreh, Tỉnh Gia Lai",
+      "code": "24100",
+      "parent_code": "52"
+    },
+    {
+      "name": "Uar",
+      "type": "xa",
+      "slug": "uar",
+      "name_with_type": "Xã Uar",
+      "path": "Uar, Gia Lai",
+      "path_with_type": "Xã Uar, Tỉnh Gia Lai",
+      "code": "24109",
+      "parent_code": "52"
+    },
+    {
+      "name": "Ia Rsai",
+      "type": "xa",
+      "slug": "ia-rsai",
+      "name_with_type": "Xã Ia Rsai",
+      "path": "Ia Rsai, Gia Lai",
+      "path_with_type": "Xã Ia Rsai, Tỉnh Gia Lai",
+      "code": "24112",
+      "parent_code": "52"
+    }
+  ],
+  "province": {
+    "name": "Gia Lai",
+    "slug": "gia-lai",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Gia Lai",
+    "code": "52"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #52"
+}

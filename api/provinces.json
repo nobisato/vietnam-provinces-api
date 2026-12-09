@@ -1,0 +1,244 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Hà Nội",
+      "slug": "ha-noi",
+      "type": "thanh-pho",
+      "name_with_type": "Thành phố Hà Nội",
+      "code": "01"
+    },
+    {
+      "name": "Cao Bằng",
+      "slug": "cao-bang",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Cao Bằng",
+      "code": "04"
+    },
+    {
+      "name": "Tuyên Quang",
+      "slug": "tuyen-quang",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Tuyên Quang",
+      "code": "08"
+    },
+    {
+      "name": "Điện Biên",
+      "slug": "dien-bien",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Điện Biên",
+      "code": "11"
+    },
+    {
+      "name": "Lai Châu",
+      "slug": "lai-chau",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Lai Châu",
+      "code": "12"
+    },
+    {
+      "name": "Sơn La",
+      "slug": "son-la",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Sơn La",
+      "code": "14"
+    },
+    {
+      "name": "Lào Cai",
+      "slug": "lao-cai",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Lào Cai",
+      "code": "15"
+    },
+    {
+      "name": "Thái Nguyên",
+      "slug": "thai-nguyen",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Thái Nguyên",
+      "code": "19"
+    },
+    {
+      "name": "Lạng Sơn",
+      "slug": "lang-son",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Lạng Sơn",
+      "code": "20"
+    },
+    {
+      "name": "Quảng Ninh",
+      "slug": "quang-ninh",
+      "type": "thanh-pho",
+      "name_with_type": "Thành phố Quảng Ninh",
+      "code": "22"
+    },
+    {
+      "name": "Bắc Ninh",
+      "slug": "bac-ninh",
+      "type": "thanh-pho",
+      "name_with_type": "Thành phố Bắc Ninh",
+      "code": "24"
+    },
+    {
+      "name": "Phú Thọ",
+      "slug": "phu-tho",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Phú Thọ",
+      "code": "25"
+    },
+    {
+      "name": "Hải Phòng",
+      "slug": "hai-phong",
+      "type": "thanh-pho",
+      "name_with_type": "Thành phố Hải Phòng",
+      "code": "31"
+    },
+    {
+      "name": "Hưng Yên",
+      "slug": "hung-yen",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Hưng Yên",
+      "code": "33"
+    },
+    {
+      "name": "Ninh Bình",
+      "slug": "ninh-binh",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Ninh Bình",
+      "code": "37"
+    },
+    {
+      "name": "Thanh Hóa",
+      "slug": "thanh-hoa",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Thanh Hóa",
+      "code": "38"
+    },
+    {
+      "name": "Nghệ An",
+      "slug": "nghe-an",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Nghệ An",
+      "code": "40"
+    },
+    {
+      "name": "Hà Tĩnh",
+      "slug": "ha-tinh",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Hà Tĩnh",
+      "code": "42"
+    },
+    {
+      "name": "Quảng Trị",
+      "slug": "quang-tri",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Quảng Trị",
+      "code": "44"
+    },
+    {
+      "name": "Huế",
+      "slug": "hue",
+      "type": "thanh-pho",
+      "name_with_type": "Thành phố Huế",
+      "code": "46"
+    },
+    {
+      "name": "Đà Nẵng",
+      "slug": "da-nang",
+      "type": "thanh-pho",
+      "name_with_type": "Thành phố Đà Nẵng",
+      "code": "48"
+    },
+    {
+      "name": "Quảng Ngãi",
+      "slug": "quang-ngai",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Quảng Ngãi",
+      "code": "51"
+    },
+    {
+      "name": "Gia Lai",
+      "slug": "gia-lai",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Gia Lai",
+      "code": "52"
+    },
+    {
+      "name": "Khánh Hòa",
+      "slug": "khanh-hoa",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Khánh Hòa",
+      "code": "56"
+    },
+    {
+      "name": "Đắk Lắk",
+      "slug": "dak-lak",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Đắk Lắk",
+      "code": "66"
+    },
+    {
+      "name": "Lâm Đồng",
+      "slug": "lam-dong",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Lâm Đồng",
+      "code": "68"
+    },
+    {
+      "name": "Đồng Nai",
+      "slug": "dong-nai",
+      "type": "thanh-pho",
+      "name_with_type": "Thành phố Đồng Nai",
+      "code": "75"
+    },
+    {
+      "name": "Hồ Chí Minh",
+      "slug": "ho-chi-minh",
+      "type": "thanh-pho",
+      "name_with_type": "Thành phố Hồ Chí Minh",
+      "code": "79"
+    },
+    {
+      "name": "Tây Ninh",
+      "slug": "tay-ninh",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Tây Ninh",
+      "code": "80"
+    },
+    {
+      "name": "Đồng Tháp",
+      "slug": "dong-thap",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Đồng Tháp",
+      "code": "82"
+    },
+    {
+      "name": "Vĩnh Long",
+      "slug": "vinh-long",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Vĩnh Long",
+      "code": "86"
+    },
+    {
+      "name": "An Giang",
+      "slug": "an-giang",
+      "type": "tinh",
+      "name_with_type": "Tỉnh An Giang",
+      "code": "91"
+    },
+    {
+      "name": "Cần Thơ",
+      "slug": "can-tho",
+      "type": "thanh-pho",
+      "name_with_type": "Thành phố Cần Thơ",
+      "code": "92"
+    },
+    {
+      "name": "Cà Mau",
+      "slug": "ca-mau",
+      "type": "tinh",
+      "name_with_type": "Tỉnh Cà Mau",
+      "code": "96"
+    }
+  ],
+  "message": "Lấy danh sách Tỉnh, Thành Phố thành công"
+}

@@ -1,0 +1,1253 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Mũi Né",
+      "type": "phuong",
+      "slug": "mui-ne",
+      "name_with_type": "Phường Mũi Né",
+      "path": "Mũi Né, Lâm Đồng",
+      "path_with_type": "Phường Mũi Né, Tỉnh Lâm Đồng",
+      "code": "22918",
+      "parent_code": "68"
+    },
+    {
+      "name": "Phú Thuỷ",
+      "type": "phuong",
+      "slug": "phu-thuy",
+      "name_with_type": "Phường Phú Thuỷ",
+      "path": "Phú Thuỷ, Lâm Đồng",
+      "path_with_type": "Phường Phú Thuỷ, Tỉnh Lâm Đồng",
+      "code": "22924",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hàm Thắng",
+      "type": "phuong",
+      "slug": "ham-thang",
+      "name_with_type": "Phường Hàm Thắng",
+      "path": "Hàm Thắng, Lâm Đồng",
+      "path_with_type": "Phường Hàm Thắng, Tỉnh Lâm Đồng",
+      "code": "22933",
+      "parent_code": "68"
+    },
+    {
+      "name": "Phan Thiết",
+      "type": "phuong",
+      "slug": "phan-thiet",
+      "name_with_type": "Phường Phan Thiết",
+      "path": "Phan Thiết, Lâm Đồng",
+      "path_with_type": "Phường Phan Thiết, Tỉnh Lâm Đồng",
+      "code": "22945",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tiến Thành",
+      "type": "phuong",
+      "slug": "tien-thanh",
+      "name_with_type": "Phường Tiến Thành",
+      "path": "Tiến Thành, Lâm Đồng",
+      "path_with_type": "Phường Tiến Thành, Tỉnh Lâm Đồng",
+      "code": "22954",
+      "parent_code": "68"
+    },
+    {
+      "name": "Bình Thuận",
+      "type": "phuong",
+      "slug": "binh-thuan",
+      "name_with_type": "Phường Bình Thuận",
+      "path": "Bình Thuận, Lâm Đồng",
+      "path_with_type": "Phường Bình Thuận, Tỉnh Lâm Đồng",
+      "code": "22960",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tuyên Quang",
+      "type": "xa",
+      "slug": "tuyen-quang",
+      "name_with_type": "Xã Tuyên Quang",
+      "path": "Tuyên Quang, Lâm Đồng",
+      "path_with_type": "Xã Tuyên Quang, Tỉnh Lâm Đồng",
+      "code": "22963",
+      "parent_code": "68"
+    },
+    {
+      "name": "Liên Hương",
+      "type": "xa",
+      "slug": "lien-huong",
+      "name_with_type": "Xã Liên Hương",
+      "path": "Liên Hương, Lâm Đồng",
+      "path_with_type": "Xã Liên Hương, Tỉnh Lâm Đồng",
+      "code": "22969",
+      "parent_code": "68"
+    },
+    {
+      "name": "Phan Rí Cửa",
+      "type": "xa",
+      "slug": "phan-ri-cua",
+      "name_with_type": "Xã Phan Rí Cửa",
+      "path": "Phan Rí Cửa, Lâm Đồng",
+      "path_with_type": "Xã Phan Rí Cửa, Tỉnh Lâm Đồng",
+      "code": "22972",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tuy Phong",
+      "type": "xa",
+      "slug": "tuy-phong",
+      "name_with_type": "Xã Tuy Phong",
+      "path": "Tuy Phong, Lâm Đồng",
+      "path_with_type": "Xã Tuy Phong, Tỉnh Lâm Đồng",
+      "code": "22978",
+      "parent_code": "68"
+    },
+    {
+      "name": "Vĩnh Hảo",
+      "type": "xa",
+      "slug": "vinh-hao",
+      "name_with_type": "Xã Vĩnh Hảo",
+      "path": "Vĩnh Hảo, Lâm Đồng",
+      "path_with_type": "Xã Vĩnh Hảo, Tỉnh Lâm Đồng",
+      "code": "22981",
+      "parent_code": "68"
+    },
+    {
+      "name": "Bắc Bình",
+      "type": "xa",
+      "slug": "bac-binh",
+      "name_with_type": "Xã Bắc Bình",
+      "path": "Bắc Bình, Lâm Đồng",
+      "path_with_type": "Xã Bắc Bình, Tỉnh Lâm Đồng",
+      "code": "23005",
+      "parent_code": "68"
+    },
+    {
+      "name": "Phan Sơn",
+      "type": "xa",
+      "slug": "phan-son",
+      "name_with_type": "Xã Phan Sơn",
+      "path": "Phan Sơn, Lâm Đồng",
+      "path_with_type": "Xã Phan Sơn, Tỉnh Lâm Đồng",
+      "code": "23008",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hải Ninh",
+      "type": "xa",
+      "slug": "hai-ninh",
+      "name_with_type": "Xã Hải Ninh",
+      "path": "Hải Ninh, Lâm Đồng",
+      "path_with_type": "Xã Hải Ninh, Tỉnh Lâm Đồng",
+      "code": "23020",
+      "parent_code": "68"
+    },
+    {
+      "name": "Sông Lũy",
+      "type": "xa",
+      "slug": "song-luy",
+      "name_with_type": "Xã Sông Lũy",
+      "path": "Sông Lũy, Lâm Đồng",
+      "path_with_type": "Xã Sông Lũy, Tỉnh Lâm Đồng",
+      "code": "23023",
+      "parent_code": "68"
+    },
+    {
+      "name": "Lương Sơn",
+      "type": "xa",
+      "slug": "luong-son",
+      "name_with_type": "Xã Lương Sơn",
+      "path": "Lương Sơn, Lâm Đồng",
+      "path_with_type": "Xã Lương Sơn, Tỉnh Lâm Đồng",
+      "code": "23032",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hồng Thái",
+      "type": "xa",
+      "slug": "hong-thai",
+      "name_with_type": "Xã Hồng Thái",
+      "path": "Hồng Thái, Lâm Đồng",
+      "path_with_type": "Xã Hồng Thái, Tỉnh Lâm Đồng",
+      "code": "23041",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hòa Thắng",
+      "type": "xa",
+      "slug": "hoa-thang",
+      "name_with_type": "Xã Hòa Thắng",
+      "path": "Hòa Thắng, Lâm Đồng",
+      "path_with_type": "Xã Hòa Thắng, Tỉnh Lâm Đồng",
+      "code": "23053",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hàm Thuận",
+      "type": "xa",
+      "slug": "ham-thuan",
+      "name_with_type": "Xã Hàm Thuận",
+      "path": "Hàm Thuận, Lâm Đồng",
+      "path_with_type": "Xã Hàm Thuận, Tỉnh Lâm Đồng",
+      "code": "23059",
+      "parent_code": "68"
+    },
+    {
+      "name": "La Dạ",
+      "type": "xa",
+      "slug": "la-da",
+      "name_with_type": "Xã La Dạ",
+      "path": "La Dạ, Lâm Đồng",
+      "path_with_type": "Xã La Dạ, Tỉnh Lâm Đồng",
+      "code": "23065",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đông Giang",
+      "type": "xa",
+      "slug": "dong-giang",
+      "name_with_type": "Xã Đông Giang",
+      "path": "Đông Giang, Lâm Đồng",
+      "path_with_type": "Xã Đông Giang, Tỉnh Lâm Đồng",
+      "code": "23074",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hồng Sơn",
+      "type": "xa",
+      "slug": "hong-son",
+      "name_with_type": "Xã Hồng Sơn",
+      "path": "Hồng Sơn, Lâm Đồng",
+      "path_with_type": "Xã Hồng Sơn, Tỉnh Lâm Đồng",
+      "code": "23086",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hàm Thuận Bắc",
+      "type": "xa",
+      "slug": "ham-thuan-bac",
+      "name_with_type": "Xã Hàm Thuận Bắc",
+      "path": "Hàm Thuận Bắc, Lâm Đồng",
+      "path_with_type": "Xã Hàm Thuận Bắc, Tỉnh Lâm Đồng",
+      "code": "23089",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hàm Liêm",
+      "type": "xa",
+      "slug": "ham-liem",
+      "name_with_type": "Xã Hàm Liêm",
+      "path": "Hàm Liêm, Lâm Đồng",
+      "path_with_type": "Xã Hàm Liêm, Tỉnh Lâm Đồng",
+      "code": "23095",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hàm Thuận Nam",
+      "type": "xa",
+      "slug": "ham-thuan-nam",
+      "name_with_type": "Xã Hàm Thuận Nam",
+      "path": "Hàm Thuận Nam, Lâm Đồng",
+      "path_with_type": "Xã Hàm Thuận Nam, Tỉnh Lâm Đồng",
+      "code": "23110",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hàm Thạnh",
+      "type": "xa",
+      "slug": "ham-thanh",
+      "name_with_type": "Xã Hàm Thạnh",
+      "path": "Hàm Thạnh, Lâm Đồng",
+      "path_with_type": "Xã Hàm Thạnh, Tỉnh Lâm Đồng",
+      "code": "23122",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hàm Kiệm",
+      "type": "xa",
+      "slug": "ham-kiem",
+      "name_with_type": "Xã Hàm Kiệm",
+      "path": "Hàm Kiệm, Lâm Đồng",
+      "path_with_type": "Xã Hàm Kiệm, Tỉnh Lâm Đồng",
+      "code": "23128",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tân Lập",
+      "type": "xa",
+      "slug": "tan-lap",
+      "name_with_type": "Xã Tân Lập",
+      "path": "Tân Lập, Lâm Đồng",
+      "path_with_type": "Xã Tân Lập, Tỉnh Lâm Đồng",
+      "code": "23134",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tân Thành",
+      "type": "xa",
+      "slug": "tan-thanh",
+      "name_with_type": "Xã Tân Thành",
+      "path": "Tân Thành, Lâm Đồng",
+      "path_with_type": "Xã Tân Thành, Tỉnh Lâm Đồng",
+      "code": "23143",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tánh Linh",
+      "type": "xa",
+      "slug": "tanh-linh",
+      "name_with_type": "Xã Tánh Linh",
+      "path": "Tánh Linh, Lâm Đồng",
+      "path_with_type": "Xã Tánh Linh, Tỉnh Lâm Đồng",
+      "code": "23149",
+      "parent_code": "68"
+    },
+    {
+      "name": "Bắc Ruộng",
+      "type": "xa",
+      "slug": "bac-ruong",
+      "name_with_type": "Xã Bắc Ruộng",
+      "path": "Bắc Ruộng, Lâm Đồng",
+      "path_with_type": "Xã Bắc Ruộng, Tỉnh Lâm Đồng",
+      "code": "23152",
+      "parent_code": "68"
+    },
+    {
+      "name": "Nghị Đức",
+      "type": "xa",
+      "slug": "nghi-duc",
+      "name_with_type": "Xã Nghị Đức",
+      "path": "Nghị Đức, Lâm Đồng",
+      "path_with_type": "Xã Nghị Đức, Tỉnh Lâm Đồng",
+      "code": "23158",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đồng Kho",
+      "type": "xa",
+      "slug": "dong-kho",
+      "name_with_type": "Xã Đồng Kho",
+      "path": "Đồng Kho, Lâm Đồng",
+      "path_with_type": "Xã Đồng Kho, Tỉnh Lâm Đồng",
+      "code": "23173",
+      "parent_code": "68"
+    },
+    {
+      "name": "Suối Kiết",
+      "type": "xa",
+      "slug": "suoi-kiet",
+      "name_with_type": "Xã Suối Kiết",
+      "path": "Suối Kiết, Lâm Đồng",
+      "path_with_type": "Xã Suối Kiết, Tỉnh Lâm Đồng",
+      "code": "23188",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đức Linh",
+      "type": "xa",
+      "slug": "duc-linh",
+      "name_with_type": "Xã Đức Linh",
+      "path": "Đức Linh, Lâm Đồng",
+      "path_with_type": "Xã Đức Linh, Tỉnh Lâm Đồng",
+      "code": "23191",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hoài Đức",
+      "type": "xa",
+      "slug": "hoai-duc",
+      "name_with_type": "Xã Hoài Đức",
+      "path": "Hoài Đức, Lâm Đồng",
+      "path_with_type": "Xã Hoài Đức, Tỉnh Lâm Đồng",
+      "code": "23194",
+      "parent_code": "68"
+    },
+    {
+      "name": "Nam Thành",
+      "type": "xa",
+      "slug": "nam-thanh",
+      "name_with_type": "Xã Nam Thành",
+      "path": "Nam Thành, Lâm Đồng",
+      "path_with_type": "Xã Nam Thành, Tỉnh Lâm Đồng",
+      "code": "23200",
+      "parent_code": "68"
+    },
+    {
+      "name": "Trà Tân",
+      "type": "xa",
+      "slug": "tra-tan",
+      "name_with_type": "Xã Trà Tân",
+      "path": "Trà Tân, Lâm Đồng",
+      "path_with_type": "Xã Trà Tân, Tỉnh Lâm Đồng",
+      "code": "23227",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tân Minh",
+      "type": "xa",
+      "slug": "tan-minh",
+      "name_with_type": "Xã Tân Minh",
+      "path": "Tân Minh, Lâm Đồng",
+      "path_with_type": "Xã Tân Minh, Tỉnh Lâm Đồng",
+      "code": "23230",
+      "parent_code": "68"
+    },
+    {
+      "name": "Phước Hội",
+      "type": "phuong",
+      "slug": "phuoc-hoi",
+      "name_with_type": "Phường Phước Hội",
+      "path": "Phước Hội, Lâm Đồng",
+      "path_with_type": "Phường Phước Hội, Tỉnh Lâm Đồng",
+      "code": "23231",
+      "parent_code": "68"
+    },
+    {
+      "name": "La Gi",
+      "type": "phuong",
+      "slug": "la-gi",
+      "name_with_type": "Phường La Gi",
+      "path": "La Gi, Lâm Đồng",
+      "path_with_type": "Phường La Gi, Tỉnh Lâm Đồng",
+      "code": "23235",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hàm Tân",
+      "type": "xa",
+      "slug": "ham-tan",
+      "name_with_type": "Xã Hàm Tân",
+      "path": "Hàm Tân, Lâm Đồng",
+      "path_with_type": "Xã Hàm Tân, Tỉnh Lâm Đồng",
+      "code": "23236",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tân Hải",
+      "type": "xa",
+      "slug": "tan-hai",
+      "name_with_type": "Xã Tân Hải",
+      "path": "Tân Hải, Lâm Đồng",
+      "path_with_type": "Xã Tân Hải, Tỉnh Lâm Đồng",
+      "code": "23246",
+      "parent_code": "68"
+    },
+    {
+      "name": "Sơn Mỹ",
+      "type": "xa",
+      "slug": "son-my",
+      "name_with_type": "Xã Sơn Mỹ",
+      "path": "Sơn Mỹ, Lâm Đồng",
+      "path_with_type": "Xã Sơn Mỹ, Tỉnh Lâm Đồng",
+      "code": "23266",
+      "parent_code": "68"
+    },
+    {
+      "name": "Phú Quý",
+      "type": "dac-khu",
+      "slug": "phu-quy",
+      "name_with_type": "Đặc khu Phú Quý",
+      "path": "Phú Quý, Lâm Đồng",
+      "path_with_type": "Đặc khu Phú Quý, Tỉnh Lâm Đồng",
+      "code": "23272",
+      "parent_code": "68"
+    },
+    {
+      "name": "Bắc Gia Nghĩa",
+      "type": "phuong",
+      "slug": "bac-gia-nghia",
+      "name_with_type": "Phường Bắc Gia Nghĩa",
+      "path": "Bắc Gia Nghĩa, Lâm Đồng",
+      "path_with_type": "Phường Bắc Gia Nghĩa, Tỉnh Lâm Đồng",
+      "code": "24611",
+      "parent_code": "68"
+    },
+    {
+      "name": "Nam Gia Nghĩa",
+      "type": "phuong",
+      "slug": "nam-gia-nghia",
+      "name_with_type": "Phường Nam Gia Nghĩa",
+      "path": "Nam Gia Nghĩa, Lâm Đồng",
+      "path_with_type": "Phường Nam Gia Nghĩa, Tỉnh Lâm Đồng",
+      "code": "24615",
+      "parent_code": "68"
+    },
+    {
+      "name": "Quảng Sơn",
+      "type": "xa",
+      "slug": "quang-son",
+      "name_with_type": "Xã Quảng Sơn",
+      "path": "Quảng Sơn, Lâm Đồng",
+      "path_with_type": "Xã Quảng Sơn, Tỉnh Lâm Đồng",
+      "code": "24616",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đông Gia Nghĩa",
+      "type": "phuong",
+      "slug": "dong-gia-nghia",
+      "name_with_type": "Phường Đông Gia Nghĩa",
+      "path": "Đông Gia Nghĩa, Lâm Đồng",
+      "path_with_type": "Phường Đông Gia Nghĩa, Tỉnh Lâm Đồng",
+      "code": "24617",
+      "parent_code": "68"
+    },
+    {
+      "name": "Quảng Hòa",
+      "type": "xa",
+      "slug": "quang-hoa",
+      "name_with_type": "Xã Quảng Hòa",
+      "path": "Quảng Hòa, Lâm Đồng",
+      "path_with_type": "Xã Quảng Hòa, Tỉnh Lâm Đồng",
+      "code": "24620",
+      "parent_code": "68"
+    },
+    {
+      "name": "Quảng Khê",
+      "type": "xa",
+      "slug": "quang-khe",
+      "name_with_type": "Xã Quảng Khê",
+      "path": "Quảng Khê, Lâm Đồng",
+      "path_with_type": "Xã Quảng Khê, Tỉnh Lâm Đồng",
+      "code": "24631",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tà Đùng",
+      "type": "xa",
+      "slug": "ta-dung",
+      "name_with_type": "Xã Tà Đùng",
+      "path": "Tà Đùng, Lâm Đồng",
+      "path_with_type": "Xã Tà Đùng, Tỉnh Lâm Đồng",
+      "code": "24637",
+      "parent_code": "68"
+    },
+    {
+      "name": "Cư Jút",
+      "type": "xa",
+      "slug": "cu-jut",
+      "name_with_type": "Xã Cư Jút",
+      "path": "Cư Jút, Lâm Đồng",
+      "path_with_type": "Xã Cư Jút, Tỉnh Lâm Đồng",
+      "code": "24640",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đắk Wil",
+      "type": "xa",
+      "slug": "dak-wil",
+      "name_with_type": "Xã Đắk Wil",
+      "path": "Đắk Wil, Lâm Đồng",
+      "path_with_type": "Xã Đắk Wil, Tỉnh Lâm Đồng",
+      "code": "24646",
+      "parent_code": "68"
+    },
+    {
+      "name": "Nam Dong",
+      "type": "xa",
+      "slug": "nam-dong",
+      "name_with_type": "Xã Nam Dong",
+      "path": "Nam Dong, Lâm Đồng",
+      "path_with_type": "Xã Nam Dong, Tỉnh Lâm Đồng",
+      "code": "24649",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đức Lập",
+      "type": "xa",
+      "slug": "duc-lap",
+      "name_with_type": "Xã Đức Lập",
+      "path": "Đức Lập, Lâm Đồng",
+      "path_with_type": "Xã Đức Lập, Tỉnh Lâm Đồng",
+      "code": "24664",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đắk Mil",
+      "type": "xa",
+      "slug": "dak-mil",
+      "name_with_type": "Xã Đắk Mil",
+      "path": "Đắk Mil, Lâm Đồng",
+      "path_with_type": "Xã Đắk Mil, Tỉnh Lâm Đồng",
+      "code": "24670",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đắk Sắk",
+      "type": "xa",
+      "slug": "dak-sak",
+      "name_with_type": "Xã Đắk Sắk",
+      "path": "Đắk Sắk, Lâm Đồng",
+      "path_with_type": "Xã Đắk Sắk, Tỉnh Lâm Đồng",
+      "code": "24678",
+      "parent_code": "68"
+    },
+    {
+      "name": "Thuận An",
+      "type": "xa",
+      "slug": "thuan-an",
+      "name_with_type": "Xã Thuận An",
+      "path": "Thuận An, Lâm Đồng",
+      "path_with_type": "Xã Thuận An, Tỉnh Lâm Đồng",
+      "code": "24682",
+      "parent_code": "68"
+    },
+    {
+      "name": "Krông Nô",
+      "type": "xa",
+      "slug": "krong-no",
+      "name_with_type": "Xã Krông Nô",
+      "path": "Krông Nô, Lâm Đồng",
+      "path_with_type": "Xã Krông Nô, Tỉnh Lâm Đồng",
+      "code": "24688",
+      "parent_code": "68"
+    },
+    {
+      "name": "Nam Đà",
+      "type": "xa",
+      "slug": "nam-da",
+      "name_with_type": "Xã Nam Đà",
+      "path": "Nam Đà, Lâm Đồng",
+      "path_with_type": "Xã Nam Đà, Tỉnh Lâm Đồng",
+      "code": "24697",
+      "parent_code": "68"
+    },
+    {
+      "name": "Nâm Nung",
+      "type": "xa",
+      "slug": "nam-nung",
+      "name_with_type": "Xã Nâm Nung",
+      "path": "Nâm Nung, Lâm Đồng",
+      "path_with_type": "Xã Nâm Nung, Tỉnh Lâm Đồng",
+      "code": "24703",
+      "parent_code": "68"
+    },
+    {
+      "name": "Quảng Phú",
+      "type": "xa",
+      "slug": "quang-phu",
+      "name_with_type": "Xã Quảng Phú",
+      "path": "Quảng Phú, Lâm Đồng",
+      "path_with_type": "Xã Quảng Phú, Tỉnh Lâm Đồng",
+      "code": "24712",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đức An",
+      "type": "xa",
+      "slug": "duc-an",
+      "name_with_type": "Xã Đức An",
+      "path": "Đức An, Lâm Đồng",
+      "path_with_type": "Xã Đức An, Tỉnh Lâm Đồng",
+      "code": "24717",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đắk Song",
+      "type": "xa",
+      "slug": "dak-song",
+      "name_with_type": "Xã Đắk Song",
+      "path": "Đắk Song, Lâm Đồng",
+      "path_with_type": "Xã Đắk Song, Tỉnh Lâm Đồng",
+      "code": "24718",
+      "parent_code": "68"
+    },
+    {
+      "name": "Thuận Hạnh",
+      "type": "xa",
+      "slug": "thuan-hanh",
+      "name_with_type": "Xã Thuận Hạnh",
+      "path": "Thuận Hạnh, Lâm Đồng",
+      "path_with_type": "Xã Thuận Hạnh, Tỉnh Lâm Đồng",
+      "code": "24722",
+      "parent_code": "68"
+    },
+    {
+      "name": "Trường Xuân",
+      "type": "xa",
+      "slug": "truong-xuan",
+      "name_with_type": "Xã Trường Xuân",
+      "path": "Trường Xuân, Lâm Đồng",
+      "path_with_type": "Xã Trường Xuân, Tỉnh Lâm Đồng",
+      "code": "24730",
+      "parent_code": "68"
+    },
+    {
+      "name": "Kiến Đức",
+      "type": "xa",
+      "slug": "kien-duc",
+      "name_with_type": "Xã Kiến Đức",
+      "path": "Kiến Đức, Lâm Đồng",
+      "path_with_type": "Xã Kiến Đức, Tỉnh Lâm Đồng",
+      "code": "24733",
+      "parent_code": "68"
+    },
+    {
+      "name": "Quảng Trực",
+      "type": "xa",
+      "slug": "quang-truc",
+      "name_with_type": "Xã Quảng Trực",
+      "path": "Quảng Trực, Lâm Đồng",
+      "path_with_type": "Xã Quảng Trực, Tỉnh Lâm Đồng",
+      "code": "24736",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tuy Đức",
+      "type": "xa",
+      "slug": "tuy-duc",
+      "name_with_type": "Xã Tuy Đức",
+      "path": "Tuy Đức, Lâm Đồng",
+      "path_with_type": "Xã Tuy Đức, Tỉnh Lâm Đồng",
+      "code": "24739",
+      "parent_code": "68"
+    },
+    {
+      "name": "Quảng Tân",
+      "type": "xa",
+      "slug": "quang-tan",
+      "name_with_type": "Xã Quảng Tân",
+      "path": "Quảng Tân, Lâm Đồng",
+      "path_with_type": "Xã Quảng Tân, Tỉnh Lâm Đồng",
+      "code": "24748",
+      "parent_code": "68"
+    },
+    {
+      "name": "Nhân Cơ",
+      "type": "xa",
+      "slug": "nhan-co",
+      "name_with_type": "Xã Nhân Cơ",
+      "path": "Nhân Cơ, Lâm Đồng",
+      "path_with_type": "Xã Nhân Cơ, Tỉnh Lâm Đồng",
+      "code": "24751",
+      "parent_code": "68"
+    },
+    {
+      "name": "Quảng Tín",
+      "type": "xa",
+      "slug": "quang-tin",
+      "name_with_type": "Xã Quảng Tín",
+      "path": "Quảng Tín, Lâm Đồng",
+      "path_with_type": "Xã Quảng Tín, Tỉnh Lâm Đồng",
+      "code": "24760",
+      "parent_code": "68"
+    },
+    {
+      "name": "Lâm Viên - Đà Lạt",
+      "type": "phuong",
+      "slug": "lam-vien-da-lat",
+      "name_with_type": "Phường Lâm Viên - Đà Lạt",
+      "path": "Lâm Viên - Đà Lạt, Lâm Đồng",
+      "path_with_type": "Phường Lâm Viên - Đà Lạt, Tỉnh Lâm Đồng",
+      "code": "24778",
+      "parent_code": "68"
+    },
+    {
+      "name": "Xuân Hương - Đà Lạt",
+      "type": "phuong",
+      "slug": "xuan-huong-da-lat",
+      "name_with_type": "Phường Xuân Hương - Đà Lạt",
+      "path": "Xuân Hương - Đà Lạt, Lâm Đồng",
+      "path_with_type": "Phường Xuân Hương - Đà Lạt, Tỉnh Lâm Đồng",
+      "code": "24781",
+      "parent_code": "68"
+    },
+    {
+      "name": "Cam Ly - Đà Lạt",
+      "type": "phuong",
+      "slug": "cam-ly-da-lat",
+      "name_with_type": "Phường Cam Ly - Đà Lạt",
+      "path": "Cam Ly - Đà Lạt, Lâm Đồng",
+      "path_with_type": "Phường Cam Ly - Đà Lạt, Tỉnh Lâm Đồng",
+      "code": "24787",
+      "parent_code": "68"
+    },
+    {
+      "name": "Xuân Trường - Đà Lạt",
+      "type": "phuong",
+      "slug": "xuan-truong-da-lat",
+      "name_with_type": "Phường Xuân Trường - Đà Lạt",
+      "path": "Xuân Trường - Đà Lạt, Lâm Đồng",
+      "path_with_type": "Phường Xuân Trường - Đà Lạt, Tỉnh Lâm Đồng",
+      "code": "24805",
+      "parent_code": "68"
+    },
+    {
+      "name": "2 Bảo Lộc",
+      "type": "phuong",
+      "slug": "2-bao-loc",
+      "name_with_type": "Phường 2 Bảo Lộc",
+      "path": "2 Bảo Lộc, Lâm Đồng",
+      "path_with_type": "Phường 2 Bảo Lộc, Tỉnh Lâm Đồng",
+      "code": "24820",
+      "parent_code": "68"
+    },
+    {
+      "name": "1 Bảo Lộc",
+      "type": "phuong",
+      "slug": "1-bao-loc",
+      "name_with_type": "Phường 1 Bảo Lộc",
+      "path": "1 Bảo Lộc, Lâm Đồng",
+      "path_with_type": "Phường 1 Bảo Lộc, Tỉnh Lâm Đồng",
+      "code": "24823",
+      "parent_code": "68"
+    },
+    {
+      "name": "B’Lao",
+      "type": "phuong",
+      "slug": "b-lao",
+      "name_with_type": "Phường B’Lao",
+      "path": "B’Lao, Lâm Đồng",
+      "path_with_type": "Phường B’Lao, Tỉnh Lâm Đồng",
+      "code": "24829",
+      "parent_code": "68"
+    },
+    {
+      "name": "3 Bảo Lộc",
+      "type": "phuong",
+      "slug": "3-bao-loc",
+      "name_with_type": "Phường 3 Bảo Lộc",
+      "path": "3 Bảo Lộc, Lâm Đồng",
+      "path_with_type": "Phường 3 Bảo Lộc, Tỉnh Lâm Đồng",
+      "code": "24841",
+      "parent_code": "68"
+    },
+    {
+      "name": "Lang Biang - Đà Lạt",
+      "type": "phuong",
+      "slug": "lang-biang-da-lat",
+      "name_with_type": "Phường Lang Biang - Đà Lạt",
+      "path": "Lang Biang - Đà Lạt, Lâm Đồng",
+      "path_with_type": "Phường Lang Biang - Đà Lạt, Tỉnh Lâm Đồng",
+      "code": "24846",
+      "parent_code": "68"
+    },
+    {
+      "name": "Lạc Dương",
+      "type": "xa",
+      "slug": "lac-duong",
+      "name_with_type": "Xã Lạc Dương",
+      "path": "Lạc Dương, Lâm Đồng",
+      "path_with_type": "Xã Lạc Dương, Tỉnh Lâm Đồng",
+      "code": "24848",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đam Rông 4",
+      "type": "xa",
+      "slug": "dam-rong-4",
+      "name_with_type": "Xã Đam Rông 4",
+      "path": "Đam Rông 4, Lâm Đồng",
+      "path_with_type": "Xã Đam Rông 4, Tỉnh Lâm Đồng",
+      "code": "24853",
+      "parent_code": "68"
+    },
+    {
+      "name": "Nam Ban Lâm Hà",
+      "type": "xa",
+      "slug": "nam-ban-lam-ha",
+      "name_with_type": "Xã Nam Ban Lâm Hà",
+      "path": "Nam Ban Lâm Hà, Lâm Đồng",
+      "path_with_type": "Xã Nam Ban Lâm Hà, Tỉnh Lâm Đồng",
+      "code": "24868",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đinh Văn Lâm Hà",
+      "type": "xa",
+      "slug": "dinh-van-lam-ha",
+      "name_with_type": "Xã Đinh Văn Lâm Hà",
+      "path": "Đinh Văn Lâm Hà, Lâm Đồng",
+      "path_with_type": "Xã Đinh Văn Lâm Hà, Tỉnh Lâm Đồng",
+      "code": "24871",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đam Rông 3",
+      "type": "xa",
+      "slug": "dam-rong-3",
+      "name_with_type": "Xã Đam Rông 3",
+      "path": "Đam Rông 3, Lâm Đồng",
+      "path_with_type": "Xã Đam Rông 3, Tỉnh Lâm Đồng",
+      "code": "24875",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đam Rông 2",
+      "type": "xa",
+      "slug": "dam-rong-2",
+      "name_with_type": "Xã Đam Rông 2",
+      "path": "Đam Rông 2, Lâm Đồng",
+      "path_with_type": "Xã Đam Rông 2, Tỉnh Lâm Đồng",
+      "code": "24877",
+      "parent_code": "68"
+    },
+    {
+      "name": "Nam Hà Lâm Hà",
+      "type": "xa",
+      "slug": "nam-ha-lam-ha",
+      "name_with_type": "Xã Nam Hà Lâm Hà",
+      "path": "Nam Hà Lâm Hà, Lâm Đồng",
+      "path_with_type": "Xã Nam Hà Lâm Hà, Tỉnh Lâm Đồng",
+      "code": "24883",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đam Rông 1",
+      "type": "xa",
+      "slug": "dam-rong-1",
+      "name_with_type": "Xã Đam Rông 1",
+      "path": "Đam Rông 1, Lâm Đồng",
+      "path_with_type": "Xã Đam Rông 1, Tỉnh Lâm Đồng",
+      "code": "24886",
+      "parent_code": "68"
+    },
+    {
+      "name": "Phú Sơn Lâm Hà",
+      "type": "xa",
+      "slug": "phu-son-lam-ha",
+      "name_with_type": "Xã Phú Sơn Lâm Hà",
+      "path": "Phú Sơn Lâm Hà, Lâm Đồng",
+      "path_with_type": "Xã Phú Sơn Lâm Hà, Tỉnh Lâm Đồng",
+      "code": "24895",
+      "parent_code": "68"
+    },
+    {
+      "name": "Phúc Thọ Lâm Hà",
+      "type": "xa",
+      "slug": "phuc-tho-lam-ha",
+      "name_with_type": "Xã Phúc Thọ Lâm Hà",
+      "path": "Phúc Thọ Lâm Hà, Lâm Đồng",
+      "path_with_type": "Xã Phúc Thọ Lâm Hà, Tỉnh Lâm Đồng",
+      "code": "24907",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tân Hà Lâm Hà",
+      "type": "xa",
+      "slug": "tan-ha-lam-ha",
+      "name_with_type": "Xã Tân Hà Lâm Hà",
+      "path": "Tân Hà Lâm Hà, Lâm Đồng",
+      "path_with_type": "Xã Tân Hà Lâm Hà, Tỉnh Lâm Đồng",
+      "code": "24916",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đơn Dương",
+      "type": "xa",
+      "slug": "don-duong",
+      "name_with_type": "Xã Đơn Dương",
+      "path": "Đơn Dương, Lâm Đồng",
+      "path_with_type": "Xã Đơn Dương, Tỉnh Lâm Đồng",
+      "code": "24931",
+      "parent_code": "68"
+    },
+    {
+      "name": "D’Ran",
+      "type": "xa",
+      "slug": "d-ran",
+      "name_with_type": "Xã D’Ran",
+      "path": "D’Ran, Lâm Đồng",
+      "path_with_type": "Xã D’Ran, Tỉnh Lâm Đồng",
+      "code": "24934",
+      "parent_code": "68"
+    },
+    {
+      "name": "Ka Đô",
+      "type": "xa",
+      "slug": "ka-do",
+      "name_with_type": "Xã Ka Đô",
+      "path": "Ka Đô, Lâm Đồng",
+      "path_with_type": "Xã Ka Đô, Tỉnh Lâm Đồng",
+      "code": "24943",
+      "parent_code": "68"
+    },
+    {
+      "name": "Quảng Lập",
+      "type": "xa",
+      "slug": "quang-lap",
+      "name_with_type": "Xã Quảng Lập",
+      "path": "Quảng Lập, Lâm Đồng",
+      "path_with_type": "Xã Quảng Lập, Tỉnh Lâm Đồng",
+      "code": "24955",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đức Trọng",
+      "type": "xa",
+      "slug": "duc-trong",
+      "name_with_type": "Xã Đức Trọng",
+      "path": "Đức Trọng, Lâm Đồng",
+      "path_with_type": "Xã Đức Trọng, Tỉnh Lâm Đồng",
+      "code": "24958",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hiệp Thạnh",
+      "type": "xa",
+      "slug": "hiep-thanh",
+      "name_with_type": "Xã Hiệp Thạnh",
+      "path": "Hiệp Thạnh, Lâm Đồng",
+      "path_with_type": "Xã Hiệp Thạnh, Tỉnh Lâm Đồng",
+      "code": "24967",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tân Hội",
+      "type": "xa",
+      "slug": "tan-hoi",
+      "name_with_type": "Xã Tân Hội",
+      "path": "Tân Hội, Lâm Đồng",
+      "path_with_type": "Xã Tân Hội, Tỉnh Lâm Đồng",
+      "code": "24976",
+      "parent_code": "68"
+    },
+    {
+      "name": "Ninh Gia",
+      "type": "xa",
+      "slug": "ninh-gia",
+      "name_with_type": "Xã Ninh Gia",
+      "path": "Ninh Gia, Lâm Đồng",
+      "path_with_type": "Xã Ninh Gia, Tỉnh Lâm Đồng",
+      "code": "24985",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tà Năng",
+      "type": "xa",
+      "slug": "ta-nang",
+      "name_with_type": "Xã Tà Năng",
+      "path": "Tà Năng, Lâm Đồng",
+      "path_with_type": "Xã Tà Năng, Tỉnh Lâm Đồng",
+      "code": "24988",
+      "parent_code": "68"
+    },
+    {
+      "name": "Tà Hine",
+      "type": "xa",
+      "slug": "ta-hine",
+      "name_with_type": "Xã Tà Hine",
+      "path": "Tà Hine, Lâm Đồng",
+      "path_with_type": "Xã Tà Hine, Tỉnh Lâm Đồng",
+      "code": "24991",
+      "parent_code": "68"
+    },
+    {
+      "name": "Di Linh",
+      "type": "xa",
+      "slug": "di-linh",
+      "name_with_type": "Xã Di Linh",
+      "path": "Di Linh, Lâm Đồng",
+      "path_with_type": "Xã Di Linh, Tỉnh Lâm Đồng",
+      "code": "25000",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đinh Trang Thượng",
+      "type": "xa",
+      "slug": "dinh-trang-thuong",
+      "name_with_type": "Xã Đinh Trang Thượng",
+      "path": "Đinh Trang Thượng, Lâm Đồng",
+      "path_with_type": "Xã Đinh Trang Thượng, Tỉnh Lâm Đồng",
+      "code": "25007",
+      "parent_code": "68"
+    },
+    {
+      "name": "Gia Hiệp",
+      "type": "xa",
+      "slug": "gia-hiep",
+      "name_with_type": "Xã Gia Hiệp",
+      "path": "Gia Hiệp, Lâm Đồng",
+      "path_with_type": "Xã Gia Hiệp, Tỉnh Lâm Đồng",
+      "code": "25015",
+      "parent_code": "68"
+    },
+    {
+      "name": "Bảo Thuận",
+      "type": "xa",
+      "slug": "bao-thuan",
+      "name_with_type": "Xã Bảo Thuận",
+      "path": "Bảo Thuận, Lâm Đồng",
+      "path_with_type": "Xã Bảo Thuận, Tỉnh Lâm Đồng",
+      "code": "25018",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hòa Ninh",
+      "type": "xa",
+      "slug": "hoa-ninh",
+      "name_with_type": "Xã Hòa Ninh",
+      "path": "Hòa Ninh, Lâm Đồng",
+      "path_with_type": "Xã Hòa Ninh, Tỉnh Lâm Đồng",
+      "code": "25036",
+      "parent_code": "68"
+    },
+    {
+      "name": "Hòa Bắc",
+      "type": "xa",
+      "slug": "hoa-bac",
+      "name_with_type": "Xã Hòa Bắc",
+      "path": "Hòa Bắc, Lâm Đồng",
+      "path_with_type": "Xã Hòa Bắc, Tỉnh Lâm Đồng",
+      "code": "25042",
+      "parent_code": "68"
+    },
+    {
+      "name": "Sơn Điền",
+      "type": "xa",
+      "slug": "son-dien",
+      "name_with_type": "Xã Sơn Điền",
+      "path": "Sơn Điền, Lâm Đồng",
+      "path_with_type": "Xã Sơn Điền, Tỉnh Lâm Đồng",
+      "code": "25051",
+      "parent_code": "68"
+    },
+    {
+      "name": "Bảo Lâm 1",
+      "type": "xa",
+      "slug": "bao-lam-1",
+      "name_with_type": "Xã Bảo Lâm 1",
+      "path": "Bảo Lâm 1, Lâm Đồng",
+      "path_with_type": "Xã Bảo Lâm 1, Tỉnh Lâm Đồng",
+      "code": "25054",
+      "parent_code": "68"
+    },
+    {
+      "name": "Bảo Lâm 5",
+      "type": "xa",
+      "slug": "bao-lam-5",
+      "name_with_type": "Xã Bảo Lâm 5",
+      "path": "Bảo Lâm 5, Lâm Đồng",
+      "path_with_type": "Xã Bảo Lâm 5, Tỉnh Lâm Đồng",
+      "code": "25057",
+      "parent_code": "68"
+    },
+    {
+      "name": "Bảo Lâm 4",
+      "type": "xa",
+      "slug": "bao-lam-4",
+      "name_with_type": "Xã Bảo Lâm 4",
+      "path": "Bảo Lâm 4, Lâm Đồng",
+      "path_with_type": "Xã Bảo Lâm 4, Tỉnh Lâm Đồng",
+      "code": "25063",
+      "parent_code": "68"
+    },
+    {
+      "name": "Bảo Lâm 2",
+      "type": "xa",
+      "slug": "bao-lam-2",
+      "name_with_type": "Xã Bảo Lâm 2",
+      "path": "Bảo Lâm 2, Lâm Đồng",
+      "path_with_type": "Xã Bảo Lâm 2, Tỉnh Lâm Đồng",
+      "code": "25084",
+      "parent_code": "68"
+    },
+    {
+      "name": "Bảo Lâm 3",
+      "type": "xa",
+      "slug": "bao-lam-3",
+      "name_with_type": "Xã Bảo Lâm 3",
+      "path": "Bảo Lâm 3, Lâm Đồng",
+      "path_with_type": "Xã Bảo Lâm 3, Tỉnh Lâm Đồng",
+      "code": "25093",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đạ Huoai",
+      "type": "xa",
+      "slug": "da-huoai",
+      "name_with_type": "Xã Đạ Huoai",
+      "path": "Đạ Huoai, Lâm Đồng",
+      "path_with_type": "Xã Đạ Huoai, Tỉnh Lâm Đồng",
+      "code": "25099",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đạ Huoai 2",
+      "type": "xa",
+      "slug": "da-huoai-2",
+      "name_with_type": "Xã Đạ Huoai 2",
+      "path": "Đạ Huoai 2, Lâm Đồng",
+      "path_with_type": "Xã Đạ Huoai 2, Tỉnh Lâm Đồng",
+      "code": "25105",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đạ Huoai 3",
+      "type": "xa",
+      "slug": "da-huoai-3",
+      "name_with_type": "Xã Đạ Huoai 3",
+      "path": "Đạ Huoai 3, Lâm Đồng",
+      "path_with_type": "Xã Đạ Huoai 3, Tỉnh Lâm Đồng",
+      "code": "25114",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đạ Tẻh",
+      "type": "xa",
+      "slug": "da-teh",
+      "name_with_type": "Xã Đạ Tẻh",
+      "path": "Đạ Tẻh, Lâm Đồng",
+      "path_with_type": "Xã Đạ Tẻh, Tỉnh Lâm Đồng",
+      "code": "25126",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đạ Tẻh 3",
+      "type": "xa",
+      "slug": "da-teh-3",
+      "name_with_type": "Xã Đạ Tẻh 3",
+      "path": "Đạ Tẻh 3, Lâm Đồng",
+      "path_with_type": "Xã Đạ Tẻh 3, Tỉnh Lâm Đồng",
+      "code": "25135",
+      "parent_code": "68"
+    },
+    {
+      "name": "Đạ Tẻh 2",
+      "type": "xa",
+      "slug": "da-teh-2",
+      "name_with_type": "Xã Đạ Tẻh 2",
+      "path": "Đạ Tẻh 2, Lâm Đồng",
+      "path_with_type": "Xã Đạ Tẻh 2, Tỉnh Lâm Đồng",
+      "code": "25138",
+      "parent_code": "68"
+    },
+    {
+      "name": "Cát Tiên",
+      "type": "xa",
+      "slug": "cat-tien",
+      "name_with_type": "Xã Cát Tiên",
+      "path": "Cát Tiên, Lâm Đồng",
+      "path_with_type": "Xã Cát Tiên, Tỉnh Lâm Đồng",
+      "code": "25159",
+      "parent_code": "68"
+    },
+    {
+      "name": "Cát Tiên 3",
+      "type": "xa",
+      "slug": "cat-tien-3",
+      "name_with_type": "Xã Cát Tiên 3",
+      "path": "Cát Tiên 3, Lâm Đồng",
+      "path_with_type": "Xã Cát Tiên 3, Tỉnh Lâm Đồng",
+      "code": "25162",
+      "parent_code": "68"
+    },
+    {
+      "name": "Cát Tiên 2",
+      "type": "xa",
+      "slug": "cat-tien-2",
+      "name_with_type": "Xã Cát Tiên 2",
+      "path": "Cát Tiên 2, Lâm Đồng",
+      "path_with_type": "Xã Cát Tiên 2, Tỉnh Lâm Đồng",
+      "code": "25180",
+      "parent_code": "68"
+    }
+  ],
+  "province": {
+    "name": "Lâm Đồng",
+    "slug": "lam-dong",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Lâm Đồng",
+    "code": "68"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #68"
+}

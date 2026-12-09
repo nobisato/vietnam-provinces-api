@@ -1,0 +1,793 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Đồng Thuận",
+      "type": "phuong",
+      "slug": "dong-thuan",
+      "name_with_type": "Phường Đồng Thuận",
+      "path": "Đồng Thuận, Quảng Trị",
+      "path_with_type": "Phường Đồng Thuận, Tỉnh Quảng Trị",
+      "code": "18859",
+      "parent_code": "44"
+    },
+    {
+      "name": "Đồng Sơn",
+      "type": "phuong",
+      "slug": "dong-son",
+      "name_with_type": "Phường Đồng Sơn",
+      "path": "Đồng Sơn, Quảng Trị",
+      "path_with_type": "Phường Đồng Sơn, Tỉnh Quảng Trị",
+      "code": "18871",
+      "parent_code": "44"
+    },
+    {
+      "name": "Đồng Hới",
+      "type": "phuong",
+      "slug": "dong-hoi",
+      "name_with_type": "Phường Đồng Hới",
+      "path": "Đồng Hới, Quảng Trị",
+      "path_with_type": "Phường Đồng Hới, Tỉnh Quảng Trị",
+      "code": "18880",
+      "parent_code": "44"
+    },
+    {
+      "name": "Minh Hóa",
+      "type": "xa",
+      "slug": "minh-hoa",
+      "name_with_type": "Xã Minh Hóa",
+      "path": "Minh Hóa, Quảng Trị",
+      "path_with_type": "Xã Minh Hóa, Tỉnh Quảng Trị",
+      "code": "18901",
+      "parent_code": "44"
+    },
+    {
+      "name": "Dân Hóa",
+      "type": "xa",
+      "slug": "dan-hoa",
+      "name_with_type": "Xã Dân Hóa",
+      "path": "Dân Hóa, Quảng Trị",
+      "path_with_type": "Xã Dân Hóa, Tỉnh Quảng Trị",
+      "code": "18904",
+      "parent_code": "44"
+    },
+    {
+      "name": "Tân Thành",
+      "type": "xa",
+      "slug": "tan-thanh",
+      "name_with_type": "Xã Tân Thành",
+      "path": "Tân Thành, Quảng Trị",
+      "path_with_type": "Xã Tân Thành, Tỉnh Quảng Trị",
+      "code": "18919",
+      "parent_code": "44"
+    },
+    {
+      "name": "Kim Điền",
+      "type": "xa",
+      "slug": "kim-dien",
+      "name_with_type": "Xã Kim Điền",
+      "path": "Kim Điền, Quảng Trị",
+      "path_with_type": "Xã Kim Điền, Tỉnh Quảng Trị",
+      "code": "18922",
+      "parent_code": "44"
+    },
+    {
+      "name": "Kim Phú",
+      "type": "xa",
+      "slug": "kim-phu",
+      "name_with_type": "Xã Kim Phú",
+      "path": "Kim Phú, Quảng Trị",
+      "path_with_type": "Xã Kim Phú, Tỉnh Quảng Trị",
+      "code": "18943",
+      "parent_code": "44"
+    },
+    {
+      "name": "Đồng Lê",
+      "type": "xa",
+      "slug": "dong-le",
+      "name_with_type": "Xã Đồng Lê",
+      "path": "Đồng Lê, Quảng Trị",
+      "path_with_type": "Xã Đồng Lê, Tỉnh Quảng Trị",
+      "code": "18949",
+      "parent_code": "44"
+    },
+    {
+      "name": "Tuyên Sơn",
+      "type": "xa",
+      "slug": "tuyen-son",
+      "name_with_type": "Xã Tuyên Sơn",
+      "path": "Tuyên Sơn, Quảng Trị",
+      "path_with_type": "Xã Tuyên Sơn, Tỉnh Quảng Trị",
+      "code": "18952",
+      "parent_code": "44"
+    },
+    {
+      "name": "Tuyên Lâm",
+      "type": "xa",
+      "slug": "tuyen-lam",
+      "name_with_type": "Xã Tuyên Lâm",
+      "path": "Tuyên Lâm, Quảng Trị",
+      "path_with_type": "Xã Tuyên Lâm, Tỉnh Quảng Trị",
+      "code": "18958",
+      "parent_code": "44"
+    },
+    {
+      "name": "Tuyên Phú",
+      "type": "xa",
+      "slug": "tuyen-phu",
+      "name_with_type": "Xã Tuyên Phú",
+      "path": "Tuyên Phú, Quảng Trị",
+      "path_with_type": "Xã Tuyên Phú, Tỉnh Quảng Trị",
+      "code": "18985",
+      "parent_code": "44"
+    },
+    {
+      "name": "Tuyên Bình",
+      "type": "xa",
+      "slug": "tuyen-binh",
+      "name_with_type": "Xã Tuyên Bình",
+      "path": "Tuyên Bình, Quảng Trị",
+      "path_with_type": "Xã Tuyên Bình, Tỉnh Quảng Trị",
+      "code": "18991",
+      "parent_code": "44"
+    },
+    {
+      "name": "Tuyên Hóa",
+      "type": "xa",
+      "slug": "tuyen-hoa",
+      "name_with_type": "Xã Tuyên Hóa",
+      "path": "Tuyên Hóa, Quảng Trị",
+      "path_with_type": "Xã Tuyên Hóa, Tỉnh Quảng Trị",
+      "code": "18997",
+      "parent_code": "44"
+    },
+    {
+      "name": "Ba Đồn",
+      "type": "phuong",
+      "slug": "ba-don",
+      "name_with_type": "Phường Ba Đồn",
+      "path": "Ba Đồn, Quảng Trị",
+      "path_with_type": "Phường Ba Đồn, Tỉnh Quảng Trị",
+      "code": "19009",
+      "parent_code": "44"
+    },
+    {
+      "name": "Phú Trạch",
+      "type": "xa",
+      "slug": "phu-trach",
+      "name_with_type": "Xã Phú Trạch",
+      "path": "Phú Trạch, Quảng Trị",
+      "path_with_type": "Xã Phú Trạch, Tỉnh Quảng Trị",
+      "code": "19021",
+      "parent_code": "44"
+    },
+    {
+      "name": "Trung Thuần",
+      "type": "xa",
+      "slug": "trung-thuan",
+      "name_with_type": "Xã Trung Thuần",
+      "path": "Trung Thuần, Quảng Trị",
+      "path_with_type": "Xã Trung Thuần, Tỉnh Quảng Trị",
+      "code": "19030",
+      "parent_code": "44"
+    },
+    {
+      "name": "Hòa Trạch",
+      "type": "xa",
+      "slug": "hoa-trach",
+      "name_with_type": "Xã Hòa Trạch",
+      "path": "Hòa Trạch, Quảng Trị",
+      "path_with_type": "Xã Hòa Trạch, Tỉnh Quảng Trị",
+      "code": "19033",
+      "parent_code": "44"
+    },
+    {
+      "name": "Tân Gianh",
+      "type": "xa",
+      "slug": "tan-gianh",
+      "name_with_type": "Xã Tân Gianh",
+      "path": "Tân Gianh, Quảng Trị",
+      "path_with_type": "Xã Tân Gianh, Tỉnh Quảng Trị",
+      "code": "19051",
+      "parent_code": "44"
+    },
+    {
+      "name": "Quảng Trạch",
+      "type": "xa",
+      "slug": "quang-trach",
+      "name_with_type": "Xã Quảng Trạch",
+      "path": "Quảng Trạch, Quảng Trị",
+      "path_with_type": "Xã Quảng Trạch, Tỉnh Quảng Trị",
+      "code": "19057",
+      "parent_code": "44"
+    },
+    {
+      "name": "Bắc Gianh",
+      "type": "phuong",
+      "slug": "bac-gianh",
+      "name_with_type": "Phường Bắc Gianh",
+      "path": "Bắc Gianh, Quảng Trị",
+      "path_with_type": "Phường Bắc Gianh, Tỉnh Quảng Trị",
+      "code": "19066",
+      "parent_code": "44"
+    },
+    {
+      "name": "Nam Ba Đồn",
+      "type": "xa",
+      "slug": "nam-ba-don",
+      "name_with_type": "Xã Nam Ba Đồn",
+      "path": "Nam Ba Đồn, Quảng Trị",
+      "path_with_type": "Xã Nam Ba Đồn, Tỉnh Quảng Trị",
+      "code": "19075",
+      "parent_code": "44"
+    },
+    {
+      "name": "Nam Gianh",
+      "type": "xa",
+      "slug": "nam-gianh",
+      "name_with_type": "Xã Nam Gianh",
+      "path": "Nam Gianh, Quảng Trị",
+      "path_with_type": "Xã Nam Gianh, Tỉnh Quảng Trị",
+      "code": "19093",
+      "parent_code": "44"
+    },
+    {
+      "name": "Hoàn Lão",
+      "type": "xa",
+      "slug": "hoan-lao",
+      "name_with_type": "Xã Hoàn Lão",
+      "path": "Hoàn Lão, Quảng Trị",
+      "path_with_type": "Xã Hoàn Lão, Tỉnh Quảng Trị",
+      "code": "19111",
+      "parent_code": "44"
+    },
+    {
+      "name": "Bắc Trạch",
+      "type": "xa",
+      "slug": "bac-trach",
+      "name_with_type": "Xã Bắc Trạch",
+      "path": "Bắc Trạch, Quảng Trị",
+      "path_with_type": "Xã Bắc Trạch, Tỉnh Quảng Trị",
+      "code": "19126",
+      "parent_code": "44"
+    },
+    {
+      "name": "Phong Nha",
+      "type": "xa",
+      "slug": "phong-nha",
+      "name_with_type": "Xã Phong Nha",
+      "path": "Phong Nha, Quảng Trị",
+      "path_with_type": "Xã Phong Nha, Tỉnh Quảng Trị",
+      "code": "19138",
+      "parent_code": "44"
+    },
+    {
+      "name": "Bố Trạch",
+      "type": "xa",
+      "slug": "bo-trach",
+      "name_with_type": "Xã Bố Trạch",
+      "path": "Bố Trạch, Quảng Trị",
+      "path_with_type": "Xã Bố Trạch, Tỉnh Quảng Trị",
+      "code": "19141",
+      "parent_code": "44"
+    },
+    {
+      "name": "Thượng Trạch",
+      "type": "xa",
+      "slug": "thuong-trach",
+      "name_with_type": "Xã Thượng Trạch",
+      "path": "Thượng Trạch, Quảng Trị",
+      "path_with_type": "Xã Thượng Trạch, Tỉnh Quảng Trị",
+      "code": "19147",
+      "parent_code": "44"
+    },
+    {
+      "name": "Đông Trạch",
+      "type": "xa",
+      "slug": "dong-trach",
+      "name_with_type": "Xã Đông Trạch",
+      "path": "Đông Trạch, Quảng Trị",
+      "path_with_type": "Xã Đông Trạch, Tỉnh Quảng Trị",
+      "code": "19159",
+      "parent_code": "44"
+    },
+    {
+      "name": "Nam Trạch",
+      "type": "xa",
+      "slug": "nam-trach",
+      "name_with_type": "Xã Nam Trạch",
+      "path": "Nam Trạch, Quảng Trị",
+      "path_with_type": "Xã Nam Trạch, Tỉnh Quảng Trị",
+      "code": "19198",
+      "parent_code": "44"
+    },
+    {
+      "name": "Trường Sơn",
+      "type": "xa",
+      "slug": "truong-son",
+      "name_with_type": "Xã Trường Sơn",
+      "path": "Trường Sơn, Quảng Trị",
+      "path_with_type": "Xã Trường Sơn, Tỉnh Quảng Trị",
+      "code": "19204",
+      "parent_code": "44"
+    },
+    {
+      "name": "Quảng Ninh",
+      "type": "xa",
+      "slug": "quang-ninh",
+      "name_with_type": "Xã Quảng Ninh",
+      "path": "Quảng Ninh, Quảng Trị",
+      "path_with_type": "Xã Quảng Ninh, Tỉnh Quảng Trị",
+      "code": "19207",
+      "parent_code": "44"
+    },
+    {
+      "name": "Ninh Châu",
+      "type": "xa",
+      "slug": "ninh-chau",
+      "name_with_type": "Xã Ninh Châu",
+      "path": "Ninh Châu, Quảng Trị",
+      "path_with_type": "Xã Ninh Châu, Tỉnh Quảng Trị",
+      "code": "19225",
+      "parent_code": "44"
+    },
+    {
+      "name": "Trường Ninh",
+      "type": "xa",
+      "slug": "truong-ninh",
+      "name_with_type": "Xã Trường Ninh",
+      "path": "Trường Ninh, Quảng Trị",
+      "path_with_type": "Xã Trường Ninh, Tỉnh Quảng Trị",
+      "code": "19237",
+      "parent_code": "44"
+    },
+    {
+      "name": "Lệ Ninh",
+      "type": "xa",
+      "slug": "le-ninh",
+      "name_with_type": "Xã Lệ Ninh",
+      "path": "Lệ Ninh, Quảng Trị",
+      "path_with_type": "Xã Lệ Ninh, Tỉnh Quảng Trị",
+      "code": "19246",
+      "parent_code": "44"
+    },
+    {
+      "name": "Lệ Thủy",
+      "type": "xa",
+      "slug": "le-thuy",
+      "name_with_type": "Xã Lệ Thủy",
+      "path": "Lệ Thủy, Quảng Trị",
+      "path_with_type": "Xã Lệ Thủy, Tỉnh Quảng Trị",
+      "code": "19249",
+      "parent_code": "44"
+    },
+    {
+      "name": "Cam Hồng",
+      "type": "xa",
+      "slug": "cam-hong",
+      "name_with_type": "Xã Cam Hồng",
+      "path": "Cam Hồng, Quảng Trị",
+      "path_with_type": "Xã Cam Hồng, Tỉnh Quảng Trị",
+      "code": "19255",
+      "parent_code": "44"
+    },
+    {
+      "name": "Sen Ngư",
+      "type": "xa",
+      "slug": "sen-ngu",
+      "name_with_type": "Xã Sen Ngư",
+      "path": "Sen Ngư, Quảng Trị",
+      "path_with_type": "Xã Sen Ngư, Tỉnh Quảng Trị",
+      "code": "19288",
+      "parent_code": "44"
+    },
+    {
+      "name": "Tân Mỹ",
+      "type": "xa",
+      "slug": "tan-my",
+      "name_with_type": "Xã Tân Mỹ",
+      "path": "Tân Mỹ, Quảng Trị",
+      "path_with_type": "Xã Tân Mỹ, Tỉnh Quảng Trị",
+      "code": "19291",
+      "parent_code": "44"
+    },
+    {
+      "name": "Trường Phú",
+      "type": "xa",
+      "slug": "truong-phu",
+      "name_with_type": "Xã Trường Phú",
+      "path": "Trường Phú, Quảng Trị",
+      "path_with_type": "Xã Trường Phú, Tỉnh Quảng Trị",
+      "code": "19309",
+      "parent_code": "44"
+    },
+    {
+      "name": "Kim Ngân",
+      "type": "xa",
+      "slug": "kim-ngan",
+      "name_with_type": "Xã Kim Ngân",
+      "path": "Kim Ngân, Quảng Trị",
+      "path_with_type": "Xã Kim Ngân, Tỉnh Quảng Trị",
+      "code": "19318",
+      "parent_code": "44"
+    },
+    {
+      "name": "Đông Hà",
+      "type": "phuong",
+      "slug": "dong-ha",
+      "name_with_type": "Phường Đông Hà",
+      "path": "Đông Hà, Quảng Trị",
+      "path_with_type": "Phường Đông Hà, Tỉnh Quảng Trị",
+      "code": "19333",
+      "parent_code": "44"
+    },
+    {
+      "name": "Nam Đông Hà",
+      "type": "phuong",
+      "slug": "nam-dong-ha",
+      "name_with_type": "Phường Nam Đông Hà",
+      "path": "Nam Đông Hà, Quảng Trị",
+      "path_with_type": "Phường Nam Đông Hà, Tỉnh Quảng Trị",
+      "code": "19351",
+      "parent_code": "44"
+    },
+    {
+      "name": "Quảng Trị",
+      "type": "phuong",
+      "slug": "quang-tri",
+      "name_with_type": "Phường Quảng Trị",
+      "path": "Quảng Trị, Quảng Trị",
+      "path_with_type": "Phường Quảng Trị, Tỉnh Quảng Trị",
+      "code": "19360",
+      "parent_code": "44"
+    },
+    {
+      "name": "Vĩnh Linh",
+      "type": "xa",
+      "slug": "vinh-linh",
+      "name_with_type": "Xã Vĩnh Linh",
+      "path": "Vĩnh Linh, Quảng Trị",
+      "path_with_type": "Xã Vĩnh Linh, Tỉnh Quảng Trị",
+      "code": "19363",
+      "parent_code": "44"
+    },
+    {
+      "name": "Bến Quan",
+      "type": "xa",
+      "slug": "ben-quan",
+      "name_with_type": "Xã Bến Quan",
+      "path": "Bến Quan, Quảng Trị",
+      "path_with_type": "Xã Bến Quan, Tỉnh Quảng Trị",
+      "code": "19366",
+      "parent_code": "44"
+    },
+    {
+      "name": "Vĩnh Hoàng",
+      "type": "xa",
+      "slug": "vinh-hoang",
+      "name_with_type": "Xã Vĩnh Hoàng",
+      "path": "Vĩnh Hoàng, Quảng Trị",
+      "path_with_type": "Xã Vĩnh Hoàng, Tỉnh Quảng Trị",
+      "code": "19372",
+      "parent_code": "44"
+    },
+    {
+      "name": "Vĩnh Thủy",
+      "type": "xa",
+      "slug": "vinh-thuy",
+      "name_with_type": "Xã Vĩnh Thủy",
+      "path": "Vĩnh Thủy, Quảng Trị",
+      "path_with_type": "Xã Vĩnh Thủy, Tỉnh Quảng Trị",
+      "code": "19405",
+      "parent_code": "44"
+    },
+    {
+      "name": "Cửa Tùng",
+      "type": "xa",
+      "slug": "cua-tung",
+      "name_with_type": "Xã Cửa Tùng",
+      "path": "Cửa Tùng, Quảng Trị",
+      "path_with_type": "Xã Cửa Tùng, Tỉnh Quảng Trị",
+      "code": "19414",
+      "parent_code": "44"
+    },
+    {
+      "name": "Khe Sanh",
+      "type": "xa",
+      "slug": "khe-sanh",
+      "name_with_type": "Xã Khe Sanh",
+      "path": "Khe Sanh, Quảng Trị",
+      "path_with_type": "Xã Khe Sanh, Tỉnh Quảng Trị",
+      "code": "19429",
+      "parent_code": "44"
+    },
+    {
+      "name": "Lao Bảo",
+      "type": "xa",
+      "slug": "lao-bao",
+      "name_with_type": "Xã Lao Bảo",
+      "path": "Lao Bảo, Quảng Trị",
+      "path_with_type": "Xã Lao Bảo, Tỉnh Quảng Trị",
+      "code": "19432",
+      "parent_code": "44"
+    },
+    {
+      "name": "Hướng Lập",
+      "type": "xa",
+      "slug": "huong-lap",
+      "name_with_type": "Xã Hướng Lập",
+      "path": "Hướng Lập, Quảng Trị",
+      "path_with_type": "Xã Hướng Lập, Tỉnh Quảng Trị",
+      "code": "19435",
+      "parent_code": "44"
+    },
+    {
+      "name": "Hướng Phùng",
+      "type": "xa",
+      "slug": "huong-phung",
+      "name_with_type": "Xã Hướng Phùng",
+      "path": "Hướng Phùng, Quảng Trị",
+      "path_with_type": "Xã Hướng Phùng, Tỉnh Quảng Trị",
+      "code": "19441",
+      "parent_code": "44"
+    },
+    {
+      "name": "Tân Lập",
+      "type": "xa",
+      "slug": "tan-lap",
+      "name_with_type": "Xã Tân Lập",
+      "path": "Tân Lập, Quảng Trị",
+      "path_with_type": "Xã Tân Lập, Tỉnh Quảng Trị",
+      "code": "19462",
+      "parent_code": "44"
+    },
+    {
+      "name": "A Dơi",
+      "type": "xa",
+      "slug": "a-doi",
+      "name_with_type": "Xã A Dơi",
+      "path": "A Dơi, Quảng Trị",
+      "path_with_type": "Xã A Dơi, Tỉnh Quảng Trị",
+      "code": "19483",
+      "parent_code": "44"
+    },
+    {
+      "name": "Lìa",
+      "type": "xa",
+      "slug": "lia",
+      "name_with_type": "Xã Lìa",
+      "path": "Lìa, Quảng Trị",
+      "path_with_type": "Xã Lìa, Tỉnh Quảng Trị",
+      "code": "19489",
+      "parent_code": "44"
+    },
+    {
+      "name": "Gio Linh",
+      "type": "xa",
+      "slug": "gio-linh",
+      "name_with_type": "Xã Gio Linh",
+      "path": "Gio Linh, Quảng Trị",
+      "path_with_type": "Xã Gio Linh, Tỉnh Quảng Trị",
+      "code": "19495",
+      "parent_code": "44"
+    },
+    {
+      "name": "Cửa Việt",
+      "type": "xa",
+      "slug": "cua-viet",
+      "name_with_type": "Xã Cửa Việt",
+      "path": "Cửa Việt, Quảng Trị",
+      "path_with_type": "Xã Cửa Việt, Tỉnh Quảng Trị",
+      "code": "19496",
+      "parent_code": "44"
+    },
+    {
+      "name": "Bến Hải",
+      "type": "xa",
+      "slug": "ben-hai",
+      "name_with_type": "Xã Bến Hải",
+      "path": "Bến Hải, Quảng Trị",
+      "path_with_type": "Xã Bến Hải, Tỉnh Quảng Trị",
+      "code": "19501",
+      "parent_code": "44"
+    },
+    {
+      "name": "Cồn Tiên",
+      "type": "xa",
+      "slug": "con-tien",
+      "name_with_type": "Xã Cồn Tiên",
+      "path": "Cồn Tiên, Quảng Trị",
+      "path_with_type": "Xã Cồn Tiên, Tỉnh Quảng Trị",
+      "code": "19537",
+      "parent_code": "44"
+    },
+    {
+      "name": "Hướng Hiệp",
+      "type": "xa",
+      "slug": "huong-hiep",
+      "name_with_type": "Xã Hướng Hiệp",
+      "path": "Hướng Hiệp, Quảng Trị",
+      "path_with_type": "Xã Hướng Hiệp, Tỉnh Quảng Trị",
+      "code": "19555",
+      "parent_code": "44"
+    },
+    {
+      "name": "Đakrông",
+      "type": "xa",
+      "slug": "dakrong",
+      "name_with_type": "Xã Đakrông",
+      "path": "Đakrông, Quảng Trị",
+      "path_with_type": "Xã Đakrông, Tỉnh Quảng Trị",
+      "code": "19564",
+      "parent_code": "44"
+    },
+    {
+      "name": "Ba Lòng",
+      "type": "xa",
+      "slug": "ba-long",
+      "name_with_type": "Xã Ba Lòng",
+      "path": "Ba Lòng, Quảng Trị",
+      "path_with_type": "Xã Ba Lòng, Tỉnh Quảng Trị",
+      "code": "19567",
+      "parent_code": "44"
+    },
+    {
+      "name": "Tà Rụt",
+      "type": "xa",
+      "slug": "ta-rut",
+      "name_with_type": "Xã Tà Rụt",
+      "path": "Tà Rụt, Quảng Trị",
+      "path_with_type": "Xã Tà Rụt, Tỉnh Quảng Trị",
+      "code": "19588",
+      "parent_code": "44"
+    },
+    {
+      "name": "La Lay",
+      "type": "xa",
+      "slug": "la-lay",
+      "name_with_type": "Xã La Lay",
+      "path": "La Lay, Quảng Trị",
+      "path_with_type": "Xã La Lay, Tỉnh Quảng Trị",
+      "code": "19594",
+      "parent_code": "44"
+    },
+    {
+      "name": "Cam Lộ",
+      "type": "xa",
+      "slug": "cam-lo",
+      "name_with_type": "Xã Cam Lộ",
+      "path": "Cam Lộ, Quảng Trị",
+      "path_with_type": "Xã Cam Lộ, Tỉnh Quảng Trị",
+      "code": "19597",
+      "parent_code": "44"
+    },
+    {
+      "name": "Hiếu Giang",
+      "type": "xa",
+      "slug": "hieu-giang",
+      "name_with_type": "Xã Hiếu Giang",
+      "path": "Hiếu Giang, Quảng Trị",
+      "path_with_type": "Xã Hiếu Giang, Tỉnh Quảng Trị",
+      "code": "19603",
+      "parent_code": "44"
+    },
+    {
+      "name": "Triệu Phong",
+      "type": "xa",
+      "slug": "trieu-phong",
+      "name_with_type": "Xã Triệu Phong",
+      "path": "Triệu Phong, Quảng Trị",
+      "path_with_type": "Xã Triệu Phong, Tỉnh Quảng Trị",
+      "code": "19624",
+      "parent_code": "44"
+    },
+    {
+      "name": "Nam Cửa Việt",
+      "type": "xa",
+      "slug": "nam-cua-viet",
+      "name_with_type": "Xã Nam Cửa Việt",
+      "path": "Nam Cửa Việt, Quảng Trị",
+      "path_with_type": "Xã Nam Cửa Việt, Tỉnh Quảng Trị",
+      "code": "19639",
+      "parent_code": "44"
+    },
+    {
+      "name": "Triệu Bình",
+      "type": "xa",
+      "slug": "trieu-binh",
+      "name_with_type": "Xã Triệu Bình",
+      "path": "Triệu Bình, Quảng Trị",
+      "path_with_type": "Xã Triệu Bình, Tỉnh Quảng Trị",
+      "code": "19645",
+      "parent_code": "44"
+    },
+    {
+      "name": "Triệu Cơ",
+      "type": "xa",
+      "slug": "trieu-co",
+      "name_with_type": "Xã Triệu Cơ",
+      "path": "Triệu Cơ, Quảng Trị",
+      "path_with_type": "Xã Triệu Cơ, Tỉnh Quảng Trị",
+      "code": "19654",
+      "parent_code": "44"
+    },
+    {
+      "name": "Ái Tử",
+      "type": "xa",
+      "slug": "ai-tu",
+      "name_with_type": "Xã Ái Tử",
+      "path": "Ái Tử, Quảng Trị",
+      "path_with_type": "Xã Ái Tử, Tỉnh Quảng Trị",
+      "code": "19669",
+      "parent_code": "44"
+    },
+    {
+      "name": "Diên Sanh",
+      "type": "xa",
+      "slug": "dien-sanh",
+      "name_with_type": "Xã Diên Sanh",
+      "path": "Diên Sanh, Quảng Trị",
+      "path_with_type": "Xã Diên Sanh, Tỉnh Quảng Trị",
+      "code": "19681",
+      "parent_code": "44"
+    },
+    {
+      "name": "Vĩnh Định",
+      "type": "xa",
+      "slug": "vinh-dinh",
+      "name_with_type": "Xã Vĩnh Định",
+      "path": "Vĩnh Định, Quảng Trị",
+      "path_with_type": "Xã Vĩnh Định, Tỉnh Quảng Trị",
+      "code": "19699",
+      "parent_code": "44"
+    },
+    {
+      "name": "Hải Lăng",
+      "type": "xa",
+      "slug": "hai-lang",
+      "name_with_type": "Xã Hải Lăng",
+      "path": "Hải Lăng, Quảng Trị",
+      "path_with_type": "Xã Hải Lăng, Tỉnh Quảng Trị",
+      "code": "19702",
+      "parent_code": "44"
+    },
+    {
+      "name": "Nam Hải Lăng",
+      "type": "xa",
+      "slug": "nam-hai-lang",
+      "name_with_type": "Xã Nam Hải Lăng",
+      "path": "Nam Hải Lăng, Quảng Trị",
+      "path_with_type": "Xã Nam Hải Lăng, Tỉnh Quảng Trị",
+      "code": "19735",
+      "parent_code": "44"
+    },
+    {
+      "name": "Mỹ Thủy",
+      "type": "xa",
+      "slug": "my-thuy",
+      "name_with_type": "Xã Mỹ Thủy",
+      "path": "Mỹ Thủy, Quảng Trị",
+      "path_with_type": "Xã Mỹ Thủy, Tỉnh Quảng Trị",
+      "code": "19741",
+      "parent_code": "44"
+    },
+    {
+      "name": "Cồn Cỏ",
+      "type": "dac-khu",
+      "slug": "con-co",
+      "name_with_type": "Đặc khu Cồn Cỏ",
+      "path": "Cồn Cỏ, Quảng Trị",
+      "path_with_type": "Đặc khu Cồn Cỏ, Tỉnh Quảng Trị",
+      "code": "19742",
+      "parent_code": "44"
+    }
+  ],
+  "province": {
+    "name": "Quảng Trị",
+    "slug": "quang-tri",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Quảng Trị",
+    "code": "44"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #44"
+}

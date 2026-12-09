@@ -1,0 +1,1043 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Cái Khế",
+      "type": "phuong",
+      "slug": "cai-khe",
+      "name_with_type": "Phường Cái Khế",
+      "path": "Cái Khế, Cần Thơ",
+      "path_with_type": "Phường Cái Khế, Thành phố Cần Thơ",
+      "code": "31120",
+      "parent_code": "92"
+    },
+    {
+      "name": "Ninh Kiều",
+      "type": "phuong",
+      "slug": "ninh-kieu",
+      "name_with_type": "Phường Ninh Kiều",
+      "path": "Ninh Kiều, Cần Thơ",
+      "path_with_type": "Phường Ninh Kiều, Thành phố Cần Thơ",
+      "code": "31135",
+      "parent_code": "92"
+    },
+    {
+      "name": "Tân An",
+      "type": "phuong",
+      "slug": "tan-an",
+      "name_with_type": "Phường Tân An",
+      "path": "Tân An, Cần Thơ",
+      "path_with_type": "Phường Tân An, Thành phố Cần Thơ",
+      "code": "31147",
+      "parent_code": "92"
+    },
+    {
+      "name": "An Bình",
+      "type": "phuong",
+      "slug": "an-binh",
+      "name_with_type": "Phường An Bình",
+      "path": "An Bình, Cần Thơ",
+      "path_with_type": "Phường An Bình, Thành phố Cần Thơ",
+      "code": "31150",
+      "parent_code": "92"
+    },
+    {
+      "name": "Ô Môn",
+      "type": "phuong",
+      "slug": "o-mon",
+      "name_with_type": "Phường Ô Môn",
+      "path": "Ô Môn, Cần Thơ",
+      "path_with_type": "Phường Ô Môn, Thành phố Cần Thơ",
+      "code": "31153",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thới Long",
+      "type": "phuong",
+      "slug": "thoi-long",
+      "name_with_type": "Phường Thới Long",
+      "path": "Thới Long, Cần Thơ",
+      "path_with_type": "Phường Thới Long, Thành phố Cần Thơ",
+      "code": "31157",
+      "parent_code": "92"
+    },
+    {
+      "name": "Phước Thới",
+      "type": "phuong",
+      "slug": "phuoc-thoi",
+      "name_with_type": "Phường Phước Thới",
+      "path": "Phước Thới, Cần Thơ",
+      "path_with_type": "Phường Phước Thới, Thành phố Cần Thơ",
+      "code": "31162",
+      "parent_code": "92"
+    },
+    {
+      "name": "Bình Thủy",
+      "type": "phuong",
+      "slug": "binh-thuy",
+      "name_with_type": "Phường Bình Thủy",
+      "path": "Bình Thủy, Cần Thơ",
+      "path_with_type": "Phường Bình Thủy, Thành phố Cần Thơ",
+      "code": "31168",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thới An Đông",
+      "type": "phuong",
+      "slug": "thoi-an-dong",
+      "name_with_type": "Phường Thới An Đông",
+      "path": "Thới An Đông, Cần Thơ",
+      "path_with_type": "Phường Thới An Đông, Thành phố Cần Thơ",
+      "code": "31174",
+      "parent_code": "92"
+    },
+    {
+      "name": "Long Tuyền",
+      "type": "phuong",
+      "slug": "long-tuyen",
+      "name_with_type": "Phường Long Tuyền",
+      "path": "Long Tuyền, Cần Thơ",
+      "path_with_type": "Phường Long Tuyền, Thành phố Cần Thơ",
+      "code": "31183",
+      "parent_code": "92"
+    },
+    {
+      "name": "Cái Răng",
+      "type": "phuong",
+      "slug": "cai-rang",
+      "name_with_type": "Phường Cái Răng",
+      "path": "Cái Răng, Cần Thơ",
+      "path_with_type": "Phường Cái Răng, Thành phố Cần Thơ",
+      "code": "31186",
+      "parent_code": "92"
+    },
+    {
+      "name": "Hưng Phú",
+      "type": "phuong",
+      "slug": "hung-phu",
+      "name_with_type": "Phường Hưng Phú",
+      "path": "Hưng Phú, Cần Thơ",
+      "path_with_type": "Phường Hưng Phú, Thành phố Cần Thơ",
+      "code": "31201",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thốt Nốt",
+      "type": "phuong",
+      "slug": "thot-not",
+      "name_with_type": "Phường Thốt Nốt",
+      "path": "Thốt Nốt, Cần Thơ",
+      "path_with_type": "Phường Thốt Nốt, Thành phố Cần Thơ",
+      "code": "31207",
+      "parent_code": "92"
+    },
+    {
+      "name": "Tân Lộc",
+      "type": "phuong",
+      "slug": "tan-loc",
+      "name_with_type": "Phường Tân Lộc",
+      "path": "Tân Lộc, Cần Thơ",
+      "path_with_type": "Phường Tân Lộc, Thành phố Cần Thơ",
+      "code": "31213",
+      "parent_code": "92"
+    },
+    {
+      "name": "Trung Nhứt",
+      "type": "phuong",
+      "slug": "trung-nhut",
+      "name_with_type": "Phường Trung Nhứt",
+      "path": "Trung Nhứt, Cần Thơ",
+      "path_with_type": "Phường Trung Nhứt, Thành phố Cần Thơ",
+      "code": "31217",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thuận Hưng",
+      "type": "phuong",
+      "slug": "thuan-hung",
+      "name_with_type": "Phường Thuận Hưng",
+      "path": "Thuận Hưng, Cần Thơ",
+      "path_with_type": "Phường Thuận Hưng, Thành phố Cần Thơ",
+      "code": "31228",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thạnh An",
+      "type": "xa",
+      "slug": "thanh-an",
+      "name_with_type": "Xã Thạnh An",
+      "path": "Thạnh An, Cần Thơ",
+      "path_with_type": "Xã Thạnh An, Thành phố Cần Thơ",
+      "code": "31231",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vĩnh Thạnh",
+      "type": "xa",
+      "slug": "vinh-thanh",
+      "name_with_type": "Xã Vĩnh Thạnh",
+      "path": "Vĩnh Thạnh, Cần Thơ",
+      "path_with_type": "Xã Vĩnh Thạnh, Thành phố Cần Thơ",
+      "code": "31232",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vĩnh Trinh",
+      "type": "xa",
+      "slug": "vinh-trinh",
+      "name_with_type": "Xã Vĩnh Trinh",
+      "path": "Vĩnh Trinh, Cần Thơ",
+      "path_with_type": "Xã Vĩnh Trinh, Thành phố Cần Thơ",
+      "code": "31237",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thạnh Quới",
+      "type": "xa",
+      "slug": "thanh-quoi",
+      "name_with_type": "Xã Thạnh Quới",
+      "path": "Thạnh Quới, Cần Thơ",
+      "path_with_type": "Xã Thạnh Quới, Thành phố Cần Thơ",
+      "code": "31246",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thạnh Phú",
+      "type": "xa",
+      "slug": "thanh-phu",
+      "name_with_type": "Xã Thạnh Phú",
+      "path": "Thạnh Phú, Cần Thơ",
+      "path_with_type": "Xã Thạnh Phú, Thành phố Cần Thơ",
+      "code": "31249",
+      "parent_code": "92"
+    },
+    {
+      "name": "Trung Hưng",
+      "type": "xa",
+      "slug": "trung-hung",
+      "name_with_type": "Xã Trung Hưng",
+      "path": "Trung Hưng, Cần Thơ",
+      "path_with_type": "Xã Trung Hưng, Thành phố Cần Thơ",
+      "code": "31255",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thới Lai",
+      "type": "xa",
+      "slug": "thoi-lai",
+      "name_with_type": "Xã Thới Lai",
+      "path": "Thới Lai, Cần Thơ",
+      "path_with_type": "Xã Thới Lai, Thành phố Cần Thơ",
+      "code": "31258",
+      "parent_code": "92"
+    },
+    {
+      "name": "Cờ Đỏ",
+      "type": "xa",
+      "slug": "co-do",
+      "name_with_type": "Xã Cờ Đỏ",
+      "path": "Cờ Đỏ, Cần Thơ",
+      "path_with_type": "Xã Cờ Đỏ, Thành phố Cần Thơ",
+      "code": "31261",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thới Hưng",
+      "type": "xa",
+      "slug": "thoi-hung",
+      "name_with_type": "Xã Thới Hưng",
+      "path": "Thới Hưng, Cần Thơ",
+      "path_with_type": "Xã Thới Hưng, Thành phố Cần Thơ",
+      "code": "31264",
+      "parent_code": "92"
+    },
+    {
+      "name": "Đông Hiệp",
+      "type": "xa",
+      "slug": "dong-hiep",
+      "name_with_type": "Xã Đông Hiệp",
+      "path": "Đông Hiệp, Cần Thơ",
+      "path_with_type": "Xã Đông Hiệp, Thành phố Cần Thơ",
+      "code": "31273",
+      "parent_code": "92"
+    },
+    {
+      "name": "Đông Thuận",
+      "type": "xa",
+      "slug": "dong-thuan",
+      "name_with_type": "Xã Đông Thuận",
+      "path": "Đông Thuận, Cần Thơ",
+      "path_with_type": "Xã Đông Thuận, Thành phố Cần Thơ",
+      "code": "31282",
+      "parent_code": "92"
+    },
+    {
+      "name": "Trường Thành",
+      "type": "xa",
+      "slug": "truong-thanh",
+      "name_with_type": "Xã Trường Thành",
+      "path": "Trường Thành, Cần Thơ",
+      "path_with_type": "Xã Trường Thành, Thành phố Cần Thơ",
+      "code": "31288",
+      "parent_code": "92"
+    },
+    {
+      "name": "Trường Xuân",
+      "type": "xa",
+      "slug": "truong-xuan",
+      "name_with_type": "Xã Trường Xuân",
+      "path": "Trường Xuân, Cần Thơ",
+      "path_with_type": "Xã Trường Xuân, Thành phố Cần Thơ",
+      "code": "31294",
+      "parent_code": "92"
+    },
+    {
+      "name": "Phong Điền",
+      "type": "xa",
+      "slug": "phong-dien",
+      "name_with_type": "Xã Phong Điền",
+      "path": "Phong Điền, Cần Thơ",
+      "path_with_type": "Xã Phong Điền, Thành phố Cần Thơ",
+      "code": "31299",
+      "parent_code": "92"
+    },
+    {
+      "name": "Trường Long",
+      "type": "xa",
+      "slug": "truong-long",
+      "name_with_type": "Xã Trường Long",
+      "path": "Trường Long, Cần Thơ",
+      "path_with_type": "Xã Trường Long, Thành phố Cần Thơ",
+      "code": "31309",
+      "parent_code": "92"
+    },
+    {
+      "name": "Nhơn Ái",
+      "type": "xa",
+      "slug": "nhon-ai",
+      "name_with_type": "Xã Nhơn Ái",
+      "path": "Nhơn Ái, Cần Thơ",
+      "path_with_type": "Xã Nhơn Ái, Thành phố Cần Thơ",
+      "code": "31315",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vị Thanh",
+      "type": "phuong",
+      "slug": "vi-thanh",
+      "name_with_type": "Phường Vị Thanh",
+      "path": "Vị Thanh, Cần Thơ",
+      "path_with_type": "Phường Vị Thanh, Thành phố Cần Thơ",
+      "code": "31321",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vị Tân",
+      "type": "phuong",
+      "slug": "vi-tan",
+      "name_with_type": "Phường Vị Tân",
+      "path": "Vị Tân, Cần Thơ",
+      "path_with_type": "Phường Vị Tân, Thành phố Cần Thơ",
+      "code": "31333",
+      "parent_code": "92"
+    },
+    {
+      "name": "Hỏa Lựu",
+      "type": "xa",
+      "slug": "hoa-luu",
+      "name_with_type": "Xã Hỏa Lựu",
+      "path": "Hỏa Lựu, Cần Thơ",
+      "path_with_type": "Xã Hỏa Lựu, Thành phố Cần Thơ",
+      "code": "31338",
+      "parent_code": "92"
+    },
+    {
+      "name": "Ngã Bảy",
+      "type": "phuong",
+      "slug": "nga-bay",
+      "name_with_type": "Phường Ngã Bảy",
+      "path": "Ngã Bảy, Cần Thơ",
+      "path_with_type": "Phường Ngã Bảy, Thành phố Cần Thơ",
+      "code": "31340",
+      "parent_code": "92"
+    },
+    {
+      "name": "Tân Hòa",
+      "type": "xa",
+      "slug": "tan-hoa",
+      "name_with_type": "Xã Tân Hòa",
+      "path": "Tân Hòa, Cần Thơ",
+      "path_with_type": "Xã Tân Hòa, Thành phố Cần Thơ",
+      "code": "31342",
+      "parent_code": "92"
+    },
+    {
+      "name": "Trường Long Tây",
+      "type": "xa",
+      "slug": "truong-long-tay",
+      "name_with_type": "Xã Trường Long Tây",
+      "path": "Trường Long Tây, Cần Thơ",
+      "path_with_type": "Xã Trường Long Tây, Thành phố Cần Thơ",
+      "code": "31348",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thạnh Xuân",
+      "type": "xa",
+      "slug": "thanh-xuan",
+      "name_with_type": "Xã Thạnh Xuân",
+      "path": "Thạnh Xuân, Cần Thơ",
+      "path_with_type": "Xã Thạnh Xuân, Thành phố Cần Thơ",
+      "code": "31360",
+      "parent_code": "92"
+    },
+    {
+      "name": "Châu Thành",
+      "type": "xa",
+      "slug": "chau-thanh",
+      "name_with_type": "Xã Châu Thành",
+      "path": "Châu Thành, Cần Thơ",
+      "path_with_type": "Xã Châu Thành, Thành phố Cần Thơ",
+      "code": "31366",
+      "parent_code": "92"
+    },
+    {
+      "name": "Đông Phước",
+      "type": "xa",
+      "slug": "dong-phuoc",
+      "name_with_type": "Xã Đông Phước",
+      "path": "Đông Phước, Cần Thơ",
+      "path_with_type": "Xã Đông Phước, Thành phố Cần Thơ",
+      "code": "31369",
+      "parent_code": "92"
+    },
+    {
+      "name": "Phú Hữu",
+      "type": "xa",
+      "slug": "phu-huu",
+      "name_with_type": "Xã Phú Hữu",
+      "path": "Phú Hữu, Cần Thơ",
+      "path_with_type": "Xã Phú Hữu, Thành phố Cần Thơ",
+      "code": "31378",
+      "parent_code": "92"
+    },
+    {
+      "name": "Hòa An",
+      "type": "xa",
+      "slug": "hoa-an",
+      "name_with_type": "Xã Hòa An",
+      "path": "Hòa An, Cần Thơ",
+      "path_with_type": "Xã Hòa An, Thành phố Cần Thơ",
+      "code": "31393",
+      "parent_code": "92"
+    },
+    {
+      "name": "Hiệp Hưng",
+      "type": "xa",
+      "slug": "hiep-hung",
+      "name_with_type": "Xã Hiệp Hưng",
+      "path": "Hiệp Hưng, Cần Thơ",
+      "path_with_type": "Xã Hiệp Hưng, Thành phố Cần Thơ",
+      "code": "31396",
+      "parent_code": "92"
+    },
+    {
+      "name": "Tân Bình",
+      "type": "xa",
+      "slug": "tan-binh",
+      "name_with_type": "Xã Tân Bình",
+      "path": "Tân Bình, Cần Thơ",
+      "path_with_type": "Xã Tân Bình, Thành phố Cần Thơ",
+      "code": "31399",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thạnh Hòa",
+      "type": "xa",
+      "slug": "thanh-hoa",
+      "name_with_type": "Xã Thạnh Hòa",
+      "path": "Thạnh Hòa, Cần Thơ",
+      "path_with_type": "Xã Thạnh Hòa, Thành phố Cần Thơ",
+      "code": "31408",
+      "parent_code": "92"
+    },
+    {
+      "name": "Đại Thành",
+      "type": "phuong",
+      "slug": "dai-thanh",
+      "name_with_type": "Phường Đại Thành",
+      "path": "Đại Thành, Cần Thơ",
+      "path_with_type": "Phường Đại Thành, Thành phố Cần Thơ",
+      "code": "31411",
+      "parent_code": "92"
+    },
+    {
+      "name": "Phụng Hiệp",
+      "type": "xa",
+      "slug": "phung-hiep",
+      "name_with_type": "Xã Phụng Hiệp",
+      "path": "Phụng Hiệp, Cần Thơ",
+      "path_with_type": "Xã Phụng Hiệp, Thành phố Cần Thơ",
+      "code": "31420",
+      "parent_code": "92"
+    },
+    {
+      "name": "Phương Bình",
+      "type": "xa",
+      "slug": "phuong-binh",
+      "name_with_type": "Xã Phương Bình",
+      "path": "Phương Bình, Cần Thơ",
+      "path_with_type": "Xã Phương Bình, Thành phố Cần Thơ",
+      "code": "31426",
+      "parent_code": "92"
+    },
+    {
+      "name": "Tân Phước Hưng",
+      "type": "xa",
+      "slug": "tan-phuoc-hung",
+      "name_with_type": "Xã Tân Phước Hưng",
+      "path": "Tân Phước Hưng, Cần Thơ",
+      "path_with_type": "Xã Tân Phước Hưng, Thành phố Cần Thơ",
+      "code": "31432",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vị Thủy",
+      "type": "xa",
+      "slug": "vi-thuy",
+      "name_with_type": "Xã Vị Thủy",
+      "path": "Vị Thủy, Cần Thơ",
+      "path_with_type": "Xã Vị Thủy, Thành phố Cần Thơ",
+      "code": "31441",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vĩnh Thuận Đông",
+      "type": "xa",
+      "slug": "vinh-thuan-dong",
+      "name_with_type": "Xã Vĩnh Thuận Đông",
+      "path": "Vĩnh Thuận Đông, Cần Thơ",
+      "path_with_type": "Xã Vĩnh Thuận Đông, Thành phố Cần Thơ",
+      "code": "31453",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vĩnh Tường",
+      "type": "xa",
+      "slug": "vinh-tuong",
+      "name_with_type": "Xã Vĩnh Tường",
+      "path": "Vĩnh Tường, Cần Thơ",
+      "path_with_type": "Xã Vĩnh Tường, Thành phố Cần Thơ",
+      "code": "31459",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vị Thanh 1",
+      "type": "xa",
+      "slug": "vi-thanh-1",
+      "name_with_type": "Xã Vị Thanh 1",
+      "path": "Vị Thanh 1, Cần Thơ",
+      "path_with_type": "Xã Vị Thanh 1, Thành phố Cần Thơ",
+      "code": "31465",
+      "parent_code": "92"
+    },
+    {
+      "name": "Long Mỹ",
+      "type": "phuong",
+      "slug": "long-my",
+      "name_with_type": "Phường Long Mỹ",
+      "path": "Long Mỹ, Cần Thơ",
+      "path_with_type": "Phường Long Mỹ, Thành phố Cần Thơ",
+      "code": "31471",
+      "parent_code": "92"
+    },
+    {
+      "name": "Long Bình",
+      "type": "phuong",
+      "slug": "long-binh",
+      "name_with_type": "Phường Long Bình",
+      "path": "Long Bình, Cần Thơ",
+      "path_with_type": "Phường Long Bình, Thành phố Cần Thơ",
+      "code": "31473",
+      "parent_code": "92"
+    },
+    {
+      "name": "Long Phú 1",
+      "type": "phuong",
+      "slug": "long-phu-1",
+      "name_with_type": "Phường Long Phú 1",
+      "path": "Long Phú 1, Cần Thơ",
+      "path_with_type": "Phường Long Phú 1, Thành phố Cần Thơ",
+      "code": "31480",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vĩnh Viễn",
+      "type": "xa",
+      "slug": "vinh-vien",
+      "name_with_type": "Xã Vĩnh Viễn",
+      "path": "Vĩnh Viễn, Cần Thơ",
+      "path_with_type": "Xã Vĩnh Viễn, Thành phố Cần Thơ",
+      "code": "31489",
+      "parent_code": "92"
+    },
+    {
+      "name": "Lương Tâm",
+      "type": "xa",
+      "slug": "luong-tam",
+      "name_with_type": "Xã Lương Tâm",
+      "path": "Lương Tâm, Cần Thơ",
+      "path_with_type": "Xã Lương Tâm, Thành phố Cần Thơ",
+      "code": "31492",
+      "parent_code": "92"
+    },
+    {
+      "name": "Xà Phiên",
+      "type": "xa",
+      "slug": "xa-phien",
+      "name_with_type": "Xã Xà Phiên",
+      "path": "Xà Phiên, Cần Thơ",
+      "path_with_type": "Xã Xà Phiên, Thành phố Cần Thơ",
+      "code": "31495",
+      "parent_code": "92"
+    },
+    {
+      "name": "Sóc Trăng",
+      "type": "phuong",
+      "slug": "soc-trang",
+      "name_with_type": "Phường Sóc Trăng",
+      "path": "Sóc Trăng, Cần Thơ",
+      "path_with_type": "Phường Sóc Trăng, Thành phố Cần Thơ",
+      "code": "31507",
+      "parent_code": "92"
+    },
+    {
+      "name": "Phú Lợi",
+      "type": "phuong",
+      "slug": "phu-loi",
+      "name_with_type": "Phường Phú Lợi",
+      "path": "Phú Lợi, Cần Thơ",
+      "path_with_type": "Phường Phú Lợi, Thành phố Cần Thơ",
+      "code": "31510",
+      "parent_code": "92"
+    },
+    {
+      "name": "Kế Sách",
+      "type": "xa",
+      "slug": "ke-sach",
+      "name_with_type": "Xã Kế Sách",
+      "path": "Kế Sách, Cần Thơ",
+      "path_with_type": "Xã Kế Sách, Thành phố Cần Thơ",
+      "code": "31528",
+      "parent_code": "92"
+    },
+    {
+      "name": "An Lạc Thôn",
+      "type": "xa",
+      "slug": "an-lac-thon",
+      "name_with_type": "Xã An Lạc Thôn",
+      "path": "An Lạc Thôn, Cần Thơ",
+      "path_with_type": "Xã An Lạc Thôn, Thành phố Cần Thơ",
+      "code": "31531",
+      "parent_code": "92"
+    },
+    {
+      "name": "Phong Nẫm",
+      "type": "xa",
+      "slug": "phong-nam",
+      "name_with_type": "Xã Phong Nẫm",
+      "path": "Phong Nẫm, Cần Thơ",
+      "path_with_type": "Xã Phong Nẫm, Thành phố Cần Thơ",
+      "code": "31537",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thới An Hội",
+      "type": "xa",
+      "slug": "thoi-an-hoi",
+      "name_with_type": "Xã Thới An Hội",
+      "path": "Thới An Hội, Cần Thơ",
+      "path_with_type": "Xã Thới An Hội, Thành phố Cần Thơ",
+      "code": "31540",
+      "parent_code": "92"
+    },
+    {
+      "name": "Nhơn Mỹ",
+      "type": "xa",
+      "slug": "nhon-my",
+      "name_with_type": "Xã Nhơn Mỹ",
+      "path": "Nhơn Mỹ, Cần Thơ",
+      "path_with_type": "Xã Nhơn Mỹ, Thành phố Cần Thơ",
+      "code": "31552",
+      "parent_code": "92"
+    },
+    {
+      "name": "Đại Hải",
+      "type": "xa",
+      "slug": "dai-hai",
+      "name_with_type": "Xã Đại Hải",
+      "path": "Đại Hải, Cần Thơ",
+      "path_with_type": "Xã Đại Hải, Thành phố Cần Thơ",
+      "code": "31561",
+      "parent_code": "92"
+    },
+    {
+      "name": "Mỹ Tú",
+      "type": "xa",
+      "slug": "my-tu",
+      "name_with_type": "Xã Mỹ Tú",
+      "path": "Mỹ Tú, Cần Thơ",
+      "path_with_type": "Xã Mỹ Tú, Thành phố Cần Thơ",
+      "code": "31567",
+      "parent_code": "92"
+    },
+    {
+      "name": "Phú Tâm",
+      "type": "xa",
+      "slug": "phu-tam",
+      "name_with_type": "Xã Phú Tâm",
+      "path": "Phú Tâm, Cần Thơ",
+      "path_with_type": "Xã Phú Tâm, Thành phố Cần Thơ",
+      "code": "31569",
+      "parent_code": "92"
+    },
+    {
+      "name": "Hồ Đắc Kiện",
+      "type": "xa",
+      "slug": "ho-dac-kien",
+      "name_with_type": "Xã Hồ Đắc Kiện",
+      "path": "Hồ Đắc Kiện, Cần Thơ",
+      "path_with_type": "Xã Hồ Đắc Kiện, Thành phố Cần Thơ",
+      "code": "31570",
+      "parent_code": "92"
+    },
+    {
+      "name": "Long Hưng",
+      "type": "xa",
+      "slug": "long-hung",
+      "name_with_type": "Xã Long Hưng",
+      "path": "Long Hưng, Cần Thơ",
+      "path_with_type": "Xã Long Hưng, Thành phố Cần Thơ",
+      "code": "31579",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thuận Hòa",
+      "type": "xa",
+      "slug": "thuan-hoa",
+      "name_with_type": "Xã Thuận Hòa",
+      "path": "Thuận Hòa, Cần Thơ",
+      "path_with_type": "Xã Thuận Hòa, Thành phố Cần Thơ",
+      "code": "31582",
+      "parent_code": "92"
+    },
+    {
+      "name": "Mỹ Hương",
+      "type": "xa",
+      "slug": "my-huong",
+      "name_with_type": "Xã Mỹ Hương",
+      "path": "Mỹ Hương, Cần Thơ",
+      "path_with_type": "Xã Mỹ Hương, Thành phố Cần Thơ",
+      "code": "31591",
+      "parent_code": "92"
+    },
+    {
+      "name": "An Ninh",
+      "type": "xa",
+      "slug": "an-ninh",
+      "name_with_type": "Xã An Ninh",
+      "path": "An Ninh, Cần Thơ",
+      "path_with_type": "Xã An Ninh, Thành phố Cần Thơ",
+      "code": "31594",
+      "parent_code": "92"
+    },
+    {
+      "name": "Mỹ Phước",
+      "type": "xa",
+      "slug": "my-phuoc",
+      "name_with_type": "Xã Mỹ Phước",
+      "path": "Mỹ Phước, Cần Thơ",
+      "path_with_type": "Xã Mỹ Phước, Thành phố Cần Thơ",
+      "code": "31603",
+      "parent_code": "92"
+    },
+    {
+      "name": "An Thạnh",
+      "type": "xa",
+      "slug": "an-thanh",
+      "name_with_type": "Xã An Thạnh",
+      "path": "An Thạnh, Cần Thơ",
+      "path_with_type": "Xã An Thạnh, Thành phố Cần Thơ",
+      "code": "31615",
+      "parent_code": "92"
+    },
+    {
+      "name": "Cù Lao Dung",
+      "type": "xa",
+      "slug": "cu-lao-dung",
+      "name_with_type": "Xã Cù Lao Dung",
+      "path": "Cù Lao Dung, Cần Thơ",
+      "path_with_type": "Xã Cù Lao Dung, Thành phố Cần Thơ",
+      "code": "31633",
+      "parent_code": "92"
+    },
+    {
+      "name": "Long Phú",
+      "type": "xa",
+      "slug": "long-phu",
+      "name_with_type": "Xã Long Phú",
+      "path": "Long Phú, Cần Thơ",
+      "path_with_type": "Xã Long Phú, Thành phố Cần Thơ",
+      "code": "31639",
+      "parent_code": "92"
+    },
+    {
+      "name": "Đại Ngãi",
+      "type": "xa",
+      "slug": "dai-ngai",
+      "name_with_type": "Xã Đại Ngãi",
+      "path": "Đại Ngãi, Cần Thơ",
+      "path_with_type": "Xã Đại Ngãi, Thành phố Cần Thơ",
+      "code": "31645",
+      "parent_code": "92"
+    },
+    {
+      "name": "Trường Khánh",
+      "type": "xa",
+      "slug": "truong-khanh",
+      "name_with_type": "Xã Trường Khánh",
+      "path": "Trường Khánh, Cần Thơ",
+      "path_with_type": "Xã Trường Khánh, Thành phố Cần Thơ",
+      "code": "31654",
+      "parent_code": "92"
+    },
+    {
+      "name": "Tân Thạnh",
+      "type": "xa",
+      "slug": "tan-thanh",
+      "name_with_type": "Xã Tân Thạnh",
+      "path": "Tân Thạnh, Cần Thơ",
+      "path_with_type": "Xã Tân Thạnh, Thành phố Cần Thơ",
+      "code": "31666",
+      "parent_code": "92"
+    },
+    {
+      "name": "Trần Đề",
+      "type": "xa",
+      "slug": "tran-de",
+      "name_with_type": "Xã Trần Đề",
+      "path": "Trần Đề, Cần Thơ",
+      "path_with_type": "Xã Trần Đề, Thành phố Cần Thơ",
+      "code": "31673",
+      "parent_code": "92"
+    },
+    {
+      "name": "Liêu Tú",
+      "type": "xa",
+      "slug": "lieu-tu",
+      "name_with_type": "Xã Liêu Tú",
+      "path": "Liêu Tú, Cần Thơ",
+      "path_with_type": "Xã Liêu Tú, Thành phố Cần Thơ",
+      "code": "31675",
+      "parent_code": "92"
+    },
+    {
+      "name": "Lịch Hội Thượng",
+      "type": "xa",
+      "slug": "lich-hoi-thuong",
+      "name_with_type": "Xã Lịch Hội Thượng",
+      "path": "Lịch Hội Thượng, Cần Thơ",
+      "path_with_type": "Xã Lịch Hội Thượng, Thành phố Cần Thơ",
+      "code": "31679",
+      "parent_code": "92"
+    },
+    {
+      "name": "Mỹ Xuyên",
+      "type": "phuong",
+      "slug": "my-xuyen",
+      "name_with_type": "Phường Mỹ Xuyên",
+      "path": "Mỹ Xuyên, Cần Thơ",
+      "path_with_type": "Phường Mỹ Xuyên, Thành phố Cần Thơ",
+      "code": "31684",
+      "parent_code": "92"
+    },
+    {
+      "name": "Tài Văn",
+      "type": "xa",
+      "slug": "tai-van",
+      "name_with_type": "Xã Tài Văn",
+      "path": "Tài Văn, Cần Thơ",
+      "path_with_type": "Xã Tài Văn, Thành phố Cần Thơ",
+      "code": "31687",
+      "parent_code": "92"
+    },
+    {
+      "name": "Thạnh Thới An",
+      "type": "xa",
+      "slug": "thanh-thoi-an",
+      "name_with_type": "Xã Thạnh Thới An",
+      "path": "Thạnh Thới An, Cần Thơ",
+      "path_with_type": "Xã Thạnh Thới An, Thành phố Cần Thơ",
+      "code": "31699",
+      "parent_code": "92"
+    },
+    {
+      "name": "Nhu Gia",
+      "type": "xa",
+      "slug": "nhu-gia",
+      "name_with_type": "Xã Nhu Gia",
+      "path": "Nhu Gia, Cần Thơ",
+      "path_with_type": "Xã Nhu Gia, Thành phố Cần Thơ",
+      "code": "31708",
+      "parent_code": "92"
+    },
+    {
+      "name": "Hòa Tú",
+      "type": "xa",
+      "slug": "hoa-tu",
+      "name_with_type": "Xã Hòa Tú",
+      "path": "Hòa Tú, Cần Thơ",
+      "path_with_type": "Xã Hòa Tú, Thành phố Cần Thơ",
+      "code": "31717",
+      "parent_code": "92"
+    },
+    {
+      "name": "Ngọc Tố",
+      "type": "xa",
+      "slug": "ngoc-to",
+      "name_with_type": "Xã Ngọc Tố",
+      "path": "Ngọc Tố, Cần Thơ",
+      "path_with_type": "Xã Ngọc Tố, Thành phố Cần Thơ",
+      "code": "31723",
+      "parent_code": "92"
+    },
+    {
+      "name": "Gia Hòa",
+      "type": "xa",
+      "slug": "gia-hoa",
+      "name_with_type": "Xã Gia Hòa",
+      "path": "Gia Hòa, Cần Thơ",
+      "path_with_type": "Xã Gia Hòa, Thành phố Cần Thơ",
+      "code": "31726",
+      "parent_code": "92"
+    },
+    {
+      "name": "Ngã Năm",
+      "type": "phuong",
+      "slug": "nga-nam",
+      "name_with_type": "Phường Ngã Năm",
+      "path": "Ngã Năm, Cần Thơ",
+      "path_with_type": "Phường Ngã Năm, Thành phố Cần Thơ",
+      "code": "31732",
+      "parent_code": "92"
+    },
+    {
+      "name": "Tân Long",
+      "type": "xa",
+      "slug": "tan-long",
+      "name_with_type": "Xã Tân Long",
+      "path": "Tân Long, Cần Thơ",
+      "path_with_type": "Xã Tân Long, Thành phố Cần Thơ",
+      "code": "31741",
+      "parent_code": "92"
+    },
+    {
+      "name": "Mỹ Quới",
+      "type": "phuong",
+      "slug": "my-quoi",
+      "name_with_type": "Phường Mỹ Quới",
+      "path": "Mỹ Quới, Cần Thơ",
+      "path_with_type": "Phường Mỹ Quới, Thành phố Cần Thơ",
+      "code": "31753",
+      "parent_code": "92"
+    },
+    {
+      "name": "Phú Lộc",
+      "type": "xa",
+      "slug": "phu-loc",
+      "name_with_type": "Xã Phú Lộc",
+      "path": "Phú Lộc, Cần Thơ",
+      "path_with_type": "Xã Phú Lộc, Thành phố Cần Thơ",
+      "code": "31756",
+      "parent_code": "92"
+    },
+    {
+      "name": "Lâm Tân",
+      "type": "xa",
+      "slug": "lam-tan",
+      "name_with_type": "Xã Lâm Tân",
+      "path": "Lâm Tân, Cần Thơ",
+      "path_with_type": "Xã Lâm Tân, Thành phố Cần Thơ",
+      "code": "31759",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vĩnh Lợi",
+      "type": "xa",
+      "slug": "vinh-loi",
+      "name_with_type": "Xã Vĩnh Lợi",
+      "path": "Vĩnh Lợi, Cần Thơ",
+      "path_with_type": "Xã Vĩnh Lợi, Thành phố Cần Thơ",
+      "code": "31777",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vĩnh Châu",
+      "type": "phuong",
+      "slug": "vinh-chau",
+      "name_with_type": "Phường Vĩnh Châu",
+      "path": "Vĩnh Châu, Cần Thơ",
+      "path_with_type": "Phường Vĩnh Châu, Thành phố Cần Thơ",
+      "code": "31783",
+      "parent_code": "92"
+    },
+    {
+      "name": "Khánh Hòa",
+      "type": "phuong",
+      "slug": "khanh-hoa",
+      "name_with_type": "Phường Khánh Hòa",
+      "path": "Khánh Hòa, Cần Thơ",
+      "path_with_type": "Phường Khánh Hòa, Thành phố Cần Thơ",
+      "code": "31789",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vĩnh Hải",
+      "type": "xa",
+      "slug": "vinh-hai",
+      "name_with_type": "Xã Vĩnh Hải",
+      "path": "Vĩnh Hải, Cần Thơ",
+      "path_with_type": "Xã Vĩnh Hải, Thành phố Cần Thơ",
+      "code": "31795",
+      "parent_code": "92"
+    },
+    {
+      "name": "Vĩnh Phước",
+      "type": "phuong",
+      "slug": "vinh-phuoc",
+      "name_with_type": "Phường Vĩnh Phước",
+      "path": "Vĩnh Phước, Cần Thơ",
+      "path_with_type": "Phường Vĩnh Phước, Thành phố Cần Thơ",
+      "code": "31804",
+      "parent_code": "92"
+    },
+    {
+      "name": "Lai Hòa",
+      "type": "xa",
+      "slug": "lai-hoa",
+      "name_with_type": "Xã Lai Hòa",
+      "path": "Lai Hòa, Cần Thơ",
+      "path_with_type": "Xã Lai Hòa, Thành phố Cần Thơ",
+      "code": "31810",
+      "parent_code": "92"
+    }
+  ],
+  "province": {
+    "name": "Cần Thơ",
+    "slug": "can-tho",
+    "type": "thanh-pho",
+    "name_with_type": "Thành phố Cần Thơ",
+    "code": "92"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #92"
+}

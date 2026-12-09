@@ -1,0 +1,1153 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Thành Đông",
+      "type": "phuong",
+      "slug": "thanh-dong",
+      "name_with_type": "Phường Thành Đông",
+      "path": "Thành Đông, Hải Phòng",
+      "path_with_type": "Phường Thành Đông, Thành phố Hải Phòng",
+      "code": "10507",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hải Dương",
+      "type": "phuong",
+      "slug": "hai-duong",
+      "name_with_type": "Phường Hải Dương",
+      "path": "Hải Dương, Hải Phòng",
+      "path_with_type": "Phường Hải Dương, Thành phố Hải Phòng",
+      "code": "10525",
+      "parent_code": "31"
+    },
+    {
+      "name": "Lê Thanh Nghị",
+      "type": "phuong",
+      "slug": "le-thanh-nghi",
+      "name_with_type": "Phường Lê Thanh Nghị",
+      "path": "Lê Thanh Nghị, Hải Phòng",
+      "path_with_type": "Phường Lê Thanh Nghị, Thành phố Hải Phòng",
+      "code": "10532",
+      "parent_code": "31"
+    },
+    {
+      "name": "Tân Hưng",
+      "type": "phuong",
+      "slug": "tan-hung",
+      "name_with_type": "Phường Tân Hưng",
+      "path": "Tân Hưng, Hải Phòng",
+      "path_with_type": "Phường Tân Hưng, Thành phố Hải Phòng",
+      "code": "10537",
+      "parent_code": "31"
+    },
+    {
+      "name": "Việt Hòa",
+      "type": "phuong",
+      "slug": "viet-hoa",
+      "name_with_type": "Phường Việt Hòa",
+      "path": "Việt Hòa, Hải Phòng",
+      "path_with_type": "Phường Việt Hòa, Thành phố Hải Phòng",
+      "code": "10543",
+      "parent_code": "31"
+    },
+    {
+      "name": "Chí Linh",
+      "type": "phuong",
+      "slug": "chi-linh",
+      "name_with_type": "Phường Chí Linh",
+      "path": "Chí Linh, Hải Phòng",
+      "path_with_type": "Phường Chí Linh, Thành phố Hải Phòng",
+      "code": "10546",
+      "parent_code": "31"
+    },
+    {
+      "name": "Chu Văn An",
+      "type": "phuong",
+      "slug": "chu-van-an",
+      "name_with_type": "Phường Chu Văn An",
+      "path": "Chu Văn An, Hải Phòng",
+      "path_with_type": "Phường Chu Văn An, Thành phố Hải Phòng",
+      "code": "10549",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nguyễn Trãi",
+      "type": "phuong",
+      "slug": "nguyen-trai",
+      "name_with_type": "Phường Nguyễn Trãi",
+      "path": "Nguyễn Trãi, Hải Phòng",
+      "path_with_type": "Phường Nguyễn Trãi, Thành phố Hải Phòng",
+      "code": "10552",
+      "parent_code": "31"
+    },
+    {
+      "name": "Trần Hưng Đạo",
+      "type": "phuong",
+      "slug": "tran-hung-dao",
+      "name_with_type": "Phường Trần Hưng Đạo",
+      "path": "Trần Hưng Đạo, Hải Phòng",
+      "path_with_type": "Phường Trần Hưng Đạo, Thành phố Hải Phòng",
+      "code": "10570",
+      "parent_code": "31"
+    },
+    {
+      "name": "Trần Nhân Tông",
+      "type": "phuong",
+      "slug": "tran-nhan-tong",
+      "name_with_type": "Phường Trần Nhân Tông",
+      "path": "Trần Nhân Tông, Hải Phòng",
+      "path_with_type": "Phường Trần Nhân Tông, Thành phố Hải Phòng",
+      "code": "10573",
+      "parent_code": "31"
+    },
+    {
+      "name": "Lê Đại Hành",
+      "type": "phuong",
+      "slug": "le-dai-hanh",
+      "name_with_type": "Phường Lê Đại Hành",
+      "path": "Lê Đại Hành, Hải Phòng",
+      "path_with_type": "Phường Lê Đại Hành, Thành phố Hải Phòng",
+      "code": "10603",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nam Sách",
+      "type": "xa",
+      "slug": "nam-sach",
+      "name_with_type": "Xã Nam Sách",
+      "path": "Nam Sách, Hải Phòng",
+      "path_with_type": "Xã Nam Sách, Thành phố Hải Phòng",
+      "code": "10606",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hợp Tiến",
+      "type": "xa",
+      "slug": "hop-tien",
+      "name_with_type": "Xã Hợp Tiến",
+      "path": "Hợp Tiến, Hải Phòng",
+      "path_with_type": "Xã Hợp Tiến, Thành phố Hải Phòng",
+      "code": "10615",
+      "parent_code": "31"
+    },
+    {
+      "name": "Trần Phú",
+      "type": "xa",
+      "slug": "tran-phu",
+      "name_with_type": "Xã Trần Phú",
+      "path": "Trần Phú, Hải Phòng",
+      "path_with_type": "Xã Trần Phú, Thành phố Hải Phòng",
+      "code": "10633",
+      "parent_code": "31"
+    },
+    {
+      "name": "Thái Tân",
+      "type": "xa",
+      "slug": "thai-tan",
+      "name_with_type": "Xã Thái Tân",
+      "path": "Thái Tân, Hải Phòng",
+      "path_with_type": "Xã Thái Tân, Thành phố Hải Phòng",
+      "code": "10642",
+      "parent_code": "31"
+    },
+    {
+      "name": "An Phú",
+      "type": "xa",
+      "slug": "an-phu",
+      "name_with_type": "Xã An Phú",
+      "path": "An Phú, Hải Phòng",
+      "path_with_type": "Xã An Phú, Thành phố Hải Phòng",
+      "code": "10645",
+      "parent_code": "31"
+    },
+    {
+      "name": "Ái Quốc",
+      "type": "phuong",
+      "slug": "ai-quoc",
+      "name_with_type": "Phường Ái Quốc",
+      "path": "Ái Quốc, Hải Phòng",
+      "path_with_type": "Phường Ái Quốc, Thành phố Hải Phòng",
+      "code": "10660",
+      "parent_code": "31"
+    },
+    {
+      "name": "Kinh Môn",
+      "type": "phuong",
+      "slug": "kinh-mon",
+      "name_with_type": "Phường Kinh Môn",
+      "path": "Kinh Môn, Hải Phòng",
+      "path_with_type": "Phường Kinh Môn, Thành phố Hải Phòng",
+      "code": "10675",
+      "parent_code": "31"
+    },
+    {
+      "name": "Bắc An Phụ",
+      "type": "phuong",
+      "slug": "bac-an-phu",
+      "name_with_type": "Phường Bắc An Phụ",
+      "path": "Bắc An Phụ, Hải Phòng",
+      "path_with_type": "Phường Bắc An Phụ, Thành phố Hải Phòng",
+      "code": "10678",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nam An Phụ",
+      "type": "xa",
+      "slug": "nam-an-phu",
+      "name_with_type": "Xã Nam An Phụ",
+      "path": "Nam An Phụ, Hải Phòng",
+      "path_with_type": "Xã Nam An Phụ, Thành phố Hải Phòng",
+      "code": "10705",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nhị Chiểu",
+      "type": "phuong",
+      "slug": "nhi-chieu",
+      "name_with_type": "Phường Nhị Chiểu",
+      "path": "Nhị Chiểu, Hải Phòng",
+      "path_with_type": "Phường Nhị Chiểu, Thành phố Hải Phòng",
+      "code": "10714",
+      "parent_code": "31"
+    },
+    {
+      "name": "Phạm Sư Mạnh",
+      "type": "phuong",
+      "slug": "pham-su-manh",
+      "name_with_type": "Phường Phạm Sư Mạnh",
+      "path": "Phạm Sư Mạnh, Hải Phòng",
+      "path_with_type": "Phường Phạm Sư Mạnh, Thành phố Hải Phòng",
+      "code": "10726",
+      "parent_code": "31"
+    },
+    {
+      "name": "Trần Liễu",
+      "type": "phuong",
+      "slug": "tran-lieu",
+      "name_with_type": "Phường Trần Liễu",
+      "path": "Trần Liễu, Hải Phòng",
+      "path_with_type": "Phường Trần Liễu, Thành phố Hải Phòng",
+      "code": "10729",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nguyễn Đại Năng",
+      "type": "phuong",
+      "slug": "nguyen-dai-nang",
+      "name_with_type": "Phường Nguyễn Đại Năng",
+      "path": "Nguyễn Đại Năng, Hải Phòng",
+      "path_with_type": "Phường Nguyễn Đại Năng, Thành phố Hải Phòng",
+      "code": "10744",
+      "parent_code": "31"
+    },
+    {
+      "name": "Phú Thái",
+      "type": "xa",
+      "slug": "phu-thai",
+      "name_with_type": "Xã Phú Thái",
+      "path": "Phú Thái, Hải Phòng",
+      "path_with_type": "Xã Phú Thái, Thành phố Hải Phòng",
+      "code": "10750",
+      "parent_code": "31"
+    },
+    {
+      "name": "Lai Khê",
+      "type": "xa",
+      "slug": "lai-khe",
+      "name_with_type": "Xã Lai Khê",
+      "path": "Lai Khê, Hải Phòng",
+      "path_with_type": "Xã Lai Khê, Thành phố Hải Phòng",
+      "code": "10756",
+      "parent_code": "31"
+    },
+    {
+      "name": "An Thành",
+      "type": "xa",
+      "slug": "an-thanh",
+      "name_with_type": "Xã An Thành",
+      "path": "An Thành, Hải Phòng",
+      "path_with_type": "Xã An Thành, Thành phố Hải Phòng",
+      "code": "10792",
+      "parent_code": "31"
+    },
+    {
+      "name": "Kim Thành",
+      "type": "xa",
+      "slug": "kim-thanh",
+      "name_with_type": "Xã Kim Thành",
+      "path": "Kim Thành, Hải Phòng",
+      "path_with_type": "Xã Kim Thành, Thành phố Hải Phòng",
+      "code": "10804",
+      "parent_code": "31"
+    },
+    {
+      "name": "Thanh Hà",
+      "type": "xa",
+      "slug": "thanh-ha",
+      "name_with_type": "Xã Thanh Hà",
+      "path": "Thanh Hà, Hải Phòng",
+      "path_with_type": "Xã Thanh Hà, Thành phố Hải Phòng",
+      "code": "10813",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hà Bắc",
+      "type": "xa",
+      "slug": "ha-bac",
+      "name_with_type": "Xã Hà Bắc",
+      "path": "Hà Bắc, Hải Phòng",
+      "path_with_type": "Xã Hà Bắc, Thành phố Hải Phòng",
+      "code": "10816",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nam Đồng",
+      "type": "phuong",
+      "slug": "nam-dong",
+      "name_with_type": "Phường Nam Đồng",
+      "path": "Nam Đồng, Hải Phòng",
+      "path_with_type": "Phường Nam Đồng, Thành phố Hải Phòng",
+      "code": "10837",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hà Nam",
+      "type": "xa",
+      "slug": "ha-nam",
+      "name_with_type": "Xã Hà Nam",
+      "path": "Hà Nam, Hải Phòng",
+      "path_with_type": "Xã Hà Nam, Thành phố Hải Phòng",
+      "code": "10843",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hà Tây",
+      "type": "xa",
+      "slug": "ha-tay",
+      "name_with_type": "Xã Hà Tây",
+      "path": "Hà Tây, Hải Phòng",
+      "path_with_type": "Xã Hà Tây, Thành phố Hải Phòng",
+      "code": "10846",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hà Đông",
+      "type": "xa",
+      "slug": "ha-dong",
+      "name_with_type": "Xã Hà Đông",
+      "path": "Hà Đông, Hải Phòng",
+      "path_with_type": "Xã Hà Đông, Thành phố Hải Phòng",
+      "code": "10882",
+      "parent_code": "31"
+    },
+    {
+      "name": "Cẩm Giang",
+      "type": "xa",
+      "slug": "cam-giang",
+      "name_with_type": "Xã Cẩm Giang",
+      "path": "Cẩm Giang, Hải Phòng",
+      "path_with_type": "Xã Cẩm Giang, Thành phố Hải Phòng",
+      "code": "10888",
+      "parent_code": "31"
+    },
+    {
+      "name": "Tứ Minh",
+      "type": "phuong",
+      "slug": "tu-minh",
+      "name_with_type": "Phường Tứ Minh",
+      "path": "Tứ Minh, Hải Phòng",
+      "path_with_type": "Phường Tứ Minh, Thành phố Hải Phòng",
+      "code": "10891",
+      "parent_code": "31"
+    },
+    {
+      "name": "Cẩm Giàng",
+      "type": "xa",
+      "slug": "cam-giang",
+      "name_with_type": "Xã Cẩm Giàng",
+      "path": "Cẩm Giàng, Hải Phòng",
+      "path_with_type": "Xã Cẩm Giàng, Thành phố Hải Phòng",
+      "code": "10903",
+      "parent_code": "31"
+    },
+    {
+      "name": "Tuệ Tĩnh",
+      "type": "xa",
+      "slug": "tue-tinh",
+      "name_with_type": "Xã Tuệ Tĩnh",
+      "path": "Tuệ Tĩnh, Hải Phòng",
+      "path_with_type": "Xã Tuệ Tĩnh, Thành phố Hải Phòng",
+      "code": "10909",
+      "parent_code": "31"
+    },
+    {
+      "name": "Mao Điền",
+      "type": "xa",
+      "slug": "mao-dien",
+      "name_with_type": "Xã Mao Điền",
+      "path": "Mao Điền, Hải Phòng",
+      "path_with_type": "Xã Mao Điền, Thành phố Hải Phòng",
+      "code": "10930",
+      "parent_code": "31"
+    },
+    {
+      "name": "Kẻ Sặt",
+      "type": "xa",
+      "slug": "ke-sat",
+      "name_with_type": "Xã Kẻ Sặt",
+      "path": "Kẻ Sặt, Hải Phòng",
+      "path_with_type": "Xã Kẻ Sặt, Thành phố Hải Phòng",
+      "code": "10945",
+      "parent_code": "31"
+    },
+    {
+      "name": "Bình Giang",
+      "type": "xa",
+      "slug": "binh-giang",
+      "name_with_type": "Xã Bình Giang",
+      "path": "Bình Giang, Hải Phòng",
+      "path_with_type": "Xã Bình Giang, Thành phố Hải Phòng",
+      "code": "10966",
+      "parent_code": "31"
+    },
+    {
+      "name": "Đường An",
+      "type": "xa",
+      "slug": "duong-an",
+      "name_with_type": "Xã Đường An",
+      "path": "Đường An, Hải Phòng",
+      "path_with_type": "Xã Đường An, Thành phố Hải Phòng",
+      "code": "10972",
+      "parent_code": "31"
+    },
+    {
+      "name": "Thượng Hồng",
+      "type": "xa",
+      "slug": "thuong-hong",
+      "name_with_type": "Xã Thượng Hồng",
+      "path": "Thượng Hồng, Hải Phòng",
+      "path_with_type": "Xã Thượng Hồng, Thành phố Hải Phòng",
+      "code": "10993",
+      "parent_code": "31"
+    },
+    {
+      "name": "Gia Lộc",
+      "type": "xa",
+      "slug": "gia-loc",
+      "name_with_type": "Xã Gia Lộc",
+      "path": "Gia Lộc, Hải Phòng",
+      "path_with_type": "Xã Gia Lộc, Thành phố Hải Phòng",
+      "code": "10999",
+      "parent_code": "31"
+    },
+    {
+      "name": "Thạch Khôi",
+      "type": "phuong",
+      "slug": "thach-khoi",
+      "name_with_type": "Phường Thạch Khôi",
+      "path": "Thạch Khôi, Hải Phòng",
+      "path_with_type": "Phường Thạch Khôi, Thành phố Hải Phòng",
+      "code": "11002",
+      "parent_code": "31"
+    },
+    {
+      "name": "Yết Kiêu",
+      "type": "xa",
+      "slug": "yet-kieu",
+      "name_with_type": "Xã Yết Kiêu",
+      "path": "Yết Kiêu, Hải Phòng",
+      "path_with_type": "Xã Yết Kiêu, Thành phố Hải Phòng",
+      "code": "11020",
+      "parent_code": "31"
+    },
+    {
+      "name": "Gia Phúc",
+      "type": "xa",
+      "slug": "gia-phuc",
+      "name_with_type": "Xã Gia Phúc",
+      "path": "Gia Phúc, Hải Phòng",
+      "path_with_type": "Xã Gia Phúc, Thành phố Hải Phòng",
+      "code": "11050",
+      "parent_code": "31"
+    },
+    {
+      "name": "Trường Tân",
+      "type": "xa",
+      "slug": "truong-tan",
+      "name_with_type": "Xã Trường Tân",
+      "path": "Trường Tân, Hải Phòng",
+      "path_with_type": "Xã Trường Tân, Thành phố Hải Phòng",
+      "code": "11065",
+      "parent_code": "31"
+    },
+    {
+      "name": "Tứ Kỳ",
+      "type": "xa",
+      "slug": "tu-ky",
+      "name_with_type": "Xã Tứ Kỳ",
+      "path": "Tứ Kỳ, Hải Phòng",
+      "path_with_type": "Xã Tứ Kỳ, Thành phố Hải Phòng",
+      "code": "11074",
+      "parent_code": "31"
+    },
+    {
+      "name": "Đại Sơn",
+      "type": "xa",
+      "slug": "dai-son",
+      "name_with_type": "Xã Đại Sơn",
+      "path": "Đại Sơn, Hải Phòng",
+      "path_with_type": "Xã Đại Sơn, Thành phố Hải Phòng",
+      "code": "11086",
+      "parent_code": "31"
+    },
+    {
+      "name": "Tân Kỳ",
+      "type": "xa",
+      "slug": "tan-ky",
+      "name_with_type": "Xã Tân Kỳ",
+      "path": "Tân Kỳ, Hải Phòng",
+      "path_with_type": "Xã Tân Kỳ, Thành phố Hải Phòng",
+      "code": "11113",
+      "parent_code": "31"
+    },
+    {
+      "name": "Chí Minh",
+      "type": "xa",
+      "slug": "chi-minh",
+      "name_with_type": "Xã Chí Minh",
+      "path": "Chí Minh, Hải Phòng",
+      "path_with_type": "Xã Chí Minh, Thành phố Hải Phòng",
+      "code": "11131",
+      "parent_code": "31"
+    },
+    {
+      "name": "Lạc Phượng",
+      "type": "xa",
+      "slug": "lac-phuong",
+      "name_with_type": "Xã Lạc Phượng",
+      "path": "Lạc Phượng, Hải Phòng",
+      "path_with_type": "Xã Lạc Phượng, Thành phố Hải Phòng",
+      "code": "11140",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nguyên Giáp",
+      "type": "xa",
+      "slug": "nguyen-giap",
+      "name_with_type": "Xã Nguyên Giáp",
+      "path": "Nguyên Giáp, Hải Phòng",
+      "path_with_type": "Xã Nguyên Giáp, Thành phố Hải Phòng",
+      "code": "11146",
+      "parent_code": "31"
+    },
+    {
+      "name": "Vĩnh Lại",
+      "type": "xa",
+      "slug": "vinh-lai",
+      "name_with_type": "Xã Vĩnh Lại",
+      "path": "Vĩnh Lại, Hải Phòng",
+      "path_with_type": "Xã Vĩnh Lại, Thành phố Hải Phòng",
+      "code": "11164",
+      "parent_code": "31"
+    },
+    {
+      "name": "Tân An",
+      "type": "xa",
+      "slug": "tan-an",
+      "name_with_type": "Xã Tân An",
+      "path": "Tân An, Hải Phòng",
+      "path_with_type": "Xã Tân An, Thành phố Hải Phòng",
+      "code": "11167",
+      "parent_code": "31"
+    },
+    {
+      "name": "Ninh Giang",
+      "type": "xa",
+      "slug": "ninh-giang",
+      "name_with_type": "Xã Ninh Giang",
+      "path": "Ninh Giang, Hải Phòng",
+      "path_with_type": "Xã Ninh Giang, Thành phố Hải Phòng",
+      "code": "11203",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hồng Châu",
+      "type": "xa",
+      "slug": "hong-chau",
+      "name_with_type": "Xã Hồng Châu",
+      "path": "Hồng Châu, Hải Phòng",
+      "path_with_type": "Xã Hồng Châu, Thành phố Hải Phòng",
+      "code": "11218",
+      "parent_code": "31"
+    },
+    {
+      "name": "Khúc Thừa Dụ",
+      "type": "xa",
+      "slug": "khuc-thua-du",
+      "name_with_type": "Xã Khúc Thừa Dụ",
+      "path": "Khúc Thừa Dụ, Hải Phòng",
+      "path_with_type": "Xã Khúc Thừa Dụ, Thành phố Hải Phòng",
+      "code": "11224",
+      "parent_code": "31"
+    },
+    {
+      "name": "Thanh Miện",
+      "type": "xa",
+      "slug": "thanh-mien",
+      "name_with_type": "Xã Thanh Miện",
+      "path": "Thanh Miện, Hải Phòng",
+      "path_with_type": "Xã Thanh Miện, Thành phố Hải Phòng",
+      "code": "11239",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nguyễn Lương Bằng",
+      "type": "xa",
+      "slug": "nguyen-luong-bang",
+      "name_with_type": "Xã Nguyễn Lương Bằng",
+      "path": "Nguyễn Lương Bằng, Hải Phòng",
+      "path_with_type": "Xã Nguyễn Lương Bằng, Thành phố Hải Phòng",
+      "code": "11242",
+      "parent_code": "31"
+    },
+    {
+      "name": "Bắc Thanh Miện",
+      "type": "xa",
+      "slug": "bac-thanh-mien",
+      "name_with_type": "Xã Bắc Thanh Miện",
+      "path": "Bắc Thanh Miện, Hải Phòng",
+      "path_with_type": "Xã Bắc Thanh Miện, Thành phố Hải Phòng",
+      "code": "11254",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hải Hưng",
+      "type": "xa",
+      "slug": "hai-hung",
+      "name_with_type": "Xã Hải Hưng",
+      "path": "Hải Hưng, Hải Phòng",
+      "path_with_type": "Xã Hải Hưng, Thành phố Hải Phòng",
+      "code": "11257",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nam Thanh Miện",
+      "type": "xa",
+      "slug": "nam-thanh-mien",
+      "name_with_type": "Xã Nam Thanh Miện",
+      "path": "Nam Thanh Miện, Hải Phòng",
+      "path_with_type": "Xã Nam Thanh Miện, Thành phố Hải Phòng",
+      "code": "11284",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hồng Bàng",
+      "type": "phuong",
+      "slug": "hong-bang",
+      "name_with_type": "Phường Hồng Bàng",
+      "path": "Hồng Bàng, Hải Phòng",
+      "path_with_type": "Phường Hồng Bàng, Thành phố Hải Phòng",
+      "code": "11311",
+      "parent_code": "31"
+    },
+    {
+      "name": "Ngô Quyền",
+      "type": "phuong",
+      "slug": "ngo-quyen",
+      "name_with_type": "Phường Ngô Quyền",
+      "path": "Ngô Quyền, Hải Phòng",
+      "path_with_type": "Phường Ngô Quyền, Thành phố Hải Phòng",
+      "code": "11329",
+      "parent_code": "31"
+    },
+    {
+      "name": "Gia Viên",
+      "type": "phuong",
+      "slug": "gia-vien",
+      "name_with_type": "Phường Gia Viên",
+      "path": "Gia Viên, Hải Phòng",
+      "path_with_type": "Phường Gia Viên, Thành phố Hải Phòng",
+      "code": "11359",
+      "parent_code": "31"
+    },
+    {
+      "name": "Lê Chân",
+      "type": "phuong",
+      "slug": "le-chan",
+      "name_with_type": "Phường Lê Chân",
+      "path": "Lê Chân, Hải Phòng",
+      "path_with_type": "Phường Lê Chân, Thành phố Hải Phòng",
+      "code": "11383",
+      "parent_code": "31"
+    },
+    {
+      "name": "An Biên",
+      "type": "phuong",
+      "slug": "an-bien",
+      "name_with_type": "Phường An Biên",
+      "path": "An Biên, Hải Phòng",
+      "path_with_type": "Phường An Biên, Thành phố Hải Phòng",
+      "code": "11407",
+      "parent_code": "31"
+    },
+    {
+      "name": "Đông Hải",
+      "type": "phuong",
+      "slug": "dong-hai",
+      "name_with_type": "Phường Đông Hải",
+      "path": "Đông Hải, Hải Phòng",
+      "path_with_type": "Phường Đông Hải, Thành phố Hải Phòng",
+      "code": "11411",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hải An",
+      "type": "phuong",
+      "slug": "hai-an",
+      "name_with_type": "Phường Hải An",
+      "path": "Hải An, Hải Phòng",
+      "path_with_type": "Phường Hải An, Thành phố Hải Phòng",
+      "code": "11413",
+      "parent_code": "31"
+    },
+    {
+      "name": "Kiến An",
+      "type": "phuong",
+      "slug": "kien-an",
+      "name_with_type": "Phường Kiến An",
+      "path": "Kiến An, Hải Phòng",
+      "path_with_type": "Phường Kiến An, Thành phố Hải Phòng",
+      "code": "11443",
+      "parent_code": "31"
+    },
+    {
+      "name": "Phù Liễn",
+      "type": "phuong",
+      "slug": "phu-lien",
+      "name_with_type": "Phường Phù Liễn",
+      "path": "Phù Liễn, Hải Phòng",
+      "path_with_type": "Phường Phù Liễn, Thành phố Hải Phòng",
+      "code": "11446",
+      "parent_code": "31"
+    },
+    {
+      "name": "Đồ Sơn",
+      "type": "phuong",
+      "slug": "do-son",
+      "name_with_type": "Phường Đồ Sơn",
+      "path": "Đồ Sơn, Hải Phòng",
+      "path_with_type": "Phường Đồ Sơn, Thành phố Hải Phòng",
+      "code": "11455",
+      "parent_code": "31"
+    },
+    {
+      "name": "Bạch Đằng",
+      "type": "phuong",
+      "slug": "bach-dang",
+      "name_with_type": "Phường Bạch Đằng",
+      "path": "Bạch Đằng, Hải Phòng",
+      "path_with_type": "Phường Bạch Đằng, Thành phố Hải Phòng",
+      "code": "11473",
+      "parent_code": "31"
+    },
+    {
+      "name": "Lưu Kiếm",
+      "type": "phuong",
+      "slug": "luu-kiem",
+      "name_with_type": "Phường Lưu Kiếm",
+      "path": "Lưu Kiếm, Hải Phòng",
+      "path_with_type": "Phường Lưu Kiếm, Thành phố Hải Phòng",
+      "code": "11488",
+      "parent_code": "31"
+    },
+    {
+      "name": "Việt Khê",
+      "type": "xa",
+      "slug": "viet-khe",
+      "name_with_type": "Xã Việt Khê",
+      "path": "Việt Khê, Hải Phòng",
+      "path_with_type": "Xã Việt Khê, Thành phố Hải Phòng",
+      "code": "11503",
+      "parent_code": "31"
+    },
+    {
+      "name": "Lê Ích Mộc",
+      "type": "phuong",
+      "slug": "le-ich-moc",
+      "name_with_type": "Phường Lê Ích Mộc",
+      "path": "Lê Ích Mộc, Hải Phòng",
+      "path_with_type": "Phường Lê Ích Mộc, Thành phố Hải Phòng",
+      "code": "11506",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hòa Bình",
+      "type": "phuong",
+      "slug": "hoa-binh",
+      "name_with_type": "Phường Hòa Bình",
+      "path": "Hòa Bình, Hải Phòng",
+      "path_with_type": "Phường Hòa Bình, Thành phố Hải Phòng",
+      "code": "11533",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nam Triệu",
+      "type": "phuong",
+      "slug": "nam-trieu",
+      "name_with_type": "Phường Nam Triệu",
+      "path": "Nam Triệu, Hải Phòng",
+      "path_with_type": "Phường Nam Triệu, Thành phố Hải Phòng",
+      "code": "11542",
+      "parent_code": "31"
+    },
+    {
+      "name": "Thiên Hương",
+      "type": "phuong",
+      "slug": "thien-huong",
+      "name_with_type": "Phường Thiên Hương",
+      "path": "Thiên Hương, Hải Phòng",
+      "path_with_type": "Phường Thiên Hương, Thành phố Hải Phòng",
+      "code": "11557",
+      "parent_code": "31"
+    },
+    {
+      "name": "Thủy Nguyên",
+      "type": "phuong",
+      "slug": "thuy-nguyen",
+      "name_with_type": "Phường Thủy Nguyên",
+      "path": "Thủy Nguyên, Hải Phòng",
+      "path_with_type": "Phường Thủy Nguyên, Thành phố Hải Phòng",
+      "code": "11560",
+      "parent_code": "31"
+    },
+    {
+      "name": "An Dương",
+      "type": "phuong",
+      "slug": "an-duong",
+      "name_with_type": "Phường An Dương",
+      "path": "An Dương, Hải Phòng",
+      "path_with_type": "Phường An Dương, Thành phố Hải Phòng",
+      "code": "11581",
+      "parent_code": "31"
+    },
+    {
+      "name": "An Phong",
+      "type": "phuong",
+      "slug": "an-phong",
+      "name_with_type": "Phường An Phong",
+      "path": "An Phong, Hải Phòng",
+      "path_with_type": "Phường An Phong, Thành phố Hải Phòng",
+      "code": "11593",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hồng An",
+      "type": "phuong",
+      "slug": "hong-an",
+      "name_with_type": "Phường Hồng An",
+      "path": "Hồng An, Hải Phòng",
+      "path_with_type": "Phường Hồng An, Thành phố Hải Phòng",
+      "code": "11602",
+      "parent_code": "31"
+    },
+    {
+      "name": "An Hải",
+      "type": "phuong",
+      "slug": "an-hai",
+      "name_with_type": "Phường An Hải",
+      "path": "An Hải, Hải Phòng",
+      "path_with_type": "Phường An Hải, Thành phố Hải Phòng",
+      "code": "11617",
+      "parent_code": "31"
+    },
+    {
+      "name": "An Lão",
+      "type": "xa",
+      "slug": "an-lao",
+      "name_with_type": "Xã An Lão",
+      "path": "An Lão, Hải Phòng",
+      "path_with_type": "Xã An Lão, Thành phố Hải Phòng",
+      "code": "11629",
+      "parent_code": "31"
+    },
+    {
+      "name": "An Trường",
+      "type": "xa",
+      "slug": "an-truong",
+      "name_with_type": "Xã An Trường",
+      "path": "An Trường, Hải Phòng",
+      "path_with_type": "Xã An Trường, Thành phố Hải Phòng",
+      "code": "11635",
+      "parent_code": "31"
+    },
+    {
+      "name": "An Quang",
+      "type": "xa",
+      "slug": "an-quang",
+      "name_with_type": "Xã An Quang",
+      "path": "An Quang, Hải Phòng",
+      "path_with_type": "Xã An Quang, Thành phố Hải Phòng",
+      "code": "11647",
+      "parent_code": "31"
+    },
+    {
+      "name": "An Khánh",
+      "type": "xa",
+      "slug": "an-khanh",
+      "name_with_type": "Xã An Khánh",
+      "path": "An Khánh, Hải Phòng",
+      "path_with_type": "Xã An Khánh, Thành phố Hải Phòng",
+      "code": "11668",
+      "parent_code": "31"
+    },
+    {
+      "name": "An Hưng",
+      "type": "xa",
+      "slug": "an-hung",
+      "name_with_type": "Xã An Hưng",
+      "path": "An Hưng, Hải Phòng",
+      "path_with_type": "Xã An Hưng, Thành phố Hải Phòng",
+      "code": "11674",
+      "parent_code": "31"
+    },
+    {
+      "name": "Kiến Thụy",
+      "type": "xa",
+      "slug": "kien-thuy",
+      "name_with_type": "Xã Kiến Thụy",
+      "path": "Kiến Thụy, Hải Phòng",
+      "path_with_type": "Xã Kiến Thụy, Thành phố Hải Phòng",
+      "code": "11680",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hưng Đạo",
+      "type": "phuong",
+      "slug": "hung-dao",
+      "name_with_type": "Phường Hưng Đạo",
+      "path": "Hưng Đạo, Hải Phòng",
+      "path_with_type": "Phường Hưng Đạo, Thành phố Hải Phòng",
+      "code": "11689",
+      "parent_code": "31"
+    },
+    {
+      "name": "Dương Kinh",
+      "type": "phuong",
+      "slug": "duong-kinh",
+      "name_with_type": "Phường Dương Kinh",
+      "path": "Dương Kinh, Hải Phòng",
+      "path_with_type": "Phường Dương Kinh, Thành phố Hải Phòng",
+      "code": "11692",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nghi Dương",
+      "type": "xa",
+      "slug": "nghi-duong",
+      "name_with_type": "Xã Nghi Dương",
+      "path": "Nghi Dương, Hải Phòng",
+      "path_with_type": "Xã Nghi Dương, Thành phố Hải Phòng",
+      "code": "11713",
+      "parent_code": "31"
+    },
+    {
+      "name": "Kiến Minh",
+      "type": "xa",
+      "slug": "kien-minh",
+      "name_with_type": "Xã Kiến Minh",
+      "path": "Kiến Minh, Hải Phòng",
+      "path_with_type": "Xã Kiến Minh, Thành phố Hải Phòng",
+      "code": "11725",
+      "parent_code": "31"
+    },
+    {
+      "name": "Kiến Hưng",
+      "type": "xa",
+      "slug": "kien-hung",
+      "name_with_type": "Xã Kiến Hưng",
+      "path": "Kiến Hưng, Hải Phòng",
+      "path_with_type": "Xã Kiến Hưng, Thành phố Hải Phòng",
+      "code": "11728",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nam Đồ Sơn",
+      "type": "phuong",
+      "slug": "nam-do-son",
+      "name_with_type": "Phường Nam Đồ Sơn",
+      "path": "Nam Đồ Sơn, Hải Phòng",
+      "path_with_type": "Phường Nam Đồ Sơn, Thành phố Hải Phòng",
+      "code": "11737",
+      "parent_code": "31"
+    },
+    {
+      "name": "Kiến Hải",
+      "type": "xa",
+      "slug": "kien-hai",
+      "name_with_type": "Xã Kiến Hải",
+      "path": "Kiến Hải, Hải Phòng",
+      "path_with_type": "Xã Kiến Hải, Thành phố Hải Phòng",
+      "code": "11749",
+      "parent_code": "31"
+    },
+    {
+      "name": "Tiên Lãng",
+      "type": "xa",
+      "slug": "tien-lang",
+      "name_with_type": "Xã Tiên Lãng",
+      "path": "Tiên Lãng, Hải Phòng",
+      "path_with_type": "Xã Tiên Lãng, Thành phố Hải Phòng",
+      "code": "11755",
+      "parent_code": "31"
+    },
+    {
+      "name": "Quyết Thắng",
+      "type": "xa",
+      "slug": "quyet-thang",
+      "name_with_type": "Xã Quyết Thắng",
+      "path": "Quyết Thắng, Hải Phòng",
+      "path_with_type": "Xã Quyết Thắng, Thành phố Hải Phòng",
+      "code": "11761",
+      "parent_code": "31"
+    },
+    {
+      "name": "Tân Minh",
+      "type": "xa",
+      "slug": "tan-minh",
+      "name_with_type": "Xã Tân Minh",
+      "path": "Tân Minh, Hải Phòng",
+      "path_with_type": "Xã Tân Minh, Thành phố Hải Phòng",
+      "code": "11779",
+      "parent_code": "31"
+    },
+    {
+      "name": "Tiên Minh",
+      "type": "xa",
+      "slug": "tien-minh",
+      "name_with_type": "Xã Tiên Minh",
+      "path": "Tiên Minh, Hải Phòng",
+      "path_with_type": "Xã Tiên Minh, Thành phố Hải Phòng",
+      "code": "11791",
+      "parent_code": "31"
+    },
+    {
+      "name": "Chấn Hưng",
+      "type": "xa",
+      "slug": "chan-hung",
+      "name_with_type": "Xã Chấn Hưng",
+      "path": "Chấn Hưng, Hải Phòng",
+      "path_with_type": "Xã Chấn Hưng, Thành phố Hải Phòng",
+      "code": "11806",
+      "parent_code": "31"
+    },
+    {
+      "name": "Hùng Thắng",
+      "type": "xa",
+      "slug": "hung-thang",
+      "name_with_type": "Xã Hùng Thắng",
+      "path": "Hùng Thắng, Hải Phòng",
+      "path_with_type": "Xã Hùng Thắng, Thành phố Hải Phòng",
+      "code": "11809",
+      "parent_code": "31"
+    },
+    {
+      "name": "Vĩnh Bảo",
+      "type": "xa",
+      "slug": "vinh-bao",
+      "name_with_type": "Xã Vĩnh Bảo",
+      "path": "Vĩnh Bảo, Hải Phòng",
+      "path_with_type": "Xã Vĩnh Bảo, Thành phố Hải Phòng",
+      "code": "11824",
+      "parent_code": "31"
+    },
+    {
+      "name": "Vĩnh Thịnh",
+      "type": "xa",
+      "slug": "vinh-thinh",
+      "name_with_type": "Xã Vĩnh Thịnh",
+      "path": "Vĩnh Thịnh, Hải Phòng",
+      "path_with_type": "Xã Vĩnh Thịnh, Thành phố Hải Phòng",
+      "code": "11836",
+      "parent_code": "31"
+    },
+    {
+      "name": "Vĩnh Thuận",
+      "type": "xa",
+      "slug": "vinh-thuan",
+      "name_with_type": "Xã Vĩnh Thuận",
+      "path": "Vĩnh Thuận, Hải Phòng",
+      "path_with_type": "Xã Vĩnh Thuận, Thành phố Hải Phòng",
+      "code": "11842",
+      "parent_code": "31"
+    },
+    {
+      "name": "Vĩnh Hòa",
+      "type": "xa",
+      "slug": "vinh-hoa",
+      "name_with_type": "Xã Vĩnh Hòa",
+      "path": "Vĩnh Hòa, Hải Phòng",
+      "path_with_type": "Xã Vĩnh Hòa, Thành phố Hải Phòng",
+      "code": "11848",
+      "parent_code": "31"
+    },
+    {
+      "name": "Vĩnh Hải",
+      "type": "xa",
+      "slug": "vinh-hai",
+      "name_with_type": "Xã Vĩnh Hải",
+      "path": "Vĩnh Hải, Hải Phòng",
+      "path_with_type": "Xã Vĩnh Hải, Thành phố Hải Phòng",
+      "code": "11875",
+      "parent_code": "31"
+    },
+    {
+      "name": "Vĩnh Am",
+      "type": "xa",
+      "slug": "vinh-am",
+      "name_with_type": "Xã Vĩnh Am",
+      "path": "Vĩnh Am, Hải Phòng",
+      "path_with_type": "Xã Vĩnh Am, Thành phố Hải Phòng",
+      "code": "11887",
+      "parent_code": "31"
+    },
+    {
+      "name": "Nguyễn Bỉnh Khiêm",
+      "type": "xa",
+      "slug": "nguyen-binh-khiem",
+      "name_with_type": "Xã Nguyễn Bỉnh Khiêm",
+      "path": "Nguyễn Bỉnh Khiêm, Hải Phòng",
+      "path_with_type": "Xã Nguyễn Bỉnh Khiêm, Thành phố Hải Phòng",
+      "code": "11911",
+      "parent_code": "31"
+    },
+    {
+      "name": "Cát Hải",
+      "type": "dac-khu",
+      "slug": "cat-hai",
+      "name_with_type": "Đặc khu Cát Hải",
+      "path": "Cát Hải, Hải Phòng",
+      "path_with_type": "Đặc khu Cát Hải, Thành phố Hải Phòng",
+      "code": "11914",
+      "parent_code": "31"
+    },
+    {
+      "name": "Bạch Long Vĩ",
+      "type": "dac-khu",
+      "slug": "bach-long-vi",
+      "name_with_type": "Đặc khu Bạch Long Vĩ",
+      "path": "Bạch Long Vĩ, Hải Phòng",
+      "path_with_type": "Đặc khu Bạch Long Vĩ, Thành phố Hải Phòng",
+      "code": "11948",
+      "parent_code": "31"
+    }
+  ],
+  "province": {
+    "name": "Hải Phòng",
+    "slug": "hai-phong",
+    "type": "thanh-pho",
+    "name_with_type": "Thành phố Hải Phòng",
+    "code": "31"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #31"
+}

@@ -1,0 +1,663 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Đông Kinh",
+      "type": "phuong",
+      "slug": "dong-kinh",
+      "name_with_type": "Phường Đông Kinh",
+      "path": "Đông Kinh, Lạng Sơn",
+      "path_with_type": "Phường Đông Kinh, Tỉnh Lạng Sơn",
+      "code": "05977",
+      "parent_code": "20"
+    },
+    {
+      "name": "Lương Văn Tri",
+      "type": "phuong",
+      "slug": "luong-van-tri",
+      "name_with_type": "Phường Lương Văn Tri",
+      "path": "Lương Văn Tri, Lạng Sơn",
+      "path_with_type": "Phường Lương Văn Tri, Tỉnh Lạng Sơn",
+      "code": "05983",
+      "parent_code": "20"
+    },
+    {
+      "name": "Tam Thanh",
+      "type": "phuong",
+      "slug": "tam-thanh",
+      "name_with_type": "Phường Tam Thanh",
+      "path": "Tam Thanh, Lạng Sơn",
+      "path_with_type": "Phường Tam Thanh, Tỉnh Lạng Sơn",
+      "code": "05986",
+      "parent_code": "20"
+    },
+    {
+      "name": "Đoàn Kết",
+      "type": "xa",
+      "slug": "doan-ket",
+      "name_with_type": "Xã Đoàn Kết",
+      "path": "Đoàn Kết, Lạng Sơn",
+      "path_with_type": "Xã Đoàn Kết, Tỉnh Lạng Sơn",
+      "code": "06001",
+      "parent_code": "20"
+    },
+    {
+      "name": "Quốc Khánh",
+      "type": "xa",
+      "slug": "quoc-khanh",
+      "name_with_type": "Xã Quốc Khánh",
+      "path": "Quốc Khánh, Lạng Sơn",
+      "path_with_type": "Xã Quốc Khánh, Tỉnh Lạng Sơn",
+      "code": "06004",
+      "parent_code": "20"
+    },
+    {
+      "name": "Tân Tiến",
+      "type": "xa",
+      "slug": "tan-tien",
+      "name_with_type": "Xã Tân Tiến",
+      "path": "Tân Tiến, Lạng Sơn",
+      "path_with_type": "Xã Tân Tiến, Tỉnh Lạng Sơn",
+      "code": "06019",
+      "parent_code": "20"
+    },
+    {
+      "name": "Kháng Chiến",
+      "type": "xa",
+      "slug": "khang-chien",
+      "name_with_type": "Xã Kháng Chiến",
+      "path": "Kháng Chiến, Lạng Sơn",
+      "path_with_type": "Xã Kháng Chiến, Tỉnh Lạng Sơn",
+      "code": "06037",
+      "parent_code": "20"
+    },
+    {
+      "name": "Thất Khê",
+      "type": "xa",
+      "slug": "that-khe",
+      "name_with_type": "Xã Thất Khê",
+      "path": "Thất Khê, Lạng Sơn",
+      "path_with_type": "Xã Thất Khê, Tỉnh Lạng Sơn",
+      "code": "06040",
+      "parent_code": "20"
+    },
+    {
+      "name": "Tràng Định",
+      "type": "xa",
+      "slug": "trang-dinh",
+      "name_with_type": "Xã Tràng Định",
+      "path": "Tràng Định, Lạng Sơn",
+      "path_with_type": "Xã Tràng Định, Tỉnh Lạng Sơn",
+      "code": "06046",
+      "parent_code": "20"
+    },
+    {
+      "name": "Quốc Việt",
+      "type": "xa",
+      "slug": "quoc-viet",
+      "name_with_type": "Xã Quốc Việt",
+      "path": "Quốc Việt, Lạng Sơn",
+      "path_with_type": "Xã Quốc Việt, Tỉnh Lạng Sơn",
+      "code": "06058",
+      "parent_code": "20"
+    },
+    {
+      "name": "Hoa Thám",
+      "type": "xa",
+      "slug": "hoa-tham",
+      "name_with_type": "Xã Hoa Thám",
+      "path": "Hoa Thám, Lạng Sơn",
+      "path_with_type": "Xã Hoa Thám, Tỉnh Lạng Sơn",
+      "code": "06073",
+      "parent_code": "20"
+    },
+    {
+      "name": "Quý Hòa",
+      "type": "xa",
+      "slug": "quy-hoa",
+      "name_with_type": "Xã Quý Hòa",
+      "path": "Quý Hòa, Lạng Sơn",
+      "path_with_type": "Xã Quý Hòa, Tỉnh Lạng Sơn",
+      "code": "06076",
+      "parent_code": "20"
+    },
+    {
+      "name": "Hồng Phong",
+      "type": "xa",
+      "slug": "hong-phong",
+      "name_with_type": "Xã Hồng Phong",
+      "path": "Hồng Phong, Lạng Sơn",
+      "path_with_type": "Xã Hồng Phong, Tỉnh Lạng Sơn",
+      "code": "06079",
+      "parent_code": "20"
+    },
+    {
+      "name": "Thiện Hòa",
+      "type": "xa",
+      "slug": "thien-hoa",
+      "name_with_type": "Xã Thiện Hòa",
+      "path": "Thiện Hòa, Lạng Sơn",
+      "path_with_type": "Xã Thiện Hòa, Tỉnh Lạng Sơn",
+      "code": "06085",
+      "parent_code": "20"
+    },
+    {
+      "name": "Thiện Thuật",
+      "type": "xa",
+      "slug": "thien-thuat",
+      "name_with_type": "Xã Thiện Thuật",
+      "path": "Thiện Thuật, Lạng Sơn",
+      "path_with_type": "Xã Thiện Thuật, Tỉnh Lạng Sơn",
+      "code": "06091",
+      "parent_code": "20"
+    },
+    {
+      "name": "Thiện Long",
+      "type": "xa",
+      "slug": "thien-long",
+      "name_with_type": "Xã Thiện Long",
+      "path": "Thiện Long, Lạng Sơn",
+      "path_with_type": "Xã Thiện Long, Tỉnh Lạng Sơn",
+      "code": "06103",
+      "parent_code": "20"
+    },
+    {
+      "name": "Bình Gia",
+      "type": "xa",
+      "slug": "binh-gia",
+      "name_with_type": "Xã Bình Gia",
+      "path": "Bình Gia, Lạng Sơn",
+      "path_with_type": "Xã Bình Gia, Tỉnh Lạng Sơn",
+      "code": "06112",
+      "parent_code": "20"
+    },
+    {
+      "name": "Tân Văn",
+      "type": "xa",
+      "slug": "tan-van",
+      "name_with_type": "Xã Tân Văn",
+      "path": "Tân Văn, Lạng Sơn",
+      "path_with_type": "Xã Tân Văn, Tỉnh Lạng Sơn",
+      "code": "06115",
+      "parent_code": "20"
+    },
+    {
+      "name": "Na Sầm",
+      "type": "xa",
+      "slug": "na-sam",
+      "name_with_type": "Xã Na Sầm",
+      "path": "Na Sầm, Lạng Sơn",
+      "path_with_type": "Xã Na Sầm, Tỉnh Lạng Sơn",
+      "code": "06124",
+      "parent_code": "20"
+    },
+    {
+      "name": "Thụy Hùng",
+      "type": "xa",
+      "slug": "thuy-hung",
+      "name_with_type": "Xã Thụy Hùng",
+      "path": "Thụy Hùng, Lạng Sơn",
+      "path_with_type": "Xã Thụy Hùng, Tỉnh Lạng Sơn",
+      "code": "06148",
+      "parent_code": "20"
+    },
+    {
+      "name": "Hội Hoan",
+      "type": "xa",
+      "slug": "hoi-hoan",
+      "name_with_type": "Xã Hội Hoan",
+      "path": "Hội Hoan, Lạng Sơn",
+      "path_with_type": "Xã Hội Hoan, Tỉnh Lạng Sơn",
+      "code": "06151",
+      "parent_code": "20"
+    },
+    {
+      "name": "Văn Lãng",
+      "type": "xa",
+      "slug": "van-lang",
+      "name_with_type": "Xã Văn Lãng",
+      "path": "Văn Lãng, Lạng Sơn",
+      "path_with_type": "Xã Văn Lãng, Tỉnh Lạng Sơn",
+      "code": "06154",
+      "parent_code": "20"
+    },
+    {
+      "name": "Hoàng Văn Thụ",
+      "type": "xa",
+      "slug": "hoang-van-thu",
+      "name_with_type": "Xã Hoàng Văn Thụ",
+      "path": "Hoàng Văn Thụ, Lạng Sơn",
+      "path_with_type": "Xã Hoàng Văn Thụ, Tỉnh Lạng Sơn",
+      "code": "06172",
+      "parent_code": "20"
+    },
+    {
+      "name": "Đồng Đăng",
+      "type": "xa",
+      "slug": "dong-dang",
+      "name_with_type": "Xã Đồng Đăng",
+      "path": "Đồng Đăng, Lạng Sơn",
+      "path_with_type": "Xã Đồng Đăng, Tỉnh Lạng Sơn",
+      "code": "06184",
+      "parent_code": "20"
+    },
+    {
+      "name": "Kỳ Lừa",
+      "type": "phuong",
+      "slug": "ky-lua",
+      "name_with_type": "Phường Kỳ Lừa",
+      "path": "Kỳ Lừa, Lạng Sơn",
+      "path_with_type": "Phường Kỳ Lừa, Tỉnh Lạng Sơn",
+      "code": "06187",
+      "parent_code": "20"
+    },
+    {
+      "name": "Ba Sơn",
+      "type": "xa",
+      "slug": "ba-son",
+      "name_with_type": "Xã Ba Sơn",
+      "path": "Ba Sơn, Lạng Sơn",
+      "path_with_type": "Xã Ba Sơn, Tỉnh Lạng Sơn",
+      "code": "06196",
+      "parent_code": "20"
+    },
+    {
+      "name": "Cao Lộc",
+      "type": "xa",
+      "slug": "cao-loc",
+      "name_with_type": "Xã Cao Lộc",
+      "path": "Cao Lộc, Lạng Sơn",
+      "path_with_type": "Xã Cao Lộc, Tỉnh Lạng Sơn",
+      "code": "06211",
+      "parent_code": "20"
+    },
+    {
+      "name": "Công Sơn",
+      "type": "xa",
+      "slug": "cong-son",
+      "name_with_type": "Xã Công Sơn",
+      "path": "Công Sơn, Lạng Sơn",
+      "path_with_type": "Xã Công Sơn, Tỉnh Lạng Sơn",
+      "code": "06220",
+      "parent_code": "20"
+    },
+    {
+      "name": "Văn Quan",
+      "type": "xa",
+      "slug": "van-quan",
+      "name_with_type": "Xã Văn Quan",
+      "path": "Văn Quan, Lạng Sơn",
+      "path_with_type": "Xã Văn Quan, Tỉnh Lạng Sơn",
+      "code": "06253",
+      "parent_code": "20"
+    },
+    {
+      "name": "Điềm He",
+      "type": "xa",
+      "slug": "diem-he",
+      "name_with_type": "Xã Điềm He",
+      "path": "Điềm He, Lạng Sơn",
+      "path_with_type": "Xã Điềm He, Tỉnh Lạng Sơn",
+      "code": "06280",
+      "parent_code": "20"
+    },
+    {
+      "name": "Khánh Khê",
+      "type": "xa",
+      "slug": "khanh-khe",
+      "name_with_type": "Xã Khánh Khê",
+      "path": "Khánh Khê, Lạng Sơn",
+      "path_with_type": "Xã Khánh Khê, Tỉnh Lạng Sơn",
+      "code": "06286",
+      "parent_code": "20"
+    },
+    {
+      "name": "Yên Phúc",
+      "type": "xa",
+      "slug": "yen-phuc",
+      "name_with_type": "Xã Yên Phúc",
+      "path": "Yên Phúc, Lạng Sơn",
+      "path_with_type": "Xã Yên Phúc, Tỉnh Lạng Sơn",
+      "code": "06298",
+      "parent_code": "20"
+    },
+    {
+      "name": "Tri Lễ",
+      "type": "xa",
+      "slug": "tri-le",
+      "name_with_type": "Xã Tri Lễ",
+      "path": "Tri Lễ, Lạng Sơn",
+      "path_with_type": "Xã Tri Lễ, Tỉnh Lạng Sơn",
+      "code": "06313",
+      "parent_code": "20"
+    },
+    {
+      "name": "Tân Đoàn",
+      "type": "xa",
+      "slug": "tan-doan",
+      "name_with_type": "Xã Tân Đoàn",
+      "path": "Tân Đoàn, Lạng Sơn",
+      "path_with_type": "Xã Tân Đoàn, Tỉnh Lạng Sơn",
+      "code": "06316",
+      "parent_code": "20"
+    },
+    {
+      "name": "Bắc Sơn",
+      "type": "xa",
+      "slug": "bac-son",
+      "name_with_type": "Xã Bắc Sơn",
+      "path": "Bắc Sơn, Lạng Sơn",
+      "path_with_type": "Xã Bắc Sơn, Tỉnh Lạng Sơn",
+      "code": "06325",
+      "parent_code": "20"
+    },
+    {
+      "name": "Tân Tri",
+      "type": "xa",
+      "slug": "tan-tri",
+      "name_with_type": "Xã Tân Tri",
+      "path": "Tân Tri, Lạng Sơn",
+      "path_with_type": "Xã Tân Tri, Tỉnh Lạng Sơn",
+      "code": "06337",
+      "parent_code": "20"
+    },
+    {
+      "name": "Hưng Vũ",
+      "type": "xa",
+      "slug": "hung-vu",
+      "name_with_type": "Xã Hưng Vũ",
+      "path": "Hưng Vũ, Lạng Sơn",
+      "path_with_type": "Xã Hưng Vũ, Tỉnh Lạng Sơn",
+      "code": "06349",
+      "parent_code": "20"
+    },
+    {
+      "name": "Vũ Lễ",
+      "type": "xa",
+      "slug": "vu-le",
+      "name_with_type": "Xã Vũ Lễ",
+      "path": "Vũ Lễ, Lạng Sơn",
+      "path_with_type": "Xã Vũ Lễ, Tỉnh Lạng Sơn",
+      "code": "06364",
+      "parent_code": "20"
+    },
+    {
+      "name": "Vũ Lăng",
+      "type": "xa",
+      "slug": "vu-lang",
+      "name_with_type": "Xã Vũ Lăng",
+      "path": "Vũ Lăng, Lạng Sơn",
+      "path_with_type": "Xã Vũ Lăng, Tỉnh Lạng Sơn",
+      "code": "06367",
+      "parent_code": "20"
+    },
+    {
+      "name": "Nhất Hòa",
+      "type": "xa",
+      "slug": "nhat-hoa",
+      "name_with_type": "Xã Nhất Hòa",
+      "path": "Nhất Hòa, Lạng Sơn",
+      "path_with_type": "Xã Nhất Hòa, Tỉnh Lạng Sơn",
+      "code": "06376",
+      "parent_code": "20"
+    },
+    {
+      "name": "Hữu Lũng",
+      "type": "xa",
+      "slug": "huu-lung",
+      "name_with_type": "Xã Hữu Lũng",
+      "path": "Hữu Lũng, Lạng Sơn",
+      "path_with_type": "Xã Hữu Lũng, Tỉnh Lạng Sơn",
+      "code": "06385",
+      "parent_code": "20"
+    },
+    {
+      "name": "Yên Bình",
+      "type": "xa",
+      "slug": "yen-binh",
+      "name_with_type": "Xã Yên Bình",
+      "path": "Yên Bình, Lạng Sơn",
+      "path_with_type": "Xã Yên Bình, Tỉnh Lạng Sơn",
+      "code": "06391",
+      "parent_code": "20"
+    },
+    {
+      "name": "Hữu Liên",
+      "type": "xa",
+      "slug": "huu-lien",
+      "name_with_type": "Xã Hữu Liên",
+      "path": "Hữu Liên, Lạng Sơn",
+      "path_with_type": "Xã Hữu Liên, Tỉnh Lạng Sơn",
+      "code": "06400",
+      "parent_code": "20"
+    },
+    {
+      "name": "Vân Nham",
+      "type": "xa",
+      "slug": "van-nham",
+      "name_with_type": "Xã Vân Nham",
+      "path": "Vân Nham, Lạng Sơn",
+      "path_with_type": "Xã Vân Nham, Tỉnh Lạng Sơn",
+      "code": "06415",
+      "parent_code": "20"
+    },
+    {
+      "name": "Cai Kinh",
+      "type": "xa",
+      "slug": "cai-kinh",
+      "name_with_type": "Xã Cai Kinh",
+      "path": "Cai Kinh, Lạng Sơn",
+      "path_with_type": "Xã Cai Kinh, Tỉnh Lạng Sơn",
+      "code": "06427",
+      "parent_code": "20"
+    },
+    {
+      "name": "Thiện Tân",
+      "type": "xa",
+      "slug": "thien-tan",
+      "name_with_type": "Xã Thiện Tân",
+      "path": "Thiện Tân, Lạng Sơn",
+      "path_with_type": "Xã Thiện Tân, Tỉnh Lạng Sơn",
+      "code": "06436",
+      "parent_code": "20"
+    },
+    {
+      "name": "Tân Thành",
+      "type": "xa",
+      "slug": "tan-thanh",
+      "name_with_type": "Xã Tân Thành",
+      "path": "Tân Thành, Lạng Sơn",
+      "path_with_type": "Xã Tân Thành, Tỉnh Lạng Sơn",
+      "code": "06445",
+      "parent_code": "20"
+    },
+    {
+      "name": "Tuấn Sơn",
+      "type": "xa",
+      "slug": "tuan-son",
+      "name_with_type": "Xã Tuấn Sơn",
+      "path": "Tuấn Sơn, Lạng Sơn",
+      "path_with_type": "Xã Tuấn Sơn, Tỉnh Lạng Sơn",
+      "code": "06457",
+      "parent_code": "20"
+    },
+    {
+      "name": "Chi Lăng",
+      "type": "xa",
+      "slug": "chi-lang",
+      "name_with_type": "Xã Chi Lăng",
+      "path": "Chi Lăng, Lạng Sơn",
+      "path_with_type": "Xã Chi Lăng, Tỉnh Lạng Sơn",
+      "code": "06463",
+      "parent_code": "20"
+    },
+    {
+      "name": "Bằng Mạc",
+      "type": "xa",
+      "slug": "bang-mac",
+      "name_with_type": "Xã Bằng Mạc",
+      "path": "Bằng Mạc, Lạng Sơn",
+      "path_with_type": "Xã Bằng Mạc, Tỉnh Lạng Sơn",
+      "code": "06475",
+      "parent_code": "20"
+    },
+    {
+      "name": "Chiến Thắng",
+      "type": "xa",
+      "slug": "chien-thang",
+      "name_with_type": "Xã Chiến Thắng",
+      "path": "Chiến Thắng, Lạng Sơn",
+      "path_with_type": "Xã Chiến Thắng, Tỉnh Lạng Sơn",
+      "code": "06481",
+      "parent_code": "20"
+    },
+    {
+      "name": "Nhân Lý",
+      "type": "xa",
+      "slug": "nhan-ly",
+      "name_with_type": "Xã Nhân Lý",
+      "path": "Nhân Lý, Lạng Sơn",
+      "path_with_type": "Xã Nhân Lý, Tỉnh Lạng Sơn",
+      "code": "06496",
+      "parent_code": "20"
+    },
+    {
+      "name": "Vạn Linh",
+      "type": "xa",
+      "slug": "van-linh",
+      "name_with_type": "Xã Vạn Linh",
+      "path": "Vạn Linh, Lạng Sơn",
+      "path_with_type": "Xã Vạn Linh, Tỉnh Lạng Sơn",
+      "code": "06505",
+      "parent_code": "20"
+    },
+    {
+      "name": "Quan Sơn",
+      "type": "xa",
+      "slug": "quan-son",
+      "name_with_type": "Xã Quan Sơn",
+      "path": "Quan Sơn, Lạng Sơn",
+      "path_with_type": "Xã Quan Sơn, Tỉnh Lạng Sơn",
+      "code": "06517",
+      "parent_code": "20"
+    },
+    {
+      "name": "Na Dương",
+      "type": "xa",
+      "slug": "na-duong",
+      "name_with_type": "Xã Na Dương",
+      "path": "Na Dương, Lạng Sơn",
+      "path_with_type": "Xã Na Dương, Tỉnh Lạng Sơn",
+      "code": "06526",
+      "parent_code": "20"
+    },
+    {
+      "name": "Lộc Bình",
+      "type": "xa",
+      "slug": "loc-binh",
+      "name_with_type": "Xã Lộc Bình",
+      "path": "Lộc Bình, Lạng Sơn",
+      "path_with_type": "Xã Lộc Bình, Tỉnh Lạng Sơn",
+      "code": "06529",
+      "parent_code": "20"
+    },
+    {
+      "name": "Mẫu Sơn",
+      "type": "xa",
+      "slug": "mau-son",
+      "name_with_type": "Xã Mẫu Sơn",
+      "path": "Mẫu Sơn, Lạng Sơn",
+      "path_with_type": "Xã Mẫu Sơn, Tỉnh Lạng Sơn",
+      "code": "06541",
+      "parent_code": "20"
+    },
+    {
+      "name": "Khuất Xá",
+      "type": "xa",
+      "slug": "khuat-xa",
+      "name_with_type": "Xã Khuất Xá",
+      "path": "Khuất Xá, Lạng Sơn",
+      "path_with_type": "Xã Khuất Xá, Tỉnh Lạng Sơn",
+      "code": "06565",
+      "parent_code": "20"
+    },
+    {
+      "name": "Thống Nhất",
+      "type": "xa",
+      "slug": "thong-nhat",
+      "name_with_type": "Xã Thống Nhất",
+      "path": "Thống Nhất, Lạng Sơn",
+      "path_with_type": "Xã Thống Nhất, Tỉnh Lạng Sơn",
+      "code": "06577",
+      "parent_code": "20"
+    },
+    {
+      "name": "Lợi Bác",
+      "type": "xa",
+      "slug": "loi-bac",
+      "name_with_type": "Xã Lợi Bác",
+      "path": "Lợi Bác, Lạng Sơn",
+      "path_with_type": "Xã Lợi Bác, Tỉnh Lạng Sơn",
+      "code": "06601",
+      "parent_code": "20"
+    },
+    {
+      "name": "Xuân Dương",
+      "type": "xa",
+      "slug": "xuan-duong",
+      "name_with_type": "Xã Xuân Dương",
+      "path": "Xuân Dương, Lạng Sơn",
+      "path_with_type": "Xã Xuân Dương, Tỉnh Lạng Sơn",
+      "code": "06607",
+      "parent_code": "20"
+    },
+    {
+      "name": "Đình Lập",
+      "type": "xa",
+      "slug": "dinh-lap",
+      "name_with_type": "Xã Đình Lập",
+      "path": "Đình Lập, Lạng Sơn",
+      "path_with_type": "Xã Đình Lập, Tỉnh Lạng Sơn",
+      "code": "06613",
+      "parent_code": "20"
+    },
+    {
+      "name": "Thái Bình",
+      "type": "xa",
+      "slug": "thai-binh",
+      "name_with_type": "Xã Thái Bình",
+      "path": "Thái Bình, Lạng Sơn",
+      "path_with_type": "Xã Thái Bình, Tỉnh Lạng Sơn",
+      "code": "06616",
+      "parent_code": "20"
+    },
+    {
+      "name": "Kiên Mộc",
+      "type": "xa",
+      "slug": "kien-moc",
+      "name_with_type": "Xã Kiên Mộc",
+      "path": "Kiên Mộc, Lạng Sơn",
+      "path_with_type": "Xã Kiên Mộc, Tỉnh Lạng Sơn",
+      "code": "06625",
+      "parent_code": "20"
+    },
+    {
+      "name": "Châu Sơn",
+      "type": "xa",
+      "slug": "chau-son",
+      "name_with_type": "Xã Châu Sơn",
+      "path": "Châu Sơn, Lạng Sơn",
+      "path_with_type": "Xã Châu Sơn, Tỉnh Lạng Sơn",
+      "code": "06637",
+      "parent_code": "20"
+    }
+  ],
+  "province": {
+    "name": "Lạng Sơn",
+    "slug": "lang-son",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Lạng Sơn",
+    "code": "20"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #20"
+}

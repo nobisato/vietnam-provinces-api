@@ -1,0 +1,573 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Thục Phán",
+      "type": "phuong",
+      "slug": "thuc-phan",
+      "name_with_type": "Phường Thục Phán",
+      "path": "Thục Phán, Cao Bằng",
+      "path_with_type": "Phường Thục Phán, Tỉnh Cao Bằng",
+      "code": "01273",
+      "parent_code": "04"
+    },
+    {
+      "name": "Nùng Trí Cao",
+      "type": "phuong",
+      "slug": "nung-tri-cao",
+      "name_with_type": "Phường Nùng Trí Cao",
+      "path": "Nùng Trí Cao, Cao Bằng",
+      "path_with_type": "Phường Nùng Trí Cao, Tỉnh Cao Bằng",
+      "code": "01279",
+      "parent_code": "04"
+    },
+    {
+      "name": "Tân Giang",
+      "type": "phuong",
+      "slug": "tan-giang",
+      "name_with_type": "Phường Tân Giang",
+      "path": "Tân Giang, Cao Bằng",
+      "path_with_type": "Phường Tân Giang, Tỉnh Cao Bằng",
+      "code": "01288",
+      "parent_code": "04"
+    },
+    {
+      "name": "Bảo Lâm",
+      "type": "xa",
+      "slug": "bao-lam",
+      "name_with_type": "Xã Bảo Lâm",
+      "path": "Bảo Lâm, Cao Bằng",
+      "path_with_type": "Xã Bảo Lâm, Tỉnh Cao Bằng",
+      "code": "01290",
+      "parent_code": "04"
+    },
+    {
+      "name": "Lý Bôn",
+      "type": "xa",
+      "slug": "ly-bon",
+      "name_with_type": "Xã Lý Bôn",
+      "path": "Lý Bôn, Cao Bằng",
+      "path_with_type": "Xã Lý Bôn, Tỉnh Cao Bằng",
+      "code": "01294",
+      "parent_code": "04"
+    },
+    {
+      "name": "Nam Quang",
+      "type": "xa",
+      "slug": "nam-quang",
+      "name_with_type": "Xã Nam Quang",
+      "path": "Nam Quang, Cao Bằng",
+      "path_with_type": "Xã Nam Quang, Tỉnh Cao Bằng",
+      "code": "01297",
+      "parent_code": "04"
+    },
+    {
+      "name": "Quảng Lâm",
+      "type": "xa",
+      "slug": "quang-lam",
+      "name_with_type": "Xã Quảng Lâm",
+      "path": "Quảng Lâm, Cao Bằng",
+      "path_with_type": "Xã Quảng Lâm, Tỉnh Cao Bằng",
+      "code": "01304",
+      "parent_code": "04"
+    },
+    {
+      "name": "Yên Thổ",
+      "type": "xa",
+      "slug": "yen-tho",
+      "name_with_type": "Xã Yên Thổ",
+      "path": "Yên Thổ, Cao Bằng",
+      "path_with_type": "Xã Yên Thổ, Tỉnh Cao Bằng",
+      "code": "01318",
+      "parent_code": "04"
+    },
+    {
+      "name": "Bảo Lạc",
+      "type": "xa",
+      "slug": "bao-lac",
+      "name_with_type": "Xã Bảo Lạc",
+      "path": "Bảo Lạc, Cao Bằng",
+      "path_with_type": "Xã Bảo Lạc, Tỉnh Cao Bằng",
+      "code": "01321",
+      "parent_code": "04"
+    },
+    {
+      "name": "Cốc Pàng",
+      "type": "xa",
+      "slug": "coc-pang",
+      "name_with_type": "Xã Cốc Pàng",
+      "path": "Cốc Pàng, Cao Bằng",
+      "path_with_type": "Xã Cốc Pàng, Tỉnh Cao Bằng",
+      "code": "01324",
+      "parent_code": "04"
+    },
+    {
+      "name": "Cô Ba",
+      "type": "xa",
+      "slug": "co-ba",
+      "name_with_type": "Xã Cô Ba",
+      "path": "Cô Ba, Cao Bằng",
+      "path_with_type": "Xã Cô Ba, Tỉnh Cao Bằng",
+      "code": "01327",
+      "parent_code": "04"
+    },
+    {
+      "name": "Khánh Xuân",
+      "type": "xa",
+      "slug": "khanh-xuan",
+      "name_with_type": "Xã Khánh Xuân",
+      "path": "Khánh Xuân, Cao Bằng",
+      "path_with_type": "Xã Khánh Xuân, Tỉnh Cao Bằng",
+      "code": "01336",
+      "parent_code": "04"
+    },
+    {
+      "name": "Xuân Trường",
+      "type": "xa",
+      "slug": "xuan-truong",
+      "name_with_type": "Xã Xuân Trường",
+      "path": "Xuân Trường, Cao Bằng",
+      "path_with_type": "Xã Xuân Trường, Tỉnh Cao Bằng",
+      "code": "01339",
+      "parent_code": "04"
+    },
+    {
+      "name": "Hưng Đạo",
+      "type": "xa",
+      "slug": "hung-dao",
+      "name_with_type": "Xã Hưng Đạo",
+      "path": "Hưng Đạo, Cao Bằng",
+      "path_with_type": "Xã Hưng Đạo, Tỉnh Cao Bằng",
+      "code": "01351",
+      "parent_code": "04"
+    },
+    {
+      "name": "Huy Giáp",
+      "type": "xa",
+      "slug": "huy-giap",
+      "name_with_type": "Xã Huy Giáp",
+      "path": "Huy Giáp, Cao Bằng",
+      "path_with_type": "Xã Huy Giáp, Tỉnh Cao Bằng",
+      "code": "01354",
+      "parent_code": "04"
+    },
+    {
+      "name": "Sơn Lộ",
+      "type": "xa",
+      "slug": "son-lo",
+      "name_with_type": "Xã Sơn Lộ",
+      "path": "Sơn Lộ, Cao Bằng",
+      "path_with_type": "Xã Sơn Lộ, Tỉnh Cao Bằng",
+      "code": "01360",
+      "parent_code": "04"
+    },
+    {
+      "name": "Thông Nông",
+      "type": "xa",
+      "slug": "thong-nong",
+      "name_with_type": "Xã Thông Nông",
+      "path": "Thông Nông, Cao Bằng",
+      "path_with_type": "Xã Thông Nông, Tỉnh Cao Bằng",
+      "code": "01363",
+      "parent_code": "04"
+    },
+    {
+      "name": "Cần Yên",
+      "type": "xa",
+      "slug": "can-yen",
+      "name_with_type": "Xã Cần Yên",
+      "path": "Cần Yên, Cao Bằng",
+      "path_with_type": "Xã Cần Yên, Tỉnh Cao Bằng",
+      "code": "01366",
+      "parent_code": "04"
+    },
+    {
+      "name": "Thanh Long",
+      "type": "xa",
+      "slug": "thanh-long",
+      "name_with_type": "Xã Thanh Long",
+      "path": "Thanh Long, Cao Bằng",
+      "path_with_type": "Xã Thanh Long, Tỉnh Cao Bằng",
+      "code": "01387",
+      "parent_code": "04"
+    },
+    {
+      "name": "Trường Hà",
+      "type": "xa",
+      "slug": "truong-ha",
+      "name_with_type": "Xã Trường Hà",
+      "path": "Trường Hà, Cao Bằng",
+      "path_with_type": "Xã Trường Hà, Tỉnh Cao Bằng",
+      "code": "01392",
+      "parent_code": "04"
+    },
+    {
+      "name": "Lũng Nặm",
+      "type": "xa",
+      "slug": "lung-nam",
+      "name_with_type": "Xã Lũng Nặm",
+      "path": "Lũng Nặm, Cao Bằng",
+      "path_with_type": "Xã Lũng Nặm, Tỉnh Cao Bằng",
+      "code": "01393",
+      "parent_code": "04"
+    },
+    {
+      "name": "Tổng Cọt",
+      "type": "xa",
+      "slug": "tong-cot",
+      "name_with_type": "Xã Tổng Cọt",
+      "path": "Tổng Cọt, Cao Bằng",
+      "path_with_type": "Xã Tổng Cọt, Tỉnh Cao Bằng",
+      "code": "01414",
+      "parent_code": "04"
+    },
+    {
+      "name": "Hà Quảng",
+      "type": "xa",
+      "slug": "ha-quang",
+      "name_with_type": "Xã Hà Quảng",
+      "path": "Hà Quảng, Cao Bằng",
+      "path_with_type": "Xã Hà Quảng, Tỉnh Cao Bằng",
+      "code": "01438",
+      "parent_code": "04"
+    },
+    {
+      "name": "Trà Lĩnh",
+      "type": "xa",
+      "slug": "tra-linh",
+      "name_with_type": "Xã Trà Lĩnh",
+      "path": "Trà Lĩnh, Cao Bằng",
+      "path_with_type": "Xã Trà Lĩnh, Tỉnh Cao Bằng",
+      "code": "01447",
+      "parent_code": "04"
+    },
+    {
+      "name": "Quang Hán",
+      "type": "xa",
+      "slug": "quang-han",
+      "name_with_type": "Xã Quang Hán",
+      "path": "Quang Hán, Cao Bằng",
+      "path_with_type": "Xã Quang Hán, Tỉnh Cao Bằng",
+      "code": "01456",
+      "parent_code": "04"
+    },
+    {
+      "name": "Quang Trung",
+      "type": "xa",
+      "slug": "quang-trung",
+      "name_with_type": "Xã Quang Trung",
+      "path": "Quang Trung, Cao Bằng",
+      "path_with_type": "Xã Quang Trung, Tỉnh Cao Bằng",
+      "code": "01465",
+      "parent_code": "04"
+    },
+    {
+      "name": "Trùng Khánh",
+      "type": "xa",
+      "slug": "trung-khanh",
+      "name_with_type": "Xã Trùng Khánh",
+      "path": "Trùng Khánh, Cao Bằng",
+      "path_with_type": "Xã Trùng Khánh, Tỉnh Cao Bằng",
+      "code": "01477",
+      "parent_code": "04"
+    },
+    {
+      "name": "Đình Phong",
+      "type": "xa",
+      "slug": "dinh-phong",
+      "name_with_type": "Xã Đình Phong",
+      "path": "Đình Phong, Cao Bằng",
+      "path_with_type": "Xã Đình Phong, Tỉnh Cao Bằng",
+      "code": "01489",
+      "parent_code": "04"
+    },
+    {
+      "name": "Đàm Thủy",
+      "type": "xa",
+      "slug": "dam-thuy",
+      "name_with_type": "Xã Đàm Thủy",
+      "path": "Đàm Thủy, Cao Bằng",
+      "path_with_type": "Xã Đàm Thủy, Tỉnh Cao Bằng",
+      "code": "01501",
+      "parent_code": "04"
+    },
+    {
+      "name": "Đoài Dương",
+      "type": "xa",
+      "slug": "doai-duong",
+      "name_with_type": "Xã Đoài Dương",
+      "path": "Đoài Dương, Cao Bằng",
+      "path_with_type": "Xã Đoài Dương, Tỉnh Cao Bằng",
+      "code": "01525",
+      "parent_code": "04"
+    },
+    {
+      "name": "Lý Quốc",
+      "type": "xa",
+      "slug": "ly-quoc",
+      "name_with_type": "Xã Lý Quốc",
+      "path": "Lý Quốc, Cao Bằng",
+      "path_with_type": "Xã Lý Quốc, Tỉnh Cao Bằng",
+      "code": "01537",
+      "parent_code": "04"
+    },
+    {
+      "name": "Quang Long",
+      "type": "xa",
+      "slug": "quang-long",
+      "name_with_type": "Xã Quang Long",
+      "path": "Quang Long, Cao Bằng",
+      "path_with_type": "Xã Quang Long, Tỉnh Cao Bằng",
+      "code": "01552",
+      "parent_code": "04"
+    },
+    {
+      "name": "Hạ Lang",
+      "type": "xa",
+      "slug": "ha-lang",
+      "name_with_type": "Xã Hạ Lang",
+      "path": "Hạ Lang, Cao Bằng",
+      "path_with_type": "Xã Hạ Lang, Tỉnh Cao Bằng",
+      "code": "01558",
+      "parent_code": "04"
+    },
+    {
+      "name": "Vinh Quý",
+      "type": "xa",
+      "slug": "vinh-quy",
+      "name_with_type": "Xã Vinh Quý",
+      "path": "Vinh Quý, Cao Bằng",
+      "path_with_type": "Xã Vinh Quý, Tỉnh Cao Bằng",
+      "code": "01561",
+      "parent_code": "04"
+    },
+    {
+      "name": "Quảng Uyên",
+      "type": "xa",
+      "slug": "quang-uyen",
+      "name_with_type": "Xã Quảng Uyên",
+      "path": "Quảng Uyên, Cao Bằng",
+      "path_with_type": "Xã Quảng Uyên, Tỉnh Cao Bằng",
+      "code": "01576",
+      "parent_code": "04"
+    },
+    {
+      "name": "Độc Lập",
+      "type": "xa",
+      "slug": "doc-lap",
+      "name_with_type": "Xã Độc Lập",
+      "path": "Độc Lập, Cao Bằng",
+      "path_with_type": "Xã Độc Lập, Tỉnh Cao Bằng",
+      "code": "01594",
+      "parent_code": "04"
+    },
+    {
+      "name": "Hạnh Phúc",
+      "type": "xa",
+      "slug": "hanh-phuc",
+      "name_with_type": "Xã Hạnh Phúc",
+      "path": "Hạnh Phúc, Cao Bằng",
+      "path_with_type": "Xã Hạnh Phúc, Tỉnh Cao Bằng",
+      "code": "01618",
+      "parent_code": "04"
+    },
+    {
+      "name": "Bế Văn Đàn",
+      "type": "xa",
+      "slug": "be-van-dan",
+      "name_with_type": "Xã Bế Văn Đàn",
+      "path": "Bế Văn Đàn, Cao Bằng",
+      "path_with_type": "Xã Bế Văn Đàn, Tỉnh Cao Bằng",
+      "code": "01636",
+      "parent_code": "04"
+    },
+    {
+      "name": "Phục Hòa",
+      "type": "xa",
+      "slug": "phuc-hoa",
+      "name_with_type": "Xã Phục Hòa",
+      "path": "Phục Hòa, Cao Bằng",
+      "path_with_type": "Xã Phục Hòa, Tỉnh Cao Bằng",
+      "code": "01648",
+      "parent_code": "04"
+    },
+    {
+      "name": "Hòa An",
+      "type": "xa",
+      "slug": "hoa-an",
+      "name_with_type": "Xã Hòa An",
+      "path": "Hòa An, Cao Bằng",
+      "path_with_type": "Xã Hòa An, Tỉnh Cao Bằng",
+      "code": "01654",
+      "parent_code": "04"
+    },
+    {
+      "name": "Nam Tuấn",
+      "type": "xa",
+      "slug": "nam-tuan",
+      "name_with_type": "Xã Nam Tuấn",
+      "path": "Nam Tuấn, Cao Bằng",
+      "path_with_type": "Xã Nam Tuấn, Tỉnh Cao Bằng",
+      "code": "01660",
+      "parent_code": "04"
+    },
+    {
+      "name": "Nguyễn Huệ",
+      "type": "xa",
+      "slug": "nguyen-hue",
+      "name_with_type": "Xã Nguyễn Huệ",
+      "path": "Nguyễn Huệ, Cao Bằng",
+      "path_with_type": "Xã Nguyễn Huệ, Tỉnh Cao Bằng",
+      "code": "01699",
+      "parent_code": "04"
+    },
+    {
+      "name": "Bạch Đằng",
+      "type": "xa",
+      "slug": "bach-dang",
+      "name_with_type": "Xã Bạch Đằng",
+      "path": "Bạch Đằng, Cao Bằng",
+      "path_with_type": "Xã Bạch Đằng, Tỉnh Cao Bằng",
+      "code": "01708",
+      "parent_code": "04"
+    },
+    {
+      "name": "Nguyên Bình",
+      "type": "xa",
+      "slug": "nguyen-binh",
+      "name_with_type": "Xã Nguyên Bình",
+      "path": "Nguyên Bình, Cao Bằng",
+      "path_with_type": "Xã Nguyên Bình, Tỉnh Cao Bằng",
+      "code": "01726",
+      "parent_code": "04"
+    },
+    {
+      "name": "Tĩnh Túc",
+      "type": "xa",
+      "slug": "tinh-tuc",
+      "name_with_type": "Xã Tĩnh Túc",
+      "path": "Tĩnh Túc, Cao Bằng",
+      "path_with_type": "Xã Tĩnh Túc, Tỉnh Cao Bằng",
+      "code": "01729",
+      "parent_code": "04"
+    },
+    {
+      "name": "Ca Thành",
+      "type": "xa",
+      "slug": "ca-thanh",
+      "name_with_type": "Xã Ca Thành",
+      "path": "Ca Thành, Cao Bằng",
+      "path_with_type": "Xã Ca Thành, Tỉnh Cao Bằng",
+      "code": "01738",
+      "parent_code": "04"
+    },
+    {
+      "name": "Minh Tâm",
+      "type": "xa",
+      "slug": "minh-tam",
+      "name_with_type": "Xã Minh Tâm",
+      "path": "Minh Tâm, Cao Bằng",
+      "path_with_type": "Xã Minh Tâm, Tỉnh Cao Bằng",
+      "code": "01747",
+      "parent_code": "04"
+    },
+    {
+      "name": "Phan Thanh",
+      "type": "xa",
+      "slug": "phan-thanh",
+      "name_with_type": "Xã Phan Thanh",
+      "path": "Phan Thanh, Cao Bằng",
+      "path_with_type": "Xã Phan Thanh, Tỉnh Cao Bằng",
+      "code": "01768",
+      "parent_code": "04"
+    },
+    {
+      "name": "Tam Kim",
+      "type": "xa",
+      "slug": "tam-kim",
+      "name_with_type": "Xã Tam Kim",
+      "path": "Tam Kim, Cao Bằng",
+      "path_with_type": "Xã Tam Kim, Tỉnh Cao Bằng",
+      "code": "01774",
+      "parent_code": "04"
+    },
+    {
+      "name": "Thành Công",
+      "type": "xa",
+      "slug": "thanh-cong",
+      "name_with_type": "Xã Thành Công",
+      "path": "Thành Công, Cao Bằng",
+      "path_with_type": "Xã Thành Công, Tỉnh Cao Bằng",
+      "code": "01777",
+      "parent_code": "04"
+    },
+    {
+      "name": "Đông Khê",
+      "type": "xa",
+      "slug": "dong-khe",
+      "name_with_type": "Xã Đông Khê",
+      "path": "Đông Khê, Cao Bằng",
+      "path_with_type": "Xã Đông Khê, Tỉnh Cao Bằng",
+      "code": "01786",
+      "parent_code": "04"
+    },
+    {
+      "name": "Canh Tân",
+      "type": "xa",
+      "slug": "canh-tan",
+      "name_with_type": "Xã Canh Tân",
+      "path": "Canh Tân, Cao Bằng",
+      "path_with_type": "Xã Canh Tân, Tỉnh Cao Bằng",
+      "code": "01789",
+      "parent_code": "04"
+    },
+    {
+      "name": "Kim Đồng",
+      "type": "xa",
+      "slug": "kim-dong",
+      "name_with_type": "Xã Kim Đồng",
+      "path": "Kim Đồng, Cao Bằng",
+      "path_with_type": "Xã Kim Đồng, Tỉnh Cao Bằng",
+      "code": "01792",
+      "parent_code": "04"
+    },
+    {
+      "name": "Minh Khai",
+      "type": "xa",
+      "slug": "minh-khai",
+      "name_with_type": "Xã Minh Khai",
+      "path": "Minh Khai, Cao Bằng",
+      "path_with_type": "Xã Minh Khai, Tỉnh Cao Bằng",
+      "code": "01795",
+      "parent_code": "04"
+    },
+    {
+      "name": "Thạch An",
+      "type": "xa",
+      "slug": "thach-an",
+      "name_with_type": "Xã Thạch An",
+      "path": "Thạch An, Cao Bằng",
+      "path_with_type": "Xã Thạch An, Tỉnh Cao Bằng",
+      "code": "01807",
+      "parent_code": "04"
+    },
+    {
+      "name": "Đức Long",
+      "type": "xa",
+      "slug": "duc-long",
+      "name_with_type": "Xã Đức Long",
+      "path": "Đức Long, Cao Bằng",
+      "path_with_type": "Xã Đức Long, Tỉnh Cao Bằng",
+      "code": "01822",
+      "parent_code": "04"
+    }
+  ],
+  "province": {
+    "name": "Cao Bằng",
+    "slug": "cao-bang",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Cao Bằng",
+    "code": "04"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #04"
+}

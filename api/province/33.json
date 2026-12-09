@@ -1,0 +1,1053 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Phố Hiến",
+      "type": "phuong",
+      "slug": "pho-hien",
+      "name_with_type": "Phường Phố Hiến",
+      "path": "Phố Hiến, Hưng Yên",
+      "path_with_type": "Phường Phố Hiến, Tỉnh Hưng Yên",
+      "code": "11953",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tân Hưng",
+      "type": "xa",
+      "slug": "tan-hung",
+      "name_with_type": "Xã Tân Hưng",
+      "path": "Tân Hưng, Hưng Yên",
+      "path_with_type": "Xã Tân Hưng, Tỉnh Hưng Yên",
+      "code": "11977",
+      "parent_code": "33"
+    },
+    {
+      "name": "Hồng Châu",
+      "type": "phuong",
+      "slug": "hong-chau",
+      "name_with_type": "Phường Hồng Châu",
+      "path": "Hồng Châu, Hưng Yên",
+      "path_with_type": "Phường Hồng Châu, Tỉnh Hưng Yên",
+      "code": "11980",
+      "parent_code": "33"
+    },
+    {
+      "name": "Sơn Nam",
+      "type": "phuong",
+      "slug": "son-nam",
+      "name_with_type": "Phường Sơn Nam",
+      "path": "Sơn Nam, Hưng Yên",
+      "path_with_type": "Phường Sơn Nam, Tỉnh Hưng Yên",
+      "code": "11983",
+      "parent_code": "33"
+    },
+    {
+      "name": "Lạc Đạo",
+      "type": "xa",
+      "slug": "lac-dao",
+      "name_with_type": "Xã Lạc Đạo",
+      "path": "Lạc Đạo, Hưng Yên",
+      "path_with_type": "Xã Lạc Đạo, Tỉnh Hưng Yên",
+      "code": "11992",
+      "parent_code": "33"
+    },
+    {
+      "name": "Đại Đồng",
+      "type": "xa",
+      "slug": "dai-dong",
+      "name_with_type": "Xã Đại Đồng",
+      "path": "Đại Đồng, Hưng Yên",
+      "path_with_type": "Xã Đại Đồng, Tỉnh Hưng Yên",
+      "code": "11995",
+      "parent_code": "33"
+    },
+    {
+      "name": "Như Quỳnh",
+      "type": "xa",
+      "slug": "nhu-quynh",
+      "name_with_type": "Xã Như Quỳnh",
+      "path": "Như Quỳnh, Hưng Yên",
+      "path_with_type": "Xã Như Quỳnh, Tỉnh Hưng Yên",
+      "code": "12004",
+      "parent_code": "33"
+    },
+    {
+      "name": "Văn Giang",
+      "type": "xa",
+      "slug": "van-giang",
+      "name_with_type": "Xã Văn Giang",
+      "path": "Văn Giang, Hưng Yên",
+      "path_with_type": "Xã Văn Giang, Tỉnh Hưng Yên",
+      "code": "12019",
+      "parent_code": "33"
+    },
+    {
+      "name": "Phụng Công",
+      "type": "xa",
+      "slug": "phung-cong",
+      "name_with_type": "Xã Phụng Công",
+      "path": "Phụng Công, Hưng Yên",
+      "path_with_type": "Xã Phụng Công, Tỉnh Hưng Yên",
+      "code": "12025",
+      "parent_code": "33"
+    },
+    {
+      "name": "Nghĩa Trụ",
+      "type": "xa",
+      "slug": "nghia-tru",
+      "name_with_type": "Xã Nghĩa Trụ",
+      "path": "Nghĩa Trụ, Hưng Yên",
+      "path_with_type": "Xã Nghĩa Trụ, Tỉnh Hưng Yên",
+      "code": "12031",
+      "parent_code": "33"
+    },
+    {
+      "name": "Mễ Sở",
+      "type": "xa",
+      "slug": "me-so",
+      "name_with_type": "Xã Mễ Sở",
+      "path": "Mễ Sở, Hưng Yên",
+      "path_with_type": "Xã Mễ Sở, Tỉnh Hưng Yên",
+      "code": "12049",
+      "parent_code": "33"
+    },
+    {
+      "name": "Nguyễn Văn Linh",
+      "type": "xa",
+      "slug": "nguyen-van-linh",
+      "name_with_type": "Xã Nguyễn Văn Linh",
+      "path": "Nguyễn Văn Linh, Hưng Yên",
+      "path_with_type": "Xã Nguyễn Văn Linh, Tỉnh Hưng Yên",
+      "code": "12064",
+      "parent_code": "33"
+    },
+    {
+      "name": "Hoàn Long",
+      "type": "xa",
+      "slug": "hoan-long",
+      "name_with_type": "Xã Hoàn Long",
+      "path": "Hoàn Long, Hưng Yên",
+      "path_with_type": "Xã Hoàn Long, Tỉnh Hưng Yên",
+      "code": "12070",
+      "parent_code": "33"
+    },
+    {
+      "name": "Yên Mỹ",
+      "type": "xa",
+      "slug": "yen-my",
+      "name_with_type": "Xã Yên Mỹ",
+      "path": "Yên Mỹ, Hưng Yên",
+      "path_with_type": "Xã Yên Mỹ, Tỉnh Hưng Yên",
+      "code": "12073",
+      "parent_code": "33"
+    },
+    {
+      "name": "Việt Yên",
+      "type": "xa",
+      "slug": "viet-yen",
+      "name_with_type": "Xã Việt Yên",
+      "path": "Việt Yên, Hưng Yên",
+      "path_with_type": "Xã Việt Yên, Tỉnh Hưng Yên",
+      "code": "12091",
+      "parent_code": "33"
+    },
+    {
+      "name": "Mỹ Hào",
+      "type": "phuong",
+      "slug": "my-hao",
+      "name_with_type": "Phường Mỹ Hào",
+      "path": "Mỹ Hào, Hưng Yên",
+      "path_with_type": "Phường Mỹ Hào, Tỉnh Hưng Yên",
+      "code": "12103",
+      "parent_code": "33"
+    },
+    {
+      "name": "Thượng Hồng",
+      "type": "phuong",
+      "slug": "thuong-hong",
+      "name_with_type": "Phường Thượng Hồng",
+      "path": "Thượng Hồng, Hưng Yên",
+      "path_with_type": "Phường Thượng Hồng, Tỉnh Hưng Yên",
+      "code": "12127",
+      "parent_code": "33"
+    },
+    {
+      "name": "Đường Hào",
+      "type": "phuong",
+      "slug": "duong-hao",
+      "name_with_type": "Phường Đường Hào",
+      "path": "Đường Hào, Hưng Yên",
+      "path_with_type": "Phường Đường Hào, Tỉnh Hưng Yên",
+      "code": "12133",
+      "parent_code": "33"
+    },
+    {
+      "name": "Ân Thi",
+      "type": "xa",
+      "slug": "an-thi",
+      "name_with_type": "Xã Ân Thi",
+      "path": "Ân Thi, Hưng Yên",
+      "path_with_type": "Xã Ân Thi, Tỉnh Hưng Yên",
+      "code": "12142",
+      "parent_code": "33"
+    },
+    {
+      "name": "Phạm Ngũ Lão",
+      "type": "xa",
+      "slug": "pham-ngu-lao",
+      "name_with_type": "Xã Phạm Ngũ Lão",
+      "path": "Phạm Ngũ Lão, Hưng Yên",
+      "path_with_type": "Xã Phạm Ngũ Lão, Tỉnh Hưng Yên",
+      "code": "12148",
+      "parent_code": "33"
+    },
+    {
+      "name": "Xuân Trúc",
+      "type": "xa",
+      "slug": "xuan-truc",
+      "name_with_type": "Xã Xuân Trúc",
+      "path": "Xuân Trúc, Hưng Yên",
+      "path_with_type": "Xã Xuân Trúc, Tỉnh Hưng Yên",
+      "code": "12166",
+      "parent_code": "33"
+    },
+    {
+      "name": "Nguyễn Trãi",
+      "type": "xa",
+      "slug": "nguyen-trai",
+      "name_with_type": "Xã Nguyễn Trãi",
+      "path": "Nguyễn Trãi, Hưng Yên",
+      "path_with_type": "Xã Nguyễn Trãi, Tỉnh Hưng Yên",
+      "code": "12184",
+      "parent_code": "33"
+    },
+    {
+      "name": "Hồng Quang",
+      "type": "xa",
+      "slug": "hong-quang",
+      "name_with_type": "Xã Hồng Quang",
+      "path": "Hồng Quang, Hưng Yên",
+      "path_with_type": "Xã Hồng Quang, Tỉnh Hưng Yên",
+      "code": "12196",
+      "parent_code": "33"
+    },
+    {
+      "name": "Khoái Châu",
+      "type": "xa",
+      "slug": "khoai-chau",
+      "name_with_type": "Xã Khoái Châu",
+      "path": "Khoái Châu, Hưng Yên",
+      "path_with_type": "Xã Khoái Châu, Tỉnh Hưng Yên",
+      "code": "12205",
+      "parent_code": "33"
+    },
+    {
+      "name": "Triệu Việt Vương",
+      "type": "xa",
+      "slug": "trieu-viet-vuong",
+      "name_with_type": "Xã Triệu Việt Vương",
+      "path": "Triệu Việt Vương, Hưng Yên",
+      "path_with_type": "Xã Triệu Việt Vương, Tỉnh Hưng Yên",
+      "code": "12223",
+      "parent_code": "33"
+    },
+    {
+      "name": "Việt Tiến",
+      "type": "xa",
+      "slug": "viet-tien",
+      "name_with_type": "Xã Việt Tiến",
+      "path": "Việt Tiến, Hưng Yên",
+      "path_with_type": "Xã Việt Tiến, Tỉnh Hưng Yên",
+      "code": "12238",
+      "parent_code": "33"
+    },
+    {
+      "name": "Châu Ninh",
+      "type": "xa",
+      "slug": "chau-ninh",
+      "name_with_type": "Xã Châu Ninh",
+      "path": "Châu Ninh, Hưng Yên",
+      "path_with_type": "Xã Châu Ninh, Tỉnh Hưng Yên",
+      "code": "12247",
+      "parent_code": "33"
+    },
+    {
+      "name": "Chí Minh",
+      "type": "xa",
+      "slug": "chi-minh",
+      "name_with_type": "Xã Chí Minh",
+      "path": "Chí Minh, Hưng Yên",
+      "path_with_type": "Xã Chí Minh, Tỉnh Hưng Yên",
+      "code": "12271",
+      "parent_code": "33"
+    },
+    {
+      "name": "Lương Bằng",
+      "type": "xa",
+      "slug": "luong-bang",
+      "name_with_type": "Xã Lương Bằng",
+      "path": "Lương Bằng, Hưng Yên",
+      "path_with_type": "Xã Lương Bằng, Tỉnh Hưng Yên",
+      "code": "12280",
+      "parent_code": "33"
+    },
+    {
+      "name": "Nghĩa Dân",
+      "type": "xa",
+      "slug": "nghia-dan",
+      "name_with_type": "Xã Nghĩa Dân",
+      "path": "Nghĩa Dân, Hưng Yên",
+      "path_with_type": "Xã Nghĩa Dân, Tỉnh Hưng Yên",
+      "code": "12286",
+      "parent_code": "33"
+    },
+    {
+      "name": "Đức Hợp",
+      "type": "xa",
+      "slug": "duc-hop",
+      "name_with_type": "Xã Đức Hợp",
+      "path": "Đức Hợp, Hưng Yên",
+      "path_with_type": "Xã Đức Hợp, Tỉnh Hưng Yên",
+      "code": "12313",
+      "parent_code": "33"
+    },
+    {
+      "name": "Hiệp Cường",
+      "type": "xa",
+      "slug": "hiep-cuong",
+      "name_with_type": "Xã Hiệp Cường",
+      "path": "Hiệp Cường, Hưng Yên",
+      "path_with_type": "Xã Hiệp Cường, Tỉnh Hưng Yên",
+      "code": "12322",
+      "parent_code": "33"
+    },
+    {
+      "name": "Hoàng Hoa Thám",
+      "type": "xa",
+      "slug": "hoang-hoa-tham",
+      "name_with_type": "Xã Hoàng Hoa Thám",
+      "path": "Hoàng Hoa Thám, Hưng Yên",
+      "path_with_type": "Xã Hoàng Hoa Thám, Tỉnh Hưng Yên",
+      "code": "12337",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tiên Hoa",
+      "type": "xa",
+      "slug": "tien-hoa",
+      "name_with_type": "Xã Tiên Hoa",
+      "path": "Tiên Hoa, Hưng Yên",
+      "path_with_type": "Xã Tiên Hoa, Tỉnh Hưng Yên",
+      "code": "12361",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tiên Lữ",
+      "type": "xa",
+      "slug": "tien-lu",
+      "name_with_type": "Xã Tiên Lữ",
+      "path": "Tiên Lữ, Hưng Yên",
+      "path_with_type": "Xã Tiên Lữ, Tỉnh Hưng Yên",
+      "code": "12364",
+      "parent_code": "33"
+    },
+    {
+      "name": "Quang Hưng",
+      "type": "xa",
+      "slug": "quang-hung",
+      "name_with_type": "Xã Quang Hưng",
+      "path": "Quang Hưng, Hưng Yên",
+      "path_with_type": "Xã Quang Hưng, Tỉnh Hưng Yên",
+      "code": "12391",
+      "parent_code": "33"
+    },
+    {
+      "name": "Đoàn Đào",
+      "type": "xa",
+      "slug": "doan-dao",
+      "name_with_type": "Xã Đoàn Đào",
+      "path": "Đoàn Đào, Hưng Yên",
+      "path_with_type": "Xã Đoàn Đào, Tỉnh Hưng Yên",
+      "code": "12406",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tiên Tiến",
+      "type": "xa",
+      "slug": "tien-tien",
+      "name_with_type": "Xã Tiên Tiến",
+      "path": "Tiên Tiến, Hưng Yên",
+      "path_with_type": "Xã Tiên Tiến, Tỉnh Hưng Yên",
+      "code": "12424",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tống Trân",
+      "type": "xa",
+      "slug": "tong-tran",
+      "name_with_type": "Xã Tống Trân",
+      "path": "Tống Trân, Hưng Yên",
+      "path_with_type": "Xã Tống Trân, Tỉnh Hưng Yên",
+      "code": "12427",
+      "parent_code": "33"
+    },
+    {
+      "name": "Trần Hưng Đạo",
+      "type": "phuong",
+      "slug": "tran-hung-dao",
+      "name_with_type": "Phường Trần Hưng Đạo",
+      "path": "Trần Hưng Đạo, Hưng Yên",
+      "path_with_type": "Phường Trần Hưng Đạo, Tỉnh Hưng Yên",
+      "code": "12452",
+      "parent_code": "33"
+    },
+    {
+      "name": "Trần Lãm",
+      "type": "phuong",
+      "slug": "tran-lam",
+      "name_with_type": "Phường Trần Lãm",
+      "path": "Trần Lãm, Hưng Yên",
+      "path_with_type": "Phường Trần Lãm, Tỉnh Hưng Yên",
+      "code": "12454",
+      "parent_code": "33"
+    },
+    {
+      "name": "Vũ Phúc",
+      "type": "phuong",
+      "slug": "vu-phuc",
+      "name_with_type": "Phường Vũ Phúc",
+      "path": "Vũ Phúc, Hưng Yên",
+      "path_with_type": "Phường Vũ Phúc, Tỉnh Hưng Yên",
+      "code": "12466",
+      "parent_code": "33"
+    },
+    {
+      "name": "Quỳnh Phụ",
+      "type": "xa",
+      "slug": "quynh-phu",
+      "name_with_type": "Xã Quỳnh Phụ",
+      "path": "Quỳnh Phụ, Hưng Yên",
+      "path_with_type": "Xã Quỳnh Phụ, Tỉnh Hưng Yên",
+      "code": "12472",
+      "parent_code": "33"
+    },
+    {
+      "name": "A Sào",
+      "type": "xa",
+      "slug": "a-sao",
+      "name_with_type": "Xã A Sào",
+      "path": "A Sào, Hưng Yên",
+      "path_with_type": "Xã A Sào, Tỉnh Hưng Yên",
+      "code": "12499",
+      "parent_code": "33"
+    },
+    {
+      "name": "Minh Thọ",
+      "type": "xa",
+      "slug": "minh-tho",
+      "name_with_type": "Xã Minh Thọ",
+      "path": "Minh Thọ, Hưng Yên",
+      "path_with_type": "Xã Minh Thọ, Tỉnh Hưng Yên",
+      "code": "12511",
+      "parent_code": "33"
+    },
+    {
+      "name": "Ngọc Lâm",
+      "type": "xa",
+      "slug": "ngoc-lam",
+      "name_with_type": "Xã Ngọc Lâm",
+      "path": "Ngọc Lâm, Hưng Yên",
+      "path_with_type": "Xã Ngọc Lâm, Tỉnh Hưng Yên",
+      "code": "12517",
+      "parent_code": "33"
+    },
+    {
+      "name": "Phụ Dực",
+      "type": "xa",
+      "slug": "phu-duc",
+      "name_with_type": "Xã Phụ Dực",
+      "path": "Phụ Dực, Hưng Yên",
+      "path_with_type": "Xã Phụ Dực, Tỉnh Hưng Yên",
+      "code": "12523",
+      "parent_code": "33"
+    },
+    {
+      "name": "Đồng Bằng",
+      "type": "xa",
+      "slug": "dong-bang",
+      "name_with_type": "Xã Đồng Bằng",
+      "path": "Đồng Bằng, Hưng Yên",
+      "path_with_type": "Xã Đồng Bằng, Tỉnh Hưng Yên",
+      "code": "12526",
+      "parent_code": "33"
+    },
+    {
+      "name": "Nguyễn Du",
+      "type": "xa",
+      "slug": "nguyen-du",
+      "name_with_type": "Xã Nguyễn Du",
+      "path": "Nguyễn Du, Hưng Yên",
+      "path_with_type": "Xã Nguyễn Du, Tỉnh Hưng Yên",
+      "code": "12532",
+      "parent_code": "33"
+    },
+    {
+      "name": "Quỳnh An",
+      "type": "xa",
+      "slug": "quynh-an",
+      "name_with_type": "Xã Quỳnh An",
+      "path": "Quỳnh An, Hưng Yên",
+      "path_with_type": "Xã Quỳnh An, Tỉnh Hưng Yên",
+      "code": "12577",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tân Tiến",
+      "type": "xa",
+      "slug": "tan-tien",
+      "name_with_type": "Xã Tân Tiến",
+      "path": "Tân Tiến, Hưng Yên",
+      "path_with_type": "Xã Tân Tiến, Tỉnh Hưng Yên",
+      "code": "12583",
+      "parent_code": "33"
+    },
+    {
+      "name": "Hưng Hà",
+      "type": "xa",
+      "slug": "hung-ha",
+      "name_with_type": "Xã Hưng Hà",
+      "path": "Hưng Hà, Hưng Yên",
+      "path_with_type": "Xã Hưng Hà, Tỉnh Hưng Yên",
+      "code": "12586",
+      "parent_code": "33"
+    },
+    {
+      "name": "Ngự Thiên",
+      "type": "xa",
+      "slug": "ngu-thien",
+      "name_with_type": "Xã Ngự Thiên",
+      "path": "Ngự Thiên, Hưng Yên",
+      "path_with_type": "Xã Ngự Thiên, Tỉnh Hưng Yên",
+      "code": "12595",
+      "parent_code": "33"
+    },
+    {
+      "name": "Long Hưng",
+      "type": "xa",
+      "slug": "long-hung",
+      "name_with_type": "Xã Long Hưng",
+      "path": "Long Hưng, Hưng Yên",
+      "path_with_type": "Xã Long Hưng, Tỉnh Hưng Yên",
+      "code": "12613",
+      "parent_code": "33"
+    },
+    {
+      "name": "Diên Hà",
+      "type": "xa",
+      "slug": "dien-ha",
+      "name_with_type": "Xã Diên Hà",
+      "path": "Diên Hà, Hưng Yên",
+      "path_with_type": "Xã Diên Hà, Tỉnh Hưng Yên",
+      "code": "12619",
+      "parent_code": "33"
+    },
+    {
+      "name": "Thần Khê",
+      "type": "xa",
+      "slug": "than-khe",
+      "name_with_type": "Xã Thần Khê",
+      "path": "Thần Khê, Hưng Yên",
+      "path_with_type": "Xã Thần Khê, Tỉnh Hưng Yên",
+      "code": "12631",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tiên La",
+      "type": "xa",
+      "slug": "tien-la",
+      "name_with_type": "Xã Tiên La",
+      "path": "Tiên La, Hưng Yên",
+      "path_with_type": "Xã Tiên La, Tỉnh Hưng Yên",
+      "code": "12634",
+      "parent_code": "33"
+    },
+    {
+      "name": "Lê Quý Đôn",
+      "type": "xa",
+      "slug": "le-quy-don",
+      "name_with_type": "Xã Lê Quý Đôn",
+      "path": "Lê Quý Đôn, Hưng Yên",
+      "path_with_type": "Xã Lê Quý Đôn, Tỉnh Hưng Yên",
+      "code": "12676",
+      "parent_code": "33"
+    },
+    {
+      "name": "Hồng Minh",
+      "type": "xa",
+      "slug": "hong-minh",
+      "name_with_type": "Xã Hồng Minh",
+      "path": "Hồng Minh, Hưng Yên",
+      "path_with_type": "Xã Hồng Minh, Tỉnh Hưng Yên",
+      "code": "12685",
+      "parent_code": "33"
+    },
+    {
+      "name": "Đông Hưng",
+      "type": "xa",
+      "slug": "dong-hung",
+      "name_with_type": "Xã Đông Hưng",
+      "path": "Đông Hưng, Hưng Yên",
+      "path_with_type": "Xã Đông Hưng, Tỉnh Hưng Yên",
+      "code": "12688",
+      "parent_code": "33"
+    },
+    {
+      "name": "Bắc Đông Hưng",
+      "type": "xa",
+      "slug": "bac-dong-hung",
+      "name_with_type": "Xã Bắc Đông Hưng",
+      "path": "Bắc Đông Hưng, Hưng Yên",
+      "path_with_type": "Xã Bắc Đông Hưng, Tỉnh Hưng Yên",
+      "code": "12694",
+      "parent_code": "33"
+    },
+    {
+      "name": "Bắc Tiên Hưng",
+      "type": "xa",
+      "slug": "bac-tien-hung",
+      "name_with_type": "Xã Bắc Tiên Hưng",
+      "path": "Bắc Tiên Hưng, Hưng Yên",
+      "path_with_type": "Xã Bắc Tiên Hưng, Tỉnh Hưng Yên",
+      "code": "12700",
+      "parent_code": "33"
+    },
+    {
+      "name": "Đông Tiên Hưng",
+      "type": "xa",
+      "slug": "dong-tien-hung",
+      "name_with_type": "Xã Đông Tiên Hưng",
+      "path": "Đông Tiên Hưng, Hưng Yên",
+      "path_with_type": "Xã Đông Tiên Hưng, Tỉnh Hưng Yên",
+      "code": "12736",
+      "parent_code": "33"
+    },
+    {
+      "name": "Bắc Đông Quan",
+      "type": "xa",
+      "slug": "bac-dong-quan",
+      "name_with_type": "Xã Bắc Đông Quan",
+      "path": "Bắc Đông Quan, Hưng Yên",
+      "path_with_type": "Xã Bắc Đông Quan, Tỉnh Hưng Yên",
+      "code": "12745",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tiên Hưng",
+      "type": "xa",
+      "slug": "tien-hung",
+      "name_with_type": "Xã Tiên Hưng",
+      "path": "Tiên Hưng, Hưng Yên",
+      "path_with_type": "Xã Tiên Hưng, Tỉnh Hưng Yên",
+      "code": "12754",
+      "parent_code": "33"
+    },
+    {
+      "name": "Nam Tiên Hưng",
+      "type": "xa",
+      "slug": "nam-tien-hung",
+      "name_with_type": "Xã Nam Tiên Hưng",
+      "path": "Nam Tiên Hưng, Hưng Yên",
+      "path_with_type": "Xã Nam Tiên Hưng, Tỉnh Hưng Yên",
+      "code": "12763",
+      "parent_code": "33"
+    },
+    {
+      "name": "Nam Đông Hưng",
+      "type": "xa",
+      "slug": "nam-dong-hung",
+      "name_with_type": "Xã Nam Đông Hưng",
+      "path": "Nam Đông Hưng, Hưng Yên",
+      "path_with_type": "Xã Nam Đông Hưng, Tỉnh Hưng Yên",
+      "code": "12775",
+      "parent_code": "33"
+    },
+    {
+      "name": "Đông Quan",
+      "type": "xa",
+      "slug": "dong-quan",
+      "name_with_type": "Xã Đông Quan",
+      "path": "Đông Quan, Hưng Yên",
+      "path_with_type": "Xã Đông Quan, Tỉnh Hưng Yên",
+      "code": "12793",
+      "parent_code": "33"
+    },
+    {
+      "name": "Trà Lý",
+      "type": "phuong",
+      "slug": "tra-ly",
+      "name_with_type": "Phường Trà Lý",
+      "path": "Trà Lý, Hưng Yên",
+      "path_with_type": "Phường Trà Lý, Tỉnh Hưng Yên",
+      "code": "12817",
+      "parent_code": "33"
+    },
+    {
+      "name": "Thái Thụy",
+      "type": "xa",
+      "slug": "thai-thuy",
+      "name_with_type": "Xã Thái Thụy",
+      "path": "Thái Thụy, Hưng Yên",
+      "path_with_type": "Xã Thái Thụy, Tỉnh Hưng Yên",
+      "code": "12826",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tây Thụy Anh",
+      "type": "xa",
+      "slug": "tay-thuy-anh",
+      "name_with_type": "Xã Tây Thụy Anh",
+      "path": "Tây Thụy Anh, Hưng Yên",
+      "path_with_type": "Xã Tây Thụy Anh, Tỉnh Hưng Yên",
+      "code": "12850",
+      "parent_code": "33"
+    },
+    {
+      "name": "Bắc Thụy Anh",
+      "type": "xa",
+      "slug": "bac-thuy-anh",
+      "name_with_type": "Xã Bắc Thụy Anh",
+      "path": "Bắc Thụy Anh, Hưng Yên",
+      "path_with_type": "Xã Bắc Thụy Anh, Tỉnh Hưng Yên",
+      "code": "12859",
+      "parent_code": "33"
+    },
+    {
+      "name": "Đông Thụy Anh",
+      "type": "xa",
+      "slug": "dong-thuy-anh",
+      "name_with_type": "Xã Đông Thụy Anh",
+      "path": "Đông Thụy Anh, Hưng Yên",
+      "path_with_type": "Xã Đông Thụy Anh, Tỉnh Hưng Yên",
+      "code": "12862",
+      "parent_code": "33"
+    },
+    {
+      "name": "Thụy Anh",
+      "type": "xa",
+      "slug": "thuy-anh",
+      "name_with_type": "Xã Thụy Anh",
+      "path": "Thụy Anh, Hưng Yên",
+      "path_with_type": "Xã Thụy Anh, Tỉnh Hưng Yên",
+      "code": "12865",
+      "parent_code": "33"
+    },
+    {
+      "name": "Nam Thụy Anh",
+      "type": "xa",
+      "slug": "nam-thuy-anh",
+      "name_with_type": "Xã Nam Thụy Anh",
+      "path": "Nam Thụy Anh, Hưng Yên",
+      "path_with_type": "Xã Nam Thụy Anh, Tỉnh Hưng Yên",
+      "code": "12904",
+      "parent_code": "33"
+    },
+    {
+      "name": "Bắc Thái Ninh",
+      "type": "xa",
+      "slug": "bac-thai-ninh",
+      "name_with_type": "Xã Bắc Thái Ninh",
+      "path": "Bắc Thái Ninh, Hưng Yên",
+      "path_with_type": "Xã Bắc Thái Ninh, Tỉnh Hưng Yên",
+      "code": "12916",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tây Thái Ninh",
+      "type": "xa",
+      "slug": "tay-thai-ninh",
+      "name_with_type": "Xã Tây Thái Ninh",
+      "path": "Tây Thái Ninh, Hưng Yên",
+      "path_with_type": "Xã Tây Thái Ninh, Tỉnh Hưng Yên",
+      "code": "12919",
+      "parent_code": "33"
+    },
+    {
+      "name": "Thái Ninh",
+      "type": "xa",
+      "slug": "thai-ninh",
+      "name_with_type": "Xã Thái Ninh",
+      "path": "Thái Ninh, Hưng Yên",
+      "path_with_type": "Xã Thái Ninh, Tỉnh Hưng Yên",
+      "code": "12922",
+      "parent_code": "33"
+    },
+    {
+      "name": "Đông Thái Ninh",
+      "type": "xa",
+      "slug": "dong-thai-ninh",
+      "name_with_type": "Xã Đông Thái Ninh",
+      "path": "Đông Thái Ninh, Hưng Yên",
+      "path_with_type": "Xã Đông Thái Ninh, Tỉnh Hưng Yên",
+      "code": "12943",
+      "parent_code": "33"
+    },
+    {
+      "name": "Nam Thái Ninh",
+      "type": "xa",
+      "slug": "nam-thai-ninh",
+      "name_with_type": "Xã Nam Thái Ninh",
+      "path": "Nam Thái Ninh, Hưng Yên",
+      "path_with_type": "Xã Nam Thái Ninh, Tỉnh Hưng Yên",
+      "code": "12961",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tiền Hải",
+      "type": "xa",
+      "slug": "tien-hai",
+      "name_with_type": "Xã Tiền Hải",
+      "path": "Tiền Hải, Hưng Yên",
+      "path_with_type": "Xã Tiền Hải, Tỉnh Hưng Yên",
+      "code": "12970",
+      "parent_code": "33"
+    },
+    {
+      "name": "Đông Tiền Hải",
+      "type": "xa",
+      "slug": "dong-tien-hai",
+      "name_with_type": "Xã Đông Tiền Hải",
+      "path": "Đông Tiền Hải, Hưng Yên",
+      "path_with_type": "Xã Đông Tiền Hải, Tỉnh Hưng Yên",
+      "code": "12988",
+      "parent_code": "33"
+    },
+    {
+      "name": "Đồng Châu",
+      "type": "xa",
+      "slug": "dong-chau",
+      "name_with_type": "Xã Đồng Châu",
+      "path": "Đồng Châu, Hưng Yên",
+      "path_with_type": "Xã Đồng Châu, Tỉnh Hưng Yên",
+      "code": "13003",
+      "parent_code": "33"
+    },
+    {
+      "name": "Ái Quốc",
+      "type": "xa",
+      "slug": "ai-quoc",
+      "name_with_type": "Xã Ái Quốc",
+      "path": "Ái Quốc, Hưng Yên",
+      "path_with_type": "Xã Ái Quốc, Tỉnh Hưng Yên",
+      "code": "13021",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tây Tiền Hải",
+      "type": "xa",
+      "slug": "tay-tien-hai",
+      "name_with_type": "Xã Tây Tiền Hải",
+      "path": "Tây Tiền Hải, Hưng Yên",
+      "path_with_type": "Xã Tây Tiền Hải, Tỉnh Hưng Yên",
+      "code": "13039",
+      "parent_code": "33"
+    },
+    {
+      "name": "Nam Cường",
+      "type": "xa",
+      "slug": "nam-cuong",
+      "name_with_type": "Xã Nam Cường",
+      "path": "Nam Cường, Hưng Yên",
+      "path_with_type": "Xã Nam Cường, Tỉnh Hưng Yên",
+      "code": "13057",
+      "parent_code": "33"
+    },
+    {
+      "name": "Nam Tiền Hải",
+      "type": "xa",
+      "slug": "nam-tien-hai",
+      "name_with_type": "Xã Nam Tiền Hải",
+      "path": "Nam Tiền Hải, Hưng Yên",
+      "path_with_type": "Xã Nam Tiền Hải, Tỉnh Hưng Yên",
+      "code": "13063",
+      "parent_code": "33"
+    },
+    {
+      "name": "Hưng Phú",
+      "type": "xa",
+      "slug": "hung-phu",
+      "name_with_type": "Xã Hưng Phú",
+      "path": "Hưng Phú, Hưng Yên",
+      "path_with_type": "Xã Hưng Phú, Tỉnh Hưng Yên",
+      "code": "13066",
+      "parent_code": "33"
+    },
+    {
+      "name": "Kiến Xương",
+      "type": "xa",
+      "slug": "kien-xuong",
+      "name_with_type": "Xã Kiến Xương",
+      "path": "Kiến Xương, Hưng Yên",
+      "path_with_type": "Xã Kiến Xương, Tỉnh Hưng Yên",
+      "code": "13075",
+      "parent_code": "33"
+    },
+    {
+      "name": "Trà Giang",
+      "type": "xa",
+      "slug": "tra-giang",
+      "name_with_type": "Xã Trà Giang",
+      "path": "Trà Giang, Hưng Yên",
+      "path_with_type": "Xã Trà Giang, Tỉnh Hưng Yên",
+      "code": "13093",
+      "parent_code": "33"
+    },
+    {
+      "name": "Bình Nguyên",
+      "type": "xa",
+      "slug": "binh-nguyen",
+      "name_with_type": "Xã Bình Nguyên",
+      "path": "Bình Nguyên, Hưng Yên",
+      "path_with_type": "Xã Bình Nguyên, Tỉnh Hưng Yên",
+      "code": "13096",
+      "parent_code": "33"
+    },
+    {
+      "name": "Lê Lợi",
+      "type": "xa",
+      "slug": "le-loi",
+      "name_with_type": "Xã Lê Lợi",
+      "path": "Lê Lợi, Hưng Yên",
+      "path_with_type": "Xã Lê Lợi, Tỉnh Hưng Yên",
+      "code": "13120",
+      "parent_code": "33"
+    },
+    {
+      "name": "Quang Lịch",
+      "type": "xa",
+      "slug": "quang-lich",
+      "name_with_type": "Xã Quang Lịch",
+      "path": "Quang Lịch, Hưng Yên",
+      "path_with_type": "Xã Quang Lịch, Tỉnh Hưng Yên",
+      "code": "13132",
+      "parent_code": "33"
+    },
+    {
+      "name": "Vũ Quý",
+      "type": "xa",
+      "slug": "vu-quy",
+      "name_with_type": "Xã Vũ Quý",
+      "path": "Vũ Quý, Hưng Yên",
+      "path_with_type": "Xã Vũ Quý, Tỉnh Hưng Yên",
+      "code": "13141",
+      "parent_code": "33"
+    },
+    {
+      "name": "Hồng Vũ",
+      "type": "xa",
+      "slug": "hong-vu",
+      "name_with_type": "Xã Hồng Vũ",
+      "path": "Hồng Vũ, Hưng Yên",
+      "path_with_type": "Xã Hồng Vũ, Tỉnh Hưng Yên",
+      "code": "13159",
+      "parent_code": "33"
+    },
+    {
+      "name": "Bình Thanh",
+      "type": "xa",
+      "slug": "binh-thanh",
+      "name_with_type": "Xã Bình Thanh",
+      "path": "Bình Thanh, Hưng Yên",
+      "path_with_type": "Xã Bình Thanh, Tỉnh Hưng Yên",
+      "code": "13183",
+      "parent_code": "33"
+    },
+    {
+      "name": "Bình Định",
+      "type": "xa",
+      "slug": "binh-dinh",
+      "name_with_type": "Xã Bình Định",
+      "path": "Bình Định, Hưng Yên",
+      "path_with_type": "Xã Bình Định, Tỉnh Hưng Yên",
+      "code": "13186",
+      "parent_code": "33"
+    },
+    {
+      "name": "Vũ Thư",
+      "type": "xa",
+      "slug": "vu-thu",
+      "name_with_type": "Xã Vũ Thư",
+      "path": "Vũ Thư, Hưng Yên",
+      "path_with_type": "Xã Vũ Thư, Tỉnh Hưng Yên",
+      "code": "13192",
+      "parent_code": "33"
+    },
+    {
+      "name": "Vạn Xuân",
+      "type": "xa",
+      "slug": "van-xuan",
+      "name_with_type": "Xã Vạn Xuân",
+      "path": "Vạn Xuân, Hưng Yên",
+      "path_with_type": "Xã Vạn Xuân, Tỉnh Hưng Yên",
+      "code": "13219",
+      "parent_code": "33"
+    },
+    {
+      "name": "Thư Trì",
+      "type": "xa",
+      "slug": "thu-tri",
+      "name_with_type": "Xã Thư Trì",
+      "path": "Thư Trì, Hưng Yên",
+      "path_with_type": "Xã Thư Trì, Tỉnh Hưng Yên",
+      "code": "13222",
+      "parent_code": "33"
+    },
+    {
+      "name": "Thái Bình",
+      "type": "phuong",
+      "slug": "thai-binh",
+      "name_with_type": "Phường Thái Bình",
+      "path": "Thái Bình, Hưng Yên",
+      "path_with_type": "Phường Thái Bình, Tỉnh Hưng Yên",
+      "code": "13225",
+      "parent_code": "33"
+    },
+    {
+      "name": "Tân Thuận",
+      "type": "xa",
+      "slug": "tan-thuan",
+      "name_with_type": "Xã Tân Thuận",
+      "path": "Tân Thuận, Hưng Yên",
+      "path_with_type": "Xã Tân Thuận, Tỉnh Hưng Yên",
+      "code": "13246",
+      "parent_code": "33"
+    },
+    {
+      "name": "Thư Vũ",
+      "type": "xa",
+      "slug": "thu-vu",
+      "name_with_type": "Xã Thư Vũ",
+      "path": "Thư Vũ, Hưng Yên",
+      "path_with_type": "Xã Thư Vũ, Tỉnh Hưng Yên",
+      "code": "13264",
+      "parent_code": "33"
+    },
+    {
+      "name": "Vũ Tiên",
+      "type": "xa",
+      "slug": "vu-tien",
+      "name_with_type": "Xã Vũ Tiên",
+      "path": "Vũ Tiên, Hưng Yên",
+      "path_with_type": "Xã Vũ Tiên, Tỉnh Hưng Yên",
+      "code": "13279",
+      "parent_code": "33"
+    }
+  ],
+  "province": {
+    "name": "Hưng Yên",
+    "slug": "hung-yen",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Hưng Yên",
+    "code": "33"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #33"
+}

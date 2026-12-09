@@ -1,0 +1,463 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Điện Biên Phủ",
+      "type": "phuong",
+      "slug": "dien-bien-phu",
+      "name_with_type": "Phường Điện Biên Phủ",
+      "path": "Điện Biên Phủ, Điện Biên",
+      "path_with_type": "Phường Điện Biên Phủ, Tỉnh Điện Biên",
+      "code": "03127",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Lay",
+      "type": "phuong",
+      "slug": "muong-lay",
+      "name_with_type": "Phường Mường Lay",
+      "path": "Mường Lay, Điện Biên",
+      "path_with_type": "Phường Mường Lay, Tỉnh Điện Biên",
+      "code": "03151",
+      "parent_code": "11"
+    },
+    {
+      "name": "Sín Thầu",
+      "type": "xa",
+      "slug": "sin-thau",
+      "name_with_type": "Xã Sín Thầu",
+      "path": "Sín Thầu, Điện Biên",
+      "path_with_type": "Xã Sín Thầu, Tỉnh Điện Biên",
+      "code": "03158",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Nhé",
+      "type": "xa",
+      "slug": "muong-nhe",
+      "name_with_type": "Xã Mường Nhé",
+      "path": "Mường Nhé, Điện Biên",
+      "path_with_type": "Xã Mường Nhé, Tỉnh Điện Biên",
+      "code": "03160",
+      "parent_code": "11"
+    },
+    {
+      "name": "Nậm Kè",
+      "type": "xa",
+      "slug": "nam-ke",
+      "name_with_type": "Xã Nậm Kè",
+      "path": "Nậm Kè, Điện Biên",
+      "path_with_type": "Xã Nậm Kè, Tỉnh Điện Biên",
+      "code": "03162",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Toong",
+      "type": "xa",
+      "slug": "muong-toong",
+      "name_with_type": "Xã Mường Toong",
+      "path": "Mường Toong, Điện Biên",
+      "path_with_type": "Xã Mường Toong, Tỉnh Điện Biên",
+      "code": "03163",
+      "parent_code": "11"
+    },
+    {
+      "name": "Quảng Lâm",
+      "type": "xa",
+      "slug": "quang-lam",
+      "name_with_type": "Xã Quảng Lâm",
+      "path": "Quảng Lâm, Điện Biên",
+      "path_with_type": "Xã Quảng Lâm, Tỉnh Điện Biên",
+      "code": "03164",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Chà",
+      "type": "xa",
+      "slug": "muong-cha",
+      "name_with_type": "Xã Mường Chà",
+      "path": "Mường Chà, Điện Biên",
+      "path_with_type": "Xã Mường Chà, Tỉnh Điện Biên",
+      "code": "03166",
+      "parent_code": "11"
+    },
+    {
+      "name": "Nà Hỳ",
+      "type": "xa",
+      "slug": "na-hy",
+      "name_with_type": "Xã Nà Hỳ",
+      "path": "Nà Hỳ, Điện Biên",
+      "path_with_type": "Xã Nà Hỳ, Tỉnh Điện Biên",
+      "code": "03169",
+      "parent_code": "11"
+    },
+    {
+      "name": "Na Sang",
+      "type": "xa",
+      "slug": "na-sang",
+      "name_with_type": "Xã Na Sang",
+      "path": "Na Sang, Điện Biên",
+      "path_with_type": "Xã Na Sang, Tỉnh Điện Biên",
+      "code": "03172",
+      "parent_code": "11"
+    },
+    {
+      "name": "Chà Tở",
+      "type": "xa",
+      "slug": "cha-to",
+      "name_with_type": "Xã Chà Tở",
+      "path": "Chà Tở, Điện Biên",
+      "path_with_type": "Xã Chà Tở, Tỉnh Điện Biên",
+      "code": "03175",
+      "parent_code": "11"
+    },
+    {
+      "name": "Nà Bủng",
+      "type": "xa",
+      "slug": "na-bung",
+      "name_with_type": "Xã Nà Bủng",
+      "path": "Nà Bủng, Điện Biên",
+      "path_with_type": "Xã Nà Bủng, Tỉnh Điện Biên",
+      "code": "03176",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Tùng",
+      "type": "xa",
+      "slug": "muong-tung",
+      "name_with_type": "Xã Mường Tùng",
+      "path": "Mường Tùng, Điện Biên",
+      "path_with_type": "Xã Mường Tùng, Tỉnh Điện Biên",
+      "code": "03181",
+      "parent_code": "11"
+    },
+    {
+      "name": "Pa Ham",
+      "type": "xa",
+      "slug": "pa-ham",
+      "name_with_type": "Xã Pa Ham",
+      "path": "Pa Ham, Điện Biên",
+      "path_with_type": "Xã Pa Ham, Tỉnh Điện Biên",
+      "code": "03193",
+      "parent_code": "11"
+    },
+    {
+      "name": "Nậm Nèn",
+      "type": "xa",
+      "slug": "nam-nen",
+      "name_with_type": "Xã Nậm Nèn",
+      "path": "Nậm Nèn, Điện Biên",
+      "path_with_type": "Xã Nậm Nèn, Tỉnh Điện Biên",
+      "code": "03194",
+      "parent_code": "11"
+    },
+    {
+      "name": "Si Pa Phìn",
+      "type": "xa",
+      "slug": "si-pa-phin",
+      "name_with_type": "Xã Si Pa Phìn",
+      "path": "Si Pa Phìn, Điện Biên",
+      "path_with_type": "Xã Si Pa Phìn, Tỉnh Điện Biên",
+      "code": "03199",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Pồn",
+      "type": "xa",
+      "slug": "muong-pon",
+      "name_with_type": "Xã Mường Pồn",
+      "path": "Mường Pồn, Điện Biên",
+      "path_with_type": "Xã Mường Pồn, Tỉnh Điện Biên",
+      "code": "03202",
+      "parent_code": "11"
+    },
+    {
+      "name": "Na Son",
+      "type": "xa",
+      "slug": "na-son",
+      "name_with_type": "Xã Na Son",
+      "path": "Na Son, Điện Biên",
+      "path_with_type": "Xã Na Son, Tỉnh Điện Biên",
+      "code": "03203",
+      "parent_code": "11"
+    },
+    {
+      "name": "Xa Dung",
+      "type": "xa",
+      "slug": "xa-dung",
+      "name_with_type": "Xã Xa Dung",
+      "path": "Xa Dung, Điện Biên",
+      "path_with_type": "Xã Xa Dung, Tỉnh Điện Biên",
+      "code": "03208",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Luân",
+      "type": "xa",
+      "slug": "muong-luan",
+      "name_with_type": "Xã Mường Luân",
+      "path": "Mường Luân, Điện Biên",
+      "path_with_type": "Xã Mường Luân, Tỉnh Điện Biên",
+      "code": "03214",
+      "parent_code": "11"
+    },
+    {
+      "name": "Tủa Chùa",
+      "type": "xa",
+      "slug": "tua-chua",
+      "name_with_type": "Xã Tủa Chùa",
+      "path": "Tủa Chùa, Điện Biên",
+      "path_with_type": "Xã Tủa Chùa, Tỉnh Điện Biên",
+      "code": "03217",
+      "parent_code": "11"
+    },
+    {
+      "name": "Tủa Thàng",
+      "type": "xa",
+      "slug": "tua-thang",
+      "name_with_type": "Xã Tủa Thàng",
+      "path": "Tủa Thàng, Điện Biên",
+      "path_with_type": "Xã Tủa Thàng, Tỉnh Điện Biên",
+      "code": "03220",
+      "parent_code": "11"
+    },
+    {
+      "name": "Sín Chải",
+      "type": "xa",
+      "slug": "sin-chai",
+      "name_with_type": "Xã Sín Chải",
+      "path": "Sín Chải, Điện Biên",
+      "path_with_type": "Xã Sín Chải, Tỉnh Điện Biên",
+      "code": "03226",
+      "parent_code": "11"
+    },
+    {
+      "name": "Sính Phình",
+      "type": "xa",
+      "slug": "sinh-phinh",
+      "name_with_type": "Xã Sính Phình",
+      "path": "Sính Phình, Điện Biên",
+      "path_with_type": "Xã Sính Phình, Tỉnh Điện Biên",
+      "code": "03241",
+      "parent_code": "11"
+    },
+    {
+      "name": "Sáng Nhè",
+      "type": "xa",
+      "slug": "sang-nhe",
+      "name_with_type": "Xã Sáng Nhè",
+      "path": "Sáng Nhè, Điện Biên",
+      "path_with_type": "Xã Sáng Nhè, Tỉnh Điện Biên",
+      "code": "03244",
+      "parent_code": "11"
+    },
+    {
+      "name": "Tuần Giáo",
+      "type": "xa",
+      "slug": "tuan-giao",
+      "name_with_type": "Xã Tuần Giáo",
+      "path": "Tuần Giáo, Điện Biên",
+      "path_with_type": "Xã Tuần Giáo, Tỉnh Điện Biên",
+      "code": "03253",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Ảng",
+      "type": "xa",
+      "slug": "muong-ang",
+      "name_with_type": "Xã Mường Ảng",
+      "path": "Mường Ảng, Điện Biên",
+      "path_with_type": "Xã Mường Ảng, Tỉnh Điện Biên",
+      "code": "03256",
+      "parent_code": "11"
+    },
+    {
+      "name": "Pú Nhung",
+      "type": "xa",
+      "slug": "pu-nhung",
+      "name_with_type": "Xã Pú Nhung",
+      "path": "Pú Nhung, Điện Biên",
+      "path_with_type": "Xã Pú Nhung, Tỉnh Điện Biên",
+      "code": "03260",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Mùn",
+      "type": "xa",
+      "slug": "muong-mun",
+      "name_with_type": "Xã Mường Mùn",
+      "path": "Mường Mùn, Điện Biên",
+      "path_with_type": "Xã Mường Mùn, Tỉnh Điện Biên",
+      "code": "03268",
+      "parent_code": "11"
+    },
+    {
+      "name": "Chiềng Sinh",
+      "type": "xa",
+      "slug": "chieng-sinh",
+      "name_with_type": "Xã Chiềng Sinh",
+      "path": "Chiềng Sinh, Điện Biên",
+      "path_with_type": "Xã Chiềng Sinh, Tỉnh Điện Biên",
+      "code": "03283",
+      "parent_code": "11"
+    },
+    {
+      "name": "Quài Tở",
+      "type": "xa",
+      "slug": "quai-to",
+      "name_with_type": "Xã Quài Tở",
+      "path": "Quài Tở, Điện Biên",
+      "path_with_type": "Xã Quài Tở, Tỉnh Điện Biên",
+      "code": "03295",
+      "parent_code": "11"
+    },
+    {
+      "name": "Búng Lao",
+      "type": "xa",
+      "slug": "bung-lao",
+      "name_with_type": "Xã Búng Lao",
+      "path": "Búng Lao, Điện Biên",
+      "path_with_type": "Xã Búng Lao, Tỉnh Điện Biên",
+      "code": "03301",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Lạn",
+      "type": "xa",
+      "slug": "muong-lan",
+      "name_with_type": "Xã Mường Lạn",
+      "path": "Mường Lạn, Điện Biên",
+      "path_with_type": "Xã Mường Lạn, Tỉnh Điện Biên",
+      "code": "03313",
+      "parent_code": "11"
+    },
+    {
+      "name": "Nà Tấu",
+      "type": "xa",
+      "slug": "na-tau",
+      "name_with_type": "Xã Nà Tấu",
+      "path": "Nà Tấu, Điện Biên",
+      "path_with_type": "Xã Nà Tấu, Tỉnh Điện Biên",
+      "code": "03316",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Phăng",
+      "type": "xa",
+      "slug": "muong-phang",
+      "name_with_type": "Xã Mường Phăng",
+      "path": "Mường Phăng, Điện Biên",
+      "path_with_type": "Xã Mường Phăng, Tỉnh Điện Biên",
+      "code": "03325",
+      "parent_code": "11"
+    },
+    {
+      "name": "Thanh Nưa",
+      "type": "xa",
+      "slug": "thanh-nua",
+      "name_with_type": "Xã Thanh Nưa",
+      "path": "Thanh Nưa, Điện Biên",
+      "path_with_type": "Xã Thanh Nưa, Tỉnh Điện Biên",
+      "code": "03328",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Thanh",
+      "type": "phuong",
+      "slug": "muong-thanh",
+      "name_with_type": "Phường Mường Thanh",
+      "path": "Mường Thanh, Điện Biên",
+      "path_with_type": "Phường Mường Thanh, Tỉnh Điện Biên",
+      "code": "03334",
+      "parent_code": "11"
+    },
+    {
+      "name": "Thanh Yên",
+      "type": "xa",
+      "slug": "thanh-yen",
+      "name_with_type": "Xã Thanh Yên",
+      "path": "Thanh Yên, Điện Biên",
+      "path_with_type": "Xã Thanh Yên, Tỉnh Điện Biên",
+      "code": "03349",
+      "parent_code": "11"
+    },
+    {
+      "name": "Thanh An",
+      "type": "xa",
+      "slug": "thanh-an",
+      "name_with_type": "Xã Thanh An",
+      "path": "Thanh An, Điện Biên",
+      "path_with_type": "Xã Thanh An, Tỉnh Điện Biên",
+      "code": "03352",
+      "parent_code": "11"
+    },
+    {
+      "name": "Sam Mứn",
+      "type": "xa",
+      "slug": "sam-mun",
+      "name_with_type": "Xã Sam Mứn",
+      "path": "Sam Mứn, Điện Biên",
+      "path_with_type": "Xã Sam Mứn, Tỉnh Điện Biên",
+      "code": "03356",
+      "parent_code": "11"
+    },
+    {
+      "name": "Núa Ngam",
+      "type": "xa",
+      "slug": "nua-ngam",
+      "name_with_type": "Xã Núa Ngam",
+      "path": "Núa Ngam, Điện Biên",
+      "path_with_type": "Xã Núa Ngam, Tỉnh Điện Biên",
+      "code": "03358",
+      "parent_code": "11"
+    },
+    {
+      "name": "Mường Nhà",
+      "type": "xa",
+      "slug": "muong-nha",
+      "name_with_type": "Xã Mường Nhà",
+      "path": "Mường Nhà, Điện Biên",
+      "path_with_type": "Xã Mường Nhà, Tỉnh Điện Biên",
+      "code": "03368",
+      "parent_code": "11"
+    },
+    {
+      "name": "Pu Nhi",
+      "type": "xa",
+      "slug": "pu-nhi",
+      "name_with_type": "Xã Pu Nhi",
+      "path": "Pu Nhi, Điện Biên",
+      "path_with_type": "Xã Pu Nhi, Tỉnh Điện Biên",
+      "code": "03370",
+      "parent_code": "11"
+    },
+    {
+      "name": "Phình Giàng",
+      "type": "xa",
+      "slug": "phinh-giang",
+      "name_with_type": "Xã Phình Giàng",
+      "path": "Phình Giàng, Điện Biên",
+      "path_with_type": "Xã Phình Giàng, Tỉnh Điện Biên",
+      "code": "03382",
+      "parent_code": "11"
+    },
+    {
+      "name": "Tìa Dình",
+      "type": "xa",
+      "slug": "tia-dinh",
+      "name_with_type": "Xã Tìa Dình",
+      "path": "Tìa Dình, Điện Biên",
+      "path_with_type": "Xã Tìa Dình, Tỉnh Điện Biên",
+      "code": "03385",
+      "parent_code": "11"
+    }
+  ],
+  "province": {
+    "name": "Điện Biên",
+    "slug": "dien-bien",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Điện Biên",
+    "code": "11"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #11"
+}

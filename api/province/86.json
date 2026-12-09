@@ -1,0 +1,1253 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Phú Khương",
+      "type": "phuong",
+      "slug": "phu-khuong",
+      "name_with_type": "Phường Phú Khương",
+      "path": "Phú Khương, Vĩnh Long",
+      "path_with_type": "Phường Phú Khương, Tỉnh Vĩnh Long",
+      "code": "28756",
+      "parent_code": "86"
+    },
+    {
+      "name": "An Hội",
+      "type": "phuong",
+      "slug": "an-hoi",
+      "name_with_type": "Phường An Hội",
+      "path": "An Hội, Vĩnh Long",
+      "path_with_type": "Phường An Hội, Tỉnh Vĩnh Long",
+      "code": "28777",
+      "parent_code": "86"
+    },
+    {
+      "name": "Sơn Đông",
+      "type": "phuong",
+      "slug": "son-dong",
+      "name_with_type": "Phường Sơn Đông",
+      "path": "Sơn Đông, Vĩnh Long",
+      "path_with_type": "Phường Sơn Đông, Tỉnh Vĩnh Long",
+      "code": "28783",
+      "parent_code": "86"
+    },
+    {
+      "name": "Bến Tre",
+      "type": "phuong",
+      "slug": "ben-tre",
+      "name_with_type": "Phường Bến Tre",
+      "path": "Bến Tre, Vĩnh Long",
+      "path_with_type": "Phường Bến Tre, Tỉnh Vĩnh Long",
+      "code": "28789",
+      "parent_code": "86"
+    },
+    {
+      "name": "Giao Long",
+      "type": "xa",
+      "slug": "giao-long",
+      "name_with_type": "Xã Giao Long",
+      "path": "Giao Long, Vĩnh Long",
+      "path_with_type": "Xã Giao Long, Tỉnh Vĩnh Long",
+      "code": "28807",
+      "parent_code": "86"
+    },
+    {
+      "name": "Phú Túc",
+      "type": "xa",
+      "slug": "phu-tuc",
+      "name_with_type": "Xã Phú Túc",
+      "path": "Phú Túc, Vĩnh Long",
+      "path_with_type": "Xã Phú Túc, Tỉnh Vĩnh Long",
+      "code": "28810",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tân Phú",
+      "type": "xa",
+      "slug": "tan-phu",
+      "name_with_type": "Xã Tân Phú",
+      "path": "Tân Phú, Vĩnh Long",
+      "path_with_type": "Xã Tân Phú, Tỉnh Vĩnh Long",
+      "code": "28840",
+      "parent_code": "86"
+    },
+    {
+      "name": "Phú Tân",
+      "type": "phuong",
+      "slug": "phu-tan",
+      "name_with_type": "Phường Phú Tân",
+      "path": "Phú Tân, Vĩnh Long",
+      "path_with_type": "Phường Phú Tân, Tỉnh Vĩnh Long",
+      "code": "28858",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tiên Thủy",
+      "type": "xa",
+      "slug": "tien-thuy",
+      "name_with_type": "Xã Tiên Thủy",
+      "path": "Tiên Thủy, Vĩnh Long",
+      "path_with_type": "Xã Tiên Thủy, Tỉnh Vĩnh Long",
+      "code": "28861",
+      "parent_code": "86"
+    },
+    {
+      "name": "Chợ Lách",
+      "type": "xa",
+      "slug": "cho-lach",
+      "name_with_type": "Xã Chợ Lách",
+      "path": "Chợ Lách, Vĩnh Long",
+      "path_with_type": "Xã Chợ Lách, Tỉnh Vĩnh Long",
+      "code": "28870",
+      "parent_code": "86"
+    },
+    {
+      "name": "Phú Phụng",
+      "type": "xa",
+      "slug": "phu-phung",
+      "name_with_type": "Xã Phú Phụng",
+      "path": "Phú Phụng, Vĩnh Long",
+      "path_with_type": "Xã Phú Phụng, Tỉnh Vĩnh Long",
+      "code": "28879",
+      "parent_code": "86"
+    },
+    {
+      "name": "Vĩnh Thành",
+      "type": "xa",
+      "slug": "vinh-thanh",
+      "name_with_type": "Xã Vĩnh Thành",
+      "path": "Vĩnh Thành, Vĩnh Long",
+      "path_with_type": "Xã Vĩnh Thành, Tỉnh Vĩnh Long",
+      "code": "28894",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hưng Khánh Trung",
+      "type": "xa",
+      "slug": "hung-khanh-trung",
+      "name_with_type": "Xã Hưng Khánh Trung",
+      "path": "Hưng Khánh Trung, Vĩnh Long",
+      "path_with_type": "Xã Hưng Khánh Trung, Tỉnh Vĩnh Long",
+      "code": "28901",
+      "parent_code": "86"
+    },
+    {
+      "name": "Mỏ Cày",
+      "type": "xa",
+      "slug": "mo-cay",
+      "name_with_type": "Xã Mỏ Cày",
+      "path": "Mỏ Cày, Vĩnh Long",
+      "path_with_type": "Xã Mỏ Cày, Tỉnh Vĩnh Long",
+      "code": "28903",
+      "parent_code": "86"
+    },
+    {
+      "name": "Phước Mỹ Trung",
+      "type": "xa",
+      "slug": "phuoc-my-trung",
+      "name_with_type": "Xã Phước Mỹ Trung",
+      "path": "Phước Mỹ Trung, Vĩnh Long",
+      "path_with_type": "Xã Phước Mỹ Trung, Tỉnh Vĩnh Long",
+      "code": "28915",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tân Thành Bình",
+      "type": "xa",
+      "slug": "tan-thanh-binh",
+      "name_with_type": "Xã Tân Thành Bình",
+      "path": "Tân Thành Bình, Vĩnh Long",
+      "path_with_type": "Xã Tân Thành Bình, Tỉnh Vĩnh Long",
+      "code": "28921",
+      "parent_code": "86"
+    },
+    {
+      "name": "Đồng Khởi",
+      "type": "xa",
+      "slug": "dong-khoi",
+      "name_with_type": "Xã Đồng Khởi",
+      "path": "Đồng Khởi, Vĩnh Long",
+      "path_with_type": "Xã Đồng Khởi, Tỉnh Vĩnh Long",
+      "code": "28945",
+      "parent_code": "86"
+    },
+    {
+      "name": "Nhuận Phú Tân",
+      "type": "xa",
+      "slug": "nhuan-phu-tan",
+      "name_with_type": "Xã Nhuận Phú Tân",
+      "path": "Nhuận Phú Tân, Vĩnh Long",
+      "path_with_type": "Xã Nhuận Phú Tân, Tỉnh Vĩnh Long",
+      "code": "28948",
+      "parent_code": "86"
+    },
+    {
+      "name": "An Định",
+      "type": "xa",
+      "slug": "an-dinh",
+      "name_with_type": "Xã An Định",
+      "path": "An Định, Vĩnh Long",
+      "path_with_type": "Xã An Định, Tỉnh Vĩnh Long",
+      "code": "28957",
+      "parent_code": "86"
+    },
+    {
+      "name": "Thành Thới",
+      "type": "xa",
+      "slug": "thanh-thoi",
+      "name_with_type": "Xã Thành Thới",
+      "path": "Thành Thới, Vĩnh Long",
+      "path_with_type": "Xã Thành Thới, Tỉnh Vĩnh Long",
+      "code": "28969",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hương Mỹ",
+      "type": "xa",
+      "slug": "huong-my",
+      "name_with_type": "Xã Hương Mỹ",
+      "path": "Hương Mỹ, Vĩnh Long",
+      "path_with_type": "Xã Hương Mỹ, Tỉnh Vĩnh Long",
+      "code": "28981",
+      "parent_code": "86"
+    },
+    {
+      "name": "Giồng Trôm",
+      "type": "xa",
+      "slug": "giong-trom",
+      "name_with_type": "Xã Giồng Trôm",
+      "path": "Giồng Trôm, Vĩnh Long",
+      "path_with_type": "Xã Giồng Trôm, Tỉnh Vĩnh Long",
+      "code": "28984",
+      "parent_code": "86"
+    },
+    {
+      "name": "Lương Hòa",
+      "type": "xa",
+      "slug": "luong-hoa",
+      "name_with_type": "Xã Lương Hòa",
+      "path": "Lương Hòa, Vĩnh Long",
+      "path_with_type": "Xã Lương Hòa, Tỉnh Vĩnh Long",
+      "code": "28987",
+      "parent_code": "86"
+    },
+    {
+      "name": "Lương Phú",
+      "type": "xa",
+      "slug": "luong-phu",
+      "name_with_type": "Xã Lương Phú",
+      "path": "Lương Phú, Vĩnh Long",
+      "path_with_type": "Xã Lương Phú, Tỉnh Vĩnh Long",
+      "code": "28993",
+      "parent_code": "86"
+    },
+    {
+      "name": "Châu Hòa",
+      "type": "xa",
+      "slug": "chau-hoa",
+      "name_with_type": "Xã Châu Hòa",
+      "path": "Châu Hòa, Vĩnh Long",
+      "path_with_type": "Xã Châu Hòa, Tỉnh Vĩnh Long",
+      "code": "28996",
+      "parent_code": "86"
+    },
+    {
+      "name": "Phước Long",
+      "type": "xa",
+      "slug": "phuoc-long",
+      "name_with_type": "Xã Phước Long",
+      "path": "Phước Long, Vĩnh Long",
+      "path_with_type": "Xã Phước Long, Tỉnh Vĩnh Long",
+      "code": "29020",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tân Hào",
+      "type": "xa",
+      "slug": "tan-hao",
+      "name_with_type": "Xã Tân Hào",
+      "path": "Tân Hào, Vĩnh Long",
+      "path_with_type": "Xã Tân Hào, Tỉnh Vĩnh Long",
+      "code": "29029",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hưng Nhượng",
+      "type": "xa",
+      "slug": "hung-nhuong",
+      "name_with_type": "Xã Hưng Nhượng",
+      "path": "Hưng Nhượng, Vĩnh Long",
+      "path_with_type": "Xã Hưng Nhượng, Tỉnh Vĩnh Long",
+      "code": "29044",
+      "parent_code": "86"
+    },
+    {
+      "name": "Bình Đại",
+      "type": "xa",
+      "slug": "binh-dai",
+      "name_with_type": "Xã Bình Đại",
+      "path": "Bình Đại, Vĩnh Long",
+      "path_with_type": "Xã Bình Đại, Tỉnh Vĩnh Long",
+      "code": "29050",
+      "parent_code": "86"
+    },
+    {
+      "name": "Phú Thuận",
+      "type": "xa",
+      "slug": "phu-thuan",
+      "name_with_type": "Xã Phú Thuận",
+      "path": "Phú Thuận, Vĩnh Long",
+      "path_with_type": "Xã Phú Thuận, Tỉnh Vĩnh Long",
+      "code": "29062",
+      "parent_code": "86"
+    },
+    {
+      "name": "Lộc Thuận",
+      "type": "xa",
+      "slug": "loc-thuan",
+      "name_with_type": "Xã Lộc Thuận",
+      "path": "Lộc Thuận, Vĩnh Long",
+      "path_with_type": "Xã Lộc Thuận, Tỉnh Vĩnh Long",
+      "code": "29077",
+      "parent_code": "86"
+    },
+    {
+      "name": "Châu Hưng",
+      "type": "xa",
+      "slug": "chau-hung",
+      "name_with_type": "Xã Châu Hưng",
+      "path": "Châu Hưng, Vĩnh Long",
+      "path_with_type": "Xã Châu Hưng, Tỉnh Vĩnh Long",
+      "code": "29083",
+      "parent_code": "86"
+    },
+    {
+      "name": "Thạnh Trị",
+      "type": "xa",
+      "slug": "thanh-tri",
+      "name_with_type": "Xã Thạnh Trị",
+      "path": "Thạnh Trị, Vĩnh Long",
+      "path_with_type": "Xã Thạnh Trị, Tỉnh Vĩnh Long",
+      "code": "29089",
+      "parent_code": "86"
+    },
+    {
+      "name": "Thạnh Phước",
+      "type": "xa",
+      "slug": "thanh-phuoc",
+      "name_with_type": "Xã Thạnh Phước",
+      "path": "Thạnh Phước, Vĩnh Long",
+      "path_with_type": "Xã Thạnh Phước, Tỉnh Vĩnh Long",
+      "code": "29104",
+      "parent_code": "86"
+    },
+    {
+      "name": "Thới Thuận",
+      "type": "xa",
+      "slug": "thoi-thuan",
+      "name_with_type": "Xã Thới Thuận",
+      "path": "Thới Thuận, Vĩnh Long",
+      "path_with_type": "Xã Thới Thuận, Tỉnh Vĩnh Long",
+      "code": "29107",
+      "parent_code": "86"
+    },
+    {
+      "name": "Ba Tri",
+      "type": "xa",
+      "slug": "ba-tri",
+      "name_with_type": "Xã Ba Tri",
+      "path": "Ba Tri, Vĩnh Long",
+      "path_with_type": "Xã Ba Tri, Tỉnh Vĩnh Long",
+      "code": "29110",
+      "parent_code": "86"
+    },
+    {
+      "name": "Mỹ Chánh Hòa",
+      "type": "xa",
+      "slug": "my-chanh-hoa",
+      "name_with_type": "Xã Mỹ Chánh Hòa",
+      "path": "Mỹ Chánh Hòa, Vĩnh Long",
+      "path_with_type": "Xã Mỹ Chánh Hòa, Tỉnh Vĩnh Long",
+      "code": "29122",
+      "parent_code": "86"
+    },
+    {
+      "name": "Bảo Thạnh",
+      "type": "xa",
+      "slug": "bao-thanh",
+      "name_with_type": "Xã Bảo Thạnh",
+      "path": "Bảo Thạnh, Vĩnh Long",
+      "path_with_type": "Xã Bảo Thạnh, Tỉnh Vĩnh Long",
+      "code": "29125",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tân Xuân",
+      "type": "xa",
+      "slug": "tan-xuan",
+      "name_with_type": "Xã Tân Xuân",
+      "path": "Tân Xuân, Vĩnh Long",
+      "path_with_type": "Xã Tân Xuân, Tỉnh Vĩnh Long",
+      "code": "29137",
+      "parent_code": "86"
+    },
+    {
+      "name": "An Ngãi Trung",
+      "type": "xa",
+      "slug": "an-ngai-trung",
+      "name_with_type": "Xã An Ngãi Trung",
+      "path": "An Ngãi Trung, Vĩnh Long",
+      "path_with_type": "Xã An Ngãi Trung, Tỉnh Vĩnh Long",
+      "code": "29143",
+      "parent_code": "86"
+    },
+    {
+      "name": "An Hiệp",
+      "type": "xa",
+      "slug": "an-hiep",
+      "name_with_type": "Xã An Hiệp",
+      "path": "An Hiệp, Vĩnh Long",
+      "path_with_type": "Xã An Hiệp, Tỉnh Vĩnh Long",
+      "code": "29158",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tân Thủy",
+      "type": "xa",
+      "slug": "tan-thuy",
+      "name_with_type": "Xã Tân Thủy",
+      "path": "Tân Thủy, Vĩnh Long",
+      "path_with_type": "Xã Tân Thủy, Tỉnh Vĩnh Long",
+      "code": "29167",
+      "parent_code": "86"
+    },
+    {
+      "name": "Thạnh Phú",
+      "type": "xa",
+      "slug": "thanh-phu",
+      "name_with_type": "Xã Thạnh Phú",
+      "path": "Thạnh Phú, Vĩnh Long",
+      "path_with_type": "Xã Thạnh Phú, Tỉnh Vĩnh Long",
+      "code": "29182",
+      "parent_code": "86"
+    },
+    {
+      "name": "Quới Điền",
+      "type": "xa",
+      "slug": "quoi-dien",
+      "name_with_type": "Xã Quới Điền",
+      "path": "Quới Điền, Vĩnh Long",
+      "path_with_type": "Xã Quới Điền, Tỉnh Vĩnh Long",
+      "code": "29191",
+      "parent_code": "86"
+    },
+    {
+      "name": "Đại Điền",
+      "type": "xa",
+      "slug": "dai-dien",
+      "name_with_type": "Xã Đại Điền",
+      "path": "Đại Điền, Vĩnh Long",
+      "path_with_type": "Xã Đại Điền, Tỉnh Vĩnh Long",
+      "code": "29194",
+      "parent_code": "86"
+    },
+    {
+      "name": "Thạnh Hải",
+      "type": "xa",
+      "slug": "thanh-hai",
+      "name_with_type": "Xã Thạnh Hải",
+      "path": "Thạnh Hải, Vĩnh Long",
+      "path_with_type": "Xã Thạnh Hải, Tỉnh Vĩnh Long",
+      "code": "29221",
+      "parent_code": "86"
+    },
+    {
+      "name": "An Qui",
+      "type": "xa",
+      "slug": "an-qui",
+      "name_with_type": "Xã An Qui",
+      "path": "An Qui, Vĩnh Long",
+      "path_with_type": "Xã An Qui, Tỉnh Vĩnh Long",
+      "code": "29224",
+      "parent_code": "86"
+    },
+    {
+      "name": "Thạnh Phong",
+      "type": "xa",
+      "slug": "thanh-phong",
+      "name_with_type": "Xã Thạnh Phong",
+      "path": "Thạnh Phong, Vĩnh Long",
+      "path_with_type": "Xã Thạnh Phong, Tỉnh Vĩnh Long",
+      "code": "29227",
+      "parent_code": "86"
+    },
+    {
+      "name": "Trà Vinh",
+      "type": "phuong",
+      "slug": "tra-vinh",
+      "name_with_type": "Phường Trà Vinh",
+      "path": "Trà Vinh, Vĩnh Long",
+      "path_with_type": "Phường Trà Vinh, Tỉnh Vĩnh Long",
+      "code": "29242",
+      "parent_code": "86"
+    },
+    {
+      "name": "Nguyệt Hóa",
+      "type": "phuong",
+      "slug": "nguyet-hoa",
+      "name_with_type": "Phường Nguyệt Hóa",
+      "path": "Nguyệt Hóa, Vĩnh Long",
+      "path_with_type": "Phường Nguyệt Hóa, Tỉnh Vĩnh Long",
+      "code": "29254",
+      "parent_code": "86"
+    },
+    {
+      "name": "Long Đức",
+      "type": "phuong",
+      "slug": "long-duc",
+      "name_with_type": "Phường Long Đức",
+      "path": "Long Đức, Vĩnh Long",
+      "path_with_type": "Phường Long Đức, Tỉnh Vĩnh Long",
+      "code": "29263",
+      "parent_code": "86"
+    },
+    {
+      "name": "Càng Long",
+      "type": "xa",
+      "slug": "cang-long",
+      "name_with_type": "Xã Càng Long",
+      "path": "Càng Long, Vĩnh Long",
+      "path_with_type": "Xã Càng Long, Tỉnh Vĩnh Long",
+      "code": "29266",
+      "parent_code": "86"
+    },
+    {
+      "name": "An Trường",
+      "type": "xa",
+      "slug": "an-truong",
+      "name_with_type": "Xã An Trường",
+      "path": "An Trường, Vĩnh Long",
+      "path_with_type": "Xã An Trường, Tỉnh Vĩnh Long",
+      "code": "29275",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tân An",
+      "type": "xa",
+      "slug": "tan-an",
+      "name_with_type": "Xã Tân An",
+      "path": "Tân An, Vĩnh Long",
+      "path_with_type": "Xã Tân An, Tỉnh Vĩnh Long",
+      "code": "29278",
+      "parent_code": "86"
+    },
+    {
+      "name": "Bình Phú",
+      "type": "xa",
+      "slug": "binh-phu",
+      "name_with_type": "Xã Bình Phú",
+      "path": "Bình Phú, Vĩnh Long",
+      "path_with_type": "Xã Bình Phú, Tỉnh Vĩnh Long",
+      "code": "29287",
+      "parent_code": "86"
+    },
+    {
+      "name": "Nhị Long",
+      "type": "xa",
+      "slug": "nhi-long",
+      "name_with_type": "Xã Nhị Long",
+      "path": "Nhị Long, Vĩnh Long",
+      "path_with_type": "Xã Nhị Long, Tỉnh Vĩnh Long",
+      "code": "29302",
+      "parent_code": "86"
+    },
+    {
+      "name": "Cầu Kè",
+      "type": "xa",
+      "slug": "cau-ke",
+      "name_with_type": "Xã Cầu Kè",
+      "path": "Cầu Kè, Vĩnh Long",
+      "path_with_type": "Xã Cầu Kè, Tỉnh Vĩnh Long",
+      "code": "29308",
+      "parent_code": "86"
+    },
+    {
+      "name": "An Phú Tân",
+      "type": "xa",
+      "slug": "an-phu-tan",
+      "name_with_type": "Xã An Phú Tân",
+      "path": "An Phú Tân, Vĩnh Long",
+      "path_with_type": "Xã An Phú Tân, Tỉnh Vĩnh Long",
+      "code": "29317",
+      "parent_code": "86"
+    },
+    {
+      "name": "Phong Thạnh",
+      "type": "xa",
+      "slug": "phong-thanh",
+      "name_with_type": "Xã Phong Thạnh",
+      "path": "Phong Thạnh, Vĩnh Long",
+      "path_with_type": "Xã Phong Thạnh, Tỉnh Vĩnh Long",
+      "code": "29329",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tam Ngãi",
+      "type": "xa",
+      "slug": "tam-ngai",
+      "name_with_type": "Xã Tam Ngãi",
+      "path": "Tam Ngãi, Vĩnh Long",
+      "path_with_type": "Xã Tam Ngãi, Tỉnh Vĩnh Long",
+      "code": "29335",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tiểu Cần",
+      "type": "xa",
+      "slug": "tieu-can",
+      "name_with_type": "Xã Tiểu Cần",
+      "path": "Tiểu Cần, Vĩnh Long",
+      "path_with_type": "Xã Tiểu Cần, Tỉnh Vĩnh Long",
+      "code": "29341",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hùng Hòa",
+      "type": "xa",
+      "slug": "hung-hoa",
+      "name_with_type": "Xã Hùng Hòa",
+      "path": "Hùng Hòa, Vĩnh Long",
+      "path_with_type": "Xã Hùng Hòa, Tỉnh Vĩnh Long",
+      "code": "29362",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tập Ngãi",
+      "type": "xa",
+      "slug": "tap-ngai",
+      "name_with_type": "Xã Tập Ngãi",
+      "path": "Tập Ngãi, Vĩnh Long",
+      "path_with_type": "Xã Tập Ngãi, Tỉnh Vĩnh Long",
+      "code": "29365",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tân Hòa",
+      "type": "xa",
+      "slug": "tan-hoa",
+      "name_with_type": "Xã Tân Hòa",
+      "path": "Tân Hòa, Vĩnh Long",
+      "path_with_type": "Xã Tân Hòa, Tỉnh Vĩnh Long",
+      "code": "29371",
+      "parent_code": "86"
+    },
+    {
+      "name": "Châu Thành",
+      "type": "xa",
+      "slug": "chau-thanh",
+      "name_with_type": "Xã Châu Thành",
+      "path": "Châu Thành, Vĩnh Long",
+      "path_with_type": "Xã Châu Thành, Tỉnh Vĩnh Long",
+      "code": "29374",
+      "parent_code": "86"
+    },
+    {
+      "name": "Song Lộc",
+      "type": "xa",
+      "slug": "song-loc",
+      "name_with_type": "Xã Song Lộc",
+      "path": "Song Lộc, Vĩnh Long",
+      "path_with_type": "Xã Song Lộc, Tỉnh Vĩnh Long",
+      "code": "29386",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hòa Thuận",
+      "type": "phuong",
+      "slug": "hoa-thuan",
+      "name_with_type": "Phường Hòa Thuận",
+      "path": "Hòa Thuận, Vĩnh Long",
+      "path_with_type": "Phường Hòa Thuận, Tỉnh Vĩnh Long",
+      "code": "29398",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hưng Mỹ",
+      "type": "xa",
+      "slug": "hung-my",
+      "name_with_type": "Xã Hưng Mỹ",
+      "path": "Hưng Mỹ, Vĩnh Long",
+      "path_with_type": "Xã Hưng Mỹ, Tỉnh Vĩnh Long",
+      "code": "29407",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hòa Minh",
+      "type": "xa",
+      "slug": "hoa-minh",
+      "name_with_type": "Xã Hòa Minh",
+      "path": "Hòa Minh, Vĩnh Long",
+      "path_with_type": "Xã Hòa Minh, Tỉnh Vĩnh Long",
+      "code": "29410",
+      "parent_code": "86"
+    },
+    {
+      "name": "Long Hòa",
+      "type": "xa",
+      "slug": "long-hoa",
+      "name_with_type": "Xã Long Hòa",
+      "path": "Long Hòa, Vĩnh Long",
+      "path_with_type": "Xã Long Hòa, Tỉnh Vĩnh Long",
+      "code": "29413",
+      "parent_code": "86"
+    },
+    {
+      "name": "Cầu Ngang",
+      "type": "xa",
+      "slug": "cau-ngang",
+      "name_with_type": "Xã Cầu Ngang",
+      "path": "Cầu Ngang, Vĩnh Long",
+      "path_with_type": "Xã Cầu Ngang, Tỉnh Vĩnh Long",
+      "code": "29416",
+      "parent_code": "86"
+    },
+    {
+      "name": "Mỹ Long",
+      "type": "xa",
+      "slug": "my-long",
+      "name_with_type": "Xã Mỹ Long",
+      "path": "Mỹ Long, Vĩnh Long",
+      "path_with_type": "Xã Mỹ Long, Tỉnh Vĩnh Long",
+      "code": "29419",
+      "parent_code": "86"
+    },
+    {
+      "name": "Vinh Kim",
+      "type": "xa",
+      "slug": "vinh-kim",
+      "name_with_type": "Xã Vinh Kim",
+      "path": "Vinh Kim, Vĩnh Long",
+      "path_with_type": "Xã Vinh Kim, Tỉnh Vĩnh Long",
+      "code": "29431",
+      "parent_code": "86"
+    },
+    {
+      "name": "Nhị Trường",
+      "type": "xa",
+      "slug": "nhi-truong",
+      "name_with_type": "Xã Nhị Trường",
+      "path": "Nhị Trường, Vĩnh Long",
+      "path_with_type": "Xã Nhị Trường, Tỉnh Vĩnh Long",
+      "code": "29446",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hiệp Mỹ",
+      "type": "xa",
+      "slug": "hiep-my",
+      "name_with_type": "Xã Hiệp Mỹ",
+      "path": "Hiệp Mỹ, Vĩnh Long",
+      "path_with_type": "Xã Hiệp Mỹ, Tỉnh Vĩnh Long",
+      "code": "29455",
+      "parent_code": "86"
+    },
+    {
+      "name": "Trà Cú",
+      "type": "xa",
+      "slug": "tra-cu",
+      "name_with_type": "Xã Trà Cú",
+      "path": "Trà Cú, Vĩnh Long",
+      "path_with_type": "Xã Trà Cú, Tỉnh Vĩnh Long",
+      "code": "29461",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tập Sơn",
+      "type": "xa",
+      "slug": "tap-son",
+      "name_with_type": "Xã Tập Sơn",
+      "path": "Tập Sơn, Vĩnh Long",
+      "path_with_type": "Xã Tập Sơn, Tỉnh Vĩnh Long",
+      "code": "29467",
+      "parent_code": "86"
+    },
+    {
+      "name": "Lưu Nghiệp Anh",
+      "type": "xa",
+      "slug": "luu-nghiep-anh",
+      "name_with_type": "Xã Lưu Nghiệp Anh",
+      "path": "Lưu Nghiệp Anh, Vĩnh Long",
+      "path_with_type": "Xã Lưu Nghiệp Anh, Tỉnh Vĩnh Long",
+      "code": "29476",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hàm Giang",
+      "type": "xa",
+      "slug": "ham-giang",
+      "name_with_type": "Xã Hàm Giang",
+      "path": "Hàm Giang, Vĩnh Long",
+      "path_with_type": "Xã Hàm Giang, Tỉnh Vĩnh Long",
+      "code": "29489",
+      "parent_code": "86"
+    },
+    {
+      "name": "Đại An",
+      "type": "xa",
+      "slug": "dai-an",
+      "name_with_type": "Xã Đại An",
+      "path": "Đại An, Vĩnh Long",
+      "path_with_type": "Xã Đại An, Tỉnh Vĩnh Long",
+      "code": "29491",
+      "parent_code": "86"
+    },
+    {
+      "name": "Đôn Châu",
+      "type": "xa",
+      "slug": "don-chau",
+      "name_with_type": "Xã Đôn Châu",
+      "path": "Đôn Châu, Vĩnh Long",
+      "path_with_type": "Xã Đôn Châu, Tỉnh Vĩnh Long",
+      "code": "29497",
+      "parent_code": "86"
+    },
+    {
+      "name": "Long Hiệp",
+      "type": "xa",
+      "slug": "long-hiep",
+      "name_with_type": "Xã Long Hiệp",
+      "path": "Long Hiệp, Vĩnh Long",
+      "path_with_type": "Xã Long Hiệp, Tỉnh Vĩnh Long",
+      "code": "29506",
+      "parent_code": "86"
+    },
+    {
+      "name": "Duyên Hải",
+      "type": "phuong",
+      "slug": "duyen-hai",
+      "name_with_type": "Phường Duyên Hải",
+      "path": "Duyên Hải, Vĩnh Long",
+      "path_with_type": "Phường Duyên Hải, Tỉnh Vĩnh Long",
+      "code": "29512",
+      "parent_code": "86"
+    },
+    {
+      "name": "Long Thành",
+      "type": "xa",
+      "slug": "long-thanh",
+      "name_with_type": "Xã Long Thành",
+      "path": "Long Thành, Vĩnh Long",
+      "path_with_type": "Xã Long Thành, Tỉnh Vĩnh Long",
+      "code": "29513",
+      "parent_code": "86"
+    },
+    {
+      "name": "Trường Long Hòa",
+      "type": "phuong",
+      "slug": "truong-long-hoa",
+      "name_with_type": "Phường Trường Long Hòa",
+      "path": "Trường Long Hòa, Vĩnh Long",
+      "path_with_type": "Phường Trường Long Hòa, Tỉnh Vĩnh Long",
+      "code": "29516",
+      "parent_code": "86"
+    },
+    {
+      "name": "Long Hữu",
+      "type": "xa",
+      "slug": "long-huu",
+      "name_with_type": "Xã Long Hữu",
+      "path": "Long Hữu, Vĩnh Long",
+      "path_with_type": "Xã Long Hữu, Tỉnh Vĩnh Long",
+      "code": "29518",
+      "parent_code": "86"
+    },
+    {
+      "name": "Ngũ Lạc",
+      "type": "xa",
+      "slug": "ngu-lac",
+      "name_with_type": "Xã Ngũ Lạc",
+      "path": "Ngũ Lạc, Vĩnh Long",
+      "path_with_type": "Xã Ngũ Lạc, Tỉnh Vĩnh Long",
+      "code": "29530",
+      "parent_code": "86"
+    },
+    {
+      "name": "Long Vĩnh",
+      "type": "xa",
+      "slug": "long-vinh",
+      "name_with_type": "Xã Long Vĩnh",
+      "path": "Long Vĩnh, Vĩnh Long",
+      "path_with_type": "Xã Long Vĩnh, Tỉnh Vĩnh Long",
+      "code": "29533",
+      "parent_code": "86"
+    },
+    {
+      "name": "Đông Hải",
+      "type": "xa",
+      "slug": "dong-hai",
+      "name_with_type": "Xã Đông Hải",
+      "path": "Đông Hải, Vĩnh Long",
+      "path_with_type": "Xã Đông Hải, Tỉnh Vĩnh Long",
+      "code": "29536",
+      "parent_code": "86"
+    },
+    {
+      "name": "Long Châu",
+      "type": "phuong",
+      "slug": "long-chau",
+      "name_with_type": "Phường Long Châu",
+      "path": "Long Châu, Vĩnh Long",
+      "path_with_type": "Phường Long Châu, Tỉnh Vĩnh Long",
+      "code": "29551",
+      "parent_code": "86"
+    },
+    {
+      "name": "Phước Hậu",
+      "type": "phuong",
+      "slug": "phuoc-hau",
+      "name_with_type": "Phường Phước Hậu",
+      "path": "Phước Hậu, Vĩnh Long",
+      "path_with_type": "Phường Phước Hậu, Tỉnh Vĩnh Long",
+      "code": "29557",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tân Ngãi",
+      "type": "phuong",
+      "slug": "tan-ngai",
+      "name_with_type": "Phường Tân Ngãi",
+      "path": "Tân Ngãi, Vĩnh Long",
+      "path_with_type": "Phường Tân Ngãi, Tỉnh Vĩnh Long",
+      "code": "29566",
+      "parent_code": "86"
+    },
+    {
+      "name": "An Bình",
+      "type": "xa",
+      "slug": "an-binh",
+      "name_with_type": "Xã An Bình",
+      "path": "An Bình, Vĩnh Long",
+      "path_with_type": "Xã An Bình, Tỉnh Vĩnh Long",
+      "code": "29584",
+      "parent_code": "86"
+    },
+    {
+      "name": "Thanh Đức",
+      "type": "phuong",
+      "slug": "thanh-duc",
+      "name_with_type": "Phường Thanh Đức",
+      "path": "Thanh Đức, Vĩnh Long",
+      "path_with_type": "Phường Thanh Đức, Tỉnh Vĩnh Long",
+      "code": "29590",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tân Hạnh",
+      "type": "phuong",
+      "slug": "tan-hanh",
+      "name_with_type": "Phường Tân Hạnh",
+      "path": "Tân Hạnh, Vĩnh Long",
+      "path_with_type": "Phường Tân Hạnh, Tỉnh Vĩnh Long",
+      "code": "29593",
+      "parent_code": "86"
+    },
+    {
+      "name": "Long Hồ",
+      "type": "xa",
+      "slug": "long-ho",
+      "name_with_type": "Xã Long Hồ",
+      "path": "Long Hồ, Vĩnh Long",
+      "path_with_type": "Xã Long Hồ, Tỉnh Vĩnh Long",
+      "code": "29602",
+      "parent_code": "86"
+    },
+    {
+      "name": "Phú Quới",
+      "type": "xa",
+      "slug": "phu-quoi",
+      "name_with_type": "Xã Phú Quới",
+      "path": "Phú Quới, Vĩnh Long",
+      "path_with_type": "Xã Phú Quới, Tỉnh Vĩnh Long",
+      "code": "29611",
+      "parent_code": "86"
+    },
+    {
+      "name": "Nhơn Phú",
+      "type": "xa",
+      "slug": "nhon-phu",
+      "name_with_type": "Xã Nhơn Phú",
+      "path": "Nhơn Phú, Vĩnh Long",
+      "path_with_type": "Xã Nhơn Phú, Tỉnh Vĩnh Long",
+      "code": "29623",
+      "parent_code": "86"
+    },
+    {
+      "name": "Bình Phước",
+      "type": "xa",
+      "slug": "binh-phuoc",
+      "name_with_type": "Xã Bình Phước",
+      "path": "Bình Phước, Vĩnh Long",
+      "path_with_type": "Xã Bình Phước, Tỉnh Vĩnh Long",
+      "code": "29638",
+      "parent_code": "86"
+    },
+    {
+      "name": "Cái Nhum",
+      "type": "xa",
+      "slug": "cai-nhum",
+      "name_with_type": "Xã Cái Nhum",
+      "path": "Cái Nhum, Vĩnh Long",
+      "path_with_type": "Xã Cái Nhum, Tỉnh Vĩnh Long",
+      "code": "29641",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tân Long Hội",
+      "type": "xa",
+      "slug": "tan-long-hoi",
+      "name_with_type": "Xã Tân Long Hội",
+      "path": "Tân Long Hội, Vĩnh Long",
+      "path_with_type": "Xã Tân Long Hội, Tỉnh Vĩnh Long",
+      "code": "29653",
+      "parent_code": "86"
+    },
+    {
+      "name": "Trung Thành",
+      "type": "xa",
+      "slug": "trung-thanh",
+      "name_with_type": "Xã Trung Thành",
+      "path": "Trung Thành, Vĩnh Long",
+      "path_with_type": "Xã Trung Thành, Tỉnh Vĩnh Long",
+      "code": "29659",
+      "parent_code": "86"
+    },
+    {
+      "name": "Quới An",
+      "type": "xa",
+      "slug": "quoi-an",
+      "name_with_type": "Xã Quới An",
+      "path": "Quới An, Vĩnh Long",
+      "path_with_type": "Xã Quới An, Tỉnh Vĩnh Long",
+      "code": "29668",
+      "parent_code": "86"
+    },
+    {
+      "name": "Quới Thiện",
+      "type": "xa",
+      "slug": "quoi-thien",
+      "name_with_type": "Xã Quới Thiện",
+      "path": "Quới Thiện, Vĩnh Long",
+      "path_with_type": "Xã Quới Thiện, Tỉnh Vĩnh Long",
+      "code": "29677",
+      "parent_code": "86"
+    },
+    {
+      "name": "Trung Hiệp",
+      "type": "xa",
+      "slug": "trung-hiep",
+      "name_with_type": "Xã Trung Hiệp",
+      "path": "Trung Hiệp, Vĩnh Long",
+      "path_with_type": "Xã Trung Hiệp, Tỉnh Vĩnh Long",
+      "code": "29683",
+      "parent_code": "86"
+    },
+    {
+      "name": "Trung Ngãi",
+      "type": "xa",
+      "slug": "trung-ngai",
+      "name_with_type": "Xã Trung Ngãi",
+      "path": "Trung Ngãi, Vĩnh Long",
+      "path_with_type": "Xã Trung Ngãi, Tỉnh Vĩnh Long",
+      "code": "29698",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hiếu Phụng",
+      "type": "xa",
+      "slug": "hieu-phung",
+      "name_with_type": "Xã Hiếu Phụng",
+      "path": "Hiếu Phụng, Vĩnh Long",
+      "path_with_type": "Xã Hiếu Phụng, Tỉnh Vĩnh Long",
+      "code": "29701",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hiếu Thành",
+      "type": "xa",
+      "slug": "hieu-thanh",
+      "name_with_type": "Xã Hiếu Thành",
+      "path": "Hiếu Thành, Vĩnh Long",
+      "path_with_type": "Xã Hiếu Thành, Tỉnh Vĩnh Long",
+      "code": "29713",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tam Bình",
+      "type": "xa",
+      "slug": "tam-binh",
+      "name_with_type": "Xã Tam Bình",
+      "path": "Tam Bình, Vĩnh Long",
+      "path_with_type": "Xã Tam Bình, Tỉnh Vĩnh Long",
+      "code": "29719",
+      "parent_code": "86"
+    },
+    {
+      "name": "Cái Ngang",
+      "type": "xa",
+      "slug": "cai-ngang",
+      "name_with_type": "Xã Cái Ngang",
+      "path": "Cái Ngang, Vĩnh Long",
+      "path_with_type": "Xã Cái Ngang, Tỉnh Vĩnh Long",
+      "code": "29728",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hòa Hiệp",
+      "type": "xa",
+      "slug": "hoa-hiep",
+      "name_with_type": "Xã Hòa Hiệp",
+      "path": "Hòa Hiệp, Vĩnh Long",
+      "path_with_type": "Xã Hòa Hiệp, Tỉnh Vĩnh Long",
+      "code": "29734",
+      "parent_code": "86"
+    },
+    {
+      "name": "Song Phú",
+      "type": "xa",
+      "slug": "song-phu",
+      "name_with_type": "Xã Song Phú",
+      "path": "Song Phú, Vĩnh Long",
+      "path_with_type": "Xã Song Phú, Tỉnh Vĩnh Long",
+      "code": "29740",
+      "parent_code": "86"
+    },
+    {
+      "name": "Ngãi Tứ",
+      "type": "xa",
+      "slug": "ngai-tu",
+      "name_with_type": "Xã Ngãi Tứ",
+      "path": "Ngãi Tứ, Vĩnh Long",
+      "path_with_type": "Xã Ngãi Tứ, Tỉnh Vĩnh Long",
+      "code": "29767",
+      "parent_code": "86"
+    },
+    {
+      "name": "Cái Vồn",
+      "type": "phuong",
+      "slug": "cai-von",
+      "name_with_type": "Phường Cái Vồn",
+      "path": "Cái Vồn, Vĩnh Long",
+      "path_with_type": "Phường Cái Vồn, Tỉnh Vĩnh Long",
+      "code": "29770",
+      "parent_code": "86"
+    },
+    {
+      "name": "Bình Minh",
+      "type": "phuong",
+      "slug": "binh-minh",
+      "name_with_type": "Phường Bình Minh",
+      "path": "Bình Minh, Vĩnh Long",
+      "path_with_type": "Phường Bình Minh, Tỉnh Vĩnh Long",
+      "code": "29771",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tân Lược",
+      "type": "xa",
+      "slug": "tan-luoc",
+      "name_with_type": "Xã Tân Lược",
+      "path": "Tân Lược, Vĩnh Long",
+      "path_with_type": "Xã Tân Lược, Tỉnh Vĩnh Long",
+      "code": "29785",
+      "parent_code": "86"
+    },
+    {
+      "name": "Mỹ Thuận",
+      "type": "xa",
+      "slug": "my-thuan",
+      "name_with_type": "Xã Mỹ Thuận",
+      "path": "Mỹ Thuận, Vĩnh Long",
+      "path_with_type": "Xã Mỹ Thuận, Tỉnh Vĩnh Long",
+      "code": "29788",
+      "parent_code": "86"
+    },
+    {
+      "name": "Tân Quới",
+      "type": "xa",
+      "slug": "tan-quoi",
+      "name_with_type": "Xã Tân Quới",
+      "path": "Tân Quới, Vĩnh Long",
+      "path_with_type": "Xã Tân Quới, Tỉnh Vĩnh Long",
+      "code": "29800",
+      "parent_code": "86"
+    },
+    {
+      "name": "Đông Thành",
+      "type": "phuong",
+      "slug": "dong-thanh",
+      "name_with_type": "Phường Đông Thành",
+      "path": "Đông Thành, Vĩnh Long",
+      "path_with_type": "Phường Đông Thành, Tỉnh Vĩnh Long",
+      "code": "29812",
+      "parent_code": "86"
+    },
+    {
+      "name": "Trà Ôn",
+      "type": "xa",
+      "slug": "tra-on",
+      "name_with_type": "Xã Trà Ôn",
+      "path": "Trà Ôn, Vĩnh Long",
+      "path_with_type": "Xã Trà Ôn, Tỉnh Vĩnh Long",
+      "code": "29821",
+      "parent_code": "86"
+    },
+    {
+      "name": "Hòa Bình",
+      "type": "xa",
+      "slug": "hoa-binh",
+      "name_with_type": "Xã Hòa Bình",
+      "path": "Hòa Bình, Vĩnh Long",
+      "path_with_type": "Xã Hòa Bình, Tỉnh Vĩnh Long",
+      "code": "29830",
+      "parent_code": "86"
+    },
+    {
+      "name": "Trà Côn",
+      "type": "xa",
+      "slug": "tra-con",
+      "name_with_type": "Xã Trà Côn",
+      "path": "Trà Côn, Vĩnh Long",
+      "path_with_type": "Xã Trà Côn, Tỉnh Vĩnh Long",
+      "code": "29836",
+      "parent_code": "86"
+    },
+    {
+      "name": "Vĩnh Xuân",
+      "type": "xa",
+      "slug": "vinh-xuan",
+      "name_with_type": "Xã Vĩnh Xuân",
+      "path": "Vĩnh Xuân, Vĩnh Long",
+      "path_with_type": "Xã Vĩnh Xuân, Tỉnh Vĩnh Long",
+      "code": "29845",
+      "parent_code": "86"
+    },
+    {
+      "name": "Lục Sĩ Thành",
+      "type": "xa",
+      "slug": "luc-si-thanh",
+      "name_with_type": "Xã Lục Sĩ Thành",
+      "path": "Lục Sĩ Thành, Vĩnh Long",
+      "path_with_type": "Xã Lục Sĩ Thành, Tỉnh Vĩnh Long",
+      "code": "29857",
+      "parent_code": "86"
+    }
+  ],
+  "province": {
+    "name": "Vĩnh Long",
+    "slug": "vinh-long",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Vĩnh Long",
+    "code": "86"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #86"
+}

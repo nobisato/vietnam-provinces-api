@@ -1,0 +1,763 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Tô Hiệu",
+      "type": "phuong",
+      "slug": "to-hieu",
+      "name_with_type": "Phường Tô Hiệu",
+      "path": "Tô Hiệu, Sơn La",
+      "path_with_type": "Phường Tô Hiệu, Tỉnh Sơn La",
+      "code": "03646",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng An",
+      "type": "phuong",
+      "slug": "chieng-an",
+      "name_with_type": "Phường Chiềng An",
+      "path": "Chiềng An, Sơn La",
+      "path_with_type": "Phường Chiềng An, Tỉnh Sơn La",
+      "code": "03664",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Cơi",
+      "type": "phuong",
+      "slug": "chieng-coi",
+      "name_with_type": "Phường Chiềng Cơi",
+      "path": "Chiềng Cơi, Sơn La",
+      "path_with_type": "Phường Chiềng Cơi, Tỉnh Sơn La",
+      "code": "03670",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Sinh",
+      "type": "phuong",
+      "slug": "chieng-sinh",
+      "name_with_type": "Phường Chiềng Sinh",
+      "path": "Chiềng Sinh, Sơn La",
+      "path_with_type": "Phường Chiềng Sinh, Tỉnh Sơn La",
+      "code": "03679",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Chiên",
+      "type": "xa",
+      "slug": "muong-chien",
+      "name_with_type": "Xã Mường Chiên",
+      "path": "Mường Chiên, Sơn La",
+      "path_with_type": "Xã Mường Chiên, Tỉnh Sơn La",
+      "code": "03688",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Giôn",
+      "type": "xa",
+      "slug": "muong-gion",
+      "name_with_type": "Xã Mường Giôn",
+      "path": "Mường Giôn, Sơn La",
+      "path_with_type": "Xã Mường Giôn, Tỉnh Sơn La",
+      "code": "03694",
+      "parent_code": "14"
+    },
+    {
+      "name": "Quỳnh Nhai",
+      "type": "xa",
+      "slug": "quynh-nhai",
+      "name_with_type": "Xã Quỳnh Nhai",
+      "path": "Quỳnh Nhai, Sơn La",
+      "path_with_type": "Xã Quỳnh Nhai, Tỉnh Sơn La",
+      "code": "03703",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Sại",
+      "type": "xa",
+      "slug": "muong-sai",
+      "name_with_type": "Xã Mường Sại",
+      "path": "Mường Sại, Sơn La",
+      "path_with_type": "Xã Mường Sại, Tỉnh Sơn La",
+      "code": "03712",
+      "parent_code": "14"
+    },
+    {
+      "name": "Thuận Châu",
+      "type": "xa",
+      "slug": "thuan-chau",
+      "name_with_type": "Xã Thuận Châu",
+      "path": "Thuận Châu, Sơn La",
+      "path_with_type": "Xã Thuận Châu, Tỉnh Sơn La",
+      "code": "03721",
+      "parent_code": "14"
+    },
+    {
+      "name": "Bình Thuận",
+      "type": "xa",
+      "slug": "binh-thuan",
+      "name_with_type": "Xã Bình Thuận",
+      "path": "Bình Thuận, Sơn La",
+      "path_with_type": "Xã Bình Thuận, Tỉnh Sơn La",
+      "code": "03724",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường É",
+      "type": "xa",
+      "slug": "muong-e",
+      "name_with_type": "Xã Mường É",
+      "path": "Mường É, Sơn La",
+      "path_with_type": "Xã Mường É, Tỉnh Sơn La",
+      "code": "03727",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng La",
+      "type": "xa",
+      "slug": "chieng-la",
+      "name_with_type": "Xã Chiềng La",
+      "path": "Chiềng La, Sơn La",
+      "path_with_type": "Xã Chiềng La, Tỉnh Sơn La",
+      "code": "03754",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Khiêng",
+      "type": "xa",
+      "slug": "muong-khieng",
+      "name_with_type": "Xã Mường Khiêng",
+      "path": "Mường Khiêng, Sơn La",
+      "path_with_type": "Xã Mường Khiêng, Tỉnh Sơn La",
+      "code": "03757",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Bám",
+      "type": "xa",
+      "slug": "muong-bam",
+      "name_with_type": "Xã Mường Bám",
+      "path": "Mường Bám, Sơn La",
+      "path_with_type": "Xã Mường Bám, Tỉnh Sơn La",
+      "code": "03760",
+      "parent_code": "14"
+    },
+    {
+      "name": "Long Hẹ",
+      "type": "xa",
+      "slug": "long-he",
+      "name_with_type": "Xã Long Hẹ",
+      "path": "Long Hẹ, Sơn La",
+      "path_with_type": "Xã Long Hẹ, Tỉnh Sơn La",
+      "code": "03763",
+      "parent_code": "14"
+    },
+    {
+      "name": "Co Mạ",
+      "type": "xa",
+      "slug": "co-ma",
+      "name_with_type": "Xã Co Mạ",
+      "path": "Co Mạ, Sơn La",
+      "path_with_type": "Xã Co Mạ, Tỉnh Sơn La",
+      "code": "03781",
+      "parent_code": "14"
+    },
+    {
+      "name": "Nậm Lầu",
+      "type": "xa",
+      "slug": "nam-lau",
+      "name_with_type": "Xã Nậm Lầu",
+      "path": "Nậm Lầu, Sơn La",
+      "path_with_type": "Xã Nậm Lầu, Tỉnh Sơn La",
+      "code": "03784",
+      "parent_code": "14"
+    },
+    {
+      "name": "Muổi Nọi",
+      "type": "xa",
+      "slug": "muoi-noi",
+      "name_with_type": "Xã Muổi Nọi",
+      "path": "Muổi Nọi, Sơn La",
+      "path_with_type": "Xã Muổi Nọi, Tỉnh Sơn La",
+      "code": "03799",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường La",
+      "type": "xa",
+      "slug": "muong-la",
+      "name_with_type": "Xã Mường La",
+      "path": "Mường La, Sơn La",
+      "path_with_type": "Xã Mường La, Tỉnh Sơn La",
+      "code": "03808",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Lao",
+      "type": "xa",
+      "slug": "chieng-lao",
+      "name_with_type": "Xã Chiềng Lao",
+      "path": "Chiềng Lao, Sơn La",
+      "path_with_type": "Xã Chiềng Lao, Tỉnh Sơn La",
+      "code": "03814",
+      "parent_code": "14"
+    },
+    {
+      "name": "Ngọc Chiến",
+      "type": "xa",
+      "slug": "ngoc-chien",
+      "name_with_type": "Xã Ngọc Chiến",
+      "path": "Ngọc Chiến, Sơn La",
+      "path_with_type": "Xã Ngọc Chiến, Tỉnh Sơn La",
+      "code": "03820",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Bú",
+      "type": "xa",
+      "slug": "muong-bu",
+      "name_with_type": "Xã Mường Bú",
+      "path": "Mường Bú, Sơn La",
+      "path_with_type": "Xã Mường Bú, Tỉnh Sơn La",
+      "code": "03847",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Hoa",
+      "type": "xa",
+      "slug": "chieng-hoa",
+      "name_with_type": "Xã Chiềng Hoa",
+      "path": "Chiềng Hoa, Sơn La",
+      "path_with_type": "Xã Chiềng Hoa, Tỉnh Sơn La",
+      "code": "03850",
+      "parent_code": "14"
+    },
+    {
+      "name": "Bắc Yên",
+      "type": "xa",
+      "slug": "bac-yen",
+      "name_with_type": "Xã Bắc Yên",
+      "path": "Bắc Yên, Sơn La",
+      "path_with_type": "Xã Bắc Yên, Tỉnh Sơn La",
+      "code": "03856",
+      "parent_code": "14"
+    },
+    {
+      "name": "Xím Vàng",
+      "type": "xa",
+      "slug": "xim-vang",
+      "name_with_type": "Xã Xím Vàng",
+      "path": "Xím Vàng, Sơn La",
+      "path_with_type": "Xã Xím Vàng, Tỉnh Sơn La",
+      "code": "03862",
+      "parent_code": "14"
+    },
+    {
+      "name": "Tà Xùa",
+      "type": "xa",
+      "slug": "ta-xua",
+      "name_with_type": "Xã Tà Xùa",
+      "path": "Tà Xùa, Sơn La",
+      "path_with_type": "Xã Tà Xùa, Tỉnh Sơn La",
+      "code": "03868",
+      "parent_code": "14"
+    },
+    {
+      "name": "Pắc Ngà",
+      "type": "xa",
+      "slug": "pac-nga",
+      "name_with_type": "Xã Pắc Ngà",
+      "path": "Pắc Ngà, Sơn La",
+      "path_with_type": "Xã Pắc Ngà, Tỉnh Sơn La",
+      "code": "03871",
+      "parent_code": "14"
+    },
+    {
+      "name": "Tạ Khoa",
+      "type": "xa",
+      "slug": "ta-khoa",
+      "name_with_type": "Xã Tạ Khoa",
+      "path": "Tạ Khoa, Sơn La",
+      "path_with_type": "Xã Tạ Khoa, Tỉnh Sơn La",
+      "code": "03880",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Sại",
+      "type": "xa",
+      "slug": "chieng-sai",
+      "name_with_type": "Xã Chiềng Sại",
+      "path": "Chiềng Sại, Sơn La",
+      "path_with_type": "Xã Chiềng Sại, Tỉnh Sơn La",
+      "code": "03892",
+      "parent_code": "14"
+    },
+    {
+      "name": "Suối Tọ",
+      "type": "xa",
+      "slug": "suoi-to",
+      "name_with_type": "Xã Suối Tọ",
+      "path": "Suối Tọ, Sơn La",
+      "path_with_type": "Xã Suối Tọ, Tỉnh Sơn La",
+      "code": "03901",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Cơi",
+      "type": "xa",
+      "slug": "muong-coi",
+      "name_with_type": "Xã Mường Cơi",
+      "path": "Mường Cơi, Sơn La",
+      "path_with_type": "Xã Mường Cơi, Tỉnh Sơn La",
+      "code": "03907",
+      "parent_code": "14"
+    },
+    {
+      "name": "Phù Yên",
+      "type": "xa",
+      "slug": "phu-yen",
+      "name_with_type": "Xã Phù Yên",
+      "path": "Phù Yên, Sơn La",
+      "path_with_type": "Xã Phù Yên, Tỉnh Sơn La",
+      "code": "03910",
+      "parent_code": "14"
+    },
+    {
+      "name": "Gia Phù",
+      "type": "xa",
+      "slug": "gia-phu",
+      "name_with_type": "Xã Gia Phù",
+      "path": "Gia Phù, Sơn La",
+      "path_with_type": "Xã Gia Phù, Tỉnh Sơn La",
+      "code": "03922",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Bang",
+      "type": "xa",
+      "slug": "muong-bang",
+      "name_with_type": "Xã Mường Bang",
+      "path": "Mường Bang, Sơn La",
+      "path_with_type": "Xã Mường Bang, Tỉnh Sơn La",
+      "code": "03943",
+      "parent_code": "14"
+    },
+    {
+      "name": "Tường Hạ",
+      "type": "xa",
+      "slug": "tuong-ha",
+      "name_with_type": "Xã Tường Hạ",
+      "path": "Tường Hạ, Sơn La",
+      "path_with_type": "Xã Tường Hạ, Tỉnh Sơn La",
+      "code": "03958",
+      "parent_code": "14"
+    },
+    {
+      "name": "Kim Bon",
+      "type": "xa",
+      "slug": "kim-bon",
+      "name_with_type": "Xã Kim Bon",
+      "path": "Kim Bon, Sơn La",
+      "path_with_type": "Xã Kim Bon, Tỉnh Sơn La",
+      "code": "03961",
+      "parent_code": "14"
+    },
+    {
+      "name": "Tân Phong",
+      "type": "xa",
+      "slug": "tan-phong",
+      "name_with_type": "Xã Tân Phong",
+      "path": "Tân Phong, Sơn La",
+      "path_with_type": "Xã Tân Phong, Tỉnh Sơn La",
+      "code": "03970",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mộc Sơn",
+      "type": "phuong",
+      "slug": "moc-son",
+      "name_with_type": "Phường Mộc Sơn",
+      "path": "Mộc Sơn, Sơn La",
+      "path_with_type": "Phường Mộc Sơn, Tỉnh Sơn La",
+      "code": "03979",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mộc Châu",
+      "type": "phuong",
+      "slug": "moc-chau",
+      "name_with_type": "Phường Mộc Châu",
+      "path": "Mộc Châu, Sơn La",
+      "path_with_type": "Phường Mộc Châu, Tỉnh Sơn La",
+      "code": "03980",
+      "parent_code": "14"
+    },
+    {
+      "name": "Thảo Nguyên",
+      "type": "phuong",
+      "slug": "thao-nguyen",
+      "name_with_type": "Phường Thảo Nguyên",
+      "path": "Thảo Nguyên, Sơn La",
+      "path_with_type": "Phường Thảo Nguyên, Tỉnh Sơn La",
+      "code": "03982",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Sơn",
+      "type": "xa",
+      "slug": "chieng-son",
+      "name_with_type": "Xã Chiềng Sơn",
+      "path": "Chiềng Sơn, Sơn La",
+      "path_with_type": "Xã Chiềng Sơn, Tỉnh Sơn La",
+      "code": "03985",
+      "parent_code": "14"
+    },
+    {
+      "name": "Tân Yên",
+      "type": "xa",
+      "slug": "tan-yen",
+      "name_with_type": "Xã Tân Yên",
+      "path": "Tân Yên, Sơn La",
+      "path_with_type": "Xã Tân Yên, Tỉnh Sơn La",
+      "code": "03997",
+      "parent_code": "14"
+    },
+    {
+      "name": "Đoàn Kết",
+      "type": "xa",
+      "slug": "doan-ket",
+      "name_with_type": "Xã Đoàn Kết",
+      "path": "Đoàn Kết, Sơn La",
+      "path_with_type": "Xã Đoàn Kết, Tỉnh Sơn La",
+      "code": "04000",
+      "parent_code": "14"
+    },
+    {
+      "name": "Song Khủa",
+      "type": "xa",
+      "slug": "song-khua",
+      "name_with_type": "Xã Song Khủa",
+      "path": "Song Khủa, Sơn La",
+      "path_with_type": "Xã Song Khủa, Tỉnh Sơn La",
+      "code": "04006",
+      "parent_code": "14"
+    },
+    {
+      "name": "Tô Múa",
+      "type": "xa",
+      "slug": "to-mua",
+      "name_with_type": "Xã Tô Múa",
+      "path": "Tô Múa, Sơn La",
+      "path_with_type": "Xã Tô Múa, Tỉnh Sơn La",
+      "code": "04018",
+      "parent_code": "14"
+    },
+    {
+      "name": "Vân Sơn",
+      "type": "phuong",
+      "slug": "van-son",
+      "name_with_type": "Phường Vân Sơn",
+      "path": "Vân Sơn, Sơn La",
+      "path_with_type": "Phường Vân Sơn, Tỉnh Sơn La",
+      "code": "04033",
+      "parent_code": "14"
+    },
+    {
+      "name": "Lóng Sập",
+      "type": "xa",
+      "slug": "long-sap",
+      "name_with_type": "Xã Lóng Sập",
+      "path": "Lóng Sập, Sơn La",
+      "path_with_type": "Xã Lóng Sập, Tỉnh Sơn La",
+      "code": "04045",
+      "parent_code": "14"
+    },
+    {
+      "name": "Vân Hồ",
+      "type": "xa",
+      "slug": "van-ho",
+      "name_with_type": "Xã Vân Hồ",
+      "path": "Vân Hồ, Sơn La",
+      "path_with_type": "Xã Vân Hồ, Tỉnh Sơn La",
+      "code": "04048",
+      "parent_code": "14"
+    },
+    {
+      "name": "Xuân Nha",
+      "type": "xa",
+      "slug": "xuan-nha",
+      "name_with_type": "Xã Xuân Nha",
+      "path": "Xuân Nha, Sơn La",
+      "path_with_type": "Xã Xuân Nha, Tỉnh Sơn La",
+      "code": "04057",
+      "parent_code": "14"
+    },
+    {
+      "name": "Yên Châu",
+      "type": "xa",
+      "slug": "yen-chau",
+      "name_with_type": "Xã Yên Châu",
+      "path": "Yên Châu, Sơn La",
+      "path_with_type": "Xã Yên Châu, Tỉnh Sơn La",
+      "code": "04075",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Hặc",
+      "type": "xa",
+      "slug": "chieng-hac",
+      "name_with_type": "Xã Chiềng Hặc",
+      "path": "Chiềng Hặc, Sơn La",
+      "path_with_type": "Xã Chiềng Hặc, Tỉnh Sơn La",
+      "code": "04078",
+      "parent_code": "14"
+    },
+    {
+      "name": "Yên Sơn",
+      "type": "xa",
+      "slug": "yen-son",
+      "name_with_type": "Xã Yên Sơn",
+      "path": "Yên Sơn, Sơn La",
+      "path_with_type": "Xã Yên Sơn, Tỉnh Sơn La",
+      "code": "04087",
+      "parent_code": "14"
+    },
+    {
+      "name": "Lóng Phiêng",
+      "type": "xa",
+      "slug": "long-phieng",
+      "name_with_type": "Xã Lóng Phiêng",
+      "path": "Lóng Phiêng, Sơn La",
+      "path_with_type": "Xã Lóng Phiêng, Tỉnh Sơn La",
+      "code": "04096",
+      "parent_code": "14"
+    },
+    {
+      "name": "Phiêng Khoài",
+      "type": "xa",
+      "slug": "phieng-khoai",
+      "name_with_type": "Xã Phiêng Khoài",
+      "path": "Phiêng Khoài, Sơn La",
+      "path_with_type": "Xã Phiêng Khoài, Tỉnh Sơn La",
+      "code": "04099",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mai Sơn",
+      "type": "xa",
+      "slug": "mai-son",
+      "name_with_type": "Xã Mai Sơn",
+      "path": "Mai Sơn, Sơn La",
+      "path_with_type": "Xã Mai Sơn, Tỉnh Sơn La",
+      "code": "04105",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Sung",
+      "type": "xa",
+      "slug": "chieng-sung",
+      "name_with_type": "Xã Chiềng Sung",
+      "path": "Chiềng Sung, Sơn La",
+      "path_with_type": "Xã Chiềng Sung, Tỉnh Sơn La",
+      "code": "04108",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Chanh",
+      "type": "xa",
+      "slug": "muong-chanh",
+      "name_with_type": "Xã Mường Chanh",
+      "path": "Mường Chanh, Sơn La",
+      "path_with_type": "Xã Mường Chanh, Tỉnh Sơn La",
+      "code": "04117",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Mung",
+      "type": "xa",
+      "slug": "chieng-mung",
+      "name_with_type": "Xã Chiềng Mung",
+      "path": "Chiềng Mung, Sơn La",
+      "path_with_type": "Xã Chiềng Mung, Tỉnh Sơn La",
+      "code": "04123",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Mai",
+      "type": "xa",
+      "slug": "chieng-mai",
+      "name_with_type": "Xã Chiềng Mai",
+      "path": "Chiềng Mai, Sơn La",
+      "path_with_type": "Xã Chiềng Mai, Tỉnh Sơn La",
+      "code": "04132",
+      "parent_code": "14"
+    },
+    {
+      "name": "Tà Hộc",
+      "type": "xa",
+      "slug": "ta-hoc",
+      "name_with_type": "Xã Tà Hộc",
+      "path": "Tà Hộc, Sơn La",
+      "path_with_type": "Xã Tà Hộc, Tỉnh Sơn La",
+      "code": "04136",
+      "parent_code": "14"
+    },
+    {
+      "name": "Phiêng Cằm",
+      "type": "xa",
+      "slug": "phieng-cam",
+      "name_with_type": "Xã Phiêng Cằm",
+      "path": "Phiêng Cằm, Sơn La",
+      "path_with_type": "Xã Phiêng Cằm, Tỉnh Sơn La",
+      "code": "04144",
+      "parent_code": "14"
+    },
+    {
+      "name": "Phiêng Pằn",
+      "type": "xa",
+      "slug": "phieng-pan",
+      "name_with_type": "Xã Phiêng Pằn",
+      "path": "Phiêng Pằn, Sơn La",
+      "path_with_type": "Xã Phiêng Pằn, Tỉnh Sơn La",
+      "code": "04159",
+      "parent_code": "14"
+    },
+    {
+      "name": "Sông Mã",
+      "type": "xa",
+      "slug": "song-ma",
+      "name_with_type": "Xã Sông Mã",
+      "path": "Sông Mã, Sơn La",
+      "path_with_type": "Xã Sông Mã, Tỉnh Sơn La",
+      "code": "04168",
+      "parent_code": "14"
+    },
+    {
+      "name": "Bó Sinh",
+      "type": "xa",
+      "slug": "bo-sinh",
+      "name_with_type": "Xã Bó Sinh",
+      "path": "Bó Sinh, Sơn La",
+      "path_with_type": "Xã Bó Sinh, Tỉnh Sơn La",
+      "code": "04171",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Lầm",
+      "type": "xa",
+      "slug": "muong-lam",
+      "name_with_type": "Xã Mường Lầm",
+      "path": "Mường Lầm, Sơn La",
+      "path_with_type": "Xã Mường Lầm, Tỉnh Sơn La",
+      "code": "04183",
+      "parent_code": "14"
+    },
+    {
+      "name": "Nậm Ty",
+      "type": "xa",
+      "slug": "nam-ty",
+      "name_with_type": "Xã Nậm Ty",
+      "path": "Nậm Ty, Sơn La",
+      "path_with_type": "Xã Nậm Ty, Tỉnh Sơn La",
+      "code": "04186",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Sơ",
+      "type": "xa",
+      "slug": "chieng-so",
+      "name_with_type": "Xã Chiềng Sơ",
+      "path": "Chiềng Sơ, Sơn La",
+      "path_with_type": "Xã Chiềng Sơ, Tỉnh Sơn La",
+      "code": "04195",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Khoong",
+      "type": "xa",
+      "slug": "chieng-khoong",
+      "name_with_type": "Xã Chiềng Khoong",
+      "path": "Chiềng Khoong, Sơn La",
+      "path_with_type": "Xã Chiềng Khoong, Tỉnh Sơn La",
+      "code": "04204",
+      "parent_code": "14"
+    },
+    {
+      "name": "Huổi Một",
+      "type": "xa",
+      "slug": "huoi-mot",
+      "name_with_type": "Xã Huổi Một",
+      "path": "Huổi Một, Sơn La",
+      "path_with_type": "Xã Huổi Một, Tỉnh Sơn La",
+      "code": "04210",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Hung",
+      "type": "xa",
+      "slug": "muong-hung",
+      "name_with_type": "Xã Mường Hung",
+      "path": "Mường Hung, Sơn La",
+      "path_with_type": "Xã Mường Hung, Tỉnh Sơn La",
+      "code": "04219",
+      "parent_code": "14"
+    },
+    {
+      "name": "Chiềng Khương",
+      "type": "xa",
+      "slug": "chieng-khuong",
+      "name_with_type": "Xã Chiềng Khương",
+      "path": "Chiềng Khương, Sơn La",
+      "path_with_type": "Xã Chiềng Khương, Tỉnh Sơn La",
+      "code": "04222",
+      "parent_code": "14"
+    },
+    {
+      "name": "Púng Bánh",
+      "type": "xa",
+      "slug": "pung-banh",
+      "name_with_type": "Xã Púng Bánh",
+      "path": "Púng Bánh, Sơn La",
+      "path_with_type": "Xã Púng Bánh, Tỉnh Sơn La",
+      "code": "04228",
+      "parent_code": "14"
+    },
+    {
+      "name": "Sốp Cộp",
+      "type": "xa",
+      "slug": "sop-cop",
+      "name_with_type": "Xã Sốp Cộp",
+      "path": "Sốp Cộp, Sơn La",
+      "path_with_type": "Xã Sốp Cộp, Tỉnh Sơn La",
+      "code": "04231",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Lèo",
+      "type": "xa",
+      "slug": "muong-leo",
+      "name_with_type": "Xã Mường Lèo",
+      "path": "Mường Lèo, Sơn La",
+      "path_with_type": "Xã Mường Lèo, Tỉnh Sơn La",
+      "code": "04240",
+      "parent_code": "14"
+    },
+    {
+      "name": "Mường Lạn",
+      "type": "xa",
+      "slug": "muong-lan",
+      "name_with_type": "Xã Mường Lạn",
+      "path": "Mường Lạn, Sơn La",
+      "path_with_type": "Xã Mường Lạn, Tỉnh Sơn La",
+      "code": "04246",
+      "parent_code": "14"
+    }
+  ],
+  "province": {
+    "name": "Sơn La",
+    "slug": "son-la",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Sơn La",
+    "code": "14"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #14"
+}

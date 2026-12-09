@@ -1,0 +1,1003 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Lào Cai",
+      "type": "phuong",
+      "slug": "lao-cai",
+      "name_with_type": "Phường Lào Cai",
+      "path": "Lào Cai, Lào Cai",
+      "path_with_type": "Phường Lào Cai, Tỉnh Lào Cai",
+      "code": "02647",
+      "parent_code": "15"
+    },
+    {
+      "name": "Cam Đường",
+      "type": "phuong",
+      "slug": "cam-duong",
+      "name_with_type": "Phường Cam Đường",
+      "path": "Cam Đường, Lào Cai",
+      "path_with_type": "Phường Cam Đường, Tỉnh Lào Cai",
+      "code": "02671",
+      "parent_code": "15"
+    },
+    {
+      "name": "Hợp Thành",
+      "type": "xa",
+      "slug": "hop-thanh",
+      "name_with_type": "Xã Hợp Thành",
+      "path": "Hợp Thành, Lào Cai",
+      "path_with_type": "Xã Hợp Thành, Tỉnh Lào Cai",
+      "code": "02680",
+      "parent_code": "15"
+    },
+    {
+      "name": "Bát Xát",
+      "type": "xa",
+      "slug": "bat-xat",
+      "name_with_type": "Xã Bát Xát",
+      "path": "Bát Xát, Lào Cai",
+      "path_with_type": "Xã Bát Xát, Tỉnh Lào Cai",
+      "code": "02683",
+      "parent_code": "15"
+    },
+    {
+      "name": "A Mú Sung",
+      "type": "xa",
+      "slug": "a-mu-sung",
+      "name_with_type": "Xã A Mú Sung",
+      "path": "A Mú Sung, Lào Cai",
+      "path_with_type": "Xã A Mú Sung, Tỉnh Lào Cai",
+      "code": "02686",
+      "parent_code": "15"
+    },
+    {
+      "name": "Trịnh Tường",
+      "type": "xa",
+      "slug": "trinh-tuong",
+      "name_with_type": "Xã Trịnh Tường",
+      "path": "Trịnh Tường, Lào Cai",
+      "path_with_type": "Xã Trịnh Tường, Tỉnh Lào Cai",
+      "code": "02695",
+      "parent_code": "15"
+    },
+    {
+      "name": "Y Tý",
+      "type": "xa",
+      "slug": "y-ty",
+      "name_with_type": "Xã Y Tý",
+      "path": "Y Tý, Lào Cai",
+      "path_with_type": "Xã Y Tý, Tỉnh Lào Cai",
+      "code": "02701",
+      "parent_code": "15"
+    },
+    {
+      "name": "Dền Sáng",
+      "type": "xa",
+      "slug": "den-sang",
+      "name_with_type": "Xã Dền Sáng",
+      "path": "Dền Sáng, Lào Cai",
+      "path_with_type": "Xã Dền Sáng, Tỉnh Lào Cai",
+      "code": "02707",
+      "parent_code": "15"
+    },
+    {
+      "name": "Bản Xèo",
+      "type": "xa",
+      "slug": "ban-xeo",
+      "name_with_type": "Xã Bản Xèo",
+      "path": "Bản Xèo, Lào Cai",
+      "path_with_type": "Xã Bản Xèo, Tỉnh Lào Cai",
+      "code": "02725",
+      "parent_code": "15"
+    },
+    {
+      "name": "Mường Hum",
+      "type": "xa",
+      "slug": "muong-hum",
+      "name_with_type": "Xã Mường Hum",
+      "path": "Mường Hum, Lào Cai",
+      "path_with_type": "Xã Mường Hum, Tỉnh Lào Cai",
+      "code": "02728",
+      "parent_code": "15"
+    },
+    {
+      "name": "Cốc San",
+      "type": "xa",
+      "slug": "coc-san",
+      "name_with_type": "Xã Cốc San",
+      "path": "Cốc San, Lào Cai",
+      "path_with_type": "Xã Cốc San, Tỉnh Lào Cai",
+      "code": "02746",
+      "parent_code": "15"
+    },
+    {
+      "name": "Pha Long",
+      "type": "xa",
+      "slug": "pha-long",
+      "name_with_type": "Xã Pha Long",
+      "path": "Pha Long, Lào Cai",
+      "path_with_type": "Xã Pha Long, Tỉnh Lào Cai",
+      "code": "02752",
+      "parent_code": "15"
+    },
+    {
+      "name": "Mường Khương",
+      "type": "xa",
+      "slug": "muong-khuong",
+      "name_with_type": "Xã Mường Khương",
+      "path": "Mường Khương, Lào Cai",
+      "path_with_type": "Xã Mường Khương, Tỉnh Lào Cai",
+      "code": "02761",
+      "parent_code": "15"
+    },
+    {
+      "name": "Cao Sơn",
+      "type": "xa",
+      "slug": "cao-son",
+      "name_with_type": "Xã Cao Sơn",
+      "path": "Cao Sơn, Lào Cai",
+      "path_with_type": "Xã Cao Sơn, Tỉnh Lào Cai",
+      "code": "02782",
+      "parent_code": "15"
+    },
+    {
+      "name": "Bản Lầu",
+      "type": "xa",
+      "slug": "ban-lau",
+      "name_with_type": "Xã Bản Lầu",
+      "path": "Bản Lầu, Lào Cai",
+      "path_with_type": "Xã Bản Lầu, Tỉnh Lào Cai",
+      "code": "02788",
+      "parent_code": "15"
+    },
+    {
+      "name": "Si Ma Cai",
+      "type": "xa",
+      "slug": "si-ma-cai",
+      "name_with_type": "Xã Si Ma Cai",
+      "path": "Si Ma Cai, Lào Cai",
+      "path_with_type": "Xã Si Ma Cai, Tỉnh Lào Cai",
+      "code": "02809",
+      "parent_code": "15"
+    },
+    {
+      "name": "Sín Chéng",
+      "type": "xa",
+      "slug": "sin-cheng",
+      "name_with_type": "Xã Sín Chéng",
+      "path": "Sín Chéng, Lào Cai",
+      "path_with_type": "Xã Sín Chéng, Tỉnh Lào Cai",
+      "code": "02824",
+      "parent_code": "15"
+    },
+    {
+      "name": "Bắc Hà",
+      "type": "xa",
+      "slug": "bac-ha",
+      "name_with_type": "Xã Bắc Hà",
+      "path": "Bắc Hà, Lào Cai",
+      "path_with_type": "Xã Bắc Hà, Tỉnh Lào Cai",
+      "code": "02839",
+      "parent_code": "15"
+    },
+    {
+      "name": "Tả Củ Tỷ",
+      "type": "xa",
+      "slug": "ta-cu-ty",
+      "name_with_type": "Xã Tả Củ Tỷ",
+      "path": "Tả Củ Tỷ, Lào Cai",
+      "path_with_type": "Xã Tả Củ Tỷ, Tỉnh Lào Cai",
+      "code": "02842",
+      "parent_code": "15"
+    },
+    {
+      "name": "Lùng Phình",
+      "type": "xa",
+      "slug": "lung-phinh",
+      "name_with_type": "Xã Lùng Phình",
+      "path": "Lùng Phình, Lào Cai",
+      "path_with_type": "Xã Lùng Phình, Tỉnh Lào Cai",
+      "code": "02848",
+      "parent_code": "15"
+    },
+    {
+      "name": "Bản Liền",
+      "type": "xa",
+      "slug": "ban-lien",
+      "name_with_type": "Xã Bản Liền",
+      "path": "Bản Liền, Lào Cai",
+      "path_with_type": "Xã Bản Liền, Tỉnh Lào Cai",
+      "code": "02869",
+      "parent_code": "15"
+    },
+    {
+      "name": "Bảo Nhai",
+      "type": "xa",
+      "slug": "bao-nhai",
+      "name_with_type": "Xã Bảo Nhai",
+      "path": "Bảo Nhai, Lào Cai",
+      "path_with_type": "Xã Bảo Nhai, Tỉnh Lào Cai",
+      "code": "02890",
+      "parent_code": "15"
+    },
+    {
+      "name": "Cốc Lầu",
+      "type": "xa",
+      "slug": "coc-lau",
+      "name_with_type": "Xã Cốc Lầu",
+      "path": "Cốc Lầu, Lào Cai",
+      "path_with_type": "Xã Cốc Lầu, Tỉnh Lào Cai",
+      "code": "02896",
+      "parent_code": "15"
+    },
+    {
+      "name": "Phong Hải",
+      "type": "xa",
+      "slug": "phong-hai",
+      "name_with_type": "Xã Phong Hải",
+      "path": "Phong Hải, Lào Cai",
+      "path_with_type": "Xã Phong Hải, Tỉnh Lào Cai",
+      "code": "02902",
+      "parent_code": "15"
+    },
+    {
+      "name": "Bảo Thắng",
+      "type": "xa",
+      "slug": "bao-thang",
+      "name_with_type": "Xã Bảo Thắng",
+      "path": "Bảo Thắng, Lào Cai",
+      "path_with_type": "Xã Bảo Thắng, Tỉnh Lào Cai",
+      "code": "02905",
+      "parent_code": "15"
+    },
+    {
+      "name": "Tằng Loỏng",
+      "type": "xa",
+      "slug": "tang-loong",
+      "name_with_type": "Xã Tằng Loỏng",
+      "path": "Tằng Loỏng, Lào Cai",
+      "path_with_type": "Xã Tằng Loỏng, Tỉnh Lào Cai",
+      "code": "02908",
+      "parent_code": "15"
+    },
+    {
+      "name": "Gia Phú",
+      "type": "xa",
+      "slug": "gia-phu",
+      "name_with_type": "Xã Gia Phú",
+      "path": "Gia Phú, Lào Cai",
+      "path_with_type": "Xã Gia Phú, Tỉnh Lào Cai",
+      "code": "02923",
+      "parent_code": "15"
+    },
+    {
+      "name": "Xuân Quang",
+      "type": "xa",
+      "slug": "xuan-quang",
+      "name_with_type": "Xã Xuân Quang",
+      "path": "Xuân Quang, Lào Cai",
+      "path_with_type": "Xã Xuân Quang, Tỉnh Lào Cai",
+      "code": "02926",
+      "parent_code": "15"
+    },
+    {
+      "name": "Bảo Yên",
+      "type": "xa",
+      "slug": "bao-yen",
+      "name_with_type": "Xã Bảo Yên",
+      "path": "Bảo Yên, Lào Cai",
+      "path_with_type": "Xã Bảo Yên, Tỉnh Lào Cai",
+      "code": "02947",
+      "parent_code": "15"
+    },
+    {
+      "name": "Nghĩa Đô",
+      "type": "xa",
+      "slug": "nghia-do",
+      "name_with_type": "Xã Nghĩa Đô",
+      "path": "Nghĩa Đô, Lào Cai",
+      "path_with_type": "Xã Nghĩa Đô, Tỉnh Lào Cai",
+      "code": "02953",
+      "parent_code": "15"
+    },
+    {
+      "name": "Xuân Hòa",
+      "type": "xa",
+      "slug": "xuan-hoa",
+      "name_with_type": "Xã Xuân Hòa",
+      "path": "Xuân Hòa, Lào Cai",
+      "path_with_type": "Xã Xuân Hòa, Tỉnh Lào Cai",
+      "code": "02962",
+      "parent_code": "15"
+    },
+    {
+      "name": "Thượng Hà",
+      "type": "xa",
+      "slug": "thuong-ha",
+      "name_with_type": "Xã Thượng Hà",
+      "path": "Thượng Hà, Lào Cai",
+      "path_with_type": "Xã Thượng Hà, Tỉnh Lào Cai",
+      "code": "02968",
+      "parent_code": "15"
+    },
+    {
+      "name": "Bảo Hà",
+      "type": "xa",
+      "slug": "bao-ha",
+      "name_with_type": "Xã Bảo Hà",
+      "path": "Bảo Hà, Lào Cai",
+      "path_with_type": "Xã Bảo Hà, Tỉnh Lào Cai",
+      "code": "02989",
+      "parent_code": "15"
+    },
+    {
+      "name": "Phúc Khánh",
+      "type": "xa",
+      "slug": "phuc-khanh",
+      "name_with_type": "Xã Phúc Khánh",
+      "path": "Phúc Khánh, Lào Cai",
+      "path_with_type": "Xã Phúc Khánh, Tỉnh Lào Cai",
+      "code": "02998",
+      "parent_code": "15"
+    },
+    {
+      "name": "Ngũ Chỉ Sơn",
+      "type": "xa",
+      "slug": "ngu-chi-son",
+      "name_with_type": "Xã Ngũ Chỉ Sơn",
+      "path": "Ngũ Chỉ Sơn, Lào Cai",
+      "path_with_type": "Xã Ngũ Chỉ Sơn, Tỉnh Lào Cai",
+      "code": "03004",
+      "parent_code": "15"
+    },
+    {
+      "name": "Sa Pa",
+      "type": "phuong",
+      "slug": "sa-pa",
+      "name_with_type": "Phường Sa Pa",
+      "path": "Sa Pa, Lào Cai",
+      "path_with_type": "Phường Sa Pa, Tỉnh Lào Cai",
+      "code": "03006",
+      "parent_code": "15"
+    },
+    {
+      "name": "Tả Phìn",
+      "type": "xa",
+      "slug": "ta-phin",
+      "name_with_type": "Xã Tả Phìn",
+      "path": "Tả Phìn, Lào Cai",
+      "path_with_type": "Xã Tả Phìn, Tỉnh Lào Cai",
+      "code": "03013",
+      "parent_code": "15"
+    },
+    {
+      "name": "Tả Van",
+      "type": "xa",
+      "slug": "ta-van",
+      "name_with_type": "Xã Tả Van",
+      "path": "Tả Van, Lào Cai",
+      "path_with_type": "Xã Tả Van, Tỉnh Lào Cai",
+      "code": "03037",
+      "parent_code": "15"
+    },
+    {
+      "name": "Mường Bo",
+      "type": "xa",
+      "slug": "muong-bo",
+      "name_with_type": "Xã Mường Bo",
+      "path": "Mường Bo, Lào Cai",
+      "path_with_type": "Xã Mường Bo, Tỉnh Lào Cai",
+      "code": "03043",
+      "parent_code": "15"
+    },
+    {
+      "name": "Bản Hồ",
+      "type": "xa",
+      "slug": "ban-ho",
+      "name_with_type": "Xã Bản Hồ",
+      "path": "Bản Hồ, Lào Cai",
+      "path_with_type": "Xã Bản Hồ, Tỉnh Lào Cai",
+      "code": "03046",
+      "parent_code": "15"
+    },
+    {
+      "name": "Võ Lao",
+      "type": "xa",
+      "slug": "vo-lao",
+      "name_with_type": "Xã Võ Lao",
+      "path": "Võ Lao, Lào Cai",
+      "path_with_type": "Xã Võ Lao, Tỉnh Lào Cai",
+      "code": "03061",
+      "parent_code": "15"
+    },
+    {
+      "name": "Nậm Chày",
+      "type": "xa",
+      "slug": "nam-chay",
+      "name_with_type": "Xã Nậm Chày",
+      "path": "Nậm Chày, Lào Cai",
+      "path_with_type": "Xã Nậm Chày, Tỉnh Lào Cai",
+      "code": "03076",
+      "parent_code": "15"
+    },
+    {
+      "name": "Văn Bàn",
+      "type": "xa",
+      "slug": "van-ban",
+      "name_with_type": "Xã Văn Bàn",
+      "path": "Văn Bàn, Lào Cai",
+      "path_with_type": "Xã Văn Bàn, Tỉnh Lào Cai",
+      "code": "03082",
+      "parent_code": "15"
+    },
+    {
+      "name": "Nậm Xé",
+      "type": "xa",
+      "slug": "nam-xe",
+      "name_with_type": "Xã Nậm Xé",
+      "path": "Nậm Xé, Lào Cai",
+      "path_with_type": "Xã Nậm Xé, Tỉnh Lào Cai",
+      "code": "03085",
+      "parent_code": "15"
+    },
+    {
+      "name": "Chiềng Ken",
+      "type": "xa",
+      "slug": "chieng-ken",
+      "name_with_type": "Xã Chiềng Ken",
+      "path": "Chiềng Ken, Lào Cai",
+      "path_with_type": "Xã Chiềng Ken, Tỉnh Lào Cai",
+      "code": "03091",
+      "parent_code": "15"
+    },
+    {
+      "name": "Khánh Yên",
+      "type": "xa",
+      "slug": "khanh-yen",
+      "name_with_type": "Xã Khánh Yên",
+      "path": "Khánh Yên, Lào Cai",
+      "path_with_type": "Xã Khánh Yên, Tỉnh Lào Cai",
+      "code": "03103",
+      "parent_code": "15"
+    },
+    {
+      "name": "Dương Quỳ",
+      "type": "xa",
+      "slug": "duong-quy",
+      "name_with_type": "Xã Dương Quỳ",
+      "path": "Dương Quỳ, Lào Cai",
+      "path_with_type": "Xã Dương Quỳ, Tỉnh Lào Cai",
+      "code": "03106",
+      "parent_code": "15"
+    },
+    {
+      "name": "Minh Lương",
+      "type": "xa",
+      "slug": "minh-luong",
+      "name_with_type": "Xã Minh Lương",
+      "path": "Minh Lương, Lào Cai",
+      "path_with_type": "Xã Minh Lương, Tỉnh Lào Cai",
+      "code": "03121",
+      "parent_code": "15"
+    },
+    {
+      "name": "Yên Bái",
+      "type": "phuong",
+      "slug": "yen-bai",
+      "name_with_type": "Phường Yên Bái",
+      "path": "Yên Bái, Lào Cai",
+      "path_with_type": "Phường Yên Bái, Tỉnh Lào Cai",
+      "code": "04252",
+      "parent_code": "15"
+    },
+    {
+      "name": "Nam Cường",
+      "type": "phuong",
+      "slug": "nam-cuong",
+      "name_with_type": "Phường Nam Cường",
+      "path": "Nam Cường, Lào Cai",
+      "path_with_type": "Phường Nam Cường, Tỉnh Lào Cai",
+      "code": "04273",
+      "parent_code": "15"
+    },
+    {
+      "name": "Văn Phú",
+      "type": "phuong",
+      "slug": "van-phu",
+      "name_with_type": "Phường Văn Phú",
+      "path": "Văn Phú, Lào Cai",
+      "path_with_type": "Phường Văn Phú, Tỉnh Lào Cai",
+      "code": "04279",
+      "parent_code": "15"
+    },
+    {
+      "name": "Nghĩa Lộ",
+      "type": "phuong",
+      "slug": "nghia-lo",
+      "name_with_type": "Phường Nghĩa Lộ",
+      "path": "Nghĩa Lộ, Lào Cai",
+      "path_with_type": "Phường Nghĩa Lộ, Tỉnh Lào Cai",
+      "code": "04288",
+      "parent_code": "15"
+    },
+    {
+      "name": "Lục Yên",
+      "type": "xa",
+      "slug": "luc-yen",
+      "name_with_type": "Xã Lục Yên",
+      "path": "Lục Yên, Lào Cai",
+      "path_with_type": "Xã Lục Yên, Tỉnh Lào Cai",
+      "code": "04303",
+      "parent_code": "15"
+    },
+    {
+      "name": "Lâm Thượng",
+      "type": "xa",
+      "slug": "lam-thuong",
+      "name_with_type": "Xã Lâm Thượng",
+      "path": "Lâm Thượng, Lào Cai",
+      "path_with_type": "Xã Lâm Thượng, Tỉnh Lào Cai",
+      "code": "04309",
+      "parent_code": "15"
+    },
+    {
+      "name": "Tân Lĩnh",
+      "type": "xa",
+      "slug": "tan-linh",
+      "name_with_type": "Xã Tân Lĩnh",
+      "path": "Tân Lĩnh, Lào Cai",
+      "path_with_type": "Xã Tân Lĩnh, Tỉnh Lào Cai",
+      "code": "04336",
+      "parent_code": "15"
+    },
+    {
+      "name": "Khánh Hòa",
+      "type": "xa",
+      "slug": "khanh-hoa",
+      "name_with_type": "Xã Khánh Hòa",
+      "path": "Khánh Hòa, Lào Cai",
+      "path_with_type": "Xã Khánh Hòa, Tỉnh Lào Cai",
+      "code": "04342",
+      "parent_code": "15"
+    },
+    {
+      "name": "Mường Lai",
+      "type": "xa",
+      "slug": "muong-lai",
+      "name_with_type": "Xã Mường Lai",
+      "path": "Mường Lai, Lào Cai",
+      "path_with_type": "Xã Mường Lai, Tỉnh Lào Cai",
+      "code": "04345",
+      "parent_code": "15"
+    },
+    {
+      "name": "Phúc Lợi",
+      "type": "xa",
+      "slug": "phuc-loi",
+      "name_with_type": "Xã Phúc Lợi",
+      "path": "Phúc Lợi, Lào Cai",
+      "path_with_type": "Xã Phúc Lợi, Tỉnh Lào Cai",
+      "code": "04363",
+      "parent_code": "15"
+    },
+    {
+      "name": "Mậu A",
+      "type": "xa",
+      "slug": "mau-a",
+      "name_with_type": "Xã Mậu A",
+      "path": "Mậu A, Lào Cai",
+      "path_with_type": "Xã Mậu A, Tỉnh Lào Cai",
+      "code": "04375",
+      "parent_code": "15"
+    },
+    {
+      "name": "Lâm Giang",
+      "type": "xa",
+      "slug": "lam-giang",
+      "name_with_type": "Xã Lâm Giang",
+      "path": "Lâm Giang, Lào Cai",
+      "path_with_type": "Xã Lâm Giang, Tỉnh Lào Cai",
+      "code": "04381",
+      "parent_code": "15"
+    },
+    {
+      "name": "Châu Quế",
+      "type": "xa",
+      "slug": "chau-que",
+      "name_with_type": "Xã Châu Quế",
+      "path": "Châu Quế, Lào Cai",
+      "path_with_type": "Xã Châu Quế, Tỉnh Lào Cai",
+      "code": "04387",
+      "parent_code": "15"
+    },
+    {
+      "name": "Đông Cuông",
+      "type": "xa",
+      "slug": "dong-cuong",
+      "name_with_type": "Xã Đông Cuông",
+      "path": "Đông Cuông, Lào Cai",
+      "path_with_type": "Xã Đông Cuông, Tỉnh Lào Cai",
+      "code": "04399",
+      "parent_code": "15"
+    },
+    {
+      "name": "Phong Dụ Hạ",
+      "type": "xa",
+      "slug": "phong-du-ha",
+      "name_with_type": "Xã Phong Dụ Hạ",
+      "path": "Phong Dụ Hạ, Lào Cai",
+      "path_with_type": "Xã Phong Dụ Hạ, Tỉnh Lào Cai",
+      "code": "04402",
+      "parent_code": "15"
+    },
+    {
+      "name": "Phong Dụ Thượng",
+      "type": "xa",
+      "slug": "phong-du-thuong",
+      "name_with_type": "Xã Phong Dụ Thượng",
+      "path": "Phong Dụ Thượng, Lào Cai",
+      "path_with_type": "Xã Phong Dụ Thượng, Tỉnh Lào Cai",
+      "code": "04423",
+      "parent_code": "15"
+    },
+    {
+      "name": "Tân Hợp",
+      "type": "xa",
+      "slug": "tan-hop",
+      "name_with_type": "Xã Tân Hợp",
+      "path": "Tân Hợp, Lào Cai",
+      "path_with_type": "Xã Tân Hợp, Tỉnh Lào Cai",
+      "code": "04429",
+      "parent_code": "15"
+    },
+    {
+      "name": "Xuân Ái",
+      "type": "xa",
+      "slug": "xuan-ai",
+      "name_with_type": "Xã Xuân Ái",
+      "path": "Xuân Ái, Lào Cai",
+      "path_with_type": "Xã Xuân Ái, Tỉnh Lào Cai",
+      "code": "04441",
+      "parent_code": "15"
+    },
+    {
+      "name": "Mỏ Vàng",
+      "type": "xa",
+      "slug": "mo-vang",
+      "name_with_type": "Xã Mỏ Vàng",
+      "path": "Mỏ Vàng, Lào Cai",
+      "path_with_type": "Xã Mỏ Vàng, Tỉnh Lào Cai",
+      "code": "04450",
+      "parent_code": "15"
+    },
+    {
+      "name": "Mù Cang Chải",
+      "type": "xa",
+      "slug": "mu-cang-chai",
+      "name_with_type": "Xã Mù Cang Chải",
+      "path": "Mù Cang Chải, Lào Cai",
+      "path_with_type": "Xã Mù Cang Chải, Tỉnh Lào Cai",
+      "code": "04456",
+      "parent_code": "15"
+    },
+    {
+      "name": "Nậm Có",
+      "type": "xa",
+      "slug": "nam-co",
+      "name_with_type": "Xã Nậm Có",
+      "path": "Nậm Có, Lào Cai",
+      "path_with_type": "Xã Nậm Có, Tỉnh Lào Cai",
+      "code": "04462",
+      "parent_code": "15"
+    },
+    {
+      "name": "Khao Mang",
+      "type": "xa",
+      "slug": "khao-mang",
+      "name_with_type": "Xã Khao Mang",
+      "path": "Khao Mang, Lào Cai",
+      "path_with_type": "Xã Khao Mang, Tỉnh Lào Cai",
+      "code": "04465",
+      "parent_code": "15"
+    },
+    {
+      "name": "Lao Chải",
+      "type": "xa",
+      "slug": "lao-chai",
+      "name_with_type": "Xã Lao Chải",
+      "path": "Lao Chải, Lào Cai",
+      "path_with_type": "Xã Lao Chải, Tỉnh Lào Cai",
+      "code": "04474",
+      "parent_code": "15"
+    },
+    {
+      "name": "Chế Tạo",
+      "type": "xa",
+      "slug": "che-tao",
+      "name_with_type": "Xã Chế Tạo",
+      "path": "Chế Tạo, Lào Cai",
+      "path_with_type": "Xã Chế Tạo, Tỉnh Lào Cai",
+      "code": "04489",
+      "parent_code": "15"
+    },
+    {
+      "name": "Púng Luông",
+      "type": "xa",
+      "slug": "pung-luong",
+      "name_with_type": "Xã Púng Luông",
+      "path": "Púng Luông, Lào Cai",
+      "path_with_type": "Xã Púng Luông, Tỉnh Lào Cai",
+      "code": "04492",
+      "parent_code": "15"
+    },
+    {
+      "name": "Trấn Yên",
+      "type": "xa",
+      "slug": "tran-yen",
+      "name_with_type": "Xã Trấn Yên",
+      "path": "Trấn Yên, Lào Cai",
+      "path_with_type": "Xã Trấn Yên, Tỉnh Lào Cai",
+      "code": "04498",
+      "parent_code": "15"
+    },
+    {
+      "name": "Quy Mông",
+      "type": "xa",
+      "slug": "quy-mong",
+      "name_with_type": "Xã Quy Mông",
+      "path": "Quy Mông, Lào Cai",
+      "path_with_type": "Xã Quy Mông, Tỉnh Lào Cai",
+      "code": "04531",
+      "parent_code": "15"
+    },
+    {
+      "name": "Lương Thịnh",
+      "type": "xa",
+      "slug": "luong-thinh",
+      "name_with_type": "Xã Lương Thịnh",
+      "path": "Lương Thịnh, Lào Cai",
+      "path_with_type": "Xã Lương Thịnh, Tỉnh Lào Cai",
+      "code": "04537",
+      "parent_code": "15"
+    },
+    {
+      "name": "Âu Lâu",
+      "type": "phuong",
+      "slug": "au-lau",
+      "name_with_type": "Phường Âu Lâu",
+      "path": "Âu Lâu, Lào Cai",
+      "path_with_type": "Phường Âu Lâu, Tỉnh Lào Cai",
+      "code": "04543",
+      "parent_code": "15"
+    },
+    {
+      "name": "Việt Hồng",
+      "type": "xa",
+      "slug": "viet-hong",
+      "name_with_type": "Xã Việt Hồng",
+      "path": "Việt Hồng, Lào Cai",
+      "path_with_type": "Xã Việt Hồng, Tỉnh Lào Cai",
+      "code": "04564",
+      "parent_code": "15"
+    },
+    {
+      "name": "Hưng Khánh",
+      "type": "xa",
+      "slug": "hung-khanh",
+      "name_with_type": "Xã Hưng Khánh",
+      "path": "Hưng Khánh, Lào Cai",
+      "path_with_type": "Xã Hưng Khánh, Tỉnh Lào Cai",
+      "code": "04576",
+      "parent_code": "15"
+    },
+    {
+      "name": "Hạnh Phúc",
+      "type": "xa",
+      "slug": "hanh-phuc",
+      "name_with_type": "Xã Hạnh Phúc",
+      "path": "Hạnh Phúc, Lào Cai",
+      "path_with_type": "Xã Hạnh Phúc, Tỉnh Lào Cai",
+      "code": "04585",
+      "parent_code": "15"
+    },
+    {
+      "name": "Tà Xi Láng",
+      "type": "xa",
+      "slug": "ta-xi-lang",
+      "name_with_type": "Xã Tà Xi Láng",
+      "path": "Tà Xi Láng, Lào Cai",
+      "path_with_type": "Xã Tà Xi Láng, Tỉnh Lào Cai",
+      "code": "04603",
+      "parent_code": "15"
+    },
+    {
+      "name": "Trạm Tấu",
+      "type": "xa",
+      "slug": "tram-tau",
+      "name_with_type": "Xã Trạm Tấu",
+      "path": "Trạm Tấu, Lào Cai",
+      "path_with_type": "Xã Trạm Tấu, Tỉnh Lào Cai",
+      "code": "04606",
+      "parent_code": "15"
+    },
+    {
+      "name": "Phình Hồ",
+      "type": "xa",
+      "slug": "phinh-ho",
+      "name_with_type": "Xã Phình Hồ",
+      "path": "Phình Hồ, Lào Cai",
+      "path_with_type": "Xã Phình Hồ, Tỉnh Lào Cai",
+      "code": "04609",
+      "parent_code": "15"
+    },
+    {
+      "name": "Tú Lệ",
+      "type": "xa",
+      "slug": "tu-le",
+      "name_with_type": "Xã Tú Lệ",
+      "path": "Tú Lệ, Lào Cai",
+      "path_with_type": "Xã Tú Lệ, Tỉnh Lào Cai",
+      "code": "04630",
+      "parent_code": "15"
+    },
+    {
+      "name": "Gia Hội",
+      "type": "xa",
+      "slug": "gia-hoi",
+      "name_with_type": "Xã Gia Hội",
+      "path": "Gia Hội, Lào Cai",
+      "path_with_type": "Xã Gia Hội, Tỉnh Lào Cai",
+      "code": "04636",
+      "parent_code": "15"
+    },
+    {
+      "name": "Sơn Lương",
+      "type": "xa",
+      "slug": "son-luong",
+      "name_with_type": "Xã Sơn Lương",
+      "path": "Sơn Lương, Lào Cai",
+      "path_with_type": "Xã Sơn Lương, Tỉnh Lào Cai",
+      "code": "04651",
+      "parent_code": "15"
+    },
+    {
+      "name": "Liên Sơn",
+      "type": "xa",
+      "slug": "lien-son",
+      "name_with_type": "Xã Liên Sơn",
+      "path": "Liên Sơn, Lào Cai",
+      "path_with_type": "Xã Liên Sơn, Tỉnh Lào Cai",
+      "code": "04660",
+      "parent_code": "15"
+    },
+    {
+      "name": "Trung Tâm",
+      "type": "phuong",
+      "slug": "trung-tam",
+      "name_with_type": "Phường Trung Tâm",
+      "path": "Trung Tâm, Lào Cai",
+      "path_with_type": "Phường Trung Tâm, Tỉnh Lào Cai",
+      "code": "04663",
+      "parent_code": "15"
+    },
+    {
+      "name": "Văn Chấn",
+      "type": "xa",
+      "slug": "van-chan",
+      "name_with_type": "Xã Văn Chấn",
+      "path": "Văn Chấn, Lào Cai",
+      "path_with_type": "Xã Văn Chấn, Tỉnh Lào Cai",
+      "code": "04672",
+      "parent_code": "15"
+    },
+    {
+      "name": "Cầu Thia",
+      "type": "phuong",
+      "slug": "cau-thia",
+      "name_with_type": "Phường Cầu Thia",
+      "path": "Cầu Thia, Lào Cai",
+      "path_with_type": "Phường Cầu Thia, Tỉnh Lào Cai",
+      "code": "04681",
+      "parent_code": "15"
+    },
+    {
+      "name": "Cát Thịnh",
+      "type": "xa",
+      "slug": "cat-thinh",
+      "name_with_type": "Xã Cát Thịnh",
+      "path": "Cát Thịnh, Lào Cai",
+      "path_with_type": "Xã Cát Thịnh, Tỉnh Lào Cai",
+      "code": "04693",
+      "parent_code": "15"
+    },
+    {
+      "name": "Chấn Thịnh",
+      "type": "xa",
+      "slug": "chan-thinh",
+      "name_with_type": "Xã Chấn Thịnh",
+      "path": "Chấn Thịnh, Lào Cai",
+      "path_with_type": "Xã Chấn Thịnh, Tỉnh Lào Cai",
+      "code": "04699",
+      "parent_code": "15"
+    },
+    {
+      "name": "Thượng Bằng La",
+      "type": "xa",
+      "slug": "thuong-bang-la",
+      "name_with_type": "Xã Thượng Bằng La",
+      "path": "Thượng Bằng La, Lào Cai",
+      "path_with_type": "Xã Thượng Bằng La, Tỉnh Lào Cai",
+      "code": "04705",
+      "parent_code": "15"
+    },
+    {
+      "name": "Nghĩa Tâm",
+      "type": "xa",
+      "slug": "nghia-tam",
+      "name_with_type": "Xã Nghĩa Tâm",
+      "path": "Nghĩa Tâm, Lào Cai",
+      "path_with_type": "Xã Nghĩa Tâm, Tỉnh Lào Cai",
+      "code": "04711",
+      "parent_code": "15"
+    },
+    {
+      "name": "Yên Bình",
+      "type": "xa",
+      "slug": "yen-binh",
+      "name_with_type": "Xã Yên Bình",
+      "path": "Yên Bình, Lào Cai",
+      "path_with_type": "Xã Yên Bình, Tỉnh Lào Cai",
+      "code": "04714",
+      "parent_code": "15"
+    },
+    {
+      "name": "Thác Bà",
+      "type": "xa",
+      "slug": "thac-ba",
+      "name_with_type": "Xã Thác Bà",
+      "path": "Thác Bà, Lào Cai",
+      "path_with_type": "Xã Thác Bà, Tỉnh Lào Cai",
+      "code": "04717",
+      "parent_code": "15"
+    },
+    {
+      "name": "Cảm Nhân",
+      "type": "xa",
+      "slug": "cam-nhan",
+      "name_with_type": "Xã Cảm Nhân",
+      "path": "Cảm Nhân, Lào Cai",
+      "path_with_type": "Xã Cảm Nhân, Tỉnh Lào Cai",
+      "code": "04726",
+      "parent_code": "15"
+    },
+    {
+      "name": "Yên Thành",
+      "type": "xa",
+      "slug": "yen-thanh",
+      "name_with_type": "Xã Yên Thành",
+      "path": "Yên Thành, Lào Cai",
+      "path_with_type": "Xã Yên Thành, Tỉnh Lào Cai",
+      "code": "04744",
+      "parent_code": "15"
+    },
+    {
+      "name": "Bảo Ái",
+      "type": "xa",
+      "slug": "bao-ai",
+      "name_with_type": "Xã Bảo Ái",
+      "path": "Bảo Ái, Lào Cai",
+      "path_with_type": "Xã Bảo Ái, Tỉnh Lào Cai",
+      "code": "04750",
+      "parent_code": "15"
+    }
+  ],
+  "province": {
+    "name": "Lào Cai",
+    "slug": "lao-cai",
+    "type": "tinh",
+    "name_with_type": "Tỉnh Lào Cai",
+    "code": "15"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #15"
+}

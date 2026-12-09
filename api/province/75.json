@@ -1,0 +1,963 @@
+{
+  "error_code": 0,
+  "data": [
+    {
+      "name": "Bình Phước",
+      "type": "phuong",
+      "slug": "binh-phuoc",
+      "name_with_type": "Phường Bình Phước",
+      "path": "Bình Phước, Đồng Nai",
+      "path_with_type": "Phường Bình Phước, Thành phố Đồng Nai",
+      "code": "25195",
+      "parent_code": "75"
+    },
+    {
+      "name": "Đồng Xoài",
+      "type": "phuong",
+      "slug": "dong-xoai",
+      "name_with_type": "Phường Đồng Xoài",
+      "path": "Đồng Xoài, Đồng Nai",
+      "path_with_type": "Phường Đồng Xoài, Thành phố Đồng Nai",
+      "code": "25210",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phước Long",
+      "type": "phuong",
+      "slug": "phuoc-long",
+      "name_with_type": "Phường Phước Long",
+      "path": "Phước Long, Đồng Nai",
+      "path_with_type": "Phường Phước Long, Thành phố Đồng Nai",
+      "code": "25217",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phước Bình",
+      "type": "phuong",
+      "slug": "phuoc-binh",
+      "name_with_type": "Phường Phước Bình",
+      "path": "Phước Bình, Đồng Nai",
+      "path_with_type": "Phường Phước Bình, Thành phố Đồng Nai",
+      "code": "25220",
+      "parent_code": "75"
+    },
+    {
+      "name": "Bù Gia Mập",
+      "type": "xa",
+      "slug": "bu-gia-map",
+      "name_with_type": "Xã Bù Gia Mập",
+      "path": "Bù Gia Mập, Đồng Nai",
+      "path_with_type": "Xã Bù Gia Mập, Thành phố Đồng Nai",
+      "code": "25222",
+      "parent_code": "75"
+    },
+    {
+      "name": "Đăk Ơ",
+      "type": "xa",
+      "slug": "dak-o",
+      "name_with_type": "Xã Đăk Ơ",
+      "path": "Đăk Ơ, Đồng Nai",
+      "path_with_type": "Xã Đăk Ơ, Thành phố Đồng Nai",
+      "code": "25225",
+      "parent_code": "75"
+    },
+    {
+      "name": "Đa Kia",
+      "type": "xa",
+      "slug": "da-kia",
+      "name_with_type": "Xã Đa Kia",
+      "path": "Đa Kia, Đồng Nai",
+      "path_with_type": "Xã Đa Kia, Thành phố Đồng Nai",
+      "code": "25231",
+      "parent_code": "75"
+    },
+    {
+      "name": "Bình Tân",
+      "type": "xa",
+      "slug": "binh-tan",
+      "name_with_type": "Xã Bình Tân",
+      "path": "Bình Tân, Đồng Nai",
+      "path_with_type": "Xã Bình Tân, Thành phố Đồng Nai",
+      "code": "25246",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phú Riềng",
+      "type": "xa",
+      "slug": "phu-rieng",
+      "name_with_type": "Xã Phú Riềng",
+      "path": "Phú Riềng, Đồng Nai",
+      "path_with_type": "Xã Phú Riềng, Thành phố Đồng Nai",
+      "code": "25252",
+      "parent_code": "75"
+    },
+    {
+      "name": "Long Hà",
+      "type": "xa",
+      "slug": "long-ha",
+      "name_with_type": "Xã Long Hà",
+      "path": "Long Hà, Đồng Nai",
+      "path_with_type": "Xã Long Hà, Thành phố Đồng Nai",
+      "code": "25255",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phú Trung",
+      "type": "xa",
+      "slug": "phu-trung",
+      "name_with_type": "Xã Phú Trung",
+      "path": "Phú Trung, Đồng Nai",
+      "path_with_type": "Xã Phú Trung, Thành phố Đồng Nai",
+      "code": "25261",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phú Nghĩa",
+      "type": "xa",
+      "slug": "phu-nghia",
+      "name_with_type": "Xã Phú Nghĩa",
+      "path": "Phú Nghĩa, Đồng Nai",
+      "path_with_type": "Xã Phú Nghĩa, Thành phố Đồng Nai",
+      "code": "25267",
+      "parent_code": "75"
+    },
+    {
+      "name": "Lộc Ninh",
+      "type": "phuong",
+      "slug": "loc-ninh",
+      "name_with_type": "Phường Lộc Ninh",
+      "path": "Lộc Ninh, Đồng Nai",
+      "path_with_type": "Phường Lộc Ninh, Thành phố Đồng Nai",
+      "code": "25270",
+      "parent_code": "75"
+    },
+    {
+      "name": "Lộc Tấn",
+      "type": "xa",
+      "slug": "loc-tan",
+      "name_with_type": "Xã Lộc Tấn",
+      "path": "Lộc Tấn, Đồng Nai",
+      "path_with_type": "Xã Lộc Tấn, Thành phố Đồng Nai",
+      "code": "25279",
+      "parent_code": "75"
+    },
+    {
+      "name": "Lộc Thạnh",
+      "type": "xa",
+      "slug": "loc-thanh",
+      "name_with_type": "Xã Lộc Thạnh",
+      "path": "Lộc Thạnh, Đồng Nai",
+      "path_with_type": "Xã Lộc Thạnh, Thành phố Đồng Nai",
+      "code": "25280",
+      "parent_code": "75"
+    },
+    {
+      "name": "Lộc Quang",
+      "type": "xa",
+      "slug": "loc-quang",
+      "name_with_type": "Xã Lộc Quang",
+      "path": "Lộc Quang, Đồng Nai",
+      "path_with_type": "Xã Lộc Quang, Thành phố Đồng Nai",
+      "code": "25292",
+      "parent_code": "75"
+    },
+    {
+      "name": "Lộc Thành",
+      "type": "xa",
+      "slug": "loc-thanh",
+      "name_with_type": "Xã Lộc Thành",
+      "path": "Lộc Thành, Đồng Nai",
+      "path_with_type": "Xã Lộc Thành, Thành phố Đồng Nai",
+      "code": "25294",
+      "parent_code": "75"
+    },
+    {
+      "name": "Lộc Hưng",
+      "type": "xa",
+      "slug": "loc-hung",
+      "name_with_type": "Xã Lộc Hưng",
+      "path": "Lộc Hưng, Đồng Nai",
+      "path_with_type": "Xã Lộc Hưng, Thành phố Đồng Nai",
+      "code": "25303",
+      "parent_code": "75"
+    },
+    {
+      "name": "Thiện Hưng",
+      "type": "xa",
+      "slug": "thien-hung",
+      "name_with_type": "Xã Thiện Hưng",
+      "path": "Thiện Hưng, Đồng Nai",
+      "path_with_type": "Xã Thiện Hưng, Thành phố Đồng Nai",
+      "code": "25308",
+      "parent_code": "75"
+    },
+    {
+      "name": "Hưng Phước",
+      "type": "xa",
+      "slug": "hung-phuoc",
+      "name_with_type": "Xã Hưng Phước",
+      "path": "Hưng Phước, Đồng Nai",
+      "path_with_type": "Xã Hưng Phước, Thành phố Đồng Nai",
+      "code": "25309",
+      "parent_code": "75"
+    },
+    {
+      "name": "Tân Tiến",
+      "type": "xa",
+      "slug": "tan-tien",
+      "name_with_type": "Xã Tân Tiến",
+      "path": "Tân Tiến, Đồng Nai",
+      "path_with_type": "Xã Tân Tiến, Thành phố Đồng Nai",
+      "code": "25318",
+      "parent_code": "75"
+    },
+    {
+      "name": "Bình Long",
+      "type": "phuong",
+      "slug": "binh-long",
+      "name_with_type": "Phường Bình Long",
+      "path": "Bình Long, Đồng Nai",
+      "path_with_type": "Phường Bình Long, Thành phố Đồng Nai",
+      "code": "25326",
+      "parent_code": "75"
+    },
+    {
+      "name": "An Lộc",
+      "type": "phuong",
+      "slug": "an-loc",
+      "name_with_type": "Phường An Lộc",
+      "path": "An Lộc, Đồng Nai",
+      "path_with_type": "Phường An Lộc, Thành phố Đồng Nai",
+      "code": "25333",
+      "parent_code": "75"
+    },
+    {
+      "name": "Tân Hưng",
+      "type": "xa",
+      "slug": "tan-hung",
+      "name_with_type": "Xã Tân Hưng",
+      "path": "Tân Hưng, Đồng Nai",
+      "path_with_type": "Xã Tân Hưng, Thành phố Đồng Nai",
+      "code": "25345",
+      "parent_code": "75"
+    },
+    {
+      "name": "Minh Đức",
+      "type": "xa",
+      "slug": "minh-duc",
+      "name_with_type": "Xã Minh Đức",
+      "path": "Minh Đức, Đồng Nai",
+      "path_with_type": "Xã Minh Đức, Thành phố Đồng Nai",
+      "code": "25349",
+      "parent_code": "75"
+    },
+    {
+      "name": "Tân Quan",
+      "type": "xa",
+      "slug": "tan-quan",
+      "name_with_type": "Xã Tân Quan",
+      "path": "Tân Quan, Đồng Nai",
+      "path_with_type": "Xã Tân Quan, Thành phố Đồng Nai",
+      "code": "25351",
+      "parent_code": "75"
+    },
+    {
+      "name": "Tân Khai",
+      "type": "phuong",
+      "slug": "tan-khai",
+      "name_with_type": "Phường Tân Khai",
+      "path": "Tân Khai, Đồng Nai",
+      "path_with_type": "Phường Tân Khai, Thành phố Đồng Nai",
+      "code": "25357",
+      "parent_code": "75"
+    },
+    {
+      "name": "Đồng Phú",
+      "type": "phuong",
+      "slug": "dong-phu",
+      "name_with_type": "Phường Đồng Phú",
+      "path": "Đồng Phú, Đồng Nai",
+      "path_with_type": "Phường Đồng Phú, Thành phố Đồng Nai",
+      "code": "25363",
+      "parent_code": "75"
+    },
+    {
+      "name": "Tân Lợi",
+      "type": "xa",
+      "slug": "tan-loi",
+      "name_with_type": "Xã Tân Lợi",
+      "path": "Tân Lợi, Đồng Nai",
+      "path_with_type": "Xã Tân Lợi, Thành phố Đồng Nai",
+      "code": "25378",
+      "parent_code": "75"
+    },
+    {
+      "name": "Thuận Lợi",
+      "type": "xa",
+      "slug": "thuan-loi",
+      "name_with_type": "Xã Thuận Lợi",
+      "path": "Thuận Lợi, Đồng Nai",
+      "path_with_type": "Xã Thuận Lợi, Thành phố Đồng Nai",
+      "code": "25387",
+      "parent_code": "75"
+    },
+    {
+      "name": "Đồng Tâm",
+      "type": "xa",
+      "slug": "dong-tam",
+      "name_with_type": "Xã Đồng Tâm",
+      "path": "Đồng Tâm, Đồng Nai",
+      "path_with_type": "Xã Đồng Tâm, Thành phố Đồng Nai",
+      "code": "25390",
+      "parent_code": "75"
+    },
+    {
+      "name": "Bù Đăng",
+      "type": "xa",
+      "slug": "bu-dang",
+      "name_with_type": "Xã Bù Đăng",
+      "path": "Bù Đăng, Đồng Nai",
+      "path_with_type": "Xã Bù Đăng, Thành phố Đồng Nai",
+      "code": "25396",
+      "parent_code": "75"
+    },
+    {
+      "name": "Đak Nhau",
+      "type": "xa",
+      "slug": "dak-nhau",
+      "name_with_type": "Xã Đak Nhau",
+      "path": "Đak Nhau, Đồng Nai",
+      "path_with_type": "Xã Đak Nhau, Thành phố Đồng Nai",
+      "code": "25399",
+      "parent_code": "75"
+    },
+    {
+      "name": "Thọ Sơn",
+      "type": "xa",
+      "slug": "tho-son",
+      "name_with_type": "Xã Thọ Sơn",
+      "path": "Thọ Sơn, Đồng Nai",
+      "path_with_type": "Xã Thọ Sơn, Thành phố Đồng Nai",
+      "code": "25402",
+      "parent_code": "75"
+    },
+    {
+      "name": "Bom Bo",
+      "type": "xa",
+      "slug": "bom-bo",
+      "name_with_type": "Xã Bom Bo",
+      "path": "Bom Bo, Đồng Nai",
+      "path_with_type": "Xã Bom Bo, Thành phố Đồng Nai",
+      "code": "25405",
+      "parent_code": "75"
+    },
+    {
+      "name": "Nghĩa Trung",
+      "type": "xa",
+      "slug": "nghia-trung",
+      "name_with_type": "Xã Nghĩa Trung",
+      "path": "Nghĩa Trung, Đồng Nai",
+      "path_with_type": "Xã Nghĩa Trung, Thành phố Đồng Nai",
+      "code": "25417",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phước Sơn",
+      "type": "xa",
+      "slug": "phuoc-son",
+      "name_with_type": "Xã Phước Sơn",
+      "path": "Phước Sơn, Đồng Nai",
+      "path_with_type": "Xã Phước Sơn, Thành phố Đồng Nai",
+      "code": "25420",
+      "parent_code": "75"
+    },
+    {
+      "name": "Chơn Thành",
+      "type": "phuong",
+      "slug": "chon-thanh",
+      "name_with_type": "Phường Chơn Thành",
+      "path": "Chơn Thành, Đồng Nai",
+      "path_with_type": "Phường Chơn Thành, Thành phố Đồng Nai",
+      "code": "25432",
+      "parent_code": "75"
+    },
+    {
+      "name": "Minh Hưng",
+      "type": "phuong",
+      "slug": "minh-hung",
+      "name_with_type": "Phường Minh Hưng",
+      "path": "Minh Hưng, Đồng Nai",
+      "path_with_type": "Phường Minh Hưng, Thành phố Đồng Nai",
+      "code": "25441",
+      "parent_code": "75"
+    },
+    {
+      "name": "Nha Bích",
+      "type": "xa",
+      "slug": "nha-bich",
+      "name_with_type": "Xã Nha Bích",
+      "path": "Nha Bích, Đồng Nai",
+      "path_with_type": "Xã Nha Bích, Thành phố Đồng Nai",
+      "code": "25450",
+      "parent_code": "75"
+    },
+    {
+      "name": "Trảng Dài",
+      "type": "phuong",
+      "slug": "trang-dai",
+      "name_with_type": "Phường Trảng Dài",
+      "path": "Trảng Dài, Đồng Nai",
+      "path_with_type": "Phường Trảng Dài, Thành phố Đồng Nai",
+      "code": "25993",
+      "parent_code": "75"
+    },
+    {
+      "name": "Hố Nai",
+      "type": "phuong",
+      "slug": "ho-nai",
+      "name_with_type": "Phường Hố Nai",
+      "path": "Hố Nai, Đồng Nai",
+      "path_with_type": "Phường Hố Nai, Thành phố Đồng Nai",
+      "code": "26005",
+      "parent_code": "75"
+    },
+    {
+      "name": "Tam Hiệp",
+      "type": "phuong",
+      "slug": "tam-hiep",
+      "name_with_type": "Phường Tam Hiệp",
+      "path": "Tam Hiệp, Đồng Nai",
+      "path_with_type": "Phường Tam Hiệp, Thành phố Đồng Nai",
+      "code": "26017",
+      "parent_code": "75"
+    },
+    {
+      "name": "Long Bình",
+      "type": "phuong",
+      "slug": "long-binh",
+      "name_with_type": "Phường Long Bình",
+      "path": "Long Bình, Đồng Nai",
+      "path_with_type": "Phường Long Bình, Thành phố Đồng Nai",
+      "code": "26020",
+      "parent_code": "75"
+    },
+    {
+      "name": "Trấn Biên",
+      "type": "phuong",
+      "slug": "tran-bien",
+      "name_with_type": "Phường Trấn Biên",
+      "path": "Trấn Biên, Đồng Nai",
+      "path_with_type": "Phường Trấn Biên, Thành phố Đồng Nai",
+      "code": "26041",
+      "parent_code": "75"
+    },
+    {
+      "name": "Biên Hòa",
+      "type": "phuong",
+      "slug": "bien-hoa",
+      "name_with_type": "Phường Biên Hòa",
+      "path": "Biên Hòa, Đồng Nai",
+      "path_with_type": "Phường Biên Hòa, Thành phố Đồng Nai",
+      "code": "26068",
+      "parent_code": "75"
+    },
+    {
+      "name": "Long Khánh",
+      "type": "phuong",
+      "slug": "long-khanh",
+      "name_with_type": "Phường Long Khánh",
+      "path": "Long Khánh, Đồng Nai",
+      "path_with_type": "Phường Long Khánh, Thành phố Đồng Nai",
+      "code": "26080",
+      "parent_code": "75"
+    },
+    {
+      "name": "Bình Lộc",
+      "type": "phuong",
+      "slug": "binh-loc",
+      "name_with_type": "Phường Bình Lộc",
+      "path": "Bình Lộc, Đồng Nai",
+      "path_with_type": "Phường Bình Lộc, Thành phố Đồng Nai",
+      "code": "26089",
+      "parent_code": "75"
+    },
+    {
+      "name": "Bảo Vinh",
+      "type": "phuong",
+      "slug": "bao-vinh",
+      "name_with_type": "Phường Bảo Vinh",
+      "path": "Bảo Vinh, Đồng Nai",
+      "path_with_type": "Phường Bảo Vinh, Thành phố Đồng Nai",
+      "code": "26098",
+      "parent_code": "75"
+    },
+    {
+      "name": "Xuân Lập",
+      "type": "phuong",
+      "slug": "xuan-lap",
+      "name_with_type": "Phường Xuân Lập",
+      "path": "Xuân Lập, Đồng Nai",
+      "path_with_type": "Phường Xuân Lập, Thành phố Đồng Nai",
+      "code": "26104",
+      "parent_code": "75"
+    },
+    {
+      "name": "Hàng Gòn",
+      "type": "phuong",
+      "slug": "hang-gon",
+      "name_with_type": "Phường Hàng Gòn",
+      "path": "Hàng Gòn, Đồng Nai",
+      "path_with_type": "Phường Hàng Gòn, Thành phố Đồng Nai",
+      "code": "26113",
+      "parent_code": "75"
+    },
+    {
+      "name": "Tân Phú",
+      "type": "phuong",
+      "slug": "tan-phu",
+      "name_with_type": "Phường Tân Phú",
+      "path": "Tân Phú, Đồng Nai",
+      "path_with_type": "Phường Tân Phú, Thành phố Đồng Nai",
+      "code": "26116",
+      "parent_code": "75"
+    },
+    {
+      "name": "Đak Lua",
+      "type": "xa",
+      "slug": "dak-lua",
+      "name_with_type": "Xã Đak Lua",
+      "path": "Đak Lua, Đồng Nai",
+      "path_with_type": "Xã Đak Lua, Thành phố Đồng Nai",
+      "code": "26119",
+      "parent_code": "75"
+    },
+    {
+      "name": "Nam Cát Tiên",
+      "type": "xa",
+      "slug": "nam-cat-tien",
+      "name_with_type": "Xã Nam Cát Tiên",
+      "path": "Nam Cát Tiên, Đồng Nai",
+      "path_with_type": "Xã Nam Cát Tiên, Thành phố Đồng Nai",
+      "code": "26122",
+      "parent_code": "75"
+    },
+    {
+      "name": "Tà Lài",
+      "type": "xa",
+      "slug": "ta-lai",
+      "name_with_type": "Xã Tà Lài",
+      "path": "Tà Lài, Đồng Nai",
+      "path_with_type": "Xã Tà Lài, Thành phố Đồng Nai",
+      "code": "26134",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phú Lâm",
+      "type": "xa",
+      "slug": "phu-lam",
+      "name_with_type": "Xã Phú Lâm",
+      "path": "Phú Lâm, Đồng Nai",
+      "path_with_type": "Xã Phú Lâm, Thành phố Đồng Nai",
+      "code": "26158",
+      "parent_code": "75"
+    },
+    {
+      "name": "Trị An",
+      "type": "phuong",
+      "slug": "tri-an",
+      "name_with_type": "Phường Trị An",
+      "path": "Trị An, Đồng Nai",
+      "path_with_type": "Phường Trị An, Thành phố Đồng Nai",
+      "code": "26170",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phú Lý",
+      "type": "xa",
+      "slug": "phu-ly",
+      "name_with_type": "Xã Phú Lý",
+      "path": "Phú Lý, Đồng Nai",
+      "path_with_type": "Xã Phú Lý, Thành phố Đồng Nai",
+      "code": "26173",
+      "parent_code": "75"
+    },
+    {
+      "name": "Tân An",
+      "type": "xa",
+      "slug": "tan-an",
+      "name_with_type": "Xã Tân An",
+      "path": "Tân An, Đồng Nai",
+      "path_with_type": "Xã Tân An, Thành phố Đồng Nai",
+      "code": "26179",
+      "parent_code": "75"
+    },
+    {
+      "name": "Tân Triều",
+      "type": "phuong",
+      "slug": "tan-trieu",
+      "name_with_type": "Phường Tân Triều",
+      "path": "Tân Triều, Đồng Nai",
+      "path_with_type": "Phường Tân Triều, Thành phố Đồng Nai",
+      "code": "26188",
+      "parent_code": "75"
+    },
+    {
+      "name": "Định Quán",
+      "type": "xa",
+      "slug": "dinh-quan",
+      "name_with_type": "Xã Định Quán",
+      "path": "Định Quán, Đồng Nai",
+      "path_with_type": "Xã Định Quán, Thành phố Đồng Nai",
+      "code": "26206",
+      "parent_code": "75"
+    },
+    {
+      "name": "Thanh Sơn",
+      "type": "xa",
+      "slug": "thanh-son",
+      "name_with_type": "Xã Thanh Sơn",
+      "path": "Thanh Sơn, Đồng Nai",
+      "path_with_type": "Xã Thanh Sơn, Thành phố Đồng Nai",
+      "code": "26209",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phú Vinh",
+      "type": "xa",
+      "slug": "phu-vinh",
+      "name_with_type": "Xã Phú Vinh",
+      "path": "Phú Vinh, Đồng Nai",
+      "path_with_type": "Xã Phú Vinh, Thành phố Đồng Nai",
+      "code": "26215",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phú Hòa",
+      "type": "xa",
+      "slug": "phu-hoa",
+      "name_with_type": "Xã Phú Hòa",
+      "path": "Phú Hòa, Đồng Nai",
+      "path_with_type": "Xã Phú Hòa, Thành phố Đồng Nai",
+      "code": "26221",
+      "parent_code": "75"
+    },
+    {
+      "name": "La Ngà",
+      "type": "xa",
+      "slug": "la-nga",
+      "name_with_type": "Xã La Ngà",
+      "path": "La Ngà, Đồng Nai",
+      "path_with_type": "Xã La Ngà, Thành phố Đồng Nai",
+      "code": "26227",
+      "parent_code": "75"
+    },
+    {
+      "name": "Trảng Bom",
+      "type": "phuong",
+      "slug": "trang-bom",
+      "name_with_type": "Phường Trảng Bom",
+      "path": "Trảng Bom, Đồng Nai",
+      "path_with_type": "Phường Trảng Bom, Thành phố Đồng Nai",
+      "code": "26248",
+      "parent_code": "75"
+    },
+    {
+      "name": "Bàu Hàm",
+      "type": "xa",
+      "slug": "bau-ham",
+      "name_with_type": "Xã Bàu Hàm",
+      "path": "Bàu Hàm, Đồng Nai",
+      "path_with_type": "Xã Bàu Hàm, Thành phố Đồng Nai",
+      "code": "26254",
+      "parent_code": "75"
+    },
+    {
+      "name": "Bình Minh",
+      "type": "xa",
+      "slug": "binh-minh",
+      "name_with_type": "Xã Bình Minh",
+      "path": "Bình Minh, Đồng Nai",
+      "path_with_type": "Xã Bình Minh, Thành phố Đồng Nai",
+      "code": "26278",
+      "parent_code": "75"
+    },
+    {
+      "name": "Hưng Thịnh",
+      "type": "xa",
+      "slug": "hung-thinh",
+      "name_with_type": "Xã Hưng Thịnh",
+      "path": "Hưng Thịnh, Đồng Nai",
+      "path_with_type": "Xã Hưng Thịnh, Thành phố Đồng Nai",
+      "code": "26281",
+      "parent_code": "75"
+    },
+    {
+      "name": "An Viễn",
+      "type": "xa",
+      "slug": "an-vien",
+      "name_with_type": "Xã An Viễn",
+      "path": "An Viễn, Đồng Nai",
+      "path_with_type": "Xã An Viễn, Thành phố Đồng Nai",
+      "code": "26296",
+      "parent_code": "75"
+    },
+    {
+      "name": "Thống Nhất",
+      "type": "xa",
+      "slug": "thong-nhat",
+      "name_with_type": "Xã Thống Nhất",
+      "path": "Thống Nhất, Đồng Nai",
+      "path_with_type": "Xã Thống Nhất, Thành phố Đồng Nai",
+      "code": "26299",
+      "parent_code": "75"
+    },
+    {
+      "name": "Gia Kiệm",
+      "type": "xa",
+      "slug": "gia-kiem",
+      "name_with_type": "Xã Gia Kiệm",
+      "path": "Gia Kiệm, Đồng Nai",
+      "path_with_type": "Xã Gia Kiệm, Thành phố Đồng Nai",
+      "code": "26311",
+      "parent_code": "75"
+    },
+    {
+      "name": "Dầu Giây",
+      "type": "phuong",
+      "slug": "dau-giay",
+      "name_with_type": "Phường Dầu Giây",
+      "path": "Dầu Giây, Đồng Nai",
+      "path_with_type": "Phường Dầu Giây, Thành phố Đồng Nai",
+      "code": "26326",
+      "parent_code": "75"
+    },
+    {
+      "name": "Xuân Quế",
+      "type": "xa",
+      "slug": "xuan-que",
+      "name_with_type": "Xã Xuân Quế",
+      "path": "Xuân Quế, Đồng Nai",
+      "path_with_type": "Xã Xuân Quế, Thành phố Đồng Nai",
+      "code": "26332",
+      "parent_code": "75"
+    },
+    {
+      "name": "Cẩm Mỹ",
+      "type": "xa",
+      "slug": "cam-my",
+      "name_with_type": "Xã Cẩm Mỹ",
+      "path": "Cẩm Mỹ, Đồng Nai",
+      "path_with_type": "Xã Cẩm Mỹ, Thành phố Đồng Nai",
+      "code": "26341",
+      "parent_code": "75"
+    },
+    {
+      "name": "Xuân Đường",
+      "type": "xa",
+      "slug": "xuan-duong",
+      "name_with_type": "Xã Xuân Đường",
+      "path": "Xuân Đường, Đồng Nai",
+      "path_with_type": "Xã Xuân Đường, Thành phố Đồng Nai",
+      "code": "26347",
+      "parent_code": "75"
+    },
+    {
+      "name": "Xuân Đông",
+      "type": "xa",
+      "slug": "xuan-dong",
+      "name_with_type": "Xã Xuân Đông",
+      "path": "Xuân Đông, Đồng Nai",
+      "path_with_type": "Xã Xuân Đông, Thành phố Đồng Nai",
+      "code": "26359",
+      "parent_code": "75"
+    },
+    {
+      "name": "Sông Ray",
+      "type": "xa",
+      "slug": "song-ray",
+      "name_with_type": "Xã Sông Ray",
+      "path": "Sông Ray, Đồng Nai",
+      "path_with_type": "Xã Sông Ray, Thành phố Đồng Nai",
+      "code": "26362",
+      "parent_code": "75"
+    },
+    {
+      "name": "Long Thành",
+      "type": "phuong",
+      "slug": "long-thanh",
+      "name_with_type": "Phường Long Thành",
+      "path": "Long Thành, Đồng Nai",
+      "path_with_type": "Phường Long Thành, Thành phố Đồng Nai",
+      "code": "26368",
+      "parent_code": "75"
+    },
+    {
+      "name": "Tam Phước",
+      "type": "phuong",
+      "slug": "tam-phuoc",
+      "name_with_type": "Phường Tam Phước",
+      "path": "Tam Phước, Đồng Nai",
+      "path_with_type": "Phường Tam Phước, Thành phố Đồng Nai",
+      "code": "26374",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phước Tân",
+      "type": "phuong",
+      "slug": "phuoc-tan",
+      "name_with_type": "Phường Phước Tân",
+      "path": "Phước Tân, Đồng Nai",
+      "path_with_type": "Phường Phước Tân, Thành phố Đồng Nai",
+      "code": "26377",
+      "parent_code": "75"
+    },
+    {
+      "name": "Long Hưng",
+      "type": "phuong",
+      "slug": "long-hung",
+      "name_with_type": "Phường Long Hưng",
+      "path": "Long Hưng, Đồng Nai",
+      "path_with_type": "Phường Long Hưng, Thành phố Đồng Nai",
+      "code": "26380",
+      "parent_code": "75"
+    },
+    {
+      "name": "An Phước",
+      "type": "xa",
+      "slug": "an-phuoc",
+      "name_with_type": "Xã An Phước",
+      "path": "An Phước, Đồng Nai",
+      "path_with_type": "Xã An Phước, Thành phố Đồng Nai",
+      "code": "26383",
+      "parent_code": "75"
+    },
+    {
+      "name": "Bình An",
+      "type": "xa",
+      "slug": "binh-an",
+      "name_with_type": "Xã Bình An",
+      "path": "Bình An, Đồng Nai",
+      "path_with_type": "Xã Bình An, Thành phố Đồng Nai",
+      "code": "26389",
+      "parent_code": "75"
+    },
+    {
+      "name": "Long Phước",
+      "type": "xa",
+      "slug": "long-phuoc",
+      "name_with_type": "Xã Long Phước",
+      "path": "Long Phước, Đồng Nai",
+      "path_with_type": "Xã Long Phước, Thành phố Đồng Nai",
+      "code": "26413",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phước Thái",
+      "type": "xa",
+      "slug": "phuoc-thai",
+      "name_with_type": "Xã Phước Thái",
+      "path": "Phước Thái, Đồng Nai",
+      "path_with_type": "Xã Phước Thái, Thành phố Đồng Nai",
+      "code": "26422",
+      "parent_code": "75"
+    },
+    {
+      "name": "Xuân Lộc",
+      "type": "phuong",
+      "slug": "xuan-loc",
+      "name_with_type": "Phường Xuân Lộc",
+      "path": "Xuân Lộc, Đồng Nai",
+      "path_with_type": "Phường Xuân Lộc, Thành phố Đồng Nai",
+      "code": "26425",
+      "parent_code": "75"
+    },
+    {
+      "name": "Xuân Bắc",
+      "type": "xa",
+      "slug": "xuan-bac",
+      "name_with_type": "Xã Xuân Bắc",
+      "path": "Xuân Bắc, Đồng Nai",
+      "path_with_type": "Xã Xuân Bắc, Thành phố Đồng Nai",
+      "code": "26428",
+      "parent_code": "75"
+    },
+    {
+      "name": "Xuân Thành",
+      "type": "xa",
+      "slug": "xuan-thanh",
+      "name_with_type": "Xã Xuân Thành",
+      "path": "Xuân Thành, Đồng Nai",
+      "path_with_type": "Xã Xuân Thành, Thành phố Đồng Nai",
+      "code": "26434",
+      "parent_code": "75"
+    },
+    {
+      "name": "Xuân Hòa",
+      "type": "xa",
+      "slug": "xuan-hoa",
+      "name_with_type": "Xã Xuân Hòa",
+      "path": "Xuân Hòa, Đồng Nai",
+      "path_with_type": "Xã Xuân Hòa, Thành phố Đồng Nai",
+      "code": "26446",
+      "parent_code": "75"
+    },
+    {
+      "name": "Xuân Phú",
+      "type": "xa",
+      "slug": "xuan-phu",
+      "name_with_type": "Xã Xuân Phú",
+      "path": "Xuân Phú, Đồng Nai",
+      "path_with_type": "Xã Xuân Phú, Thành phố Đồng Nai",
+      "code": "26458",
+      "parent_code": "75"
+    },
+    {
+      "name": "Xuân Định",
+      "type": "xa",
+      "slug": "xuan-dinh",
+      "name_with_type": "Xã Xuân Định",
+      "path": "Xuân Định, Đồng Nai",
+      "path_with_type": "Xã Xuân Định, Thành phố Đồng Nai",
+      "code": "26461",
+      "parent_code": "75"
+    },
+    {
+      "name": "Nhơn Trạch",
+      "type": "phuong",
+      "slug": "nhon-trach",
+      "name_with_type": "Phường Nhơn Trạch",
+      "path": "Nhơn Trạch, Đồng Nai",
+      "path_with_type": "Phường Nhơn Trạch, Thành phố Đồng Nai",
+      "code": "26485",
+      "parent_code": "75"
+    },
+    {
+      "name": "Đại Phước",
+      "type": "xa",
+      "slug": "dai-phuoc",
+      "name_with_type": "Xã Đại Phước",
+      "path": "Đại Phước, Đồng Nai",
+      "path_with_type": "Xã Đại Phước, Thành phố Đồng Nai",
+      "code": "26491",
+      "parent_code": "75"
+    },
+    {
+      "name": "Phước An",
+      "type": "xa",
+      "slug": "phuoc-an",
+      "name_with_type": "Xã Phước An",
+      "path": "Phước An, Đồng Nai",
+      "path_with_type": "Xã Phước An, Thành phố Đồng Nai",
+      "code": "26503",
+      "parent_code": "75"
+    }
+  ],
+  "province": {
+    "name": "Đồng Nai",
+    "slug": "dong-nai",
+    "type": "thanh-pho",
+    "name_with_type": "Thành phố Đồng Nai",
+    "code": "75"
+  },
+  "message": "Lấy danh sách Phường, Xã thành công #75"
+}
